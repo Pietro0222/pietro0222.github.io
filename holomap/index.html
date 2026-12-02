@@ -2722,7 +2722,7 @@ function splitCard(el){if(!el||el.firstElementChild&&el.firstElementChild.classL
   // giro 1076 (Pietro: «il tasto chiudi dentro le schede, tutte»)
   const vc=el.classList.contains('vcard')?viewer.querySelector('.vclose'):null;
   if(vc)ph.appendChild(vc);else{const b=document.createElement('button');b.type='button';b.className='chip pcl';b.textContent='Chiudi';b.setAttribute('aria-label','Chiudi la scheda');b.onclick=e=>{e.stopPropagation();closeSheet()};ph.appendChild(b)}
-  el.classList.toggle('hasnav',!!(sysMode&&isPhone()));if(sysMode&&isPhone()){const nv=document.createElement('div');nv.className='tnav';nv.innerHTML='<button type="button" class="chip" aria-label="Oggetto precedente">‹</button><button type="button" class="chip" aria-label="Oggetto successivo">›</button>';const [p,q]=nv.children;p.onclick=e=>{e.stopPropagation();navStep(-1)};q.onclick=e=>{e.stopPropagation();navStep(1)};ph.appendChild(nv)}}
+  el.classList.toggle('hasnav',false);if(false){const nv=document.createElement('div');nv.className='tnav';nv.innerHTML='<button type="button" class="chip" aria-label="Oggetto precedente">‹</button><button type="button" class="chip" aria-label="Oggetto successivo">›</button>';const [p,q]=nv.children;p.onclick=e=>{e.stopPropagation();navStep(-1)};q.onclick=e=>{e.stopPropagation();navStep(1)};ph.appendChild(nv)}}
 function fitCam(){const a=innerWidth/innerHeight;camera.fov=a<1?Math.min(74,2*Math.atan(Math.tan(18*Math.PI/180)/a)*180/Math.PI):38;camera.updateProjectionMatrix()}
 fitCam();if(isPhone()){const d=Math.min(510*TK,ROUT*1.0/Math.tan(18*Math.PI/180));camera.position.set(0,d*.8,d*.6+6)}
 controls.screenSpacePanning=false;controls.rotateSpeed=.6;controls.zoomSpeed=.9;
@@ -4410,7 +4410,7 @@ function swapSystem(so){if(!sysMode||!so||!SYS[so.s.id])return;fadeEl.classList.
   setTimeout(()=>{if(!sysGrp)return;scene.remove(sysGrp);sysClearBg();sysGrp.traverse(o=>{if(o instanceof T.CSS2DObject&&o.element)o.element.remove();if(o.geometry)o.geometry.dispose()});sysGrp=null;sysMode=null;sysPick=[];sysAnim=[];sysMoonGrps=[];sysHot=null;
     const c=so.grp.position.clone();sysSave.t=c.clone();sysSave.p=c.clone().add(new T.Vector3(0,34,44));sysOpen(so)},380)}
 const nextB=document.createElement('button');nextB.className='chip nextb';nextB.hidden=true;nextB.innerHTML='<span class="tx">Sistema successivo</span><span class="ico" aria-hidden="true"> ›</span>';
-document.querySelector('.chips').appendChild(nextB);nextB.onclick=()=>{if(sysMode)swapSystem(sysNext(sysMode))};
+/*pubblico: niente tasto Sistema successivo*/nextB.onclick=()=>{if(sysMode)swapSystem(sysNext(sysMode))};
 // giro 1137 (Pietro: «voglio scorrere ogni sistema e ogni scheda pianeta/luna/oggetto con un tasto diretto: il tasto passa da un
 // sistema all'altro e percorre tutti gli oggetti esplorabili, poi passa al sistema successivo»): freccia destra (o N) avanti,
 // freccia sinistra (o B) indietro; anche il tasto «Avanti» accanto a «Sistema successivo». Ordine: stelle, poi ogni corpo seguito
@@ -4431,9 +4431,9 @@ function tourStep(d){
   tourOpen(L[tourI]);stepB.title=`Oggetto ${tourI+1} di ${L.length}`}
 const stepB=document.createElement('button');stepB.className='chip nextb stepb';stepB.hidden=true;stepB.innerHTML='<span class="tx">Avanti</span><span class="ico" aria-hidden="true"> »</span>';
 stepB.title='Avanti: oggetto successivo (freccia destra)';stepB.setAttribute('aria-label','Oggetto successivo');
-document.querySelector('.chips').appendChild(stepB);stepB.onclick=()=>tourStep(1);
+/*pubblico: niente tasto Avanti*/stepB.onclick=()=>tourStep(1);
 addEventListener('keydown',e=>{const t=(document.activeElement||{}).tagName||'';if(/input|textarea|select/i.test(t)||e.metaKey||e.ctrlKey||e.altKey)return;
-  if(e.key==='ArrowRight'||e.key==='n'||e.key==='N'){e.preventDefault();tourStep(1)}else if(sysMode&&(e.key==='ArrowLeft'||e.key==='b'||e.key==='B')){e.preventDefault();tourStep(-1)}});
+  /*pubblico: niente scorrimento da tastiera*/});
 
 function exitSystem(){if(!sysMode)return;fadeEl.classList.add('on');viewer.hidden=true;
   setTimeout(()=>{if(!sysGrp)return;scene.remove(sysGrp);sysClearBg();sysGrp.traverse(o=>{if(o instanceof T.CSS2DObject&&o.element)o.element.remove();if(o.geometry)o.geometry.dispose()});sysGrp=null;sysMode=null;sysPick=[];sysAnim=[];sysMoonGrps=[];
