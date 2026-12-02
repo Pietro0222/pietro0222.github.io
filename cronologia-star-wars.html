@@ -1582,6 +1582,9 @@ html,body{background-color:#090D17}
 .barra-safari{display:none}
 @supports (-webkit-touch-callout:none){
   html,body{background-color:#03050B}
+  /* il colore (nero) e' quello che Safari usa per la barra in alto; quello che si vede nella pagina
+     resta il blu scuro di sempre, cosi' se il cielo stellato tarda a disegnarsi non affiorano riquadri neri */
+  body{background-image:linear-gradient(#090D17,#090D17)}
   .barra-safari{display:block;position:fixed;left:0;right:0;z-index:2147483646;pointer-events:auto}
   .barra-safari.su{top:0;height:calc(env(safe-area-inset-top,0px) + 4px);background-color:#03050B}
   .barra-safari.giu{bottom:0;height:4px;background-color:transparent}
