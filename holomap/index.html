@@ -60,7 +60,9 @@ html.ios-intero .barra-safari-giu{position:fixed;left:0;right:0;bottom:0;height:
   html.ios-intero #viewer{box-shadow:0 160px 0 160px rgb(5,16,25)}  /* = colore della scheda (var(--panel) sopra #03070d) */
 }
 html.ios-intero .gonna-scheda{display:none;position:absolute;left:0;right:0;top:var(--vis,100svh);height:calc(100lvh - var(--vis,100svh));background:var(--panel);z-index:5;pointer-events:none}
-html.ios-intero #loading{box-shadow:0 160px 0 160px var(--void)}
+/* schermata di caricamento: alta quanto lo schermo intero (gli elementi fissi Safari li taglia sopra la barra),
+   la scritta resta al centro della parte visibile */
+html.ios-intero #loading{position:absolute;top:0;left:0;right:0;bottom:auto;height:100lvh;box-sizing:border-box;padding-bottom:calc(100lvh - var(--vis,100svh))}
 /* sfumatura di ingresso nel sistema: alta quanto lo schermo intero */
 html.ios-intero #sysfade{position:absolute;top:0;left:0;right:0;bottom:auto;height:100lvh}
 /* niente scorrimento orizzontale (nomi sul bordo, menu chiuso fuori a destra) */
