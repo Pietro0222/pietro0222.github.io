@@ -25,6 +25,23 @@
   /* la mappa e' piu' alta della parte visibile (continua sotto la barra di Safari): la pagina non deve mai scorrere.
      Su iPhone uno scorrimento iniziato dentro una scheda arrivata in fondo passava alla pagina intera */
   addEventListener('scroll',()=>{if(attivo()&&(scrollY||scrollX))scrollTo(0,0)},{passive:true});
+  /* ...e il gesto non deve nemmeno partire: un trascinamento a un dito scorre solo dentro un riquadro che puo' ancora
+     scorrere in quella direzione (testo della scheda, menu); altrimenti non sposta la pagina. La mappa, le schede
+     trascinabili e il pizzico a due dita non usano lo scorrimento della pagina, quindi restano come prima. */
+  let t0=null;
+  addEventListener('touchstart',e=>{t0=e.touches.length===1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true,capture:true});
+  addEventListener('touchmove',e=>{
+    if(!attivo()||!t0||e.touches.length!==1)return;
+    const dx=e.touches[0].clientX-t0[0],dy=e.touches[0].clientY-t0[1],vert=Math.abs(dy)>=Math.abs(dx);
+    for(let el=e.target;el&&el.nodeType===1&&el!==document.body&&el!==document.documentElement;el=el.parentElement){
+      const cs=getComputedStyle(el);
+      if(vert&&/(auto|scroll)/.test(cs.overflowY)&&el.scrollHeight>el.clientHeight+1){
+        if((dy>0&&el.scrollTop>0)||(dy<0&&el.scrollTop+el.clientHeight<el.scrollHeight-1))return}
+      if(!vert&&/(auto|scroll)/.test(cs.overflowX)&&el.scrollWidth>el.clientWidth+1){
+        if((dx>0&&el.scrollLeft>0)||(dx<0&&el.scrollLeft+el.clientWidth<el.scrollWidth-1))return}
+    }
+    if(e.cancelable)e.preventDefault();
+  },{passive:false,capture:true});
   /* dove finiscono gli elementi fissi (la scheda): misurato con un elemento fisso in fondo, non con innerHeight */
   let fz=null;const vis=()=>{if(!fz&&document.body){fz=document.createElement('div');fz.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:1px;visibility:hidden;pointer-events:none';document.body.appendChild(fz)}
     document.documentElement.style.setProperty('--vis',(fz?Math.round(fz.getBoundingClientRect().bottom):orig())+'px')};
