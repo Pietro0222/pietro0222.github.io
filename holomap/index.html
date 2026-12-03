@@ -19,13 +19,14 @@
 })();
 </script>
 <style id="schermo-intero-css">
-html.ios-intero #stage,html.ios-intero #labels,html.ios-intero .scan,html.ios-intero .vign{position:absolute;top:0;left:0;right:0;bottom:auto;height:100lvh}
+html.ios-intero #stage,html.ios-intero #labels,html.ios-intero .scan,html.ios-intero .vign{position:absolute;top:0;left:0;right:0;bottom:auto;height:100lvh;z-index:0}
+/* (z-index:0 come quando erano fisse: le etichette restano sotto le schede) */
 /* in basso: striscia trasparente che Safari "tocca" per decidere il colore della barra: resta trasparente e si vede la mappa */
 html.ios-intero .barra-safari-giu{position:fixed;left:0;right:0;bottom:0;height:4px;z-index:2147483646;pointer-events:auto;background:transparent}
 /* schede, menu laterale, visore e caricamento: il testo resta sopra la barra di Safari,
    lo sfondo continua sotto (un'ombra piena dello stesso colore, che non sposta niente) */
 @media (max-width:700px){
-  html.ios-intero .panel{box-shadow:0 160px 0 160px var(--panel)}
+  html.ios-intero .panel{box-shadow:0 160px 0 160px var(--panel);clip-path:none!important}  /* il taglio degli angoli nasconderebbe il prolungamento */
   html.ios-intero .side{box-shadow:-18px 0 40px rgba(0,0,0,.45),0 300px 0 0 rgba(4,12,20,.95)}
   html.ios-intero #viewer{box-shadow:0 160px 0 160px #03070d}
 }
