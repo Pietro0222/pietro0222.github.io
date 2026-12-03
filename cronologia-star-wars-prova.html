@@ -4379,7 +4379,19 @@ programmaScrollGenerale();
 if(location.hash.startsWith("#opera-")){
   const id = location.hash.slice(7);
   if(OPERE.some(x=>x.id === id)){
-    setTimeout(()=>document.getElementById("opera-"+id)?.scrollIntoView({block:"center"}),80);
+    /* le card sopra vengono disegnate solo quando servono e cambiano altezza:
+       ricentra l'opera finché la posizione non si stabilizza (si ferma se tocchi o scorri) */
+    let fermo=false, n=0;
+    const stop=()=>{fermo=true};
+    ["wheel","touchstart","keydown","pointerdown"].forEach(t=>addEventListener(t,stop,{once:true,passive:true}));
+    const centra=()=>{
+      if(fermo) return;
+      const el=document.getElementById("opera-"+id); if(!el) return;
+      const r=el.getBoundingClientRect(), d=(r.top+r.height/2)-innerHeight/2;
+      if(Math.abs(d)>2) scrollBy({top:d,behavior:"instant"});
+      if(++n<40) setTimeout(centra, n<10?60:150);
+    };
+    setTimeout(centra,80);
   }
 }
 </script>
