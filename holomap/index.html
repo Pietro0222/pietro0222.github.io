@@ -234,7 +234,30 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 .side .sx{all:unset;cursor:pointer;font-size:24px;line-height:1;padding:4px 8px;color:var(--ink-dim)}.side .sx:hover,.side .sx:focus-visible{color:#fff}
 #side .sitem{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;padding:12px 12px;text-align:left;white-space:normal;letter-spacing:normal;text-transform:none;font-size:14px}
 #side .sitem>svg{flex:0 0 auto;color:var(--holo)}
-#side a.sitem.casa{margin-top:auto;text-decoration:none;color:inherit}  /* in fondo al menu: torna al menu del sito */
+#side a.sitem.casa{margin-top:auto;text-decoration:none;color:inherit}
+/* Sistemi esplorabili: pannello che scorre da destra con le lettere; scelta una lettera si apre l'elenco dei sistemi */
+#side{overflow-x:hidden}
+#side #v-sys .sv{width:auto;height:auto;border:0;background:none;border-radius:0}
+#side #v-sys .sv::after{content:'';position:static;display:block;width:8px;height:8px;border-radius:0;background:none;border:solid var(--ink-dim);border-width:0 1.6px 1.6px 0;transform:rotate(-45deg) translate(-1px,-1px)}
+#side .sidx{position:absolute;inset:0;z-index:2;box-sizing:border-box;padding:inherit;background:rgb(4,12,20);overflow-y:auto;overscroll-behavior:contain;transform:translateX(100%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;display:flex;flex-direction:column;gap:10px}
+#side .sidx.on{transform:none;visibility:visible;transition:transform .28s ease}
+#side .sidx .sh button{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;color:var(--ink-dim);font:inherit;letter-spacing:inherit;text-transform:inherit}
+#side .sidx .sh button:hover,#side .sidx .sh button:focus-visible{color:#fff}
+#side .sidx .sh .ind::before{content:'';width:8px;height:8px;border:solid currentColor;border-width:0 0 1.6px 1.6px;transform:rotate(45deg)}
+#side .sidx h3{margin:0;font-family:var(--f-display);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#eafaff}
+#side .sidx h3 small{display:block;margin-top:4px;font-family:var(--f-data);font-weight:400;font-size:11px;letter-spacing:normal;text-transform:none;color:var(--ink-dim)}
+#side .sidx .lett{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;position:sticky;top:-1px;z-index:1;background:rgb(4,12,20);padding:6px 0 8px;margin:-6px 0 -8px}
+#side .sidx .lett button{all:unset;cursor:pointer;box-sizing:border-box;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:rgba(127,169,189,.06);font-family:var(--f-display);font-weight:600;font-size:15px;letter-spacing:.06em;color:#eafaff}
+#side .sidx .lett button:hover:not([disabled]),#side .sidx .lett button:focus-visible{background:rgba(111,217,255,.14);border-color:var(--holo)}
+#side .sidx .lett button[aria-expanded="true"]{color:#ffe08a;border-color:#ffe08a;background:rgba(255,224,138,.08)}
+#side .sidx .lett button[disabled]{opacity:.25;cursor:default}
+#side .sidx .lista{display:grid;gap:2px;border:1px solid var(--line);background:var(--panel);padding:6px}
+#side .sidx .lista[hidden]{display:none}
+#side .sidx .lista .lt{font-family:var(--f-display);font-size:11px;letter-spacing:.22em;color:#ffe08a;padding:4px 10px 6px}
+#side .sidx .lista button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:9px 10px}
+#side .sidx .lista button:hover,#side .sidx .lista button:focus-visible{background:rgba(111,217,255,.12)}
+#side .sidx .lista b{font-family:var(--f-display);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#eafaff}
+#side .sidx .lista small{font-family:var(--f-data);font-size:10.5px;color:var(--ink-dim)}  /* in fondo al menu: torna al menu del sito */
 #side .sitem .st{flex:1 1 auto;display:flex;flex-direction:column;gap:3px;min-width:0}
 #side .sitem b{font-family:var(--f-display);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#eafaff}
 #side .sitem small{font-family:var(--f-data);font-size:11px;line-height:1.4;color:var(--ink-dim)}
@@ -513,6 +536,7 @@ html .reg{font-size:calc(7.6px*var(--rk,1)*var(--rs,1)*var(--pk,1))}html .cell{f
         <button role="menuitemradio" data-era="gcw" aria-checked="false">Era imperiale</button>
         <button role="menuitemradio" data-era="nr" aria-checked="false">Nuova Repubblica</button>
       </div></div>
+  <button class="chip sitem" id="v-sys" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="2.2" fill="currentColor"/><ellipse cx="10" cy="10" rx="7.5" ry="3.2" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="16.2" cy="8.6" r="1.2" fill="currentColor"/></svg><span class="st"><b>Sistemi esplorabili</b><small class="n">Tutti i sistemi dalla A alla Z</small></span><span class="sv"></span></button>
   <a class="chip sitem casa" href="/"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8 4 2.5 10 8 16M3 10h14.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="st"><b>La Cambusa del Falcon</b><small>Torna al menu principale</small></span></a>
 </aside>
 
@@ -4948,6 +4972,34 @@ function qMove(d){if(!qList.length)return;qSel=(qSel+d+qList.length)%qList.lengt
   const li=qRes.querySelector('#qo'+qSel);if(li)li.scrollIntoView({block:'nearest'});qEl.setAttribute('aria-activedescendant','qo'+qSel)}
 function qClose(){qRes.hidden=true;qEl.setAttribute('aria-expanded','false');qBox.classList.remove('open')}
 qEl.addEventListener('input',qDraw);qEl.addEventListener('focus',()=>{if(qEl.value)qDraw()});
+/* Sistemi esplorabili (menu laterale): elenco dalla A alla Z dei sistemi in cui si puo' entrare; un tocco porta al sistema come la ricerca */
+{const side=document.getElementById('side'),btn=document.getElementById('v-sys');
+  if(side&&btn){
+    const L=QI.filter(it=>it.t==='sys'&&/^Sistema esplorabile/.test(it.m)).sort((a,b)=>a.name.localeCompare(b.name,'it',{sensitivity:'base'}));
+    const lett=it=>{const c=NRM(it.name).trim().charAt(0).toUpperCase();return /[A-Z]/.test(c)?c:'#'};
+    const G=new Map();for(const it of L){const k=lett(it);if(!G.has(k))G.set(k,[]);G.get(k).push(it)}
+    const K=[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];if(G.has('#'))K.push('#');
+    btn.querySelector('small.n').textContent=L.length+' sistemi, dalla A alla Z';
+    const P=document.createElement('div');P.className='sidx';P.setAttribute('aria-label','Sistemi esplorabili');
+    P.innerHTML='<div class="sh"><button type="button" class="ind">Menu</button><button type="button" class="sx" aria-label="Chiudi il menu">×</button></div>'+
+      '<h3>Sistemi esplorabili<small>Scegli una lettera</small></h3><div class="lett">'+
+      K.map(k=>`<button type="button" data-k="${k}" aria-expanded="false"${G.has(k)?'':' disabled'}>${k}</button>`).join('')+'</div><div class="lista" hidden></div>';
+    side.appendChild(P);
+    const lista=P.querySelector('.lista');let cur=null;
+    const apri=on=>{P.classList.toggle('on',on);btn.setAttribute('aria-expanded',String(on));if(on)P.scrollTop=0};
+    btn.addEventListener('click',()=>apri(true));
+    P.querySelector('.ind').addEventListener('click',()=>{apri(false);btn.focus()});
+    P.querySelector('.sx').addEventListener('click',()=>{apri(false);window.sideMenu&&window.sideMenu(false)});
+    P.querySelector('.lett').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b||b.disabled)return;const k=b.dataset.k;
+      P.querySelectorAll('.lett button').forEach(x=>x.setAttribute('aria-expanded',String(x===b&&k!==cur)));
+      if(k===cur){cur=null;lista.hidden=true;return}cur=k;
+      const A=G.get(k)||[];lista.innerHTML=`<div class="lt">${esc(k)} · ${A.length} ${A.length===1?'sistema':'sistemi'}</div>`+A.map((it,i)=>`<button type="button" data-i="${i}"><b>${esc(it.name)}</b>${(t=>t?'<small>'+esc(t)+'</small>':'')(it.m.replace(/^Sistema esplorabile,?\s*/,''))}</button>`).join('');
+      lista.hidden=false});
+    lista.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b||!cur)return;const it=(G.get(cur)||[])[+b.dataset.i];if(!it)return;
+      apri(false);window.sideMenu&&window.sideMenu(false);qGo(it)});
+    /* chiudendo il menu si torna alla prima pagina */
+    new MutationObserver(()=>{if(!side.classList.contains('on')&&P.classList.contains('on'))apri(false)}).observe(side,{attributes:true,attributeFilter:['class','hidden']});
+  }}
 /* giro 1549 (Pietro, telefono: «i risultati più in basso finiscono sotto la tastiera: altezza massima e scorrimento fino in fondo; scorrendo a volte
    si è mossa la mappa sotto»; «nella barra scrivi solo Cerca»): la tendina arriva al massimo fino al bordo della tastiera (visualViewport) e scorre;
    lo scorrimento resta nella tendina (in cima e in fondo non passa alla pagina né alla mappa) */
