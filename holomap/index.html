@@ -26,7 +26,7 @@
   let fz=null;const vis=()=>{if(!fz&&document.body){fz=document.createElement('div');fz.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:1px;visibility:hidden;pointer-events:none';document.body.appendChild(fz)}
     document.documentElement.style.setProperty('--vis',(fz?Math.round(fz.getBoundingClientRect().bottom):orig())+'px')};
   addEventListener('resize',vis);addEventListener('DOMContentLoaded',vis);addEventListener('load',vis);if(window.visualViewport)visualViewport.addEventListener('resize',vis);
-  addEventListener('DOMContentLoaded',()=>{for(const c of ['barra-safari-giu','gonna-scheda','fondo-scheda']){const g=document.createElement('div');g.className=c;g.setAttribute('aria-hidden','true');document.body.appendChild(g)}});
+  addEventListener('DOMContentLoaded',()=>{for(const c of ['barra-safari-giu','gonna-scheda']){const g=document.createElement('div');g.className=c;g.setAttribute('aria-hidden','true');document.body.appendChild(g)}});
   /* la fascia sotto la scheda ripete il colore che la scheda ha in fondo: le schede delle regioni e delle rotte
      hanno una sfumatura colorata in alto che si spegne in 220 px, quindi se la scheda e' bassa la fascia la continua */
   addEventListener('DOMContentLoaded',()=>{const pn=document.getElementById('panel'),g=document.querySelector('.gonna-scheda');if(!pn||!g)return;
@@ -38,22 +38,6 @@
     const aggiorna0=aggiorna;aggiorna=()=>{aggiorna0();document.documentElement.style.setProperty('--ptop',Math.round(pn.getBoundingClientRect().top)+'px')};
     new MutationObserver(aggiorna).observe(pn,{attributes:true,attributeFilter:['class','style']});
     if('ResizeObserver' in window)new ResizeObserver(aggiorna).observe(pn);aggiorna()});
-  /* Safari schiarisce un po' quello che passa sotto la sua barra in basso (effetto vetro): dove sotto c'e' un colore
-     pieno (scheda, visore, caricamento, ingresso nel sistema) la striscia fissa in fondo prende quel colore e Safari
-     riempie la zona della barra con lo stesso colore. Sopra la mappa resta trasparente, cosi' la mappa si vede. */
-  addEventListener('DOMContentLoaded',()=>{const st=document.querySelector('.barra-safari-giu');if(!st)return;
-    const V=[3,7,13];const mix=c=>{const m=(c||'').match(/[\d.]+/g);if(!m||m.length<3)return null;const a=m.length>3?+m[3]:1;
-      return `rgb(${[0,1,2].map(i=>Math.round(+m[i]*a+V[i]*(1-a))).join(',')})`};
-    const su=el=>{if(!el||el.hidden||!el.getClientRects().length)return false;const c=getComputedStyle(el);return c.display!=='none'&&c.visibility!=='hidden'&&+c.opacity>.5};
-    const scegli=()=>{if(!attivo())return '';
-      if(su(document.getElementById('loading'))||su(document.getElementById('sysfade')))return 'rgb(3,7,13)';
-      const sd=document.getElementById('side');if(sd&&sd.classList.contains('on'))return mix(getComputedStyle(sd).backgroundColor);
-      const v=document.getElementById('viewer');if(v&&!v.hidden&&su(v)){const c=v.querySelector('.vcard');return (c&&mix(getComputedStyle(c).backgroundColor))||'rgb(3,7,13)'}
-      const pn=document.getElementById('panel');if(pn&&!pn.classList.contains('idle')&&!pn.classList.contains('shut')&&su(pn))
-        return pn.classList.contains('rc')?mix('rgba(6,18,28,.78)'):mix(getComputedStyle(pn).backgroundColor);
-      return ''};
-    let ult=null;const giro=()=>{const c=scegli()||'transparent';if(c!==ult){st.style.backgroundColor=c;ult=c}};
-    setInterval(giro,120);giro()});
 })();
 </script>
 <style id="schermo-intero-css">
@@ -75,9 +59,6 @@ html.ios-intero .barra-safari-giu{position:fixed;left:0;right:0;bottom:0;height:
   html.ios-intero .side{box-shadow:1px 300px 0 0 rgba(4,12,20,.95),0 300px 0 0 var(--line),-18px 0 40px rgba(0,0,0,.45)}  /* sfondo e bordo azzurro continuano sotto */
   html.ios-intero #viewer{box-shadow:0 160px 0 160px rgb(5,16,25)}  /* = colore della scheda (var(--panel) sopra #03070d) */
 }
-/* sotto la scheda (telefono) un fondo pieno: la scheda semitrasparente diventa dello stesso colore che Safari mette sotto la barra */
-html.ios-intero .fondo-scheda{display:none;position:absolute;left:0;right:0;top:var(--ptop,100lvh);height:calc(100lvh - var(--ptop,100lvh));background:var(--void);z-index:2;pointer-events:none}
-@media (max-width:700px){html.ios-intero body:has(#panel:not(.idle):not(.shut)) .fondo-scheda{display:block}}
 html.ios-intero .gonna-scheda{display:none;position:absolute;left:0;right:0;top:var(--vis,100svh);height:calc(100lvh - var(--vis,100svh));background:var(--panel);z-index:5;pointer-events:none}
 html.ios-intero #loading{box-shadow:0 160px 0 160px var(--void)}
 /* sfumatura di ingresso nel sistema: alta quanto lo schermo intero */
