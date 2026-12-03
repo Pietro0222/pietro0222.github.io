@@ -151,8 +151,10 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 #side .era-menu{position:static;width:auto;min-width:0;max-height:none;margin:4px 0 0 30px;backdrop-filter:none}
 body.insys #side .era-dd,body.insys #side #v-mac{display:none!important}
 .welcome.aw{z-index:11}.welcome.aw .wb button.pri{background:rgba(111,217,255,.18);border-color:var(--holo)}
-/* phones: the search lens sits left of the Menu button; the open field spans the whole bar */
-@media (max-width:700px){.top .search.open .sfield,.top .search.open #qres{right:calc(0px - var(--sx,0px))}}  /* field and results reach the right edge of the bar (past the Menu button) */
+/* phones: the search lens sits left of the Menu button; the open field spans the whole bar.
+   The lens keeps the same spacing as the buttons before it: giro 1546 assumed a 10 px bar gap, but under 380 px the gap is 6 or 5 px and the lens touched them */
+@media (max-width:380px){.top{--tg:6px}}@media (max-width:350px){.top{--tg:5px}}
+@media (max-width:700px){.hud.top>.search{margin-left:calc(var(--cg) - var(--tg,10px))}.top .search.open .sfield,.top .search.open #qres{right:calc(0px - var(--sx,0px))}}  /* field and results reach the right edge of the bar (past the Menu button) */
 .chip{white-space:nowrap;font-family:var(--f-display);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:7px 11px;cursor:pointer;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .chip:hover{border-color:var(--holo);color:#fff}
 .chip[aria-pressed="true"]{background:rgba(111,217,255,.18);border-color:var(--holo);color:#fff}
