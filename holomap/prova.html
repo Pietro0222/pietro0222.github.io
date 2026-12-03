@@ -4724,7 +4724,7 @@ function showCard(o){panel.classList.toggle('hov',!!o&&o!==pinned);  /* giro 154
 // (pianeti, lune, stelle) sui volumi invisibili di fasce e campi di detriti
 let sysPhase=null;
 panel.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ph]');if(b){e.stopPropagation();setSysPhase(b.dataset.ph)}});
-function setSysPhase(ph){sysPhase=ph;if(!sysGrp)return;const PO=[];sysGrp.traverse(o=>{if(o.userData&&o.userData.ph)PO.push(o)});for(const o of PO){  /* giro 1608: anche le lune possono avere una fase (Galitan prima/dopo) */const on=o.userData.ph===ph;o.visible=on;o.traverse(x=>{if(x.isCSS2DObject){x.visible=on;if(x.element)x.element.style.display=on?'':'none'}})}
+function setSysPhase(ph){sysPhase=ph;if(!sysGrp)return;pend=true;/* the view may have stopped redrawing: show the new phase */const PO=[];sysGrp.traverse(o=>{if(o.userData&&o.userData.ph)PO.push(o)});for(const o of PO){  /* giro 1608: anche le lune possono avere una fase (Galitan prima/dopo) */const on=o.userData.ph===ph;o.visible=on;o.traverse(x=>{if(x.isCSS2DObject){x.visible=on;if(x.element)x.element.style.display=on?'':'none'}})}
   panel.querySelectorAll('[data-ph]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.ph===ph))}
 function sysHit(){const hs=ray.intersectObjects(sysPick,false).filter(q=>{if(q.object.userData.body&&q.object.userData.body.nocard)return false;for(let o=q.object;o;o=o.parent)if(o.visible===false)return false;return true});  /* giro 1561: i corpi senza scheda (nocard) non si aprono */return hs.find(q=>q.object.material&&q.object.material.visible!==false&&!(q.object.userData.body&&q.object.userData.body.belt))||hs[0]}
 const _fw=new T.Vector3(),_fs=new T.Vector3();const ray=new T.Raycaster(),mouse=new T.Vector2();let downAt=null;
@@ -4846,7 +4846,7 @@ qEl.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();qM
   else if(e.key==='Enter'){e.preventDefault();if(qSel>=0)qGo(qList[qSel])}else if(e.key==='Escape'){e.stopPropagation();qEl.value='';qClose();qEl.blur()}});
 qRes.addEventListener('pointerdown',e=>e.preventDefault());
 qRes.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)qGo(qList[+li.dataset.i])});
-/* phones: the open field spans the whole bar, from its left edge to the right edge of the Menu button. Every way of opening search
+/* phones: the open field spans the whole bar (same width in the galaxy and inside a system, giro 1722), from its left edge to the right edge of the Menu button. Every way of opening search
    (lens, welcome card, '/') measures first: with --sx unset the field was right-aligned to the lens and ran off the left edge */
 function qPlace(){const c=document.querySelector('.top');if(!c||!isPhone())return;const t=c.getBoundingClientRect(),q=qBox.getBoundingClientRect();qBox.style.setProperty('--sw',Math.round(t.right-t.left)+'px');qBox.style.setProperty('--sx',Math.round(t.right-q.right)+'px')}
 addEventListener('resize',()=>{if(qBox.classList.contains('open'))qPlace()});  /* rotating the phone with search open: measure again */
@@ -5055,7 +5055,8 @@ if(secWallMats.length&&secWallMats[0].opacity!==secF)for(const m of secWallMats)
     if(sysMode||k!==lastCamK||pend||now-lab<400){lastCamK=k;labelR.render(scene,camera);labVP.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse)}}
   const _fl2=performance.now();perfT('labels',_fl2-_fl);
   {const c=camera.position,g=controls.target,sg=c.x+c.y*7.3+c.z*13.1+g.x*17.7+g.z*19.9;if(sg!==lastSig){lastSig=sg;moved=now}}
-  sysFrame(dt);if(sysMode)pend=false;  /* inside a system the galaxy labels are not laid out, so nothing else clears pend: without this the view was redrawn at full rate forever, even when still (exitSystem sets pend again) */
+  sysFrame(dt);if(sysMode){pend=false;lastHot=hot;lastPin=pinned}  /* inside a system the galaxy labels are not laid out, so nothing else clears pend: without this the view was redrawn at full rate forever, even when still (exitSystem sets pend again).
+     The same goes for lastHot/lastPin: sysOpen clears hot and pinned, so entering from a selected system left them different forever */
   if(!sysMode&&now-lab>(AQ.lv>=6&&now-moved<200?400:120)&&(pend||now-moved<450||hot!==lastHot||pinned!==lastPin||(AQ.lv>=6&&lab<moved+200))){  /* giro 1559 (Pietro: «quando dezoomo restano le etichette»): al gradino 6 i nomi non si fermano più del tutto durante il movimento, si ricontrollano ogni 0,4 s invece di 0,12 s */  /* giro 1558: al gradino 6 il controllo dopo l'arresto si fa sempre (prima, con fotogrammi lenti, la finestra 200–450 ms poteva saltare e non comparivano nomi né segnalini) */lab=now;lastHot=hot;lastPin=pinned;updateLOD();layoutLabels();instDirty=true}  /* giro 1560: l'elenco dei nomi si rifà solo quando un nome entra o esce (in man), non a ogni controllo */  // giro 996: a camera ferma non si rifà nulla
   {const e=performance.now();perfT('layout',e-_fl2);perfFrame(now,e-_f0)}
   requestAnimationFrame(frame)}
@@ -5068,14 +5069,19 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
  const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
  const sync=()=>b.setAttribute('aria-pressed',String(!reduce));
  const setAnim=on=>{reduce=!on;sync();save(KEY,on?'on':'off');if(!on)lineMat.opacity=.88;moved=performance.now();texDirty=true;AQ.win.length=0;AQ.lastCh=performance.now()};
- const close=()=>{if(!dlg)return;const w=dlg;dlg=null;w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true)};
+ /* closing: the prompt fades out for 300 ms marked data-closing (the menu's Escape and the click handler ignore it); focus goes back
+    to where it was when the prompt opened, unless the visitor has already moved it elsewhere */
+ const close=()=>{if(!dlg)return;const w=dlg;dlg=null;w.dataset.closing='1';w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true);
+   const f=document.activeElement;if((!f||f===document.body||w.contains(f))&&w._prev&&w._prev.isConnected)w._prev.focus({preventScroll:true})};
  const away=e=>{if(dlg&&!dlg.contains(e.target)&&!b.contains(e.target))close()};
  const esc=e=>{if(e.key==='Escape'&&dlg){e.stopImmediatePropagation();close()}};
- const ask=(kind,title,text,yes,no,onYes,onNo)=>{close();const w=document.createElement('div');w.className='welcome aw';w.dataset.k=kind;w.setAttribute('role','alertdialog');w.setAttribute('aria-label',title);
+ const ask=(kind,title,text,yes,no,onYes,onNo)=>{close();const w=document.createElement('div');w._prev=document.activeElement;w.className='welcome aw';w.dataset.k=kind;w.setAttribute('role','alertdialog');w.setAttribute('aria-label',title);
    w.innerHTML=`<button type="button" class="wx" aria-label="Chiudi">×</button><p class="wt">${title}</p><p class="wd">${text}</p><div class="wb"><button type="button" class="pri" data-a="y">${yes}</button><button type="button" data-a="n">${no}</button></div>`;
    document.body.querySelectorAll('.welcome:not(.aw)').forEach(x=>x.remove());document.body.appendChild(w);dlg=w;requestAnimationFrame(()=>w.classList.add('on'));
-   w.addEventListener('click',e=>{const x=e.target.closest('button');if(!x)return;close();if(x.dataset.a==='y')onYes();else if(x.dataset.a==='n'&&onNo)onNo()});
-   addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);setTimeout(()=>w.querySelector('.pri').focus({preventScroll:true}),50)};
+   w.addEventListener('click',e=>{const x=e.target.closest('button');if(!x||w!==dlg)return;close();if(x.dataset.a==='y')onYes();else if(x.dataset.a==='n'&&onNo)onNo()});  /* a prompt that is fading out no longer answers */
+   addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);
+   /* focus the main button, but not while the visitor is typing (the slow-map prompt can appear during a search) */
+   setTimeout(()=>{if(w!==dlg)return;const a=document.activeElement;if(a&&/input|textarea/i.test(a.tagName))return;w.querySelector('.pri').focus({preventScroll:true})},50)};
  b.addEventListener('click',()=>{if(dlg){const k=dlg.dataset.k;close();if(k==='on')return}  /* pressing the button again cancels the warning; with the slow-map prompt open it turns animations off */
    if(!reduce){setAnim(false);return}
    ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.'+(matchMedia('(prefers-reduced-motion: reduce)').matches?' Nota: nelle impostazioni del tuo dispositivo è attiva la riduzione del movimento.':''),  /* the OS setting no longer switches them off on its own: an explicit choice wins, but the visitor is reminded of it */
@@ -5093,7 +5099,7 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
  const away=e=>{if(!side.contains(e.target)&&!mb.contains(e.target)&&!e.target.closest('.welcome.aw'))show(false)};
  /* Escape first folds an open era list, then closes the menu (on its own it would also leave the system).
     Focus inside the era list, the search field and an open animation prompt keep their own Escape */
- const esc=e=>{if(e.key!=='Escape'||e.target.closest('#era-menu,#search')||document.querySelector('.welcome.aw.on'))return;e.stopImmediatePropagation();if(eraClose()){eb.focus();return}show(false);mb.focus()};
+ const esc=e=>{if(e.key!=='Escape'||e.target.closest('#era-menu,#search')||document.querySelector('.welcome.aw:not([data-closing])'))return;e.stopImmediatePropagation();if(eraClose()){eb.focus();return}show(false);mb.focus()};
  /* closing also folds the era list (so it is not found open next time) and, if focus was inside the panel, hands it back to the Menu button */
  const show=(on,kb)=>{if(on===(mb.getAttribute('aria-expanded')==='true'))return;mb.setAttribute('aria-expanded',String(on));clearTimeout(hideT);
    if(on){side.hidden=false;side.offsetWidth;side.classList.add('on');addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);if(kb)setTimeout(()=>side.querySelector('.sitem').focus(),60)}
