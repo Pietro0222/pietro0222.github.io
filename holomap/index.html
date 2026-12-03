@@ -7,14 +7,20 @@
    le barre di colore pieno. innerHeight restituisce l'altezza dello schermo intero, cosi' tutta la mappa
    (telecamera, bagliore, etichette) si dimensiona su quella. */
 (function(){
-  if(!(window.CSS&&CSS.supports('-webkit-touch-callout','none'))&&!/[?&]ios=1/.test(location.search))return;
-  document.documentElement.classList.add('ios-intero');
+  /* solo dove e' stato provato: iPhone (motore di Safari) in verticale, con un Safari abbastanza recente.
+     Altrove (Android, computer, iPad, iPhone in orizzontale, iOS vecchi) la mappa resta quella di sempre. */
+  const prova=/[?&]ios=1/.test(location.search);
+  if(!(window.CSS&&((CSS.supports('-webkit-touch-callout','none')&&CSS.supports('height','100lvh')&&CSS.supports('selector(:has(a))'))||prova)))return;
+  const mq=matchMedia('(max-width:700px) and (orientation:portrait)');
+  const attivo=()=>mq.matches;
+  const applica=()=>document.documentElement.classList.toggle('ios-intero',attivo());
+  applica();mq.addEventListener('change',()=>{applica();h=0;dispatchEvent(new Event('resize'))});
   const d=Object.getOwnPropertyDescriptor(window,'innerHeight')||Object.getOwnPropertyDescriptor(Window.prototype,'innerHeight');
   const orig=()=>d&&d.get?d.get.call(window):document.documentElement.clientHeight;
   let p=null,h=0;
   const misura=()=>{if(!p&&document.body){p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;height:100lvh;visibility:hidden;pointer-events:none';document.body.appendChild(p)}h=p?p.offsetHeight:0};
   window.altezzaVisibile=orig;
-  try{Object.defineProperty(window,'innerHeight',{configurable:true,get(){if(!h)misura();return Math.max(h,orig())}})}catch(e){}
+  try{Object.defineProperty(window,'innerHeight',{configurable:true,get(){if(!attivo())return orig();if(!h)misura();return Math.max(h,orig())}})}catch(e){}
   addEventListener('resize',()=>{h=0},true);
   /* dove finiscono gli elementi fissi (la scheda): misurato con un elemento fisso in fondo, non con innerHeight */
   let fz=null;const vis=()=>{if(!fz&&document.body){fz=document.createElement('div');fz.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:1px;visibility:hidden;pointer-events:none';document.body.appendChild(fz)}
