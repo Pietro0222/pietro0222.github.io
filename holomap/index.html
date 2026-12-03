@@ -4834,7 +4834,7 @@ function gpuBegin(){if(!PERF.on||!PERF.gpu)return;const gl=PERF.gl;if(PERF.gq){c
 function gpuEnd(){if(PERF.gqOpen){PERF.gl.endQuery(PERF.gpu.TIME_ELAPSED_EXT);PERF.gqOpen=false}}
 let PR_FULL=Math.min(matchMedia('(pointer:coarse)').matches?1.5:2,devicePixelRatio)/* giro 1554: sul telefono 1,5× da fermo */,PR_LOW=Math.min(PR_FULL,1.5);const PR_BASE=PR_FULL;let prMov=false,ctlDrag=false,lastDraw=0;
 controls.addEventListener('start',()=>{ctlDrag=true});controls.addEventListener('end',()=>{ctlDrag=false});
-let lastCamK='',last=performance.now(),lab=0,lastSig=NaN,moved=0,lastHot=null,lastPin=null;const clock=new T.Clock();
+let lastCamK='',last=performance.now(),lab=0,lastSig=NaN,moved=0,lastHot=null,lastPin=null;
 function frame(now){
   if(!tween&&!ctlDrag&&!pend&&now-moved>600&&hot===lastHot&&pinned===lastPin&&(now-lastDraw<32||(reduce&&lastDraw>0&&!liftBusy&&!prMov&&!texDirty))){AQ.gap=1;requestAnimationFrame(frame);return}  /* giro 1541: senza animazioni (movimento ridotto) a vista ferma non si ridisegna nulla */  /* giro 1465: a vista ferma al massimo ~30 fotogrammi al secondo */
   aqTick(now-last,now);lastDraw=now;texDirty=false;const _f0=performance.now();const dt=Math.min(.05,(now-last)/1000);last=now;
