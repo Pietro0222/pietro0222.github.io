@@ -4912,14 +4912,15 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
  /* Escape first folds an open era list, then closes the menu (on its own it would also leave the system).
     Focus inside the era list, the search field and an open animation prompt keep their own Escape */
  const esc=e=>{if(e.key!=='Escape'||e.target.closest('#era-menu,#search')||document.querySelector('.welcome.aw.on'))return;e.stopImmediatePropagation();if(eraClose()){eb.focus();return}show(false);mb.focus()};
- /* closing also folds the era list (so it is not found open next time) */
+ /* closing also folds the era list (so it is not found open next time) and, if focus was inside the panel, hands it back to the Menu button */
  const show=(on,kb)=>{if(on===(mb.getAttribute('aria-expanded')==='true'))return;mb.setAttribute('aria-expanded',String(on));clearTimeout(hideT);
    if(on){side.hidden=false;side.offsetWidth;side.classList.add('on');addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);if(kb)setTimeout(()=>side.querySelector('.sitem').focus(),60)}
-   else{eraClose();side.classList.remove('on');removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true);hideT=setTimeout(()=>{side.hidden=true},260)}};
+   else{const back=side.contains(document.activeElement);eraClose();side.classList.remove('on');removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true);if(back)mb.focus({preventScroll:true});hideT=setTimeout(()=>{side.hidden=true},260)}};
  window.sideMenu=show;
  mb.addEventListener('click',e=>show(mb.getAttribute('aria-expanded')!=='true',e.detail===0));
- document.getElementById('m-close').addEventListener('click',()=>{show(false);mb.focus()});
- document.getElementById('era-menu').addEventListener('click',e=>{if(e.target.closest('[data-era]'))setTimeout(()=>show(false),150)});
+ document.getElementById('m-close').addEventListener('click',()=>show(false));
+ /* the chosen item is hidden at once with the era list, which drops focus to <body>: give it back to the Menu button */
+ em.addEventListener('click',e=>{if(e.target.closest('[data-era]'))setTimeout(()=>{const lost=!document.activeElement||document.activeElement===document.body;show(false);if(lost)mb.focus({preventScroll:true})},150)});
 }
 /* giro 1526 (Pietro: benvenuto alla prima apertura): tre strade per cominciare; compare una volta sola per visitatore */
 {let seen=false;try{seen=localStorage.getItem('holomap-benvenuto')==='1'}catch(e){seen=true}
