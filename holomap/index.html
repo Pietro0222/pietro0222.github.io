@@ -222,6 +222,7 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 .side .sx{all:unset;cursor:pointer;font-size:24px;line-height:1;padding:4px 8px;color:var(--ink-dim)}.side .sx:hover,.side .sx:focus-visible{color:#fff}
 #side .sitem{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;padding:12px 12px;text-align:left;white-space:normal;letter-spacing:normal;text-transform:none;font-size:14px}
 #side .sitem>svg{flex:0 0 auto;color:var(--holo)}
+#side a.sitem.casa{margin-top:auto;text-decoration:none;color:inherit}  /* in fondo al menu: torna al menu del sito */
 #side .sitem .st{flex:1 1 auto;display:flex;flex-direction:column;gap:3px;min-width:0}
 #side .sitem b{font-family:var(--f-display);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#eafaff}
 #side .sitem small{font-family:var(--f-data);font-size:11px;line-height:1.4;color:var(--ink-dim)}
@@ -485,6 +486,7 @@ body.insys #side .era-dd,body.insys #side #v-mac{display:none!important}
         <button role="menuitemradio" data-era="gcw" aria-checked="false">Era imperiale</button>
         <button role="menuitemradio" data-era="nr" aria-checked="false">Nuova Repubblica</button>
       </div></div>
+  <a class="chip sitem casa" href="/"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8 4 2.5 10 8 16M3 10h14.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="st"><b>La Cambusa del Falcon</b><small>Torna al menu principale</small></span></a>
 </aside>
 
 <div class="era-lg" id="era-lg" hidden>
