@@ -4889,15 +4889,19 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
  const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
  const sync=()=>b.setAttribute('aria-pressed',String(!reduce));
  const setAnim=on=>{reduce=!on;sync();save(KEY,on?'on':'off');if(!on)lineMat.opacity=.88;moved=performance.now();texDirty=true;AQ.win.length=0;AQ.lastCh=performance.now()};
- /* closing: the prompt fades out for 300 ms marked data-closing (the menu's Escape and the click handler ignore it) */
- const close=()=>{if(!dlg)return;const w=dlg;dlg=null;w.dataset.closing='1';w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true)};
+ /* closing: the prompt fades out for 300 ms marked data-closing (the menu's Escape and the click handler ignore it); focus goes back
+    to where it was when the prompt opened, unless the visitor has already moved it elsewhere */
+ const close=()=>{if(!dlg)return;const w=dlg;dlg=null;w.dataset.closing='1';w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true);
+   const f=document.activeElement;if((!f||f===document.body||w.contains(f))&&w._prev&&w._prev.isConnected)w._prev.focus({preventScroll:true})};
  const away=e=>{if(dlg&&!dlg.contains(e.target)&&!b.contains(e.target))close()};
  const esc=e=>{if(e.key==='Escape'&&dlg){e.stopImmediatePropagation();close()}};
- const ask=(kind,title,text,yes,no,onYes,onNo)=>{close();const w=document.createElement('div');w.className='welcome aw';w.dataset.k=kind;w.setAttribute('role','alertdialog');w.setAttribute('aria-label',title);
+ const ask=(kind,title,text,yes,no,onYes,onNo)=>{close();const w=document.createElement('div');w._prev=document.activeElement;w.className='welcome aw';w.dataset.k=kind;w.setAttribute('role','alertdialog');w.setAttribute('aria-label',title);
    w.innerHTML=`<button type="button" class="wx" aria-label="Chiudi">×</button><p class="wt">${title}</p><p class="wd">${text}</p><div class="wb"><button type="button" class="pri" data-a="y">${yes}</button><button type="button" data-a="n">${no}</button></div>`;
    document.body.querySelectorAll('.welcome:not(.aw)').forEach(x=>x.remove());document.body.appendChild(w);dlg=w;requestAnimationFrame(()=>w.classList.add('on'));
    w.addEventListener('click',e=>{const x=e.target.closest('button');if(!x||w!==dlg)return;close();if(x.dataset.a==='y')onYes();else if(x.dataset.a==='n'&&onNo)onNo()});  /* a prompt that is fading out no longer answers */
-   addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);setTimeout(()=>w.querySelector('.pri').focus({preventScroll:true}),50)};
+   addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);
+   /* focus the main button, but not while the visitor is typing (the slow-map prompt can appear during a search) */
+   setTimeout(()=>{if(w!==dlg)return;const a=document.activeElement;if(a&&/input|textarea/i.test(a.tagName))return;w.querySelector('.pri').focus({preventScroll:true})},50)};
  b.addEventListener('click',()=>{if(dlg){const k=dlg.dataset.k;close();if(k==='on')return}  /* pressing the button again cancels the warning; with the slow-map prompt open it turns animations off */
    if(!reduce){setAnim(false);return}
    ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.'+(matchMedia('(prefers-reduced-motion: reduce)').matches?' Nota: nelle impostazioni del tuo dispositivo è attiva la riduzione del movimento.':''),  /* the OS setting no longer switches them off on its own: an explicit choice wins, but the visitor is reminded of it */
