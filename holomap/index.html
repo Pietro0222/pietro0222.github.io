@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="it">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script id="nomi-proporzionali">(function(){const f=()=>document.documentElement.style.setProperty('--pk',Math.min(2,Math.max(1,innerWidth/1470)).toFixed(3));f();addEventListener('resize',f)})();</script>
 <script id="schermo-intero">
 /* PROVA (ramo prova-telefono): su iPhone/iPad la mappa continua sotto la barra di stato e sotto la barra di Safari.
    La scena e le etichette sono alte quanto lo schermo intero (100lvh) e non sono fisse: cosi' Safari non riempie
@@ -449,17 +450,18 @@ body.insys #side .era-dd,body.insys #side #v-mac{display:none!important}
 /* giro 1720: fonti Wookieepedia in fondo alle schede */
 .panel .src{margin:16px 0 2px;padding-top:10px;border-top:1px solid rgba(111,217,255,.18);font-size:10.5px;line-height:1.45;color:var(--ink-dim)}.panel .src .k.sub{margin:0 0 4px}.panel .src a{color:var(--ink);text-decoration:none;border-bottom:1px dotted rgba(217,243,255,.45)}.panel .src a:hover,.panel .src a:focus-visible{border-bottom-style:solid}.panel.xo .src{border-top-color:rgba(255,184,92,.22)}.panel.xo .src .k.sub{color:var(--amber)}.panel.ap .src{border-top-color:rgba(207,157,255,.2)}.panel.ap .src .k.sub{color:#cf9dff}.panel.rc .src{border-top-color:color-mix(in srgb,var(--rcol,#6fd9ff) 30%,transparent)}.panel.rc .src .k.sub{color:var(--rcol,#6fd9ff)}
 
-/* nomi piu' grandi sui monitor da PC senza Retina (Windows, monitor esterni a 100–125%): li' 7,5 px sono sfocati e
-   minuscoli rispetto alla mappa. Su Mac Retina, iPad e telefoni non cambia niente. */
-@media (min-width:1200px) and (max-resolution:1.49dppx) and (hover:hover){
-html .lab{font-size:10.50px}html .lab.node,html .lab.minor{font-size:9.80px}html .lab.hot{font-size:12.60px}
-html body:not(.insys) .lab:not(.slab){font-size:calc(10.50px*var(--ls))}
-html body:not(.insys) .lab.node:not(.slab),html body:not(.insys) .lab.minor:not(.slab){font-size:calc(9.80px*var(--ls))}
-html body:not(.insys) .lab.hot:not(.slab){font-size:12.60px}
-html .subl{font-size:calc(7.84px*var(--zs,1))}html .subl small{font-size:calc(6.02px*var(--zs,1))}
-html .sec.own{font-size:calc(9.10px*var(--zs,1))}html .sec.core{font-size:calc(7.84px*var(--zs,1))}html .sec.nb{font-size:10.50px}
-html .reg{font-size:calc(10.64px*var(--rk,1)*var(--rs,1))}html .cell{font-size:9.80px}
+/* sugli schermi da computer piu' larghi di un Mac portatile (1470 px) i nomi crescono in proporzione alla larghezza
+   della finestra, cosi' rispetto alla mappa si vedono come sul Mac. Mac portatile, iPad e telefoni restano come prima. */
+@media (hover:hover) and (min-width:1471px){
+html .lab{font-size:calc(7.5px*var(--pk,1))}html .lab.node,html .lab.minor{font-size:calc(7px*var(--pk,1))}html .lab.hot{font-size:calc(9px*var(--pk,1))}
+html body:not(.insys) .lab:not(.slab){font-size:calc(7.5px*var(--ls)*var(--pk,1))}
+html body:not(.insys) .lab.node:not(.slab),html body:not(.insys) .lab.minor:not(.slab){font-size:calc(7px*var(--ls)*var(--pk,1))}
+html body:not(.insys) .lab.hot:not(.slab){font-size:calc(9px*var(--pk,1))}
+html .subl{font-size:calc(5.6px*var(--zs,1)*var(--pk,1))}html .subl small{font-size:calc(4.3px*var(--zs,1)*var(--pk,1))}
+html .sec.own{font-size:calc(6.5px*var(--zs,1)*var(--pk,1))}html .sec.core{font-size:calc(5.6px*var(--zs,1)*var(--pk,1))}html .sec.nb{font-size:calc(7.5px*var(--pk,1))}
+html .reg{font-size:calc(7.6px*var(--rk,1)*var(--rs,1)*var(--pk,1))}html .cell{font-size:calc(7px*var(--pk,1))}
 }
+
 </style>
 
 <div id="stage" aria-label="Tavolo olografico: un dito per spostarsi, due dita per avvicinare e ruotare"></div>
