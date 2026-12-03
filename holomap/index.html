@@ -4889,13 +4889,14 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
  const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
  const sync=()=>b.setAttribute('aria-pressed',String(!reduce));
  const setAnim=on=>{reduce=!on;sync();save(KEY,on?'on':'off');if(!on)lineMat.opacity=.88;moved=performance.now();texDirty=true;AQ.win.length=0;AQ.lastCh=performance.now()};
- const close=()=>{if(!dlg)return;const w=dlg;dlg=null;w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true)};
+ /* closing: the prompt fades out for 300 ms marked data-closing (the menu's Escape and the click handler ignore it) */
+ const close=()=>{if(!dlg)return;const w=dlg;dlg=null;w.dataset.closing='1';w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true)};
  const away=e=>{if(dlg&&!dlg.contains(e.target)&&!b.contains(e.target))close()};
  const esc=e=>{if(e.key==='Escape'&&dlg){e.stopImmediatePropagation();close()}};
  const ask=(kind,title,text,yes,no,onYes,onNo)=>{close();const w=document.createElement('div');w.className='welcome aw';w.dataset.k=kind;w.setAttribute('role','alertdialog');w.setAttribute('aria-label',title);
    w.innerHTML=`<button type="button" class="wx" aria-label="Chiudi">×</button><p class="wt">${title}</p><p class="wd">${text}</p><div class="wb"><button type="button" class="pri" data-a="y">${yes}</button><button type="button" data-a="n">${no}</button></div>`;
    document.body.querySelectorAll('.welcome:not(.aw)').forEach(x=>x.remove());document.body.appendChild(w);dlg=w;requestAnimationFrame(()=>w.classList.add('on'));
-   w.addEventListener('click',e=>{const x=e.target.closest('button');if(!x)return;close();if(x.dataset.a==='y')onYes();else if(x.dataset.a==='n'&&onNo)onNo()});
+   w.addEventListener('click',e=>{const x=e.target.closest('button');if(!x||w!==dlg)return;close();if(x.dataset.a==='y')onYes();else if(x.dataset.a==='n'&&onNo)onNo()});  /* a prompt that is fading out no longer answers */
    addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);setTimeout(()=>w.querySelector('.pri').focus({preventScroll:true}),50)};
  b.addEventListener('click',()=>{if(dlg){const k=dlg.dataset.k;close();if(k==='on')return}  /* pressing the button again cancels the warning; with the slow-map prompt open it turns animations off */
    if(!reduce){setAnim(false);return}
@@ -4914,7 +4915,7 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
  const away=e=>{if(!side.contains(e.target)&&!mb.contains(e.target)&&!e.target.closest('.welcome.aw'))show(false)};
  /* Escape first folds an open era list, then closes the menu (on its own it would also leave the system).
     Focus inside the era list, the search field and an open animation prompt keep their own Escape */
- const esc=e=>{if(e.key!=='Escape'||e.target.closest('#era-menu,#search')||document.querySelector('.welcome.aw.on'))return;e.stopImmediatePropagation();if(eraClose()){eb.focus();return}show(false);mb.focus()};
+ const esc=e=>{if(e.key!=='Escape'||e.target.closest('#era-menu,#search')||document.querySelector('.welcome.aw:not([data-closing])'))return;e.stopImmediatePropagation();if(eraClose()){eb.focus();return}show(false);mb.focus()};
  /* closing also folds the era list (so it is not found open next time) and, if focus was inside the panel, hands it back to the Menu button */
  const show=(on,kb)=>{if(on===(mb.getAttribute('aria-expanded')==='true'))return;mb.setAttribute('aria-expanded',String(on));clearTimeout(hideT);
    if(on){side.hidden=false;side.offsetWidth;side.classList.add('on');addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);if(kb)setTimeout(()=>side.querySelector('.sitem').focus(),60)}
