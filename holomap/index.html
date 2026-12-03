@@ -116,6 +116,48 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 .era-lg .oz button:focus-visible{outline:1px solid #ffd84a}.era-lg details{margin-top:8px;font-size:11px;opacity:.85}.era-lg summary{cursor:pointer}
 /* giro 1015 (Pietro: «togli i tasti Tutto, Nucleo Profondo ecc.; anche dentro ai sistemi togli Rotazione») */
 #v-all,#v-deep,#v-cor,#v-koros,#v-rot{display:none!important}
+/* Side menu (Claudio: «tutto in un menu laterale a destra che, aperto, mostra i tasti con le scritte chiare»): Animazioni, Macroregioni, Ere.
+   The Menu button sits at the right end of the top bar, with search just to its left (Claudio: «la ricerca lasciala in alto, a sinistra del menu»). */
+.top .mbtn{order:4;display:inline-flex;align-items:center;gap:7px;flex:0 0 auto}.top .mbtn[aria-expanded="true"]{background:rgba(111,217,255,.18);border-color:var(--holo);color:#fff}
+@media (max-width:350px){.top .mbtn .tx{display:none}}
+@media (min-width:701px){.hud.top .chips{order:2;margin-left:auto}.hud.top .search{order:3;margin-left:0}}
+/* issue #2: between 701 and 1100 px «Torna alla galassia» was an empty box: the giro 1480 rule that shows its ‹ icon there was undone by the
+   plain `.backb .ico{display:none}` written further down (same specificity, the later one wins), so both icon and text were hidden */
+@media (min-width:701px) and (max-width:1100px){.top .chips .backb .ico{display:inline}}  /* as on phones: system buttons, then search, then Menu (search always right next to the Menu button) */
+.side{position:fixed;top:0;right:0;bottom:0;z-index:10;width:min(340px,calc(100vw - 48px));box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;
+  padding:calc(12px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) 14px;
+  background:rgba(4,12,20,.95);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);backdrop-filter:blur(8px);
+  display:flex;flex-direction:column;gap:8px;transform:translateX(105%);transition:transform .25s ease}
+.side.on{transform:none}.side[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.side{transition:none}}
+.side .sh{display:flex;align-items:center;justify-content:space-between;margin:0 0 6px;font-family:var(--f-display);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-dim)}
+.side .sx{all:unset;cursor:pointer;font-size:24px;line-height:1;padding:4px 8px;color:var(--ink-dim)}.side .sx:hover,.side .sx:focus-visible{color:#fff}
+#side .sitem{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;padding:12px 12px;text-align:left;white-space:normal;letter-spacing:normal;text-transform:none;font-size:14px}
+#side .sitem>svg{flex:0 0 auto;color:var(--holo)}
+#side .sitem .st{flex:1 1 auto;display:flex;flex-direction:column;gap:3px;min-width:0}
+#side .sitem b{font-family:var(--f-display);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#eafaff}
+#side .sitem small{font-family:var(--f-data);font-size:11px;line-height:1.4;color:var(--ink-dim)}
+#side .sitem[aria-pressed="true"]{background:rgba(111,217,255,.14)}
+/* on/off switch drawn from aria-pressed */
+#side .sitem .sv{flex:0 0 auto;position:relative;width:34px;height:18px;border-radius:9px;border:1px solid var(--line);background:rgba(127,169,189,.12);transition:background .2s}
+#side .sitem .sv::after{content:'';position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:var(--ink-dim);transition:transform .2s,background .2s}
+#side .sitem[aria-pressed="true"] .sv{background:rgba(111,217,255,.35);border-color:var(--holo)}
+#side .sitem[aria-pressed="true"] .sv::after{transform:translateX(16px);background:#fff}
+#v-anim[aria-pressed="false"] .ao{opacity:.45}
+/* Ere: the menu opens as a list inside the panel; the chosen era is shown under the title */
+#side .era-dd{position:static}
+#side .era-dd .cur{display:block!important}#side .era-dd .cur::before{content:none}#side .era-dd .cur:empty::before{content:'Nessuna era scelta'}
+#side #v-era::after{content:none!important}
+#side #v-era .sv{width:auto;height:auto;border:0;background:none;border-radius:0}
+#side #v-era .sv::after{content:'';position:static;display:block;width:8px;height:8px;border-radius:0;background:none;border:solid var(--ink-dim);border-width:0 1.6px 1.6px 0;transform:rotate(45deg) translate(-2px,-2px)}
+#side #v-era[aria-expanded="true"] .sv::after{transform:rotate(-135deg) translate(-2px,-2px)}
+#side .era-menu{position:static;width:auto;min-width:0;max-height:none;margin:4px 0 0 30px;backdrop-filter:none}
+body.insys #side .era-dd,body.insys #side #v-mac{display:none!important}
+.welcome.aw{z-index:11}.welcome.aw .wb button.pri{background:rgba(111,217,255,.18);border-color:var(--holo)}
+/* phones: the search lens sits left of the Menu button; the open field spans the whole bar.
+   The lens keeps the same spacing as the buttons before it: giro 1546 assumed a 10 px bar gap, but under 380 px the gap is 6 or 5 px and the lens touched them */
+@media (max-width:380px){.top{--tg:6px}}@media (max-width:350px){.top{--tg:5px}}
+@media (max-width:700px){.hud.top>.search{margin-left:calc(var(--cg) - var(--tg,10px))}.top .search.open .sfield,.top .search.open #qres{right:calc(0px - var(--sx,0px))}}  /* field and results reach the right edge of the bar (past the Menu button) */
 .chip{white-space:nowrap;font-family:var(--f-display);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:7px 11px;cursor:pointer;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .chip:hover{border-color:var(--holo);color:#fff}
 .chip[aria-pressed="true"]{background:rgba(111,217,255,.18);border-color:var(--holo);color:#fff}
@@ -333,8 +375,21 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
     <button class="chip" id="v-cor" aria-pressed="false">Coruscant</button>
     <button class="chip" id="v-koros" aria-pressed="false">Koros</button>
     <button class="chip" id="v-rot" aria-pressed="false">Rotazione</button>
-    <button class="chip" id="v-mac" aria-pressed="false" title="Mostra le macroregioni al posto di regioni e settori">Macroregioni</button>
-    <div class="era-dd"><button class="chip" id="v-era" aria-haspopup="menu" aria-expanded="false">Ere<span class="cur"></span></button>
+  </div>
+  <div class="search" id="search" role="search">
+    <button class="chip sbtn" id="q-open" aria-label="Cerca"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    <label class="sfield"><span class="sic"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><input id="q" type="search" placeholder="Cerca sistemi, pianeti, settori, rotte" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Cerca nel tavolo" role="combobox" aria-controls="qres" aria-expanded="false" aria-autocomplete="list"></label>
+    <ul id="qres" role="listbox" aria-label="Risultati" hidden></ul>
+  </div>
+  <!-- side menu (Claudio: «metterei tutto in un menu laterale a destra con le scritte chiare») -->
+  <button class="chip mbtn" id="m-open" aria-expanded="false" aria-controls="side" aria-label="Menu"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span class="tx">Menu</span></button>
+</div>
+
+<aside class="side" id="side" aria-label="Menu" hidden>
+  <div class="sh"><span>Menu</span><button type="button" class="sx" id="m-close" aria-label="Chiudi il menu">×</button></div>
+  <button class="chip sitem" id="v-anim" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8 1.5 9.7 6.3 14.5 8 9.7 9.7 8 14.5 6.3 9.7 1.5 8 6.3 6.3Z" fill="currentColor"/><path class="ao" d="M15.5 11.5 16.3 13.7 18.5 14.5 16.3 15.3 15.5 17.5 14.7 15.3 12.5 14.5 14.7 13.7Z" fill="currentColor"/></svg><span class="st"><b>Animazioni</b><small>Rotte che scorrono, orbite, nubi e lampi delle stelle</small></span><span class="sv"></span></button>
+  <button class="chip sitem" id="v-mac" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 2.5v4M10 13.5v4M2.5 10h4M13.5 10h4" stroke="currentColor" stroke-width="1.4"/></svg><span class="st"><b>Macroregioni</b><small>Le macroregioni al posto di regioni e settori</small></span><span class="sv"></span></button>
+  <div class="era-dd"><button class="chip sitem" id="v-era" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 5v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="st"><b>Ere</b><small class="cur"></small></span><span class="sv"></span></button>
       <div class="era-menu" id="era-menu" role="menu" hidden>
         <button role="menuitemradio" data-era="" aria-checked="true">Nessuna</button>
         <button role="menuitemradio" data-era="hr" aria-checked="false">Alta Repubblica</button>
@@ -342,13 +397,7 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
         <button role="menuitemradio" data-era="gcw" aria-checked="false">Era imperiale</button>
         <button role="menuitemradio" data-era="nr" aria-checked="false">Nuova Repubblica</button>
       </div></div>
-  </div>
-  <div class="search" id="search" role="search">
-    <button class="chip sbtn" id="q-open" aria-label="Cerca"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-    <label class="sfield"><span class="sic"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><input id="q" type="search" placeholder="Cerca sistemi, pianeti, settori, rotte" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Cerca nel tavolo" role="combobox" aria-controls="qres" aria-expanded="false" aria-autocomplete="list"></label>
-    <ul id="qres" role="listbox" aria-label="Risultati" hidden></ul>
-  </div>
-</div>
+</aside>
 
 <div class="era-lg" id="era-lg" hidden>
   <h3>Alta Repubblica <span>382–132 BBY</span></h3>
@@ -2629,7 +2678,10 @@ const REGH={};function regClk(d,key,col){if(!key||!(DATA.regLore||{})[key])retur
 const pkURL=async p=>{const e=PK[p];if(!e)return p;if(typeof e==='string')return e;if(pkU[p])return pkU[p];const B=await(pkC[e[0]]||(pkC[e[0]]=fetch(e[0]).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()})));return pkU[p]=URL.createObjectURL(new Blob([B.slice(e[1],e[1]+e[2])],{type:e[3]}))};  /* giro 1138: pacchi binari */
 const isrc=p=>PK[p]?(typeof PK[p]==='string'?`src="${PK[p]}" decoding="async"`:pkU[p]?`src="${pkU[p]}"`:`data-pk="${p}"`):`src="${p}"`;  /* giro 1279: immagini nell'archivio dell'artifact (/_blob/id) */
 (function(){
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* issue #3: animations are off by default (lighter page); the visitor's choice is remembered in this browser.
+   reduce=true stops every animation and, with the view still, stops redrawing altogether. */
+let reduce=true;try{reduce=localStorage.getItem('holomap-animazioni')!=='on'}catch(e){}
+let animT=0;  /* animation time: advances only while animations are on, so turning them back on resumes without jumps */
 const T=THREE,[CX,CY]=DATA.center,S=1;
 // giro 1465 (misura: la metà del tempo di calcolo andava nell'aggiornare le posizioni di decine di migliaia di oggetti nascosti):
 // le parti nascoste della scena non si aggiornano; quando tornano visibili si aggiornano per intero
@@ -3819,8 +3871,10 @@ _tagR=true;LBT=LR;
   const WALLQ={};
   for(const W of WALLS){const pos=[],uv=[],col=[],mine=[];const c=W.col;
     for(const pts of W.loops){const n=pts.length;for(let i=0;i<n;i++){const [X0,Y0]=pts[i],[X1,Y1]=pts[(i+1)%n];mine.push([X0,Y0,X1,Y1]);
-      const ns=Math.max(1,Math.ceil(Math.hypot(X1-X0,Y1-Y0)/.25));for(let k=0;k<ns;k++){const x0=X0+(X1-X0)*k/ns,y0=Y0+(Y1-Y0)*k/ns,x1=X0+(X1-X0)*(k+1)/ns,y1=Y0+(Y1-Y0)*(k+1)/ns;
-      const a=P(x0,y0),b=P(x1,y1);  // giro 1059 (Pietro: «non mi piace l'interruzione delle pareti; lasciale intere senza buchi»): nessun tratto saltato
+      /* One quad per border edge. The walls used to be cut every .25 units (left over from the skip test removed in giro 1059/1543):
+         P is linear, the texture only fades vertically and the colour is flat, so the result is identical with ~10x fewer vertices
+         (the sector walls alone were 1.9 million vertices, ~60 MB, enough to crash the page on phones) */
+      {const a=P(X0,Y0),b=P(X1,Y1);  // giro 1059 (Pietro: «non mi piace l'interruzione delle pareti; lasciale intere senza buchi»): nessun tratto saltato
       pos.push(a.x,0,a.z,b.x,0,b.z,b.x,H,b.z,a.x,0,a.z,b.x,H,b.z,a.x,H,a.z);uv.push(0,0,1,0,1,1,0,0,1,1,0,1);for(let q=0;q<6;q++)col.push(c.r,c.g,c.b)}}}
     if(!pos.length)continue;  /* giro 1543: l'indice dei tratti già murati (put/near/taken) non serve più dal giro 1059 (nessun tratto saltato) */
     const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setAttribute('color',new T.Float32BufferAttribute(col,3));
@@ -3881,7 +3935,7 @@ const NIGHT0=new T.DataTexture(new Uint8Array([0,0,0,255]),1,1);NIGHT0.needsUpda
 /* planet map LOD: the light i/1k/<name>-map.webp (1024 px) is loaded first; the full-size map replaces it when the planet
    covers more than ~300 px on screen (previews made by scripts/optimize_planet_maps.py; missing preview -> full-size map) */
 const texHi=new WeakMap(),texLo=u=>typeof u==='string'&&/^i\/[^/]+-map\.webp$/.test(u)?u.replace(/^i\//,'i/1k/'):null;
-const texL=new T.TextureLoader(),texC={},texOf=p=>texC[p]||(texC[p]=PK[p]?(()=>{const t=new T.Texture();const set=q=>{t.image=q.image;t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.needsUpdate=true;texDirty=true};pkURL(p).then(u=>{const lo=texLo(u);if(!lo){texL.load(u,set);return}texL.load(lo,q=>{set(q);texHi.set(t,u)},undefined,()=>texL.load(u,set))}).catch(()=>{});return t})():texL.load(p,t=>{t.anisotropy=renderer.capabilities.getMaxAnisotropy()}));
+const texL=new T.TextureLoader(),texC={},texOf=p=>texC[p]||(texC[p]=PK[p]?(()=>{const t=new T.Texture();const set=q=>{t.image=q.image;t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.needsUpdate=true;texDirty=true};pkURL(p).then(u=>{const lo=texLo(u);if(!lo){texL.load(u,set);return}texL.load(lo,q=>{set(q);texHi.set(t,u)},undefined,()=>texL.load(u,set))}).catch(()=>{});return t})():texL.load(p,t=>{t.anisotropy=renderer.capabilities.getMaxAnisotropy();texDirty=true}));
 setInterval(()=>{if(!sysGrp||document.hidden)return;const k=renderer.domElement.clientHeight/(2*Math.tan(camera.fov*Math.PI/360)),sc=new T.Vector3(),w=new T.Vector3();
   sysGrp.traverseVisible(o=>{const U=o.material&&o.material.uniforms,t=U&&U.map&&U.map.value;if(!t||!texHi.has(t)||!o.geometry.parameters||!o.geometry.parameters.radius)return;
     const r=o.geometry.parameters.radius*o.getWorldScale(sc).x,d=o.getWorldPosition(w).distanceTo(camera.position);
@@ -4029,7 +4083,7 @@ function buildSystem(id){const V=SYS[id];sysGrp=new T.Group();scene.add(sysGrp);
     const so0=sysObjs.find(x=>x.s.id===id),grpRef=sysGrp;
     if(NC&&NC.img&&so0){const [c0,c1,,c3]=NC.corners,ax=[c1[0]-c0[0],c1[1]-c0[1]],ay=[c3[0]-c0[0],c3[1]-c0[1]],px=so0.s.x-c0[0],py=so0.s.y-c0[1],det=ax[0]*ay[1]-ax[1]*ay[0];
       const u=(px*ay[1]-py*ay[0])/det,v=(ax[0]*py-ax[1]*px)/det,f=V.nebOnly?1:.5,holoC=new T.Color().setRGB(...V.neb.col);
-      const im=new Image();im.onload=()=>{if(sysGrp!==grpRef)return;const N=256,cv=document.createElement('canvas');cv.width=cv.height=N;const g=cv.getContext('2d');
+      const im=new Image();im.onload=()=>{if(sysGrp!==grpRef)return;texDirty=true;/* the tufts arrive after the view may have stopped redrawing */const N=256,cv=document.createElement('canvas');cv.width=cv.height=N;const g=cv.getContext('2d');
         const sx=Math.min(1-f,Math.max(0,u-f/2))*im.width,sy=Math.min(1-f,Math.max(0,v-f/2))*im.height;g.drawImage(im,sx,sy,f*im.width,f*im.height,0,0,N,N);
         const src=g.getImageData(0,0,N,N).data,L=new Float32Array(N*N);let mx=0;for(let k=0;k<N*N;k++){const a=src[k*4+3]/255,l=(src[k*4]*.3+src[k*4+1]*.55+src[k*4+2]*.15)/255*a;L[k]=l;if(l>mx)mx=l}
         // giro 1029 (Pietro: «sembrano solo delle palle luminose; tienile lontane dal sistema, le voglio sul bordo»): la nube sta solo
@@ -4251,7 +4305,7 @@ void main(){if(vF<.003)discard;vec2 o=vec2(mod(vR.y,2.0),floor(vR.y/2.0))*.5;flo
       // generate con ChatGPT e rese ripetibili (img/glavis-interno.jpg: terre, fiumi, laghi e città viste dall'alto; img/glavis-scafo.jpg:
       // piastre dello scafo con luci). Sezione a U: superficie abitata dentro, scafo fuori, pareti alte sui due bordi che salgono verso la stella
       const th=Math.max(.03,r*.0025),WH=H*.08,C=2*Math.PI*r;  /* giro 1531: anello 10 volte più piccolo (altezza e spessore) */
-      const tx=(p,rep,rv)=>{const t=texL.load(p);t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(rep,rv||1);t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.needsUpdate=true;return t};
+      const tx=(p,rep,rv)=>{const t=texL.load(p,()=>{texDirty=true});t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(rep,rv||1);t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.needsUpdate=true;return t};
       const nIn=Math.max(8,Math.round(C/(H*1.5))),nOut=Math.max(8,Math.round(C/(H*1.5)));
       // giro 1119 (Pietro con i fotogrammi del film: «nella parte interna non deve avere quelle cose verdi»): la superficie interna è una
       // città grigio-bianca continua (copertura ChatGPT dai fotogrammi, img/glavis-citta.jpg); una parte dell'anello è in ombra (notte) con
@@ -4669,7 +4723,7 @@ function showCard(o){panel.classList.toggle('hov',!!o&&o!==pinned);  /* giro 154
 // (pianeti, lune, stelle) sui volumi invisibili di fasce e campi di detriti
 let sysPhase=null;
 panel.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ph]');if(b){e.stopPropagation();setSysPhase(b.dataset.ph)}});
-function setSysPhase(ph){sysPhase=ph;if(!sysGrp)return;const PO=[];sysGrp.traverse(o=>{if(o.userData&&o.userData.ph)PO.push(o)});for(const o of PO){  /* giro 1608: anche le lune possono avere una fase (Galitan prima/dopo) */const on=o.userData.ph===ph;o.visible=on;o.traverse(x=>{if(x.isCSS2DObject){x.visible=on;if(x.element)x.element.style.display=on?'':'none'}})}
+function setSysPhase(ph){sysPhase=ph;if(!sysGrp)return;pend=true;/* the view may have stopped redrawing: show the new phase */const PO=[];sysGrp.traverse(o=>{if(o.userData&&o.userData.ph)PO.push(o)});for(const o of PO){  /* giro 1608: anche le lune possono avere una fase (Galitan prima/dopo) */const on=o.userData.ph===ph;o.visible=on;o.traverse(x=>{if(x.isCSS2DObject){x.visible=on;if(x.element)x.element.style.display=on?'':'none'}})}
   panel.querySelectorAll('[data-ph]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.ph===ph))}
 function sysHit(){const hs=ray.intersectObjects(sysPick,false).filter(q=>{if(q.object.userData.body&&q.object.userData.body.nocard)return false;for(let o=q.object;o;o=o.parent)if(o.visible===false)return false;return true});  /* giro 1561: i corpi senza scheda (nocard) non si aprono */return hs.find(q=>q.object.material&&q.object.material.visible!==false&&!(q.object.userData.body&&q.object.userData.body.belt))||hs[0]}
 const _fw=new T.Vector3(),_fs=new T.Vector3();const ray=new T.Raycaster(),mouse=new T.Vector2();let downAt=null;
@@ -4791,7 +4845,11 @@ qEl.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();qM
   else if(e.key==='Enter'){e.preventDefault();if(qSel>=0)qGo(qList[qSel])}else if(e.key==='Escape'){e.stopPropagation();qEl.value='';qClose();qEl.blur()}});
 qRes.addEventListener('pointerdown',e=>e.preventDefault());
 qRes.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)qGo(qList[+li.dataset.i])});
-document.getElementById('q-open').onclick=()=>{if(isPhone()&&qBox.classList.contains('open')){qClose();qEl.blur();return}{const c=document.querySelector('.top .chips');if(c&&isPhone()){/* giro 1722 (Pietro: «su telefono dentro un sistema la barra di ricerca è cortissima: della stessa lunghezza di quando si è a livello galassia»): la larghezza si misura sempre con i tasti della galassia (rimessi un istante, senza ridisegno) */const ins=document.body.classList.contains('insys'),G=new Set([backB,nextB,stepB]),st=[...c.children].map(b=>[b,b.hidden]);if(ins){document.body.classList.remove('insys');for(const [b] of st)b.hidden=G.has(b)}qBox.style.setProperty('--sw',Math.round(qBox.getBoundingClientRect().right-c.getBoundingClientRect().left)+'px');if(ins){document.body.classList.add('insys');for(const [b,h] of st)b.hidden=h}}}qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
+/* phones: the open field spans the whole bar (same width in the galaxy and inside a system, giro 1722), from its left edge to the right edge of the Menu button. Every way of opening search
+   (lens, welcome card, '/') measures first: with --sx unset the field was right-aligned to the lens and ran off the left edge */
+function qPlace(){const c=document.querySelector('.top');if(!c||!isPhone())return;const t=c.getBoundingClientRect(),q=qBox.getBoundingClientRect();qBox.style.setProperty('--sw',Math.round(t.right-t.left)+'px');qBox.style.setProperty('--sx',Math.round(t.right-q.right)+'px')}
+addEventListener('resize',()=>{if(qBox.classList.contains('open'))qPlace()});  /* rotating the phone with search open: measure again */
+document.getElementById('q-open').onclick=()=>{if(isPhone()&&qBox.classList.contains('open')){qClose();qEl.blur();return}qPlace();qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
 qEl.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement!==qEl){qRes.hidden=true;qEl.setAttribute('aria-expanded','false');if(!qEl.value)qBox.classList.remove('open')}},150));
 addEventListener('pointerdown',e=>{if(qBox.classList.contains('open')&&!qBox.contains(e.target))qClose()},true);
 // inquadra un insieme di punti della carta mantenendo la direzione da cui si guarda
@@ -4831,7 +4889,7 @@ function qGo(it){if(!it)return;qEl.value=it.name;qClose();qEl.blur();qUnlit();
     flyTo(c.clone(),c.clone().add(off));pinned=so;hot=null;if(so.s.open&&SYS[so.s.id])showCard(so);else showFullCard(so);pend=true};
   if(sysMode&&!(it.t==='body'&&it.so&&sysMode===it.so.s.id)){exitSystem();setTimeout(go,520)}else go()}
 document.getElementById('brand').onclick=()=>{if(sysMode){exitSystem();return}pinned=null;hot=null;showCard(null);pick('all')};  // giro 1064: il marchio riporta alla vista intera
-addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==qEl&&!/input|textarea/i.test((document.activeElement||{}).tagName||'')){e.preventDefault();if(isPhone())qBox.classList.add('open');qEl.focus()}});
+addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==qEl&&!/input|textarea/i.test((document.activeElement||{}).tagName||'')){e.preventDefault();if(isPhone()){qPlace();qBox.classList.add('open')}qEl.focus()}});
 
 // ---- inquadrature
 let tween=null;
@@ -4931,6 +4989,7 @@ function aqApply(lv){AQ.lv=lv;
   nebK='';pend=true;texDirty=true;try{localStorage.setItem('holomap-aq',String(lv))}catch(e){}}
 function aqTick(raw,now){if(AQ.pendLv!=null){const l=AQ.pendLv;AQ.pendLv=null;aqApply(l);AQ.lastCh=now}if(AQ.gap){AQ.gap=0;return}if(now-AQ.t0<8000||now-AQ.lastCh<3000||document.hidden)return;if(raw>1500){AQ.win.length=0;return}
   AQ.win.push(raw);if(AQ.win.length<45)return;const a=AQ.win.reduce((x,y)=>x+y,0)/AQ.win.length;AQ.win.length=0;AQ.avg=a;
+  if(a>40&&!reduce&&window.animSlow&&animSlow()){AQ.lastCh=now;return}
   if(a>40&&AQ.lv<AQ.max){aqApply(AQ.lv+1);AQ.lastCh=now}}  /* giro 1558: soglia 40 ms (25 al secondo): i telefoni bloccati a 30 al secondo (risparmio energetico, alcune app) non devono scendere per forza */
 {let sv=0;try{sv=+(localStorage.getItem('holomap-aq')||0)}catch(e){}if(sv>1)AQ.pendLv=Math.min(AQ.max,sv-1)}  /* giro 1557: il gradino salvato si applica al primo fotogramma (prima si applicava quando PR_FULL non esisteva ancora: «il proiettore non si è acceso») */
 if(window.__MEAS)window.__aq={AQ,aqApply,aqTick};
@@ -4954,7 +5013,7 @@ function gpuBegin(){if(!PERF.on||!PERF.gpu)return;const gl=PERF.gl;if(PERF.gq){c
 function gpuEnd(){if(PERF.gqOpen){PERF.gl.endQuery(PERF.gpu.TIME_ELAPSED_EXT);PERF.gqOpen=false}}
 let PR_FULL=Math.min(matchMedia('(pointer:coarse)').matches?1.5:2,devicePixelRatio)/* giro 1554: sul telefono 1,5× da fermo */,PR_LOW=Math.min(PR_FULL,1.5);const PR_BASE=PR_FULL;let prMov=false,ctlDrag=false,lastDraw=0;
 controls.addEventListener('start',()=>{ctlDrag=true});controls.addEventListener('end',()=>{ctlDrag=false});
-let lastCamK='',last=performance.now(),lab=0,lastSig=NaN,moved=0,lastHot=null,lastPin=null;const clock=new T.Clock();
+let lastCamK='',last=performance.now(),lab=0,lastSig=NaN,moved=0,lastHot=null,lastPin=null;
 function frame(now){
   if(!tween&&!ctlDrag&&!pend&&now-moved>600&&hot===lastHot&&pinned===lastPin&&(now-lastDraw<32||(reduce&&lastDraw>0&&!liftBusy&&!prMov&&!texDirty))){AQ.gap=1;requestAnimationFrame(frame);return}  /* giro 1541: senza animazioni (movimento ridotto) a vista ferma non si ridisegna nulla */  /* giro 1465: a vista ferma al massimo ~30 fotogrammi al secondo */
   aqTick(now-last,now);lastDraw=now;texDirty=false;const _f0=performance.now();const dt=Math.min(.05,(now-last)/1000);last=now;
@@ -4962,15 +5021,15 @@ function frame(now){
   if(tween){tween.t=Math.min(1,tween.t+dt/1.1);const e=tween.t<.5?2*tween.t*tween.t:1-Math.pow(-2*tween.t+2,2)/2;controls.target.lerpVectors(tween.from[0],tween.to[0],e);camera.position.lerpVectors(tween.from[1],tween.to[1],e);if(tween.t>=1)tween=null}
   camDist=camera.position.distanceTo(controls.target);if(hrGrp.visible&&eraGrp.visible||cwGrp.visible||gcGrp.visible||nrGrp.visible)CWS.value=Math.max(.9,Math.min(6,camDist/110));_pmx.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse);_frus.setFromProjectionMatrix(_pmx);if(!sysMode){nebLOD(camDist);farLOD(camDist);cluLOD(camDist);cullHolo()}
   {const mv=!!tween||ctlDrag||now-moved<(prMov?700:250);if(mv!==prMov){prMov=mv;const pr=mv?PR_LOW:PR_FULL;if(pr!==renderer.getPixelRatio()){renderer.setPixelRatio(pr);composer.setPixelRatio(pr)}}}  /* giro 1465: risoluzione ridotta solo mentre ci si muove */
-  const _fa=performance.now();
+  const _fa=performance.now();if(!reduce)animT+=dt;
   if(!reduce&&flowK===false)for(const f of flows)f.tx.offset.x=(f.tx.offset.x-f.sp*dt)%1;
-  if(swMats.length&&eraGrp.visible&&hrGrp.visible){const tt=performance.now()*.001;for(const m of swMats)m.uniforms.t.value=reduce?0:tt}  // giro 1417: Stormwall
+  if(swMats.length&&eraGrp.visible&&hrGrp.visible){for(const m of swMats)m.uniforms.t.value=animT}  // giro 1417: Stormwall
   if(!reduce){for(const p of pulses){if(!p.visible||!p.parent||!p.parent.visible||!_frus.intersectsSphere(_sph.set(p.position,4)))continue;const u=p.userData;u.t=(u.t+u.sp*dt*10)%1;if(!(u.t>=0&&u.t<=1))u.t=0;try{p.position.copy(u.curve.getPointAt(u.t))}catch(e){p.visible=false}}
     for(const o of BASESPIN)if(o.visible&&o.parent.visible)o.rotation.y+=dt*.8;
     {const v0=Math.max(0,Math.min(1,(camDist-UR_Z0)/(UR_Z1-UR_Z0))),v=v0*v0*(3-2*v0);URX.vis.value=v;URX.cd.value=camDist;URX.rt.value+=dt;if(NEB3.mesh){const k=1-Math.max(0,Math.min(1,(camDist-180)/(330-180)));NEB3.vis.value=k*k*(3-2*k);NEB3.mesh.visible=k>.01&&!sysMode}if(URX.c3)URX.c3.visible=v<.98;URX.on.value=v>.05?1:0;if(v>0){URX.t.value+=dt*v;for(const o of URSPIN)o.rotation.y+=dt*.6}}  // da vicino il Caos (Pietro: «da vicino gli effetti dinamici non si devono vedere»)  // il Caos scorre lentamente (fermo con la riduzione del movimento: siamo nel ramo !reduce)  // giro 1483: emblema delle basi
-    const t=clock.getElapsedTime();for(const m of cloudMats)m.uniforms.t.value=t;for(const w of wellAnim)if(animOK(w.o,w.r))w.f(t);for(const o of nsSpin){o.rotation.y+=dt*o.userData.spin;const ph=Math.abs(Math.cos(o.rotation.y-Math.atan2(camera.position.x-o.getWorldPosition(_nsv).x,camera.position.z-_nsv.z)));const fl=Math.pow(ph,12);o.userData.gl.scale.setScalar((1.1+2.6*fl)*(o.userData.k||1));o.userData.gl.material.opacity=.7+.3*fl;o.userData.gl2.material.opacity=.14+.22*fl}for(const a of snAnim){a.g.scale.setScalar(1+.025*Math.sin(t*.45));const fl=a.dk?.15*Math.sin(t*.7):Math.pow(Math.max(0,Math.sin(t*2.1)),18);a.gl.material.opacity=.55+.45*fl;a.gl.scale.setScalar(1.3+1.6*fl)}for(const o of bhOrb)o.rotation.y+=dt*.35;for(const o of nsOrb)o.g.rotation.y+=dt*o.w;for(const f of nsFlare){const ph=((t+f.off)%f.per)/f.per,fl=ph<.06?Math.sin(ph/.06*Math.PI):0;f.gl.scale.multiplyScalar(1+7*fl);f.gl2.material.opacity+=.5*fl;for(const b of f.blobs){b.u=(b.u+dt*b.v)%1;b.s.position.copy(b.d).multiplyScalar(.3+b.u*4.2);b.s.material.opacity=.5*(1-b.u)*(b.on?1:0);if(b.u<dt*b.v*1.5)b.on=Math.random()<.5}}for(const o of bhFace){o.parent.getWorldQuaternion(_bq);o.quaternion.copy(_bq.invert().multiply(camera.quaternion))}lineMat.opacity=.88+.06*Math.sin(t*7.3)+.04*Math.sin(t*23.1)+(Math.random()<.004?-.35:0);/* giro 1464 (Pietro: «le etichette che si muovono su e giù a visuale ferma fanno sfarfallare le schede»): tolta l'oscillazione verticale di tutto l'ologramma */}
+    const t=animT;for(const m of cloudMats)m.uniforms.t.value=t;for(const w of wellAnim)if(animOK(w.o,w.r))w.f(t);for(const o of nsSpin){o.rotation.y+=dt*o.userData.spin;const ph=Math.abs(Math.cos(o.rotation.y-Math.atan2(camera.position.x-o.getWorldPosition(_nsv).x,camera.position.z-_nsv.z)));const fl=Math.pow(ph,12);o.userData.gl.scale.setScalar((1.1+2.6*fl)*(o.userData.k||1));o.userData.gl.material.opacity=.7+.3*fl;o.userData.gl2.material.opacity=.14+.22*fl}for(const a of snAnim){a.g.scale.setScalar(1+.025*Math.sin(t*.45));const fl=a.dk?.15*Math.sin(t*.7):Math.pow(Math.max(0,Math.sin(t*2.1)),18);a.gl.material.opacity=.55+.45*fl;a.gl.scale.setScalar(1.3+1.6*fl)}for(const o of bhOrb)o.rotation.y+=dt*.35;for(const o of nsOrb)o.g.rotation.y+=dt*o.w;for(const f of nsFlare){const ph=((t+f.off)%f.per)/f.per,fl=ph<.06?Math.sin(ph/.06*Math.PI):0;f.gl.scale.multiplyScalar(1+7*fl);f.gl2.material.opacity+=.5*fl;for(const b of f.blobs){b.u=(b.u+dt*b.v)%1;b.s.position.copy(b.d).multiplyScalar(.3+b.u*4.2);b.s.material.opacity=.5*(1-b.u)*(b.on?1:0);if(b.u<dt*b.v*1.5)b.on=Math.random()<.5}}for(const o of bhFace){o.parent.getWorldQuaternion(_bq);o.quaternion.copy(_bq.invert().multiply(camera.quaternion))}lineMat.opacity=.88+.06*Math.sin(t*7.3)+.04*Math.sin(t*23.1)+(Math.random()<.004?-.35:0);/* giro 1464 (Pietro: «le etichette che si muovono su e giù a visuale ferma fanno sfarfallare le schede»): tolta l'oscillazione verticale di tutto l'ologramma */}
   // giro 953: altezza dei sistemi fuori dalle rotte: quasi a terra da lontano, piena da vicino (passaggio morbido)
-  {const dist=camera.position.distanceTo(controls.target);if(!sysMode){const u=Math.max(0,Math.min(1,Math.log(Math.max(dist,RW_D0)/RW_D0)/Math.log(RW_D1/RW_D0))),us=u*u*(3-2*u);RW.uRS.value=.25+2*us;{let fm=Math.max(0,Math.min(1,(dist-450)/700));fm=fm*fm*(3-2*fm);RW.uRSM.value=RW.uRS.value*(1+1.4*fm);/* giro 1465: niente schiarimento (Pietro: «troppo luminose, così non si vedono i colori»), solo spessore */}RW.uRH.value=.35+.65*us;RW.uT.value=clock.getElapsedTime();{const x=lgFocus&&SECRN.has(lgFocus)?1:Math.max(0,Math.min(1,(900-dist)/200)),a=x*x*(3-2*x);if(a!==SECA.value){SECA.value=a;texDirty=true}SECW.visible=a>.001;routeLOD(dist)}}}
+  {const dist=camera.position.distanceTo(controls.target);if(!sysMode){const u=Math.max(0,Math.min(1,Math.log(Math.max(dist,RW_D0)/RW_D0)/Math.log(RW_D1/RW_D0))),us=u*u*(3-2*u);RW.uRS.value=.25+2*us;{let fm=Math.max(0,Math.min(1,(dist-450)/700));fm=fm*fm*(3-2*fm);RW.uRSM.value=RW.uRS.value*(1+1.4*fm);/* giro 1465: niente schiarimento (Pietro: «troppo luminose, così non si vedono i colori»), solo spessore */}RW.uRH.value=.35+.65*us;RW.uT.value=animT;{const x=lgFocus&&SECRN.has(lgFocus)?1:Math.max(0,Math.min(1,(900-dist)/200)),a=x*x*(3-2*x);if(a!==SECA.value){SECA.value=a;texDirty=true}SECW.visible=a>.001;routeLOD(dist)}}}
   {const dist=camera.position.distanceTo(controls.target),x=Math.max(0,Math.min(1,(320-dist)/(320-70))),tgt=.08+.92*x*x*(3-2*x),f=liftF<0?tgt:liftF+(tgt-liftF)*Math.min(1,dt*8);
     liftBusy=Math.abs(f-liftF)>.0005||Math.abs(RW.uRH.value-rhNow)>.002;if(liftBusy){liftF=f;rhNow=RW.uRH.value;const rh=rhNow;
       /* giro 1560: l'altezza si aggiorna solo per i sistemi visibili e inquadrati; gli altri si segnano e si aggiornano appena entrano in vista
@@ -4995,11 +5054,61 @@ if(secWallMats.length&&secWallMats[0].opacity!==secF)for(const m of secWallMats)
     if(sysMode||k!==lastCamK||pend||now-lab<400){lastCamK=k;labelR.render(scene,camera);labVP.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse)}}
   const _fl2=performance.now();perfT('labels',_fl2-_fl);
   {const c=camera.position,g=controls.target,sg=c.x+c.y*7.3+c.z*13.1+g.x*17.7+g.z*19.9;if(sg!==lastSig){lastSig=sg;moved=now}}
-  sysFrame(dt);if(!sysMode&&now-lab>(AQ.lv>=6&&now-moved<200?400:120)&&(pend||now-moved<450||hot!==lastHot||pinned!==lastPin||(AQ.lv>=6&&lab<moved+200))){  /* giro 1559 (Pietro: «quando dezoomo restano le etichette»): al gradino 6 i nomi non si fermano più del tutto durante il movimento, si ricontrollano ogni 0,4 s invece di 0,12 s */  /* giro 1558: al gradino 6 il controllo dopo l'arresto si fa sempre (prima, con fotogrammi lenti, la finestra 200–450 ms poteva saltare e non comparivano nomi né segnalini) */lab=now;lastHot=hot;lastPin=pinned;updateLOD();layoutLabels();instDirty=true}  /* giro 1560: l'elenco dei nomi si rifà solo quando un nome entra o esce (in man), non a ogni controllo */  // giro 996: a camera ferma non si rifà nulla
+  sysFrame(dt);if(sysMode){pend=false;lastHot=hot;lastPin=pinned}  /* inside a system the galaxy labels are not laid out, so nothing else clears pend: without this the view was redrawn at full rate forever, even when still (exitSystem sets pend again).
+     The same goes for lastHot/lastPin: sysOpen clears hot and pinned, so entering from a selected system left them different forever */
+  if(!sysMode&&now-lab>(AQ.lv>=6&&now-moved<200?400:120)&&(pend||now-moved<450||hot!==lastHot||pinned!==lastPin||(AQ.lv>=6&&lab<moved+200))){  /* giro 1559 (Pietro: «quando dezoomo restano le etichette»): al gradino 6 i nomi non si fermano più del tutto durante il movimento, si ricontrollano ogni 0,4 s invece di 0,12 s */  /* giro 1558: al gradino 6 il controllo dopo l'arresto si fa sempre (prima, con fotogrammi lenti, la finestra 200–450 ms poteva saltare e non comparivano nomi né segnalini) */lab=now;lastHot=hot;lastPin=pinned;updateLOD();layoutLabels();instDirty=true}  /* giro 1560: l'elenco dei nomi si rifà solo quando un nome entra o esce (in man), non a ogni controllo */  // giro 996: a camera ferma non si rifà nulla
   {const e=performance.now();perfT('layout',e-_fl2);perfFrame(now,e-_f0)}
   requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
 setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
+/* issue #3: Animations button. Off by default; turning them on shows a warning first. The choice is saved, and if the map
+   then runs slowly (average frame over 40 ms, measured by the adaptive quality above) the page offers to turn them off again,
+   so a visitor who turned them on on a slow phone and reloads is not stuck with a sluggish map. */
+{const KEY='holomap-animazioni',KEY_SLOW='holomap-animazioni-lente',b=document.getElementById('v-anim');let dlg=null,slowAsked=false;
+ const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+ const sync=()=>b.setAttribute('aria-pressed',String(!reduce));
+ const setAnim=on=>{reduce=!on;sync();save(KEY,on?'on':'off');if(!on)lineMat.opacity=.88;moved=performance.now();texDirty=true;AQ.win.length=0;AQ.lastCh=performance.now()};
+ /* closing: the prompt fades out for 300 ms marked data-closing (the menu's Escape and the click handler ignore it); focus goes back
+    to where it was when the prompt opened, unless the visitor has already moved it elsewhere */
+ const close=()=>{if(!dlg)return;const w=dlg;dlg=null;w.dataset.closing='1';w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true);
+   const f=document.activeElement;if((!f||f===document.body||w.contains(f))&&w._prev&&w._prev.isConnected)w._prev.focus({preventScroll:true})};
+ const away=e=>{if(dlg&&!dlg.contains(e.target)&&!b.contains(e.target))close()};
+ const esc=e=>{if(e.key==='Escape'&&dlg){e.stopImmediatePropagation();close()}};
+ const ask=(kind,title,text,yes,no,onYes,onNo)=>{close();const w=document.createElement('div');w._prev=document.activeElement;w.className='welcome aw';w.dataset.k=kind;w.setAttribute('role','alertdialog');w.setAttribute('aria-label',title);
+   w.innerHTML=`<button type="button" class="wx" aria-label="Chiudi">×</button><p class="wt">${title}</p><p class="wd">${text}</p><div class="wb"><button type="button" class="pri" data-a="y">${yes}</button><button type="button" data-a="n">${no}</button></div>`;
+   document.body.querySelectorAll('.welcome:not(.aw)').forEach(x=>x.remove());document.body.appendChild(w);dlg=w;requestAnimationFrame(()=>w.classList.add('on'));
+   w.addEventListener('click',e=>{const x=e.target.closest('button');if(!x||w!==dlg)return;close();if(x.dataset.a==='y')onYes();else if(x.dataset.a==='n'&&onNo)onNo()});  /* a prompt that is fading out no longer answers */
+   addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);
+   /* focus the main button, but not while the visitor is typing (the slow-map prompt can appear during a search) */
+   setTimeout(()=>{if(w!==dlg)return;const a=document.activeElement;if(a&&/input|textarea/i.test(a.tagName))return;w.querySelector('.pri').focus({preventScroll:true})},50)};
+ b.addEventListener('click',()=>{if(dlg){const k=dlg.dataset.k;close();if(k==='on')return}  /* pressing the button again cancels the warning; with the slow-map prompt open it turns animations off */
+   if(!reduce){setAnim(false);return}
+   ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.'+(matchMedia('(prefers-reduced-motion: reduce)').matches?' Nota: nelle impostazioni del tuo dispositivo è attiva la riduzione del movimento.':''),  /* the OS setting no longer switches them off on its own: an explicit choice wins, but the visitor is reminded of it */
+     'Attiva','Annulla',()=>{slowAsked=false;setAnim(true)})});
+ /* called by aqTick when frames are slow with animations on; returns true while the prompt is showing (quality is not lowered
+    until the visitor answers: turning animations off may be enough) */
+ window.animSlow=()=>{if(dlg&&dlg.dataset.k==='slow')return true;if(slowAsked||dlg||document.hidden)return false;slowAsked=true;let ok=false;try{ok=localStorage.getItem(KEY_SLOW)==='ok'}catch(e){}if(ok)return false;
+   ask('slow','La mappa va a scatti','Su questo dispositivo le animazioni sembrano appesantire la pagina. Disattivarle? Potrai riaccenderle dal Menu in alto a destra.',
+     'Disattiva','Lasciale accese',()=>setAnim(false),()=>save(KEY_SLOW,'ok'));return true};
+ sync()}
+/* Side menu: the Menu button opens a panel from the right with Animazioni, Macroregioni and Ere, each with a clear label (search stays in the bar).
+   It closes with ×, Escape, a tap outside it or after choosing an era; the switches leave it open so their new state can be seen. */
+{const side=document.getElementById('side'),mb=document.getElementById('m-open'),em=document.getElementById('era-menu'),eb=document.getElementById('v-era');let hideT=0;
+ const eraClose=()=>{if(em.hidden)return false;em.hidden=true;eb.setAttribute('aria-expanded','false');return true};
+ const away=e=>{if(!side.contains(e.target)&&!mb.contains(e.target)&&!e.target.closest('.welcome.aw'))show(false)};
+ /* Escape first folds an open era list, then closes the menu (on its own it would also leave the system).
+    Focus inside the era list, the search field and an open animation prompt keep their own Escape */
+ const esc=e=>{if(e.key!=='Escape'||e.target.closest('#era-menu,#search')||document.querySelector('.welcome.aw:not([data-closing])'))return;e.stopImmediatePropagation();if(eraClose()){eb.focus();return}show(false);mb.focus()};
+ /* closing also folds the era list (so it is not found open next time) and, if focus was inside the panel, hands it back to the Menu button */
+ const show=(on,kb)=>{if(on===(mb.getAttribute('aria-expanded')==='true'))return;mb.setAttribute('aria-expanded',String(on));clearTimeout(hideT);
+   if(on){side.hidden=false;side.offsetWidth;side.classList.add('on');addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);if(kb)setTimeout(()=>side.querySelector('.sitem').focus(),60)}
+   else{const back=side.contains(document.activeElement);eraClose();side.classList.remove('on');removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true);if(back)mb.focus({preventScroll:true});hideT=setTimeout(()=>{side.hidden=true},260)}};
+ window.sideMenu=show;
+ mb.addEventListener('click',e=>show(mb.getAttribute('aria-expanded')!=='true',e.detail===0));
+ document.getElementById('m-close').addEventListener('click',()=>show(false));
+ /* the chosen item is hidden at once with the era list, which drops focus to <body>: give it back to the Menu button */
+ em.addEventListener('click',e=>{if(e.target.closest('[data-era]'))setTimeout(()=>{const lost=!document.activeElement||document.activeElement===document.body;show(false);if(lost)mb.focus({preventScroll:true})},150)});
+}
 /* giro 1526 (Pietro: benvenuto alla prima apertura): tre strade per cominciare; compare una volta sola per visitatore */
 {let seen=false;try{seen=localStorage.getItem('holomap-benvenuto')==='1'}catch(e){seen=true}
  if(!seen&&!location.hash.replace('#',''))setTimeout(()=>{const w=document.createElement('div');w.className='welcome';w.setAttribute('role','dialog');w.setAttribute('aria-label','Benvenuto in HOLOMAP');
@@ -5008,8 +5117,8 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
   const shut=()=>{try{localStorage.setItem('holomap-benvenuto','1')}catch(e){}w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true)};
   const away=e=>{if(!w.contains(e.target))shut()};addEventListener('pointerdown',away,true);
   w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.w;shut();
-   if(k==='q'){if(matchMedia('(max-width:700px)').matches)qBox.classList.add('open');qEl.focus()}
-   else if(k==='era')setTimeout(()=>document.getElementById('v-era').click(),40);
+   if(k==='q'){if(matchMedia('(max-width:700px)').matches){qPlace();qBox.classList.add('open')}qEl.focus()}
+   else if(k==='era')setTimeout(()=>{window.sideMenu(true);setTimeout(()=>document.getElementById('v-era').click(),80)},40);  /* the era list now lives in the side menu */
    else if(k==='sys'){const so=sysObjs.find(o=>o.s.id==='coruscant');if(so&&SYS[so.s.id])enterSystem(so)}})},1300)}
 /* giro 1527 (Pietro approva i link diretti): l'indirizzo segue quello che si guarda.
    #hoth  sistema con la scheda · #hoth/gcw  con l'era · #coruscant/entra  dentro il sistema · #/cw  solo l'era · #opera/<id timeline>  luoghi di un'opera */
