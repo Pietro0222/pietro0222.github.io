@@ -4898,7 +4898,7 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
    addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);setTimeout(()=>w.querySelector('.pri').focus({preventScroll:true}),50)};
  b.addEventListener('click',()=>{if(dlg){const k=dlg.dataset.k;close();if(k==='on')return}  /* pressing the button again cancels the warning; with the slow-map prompt open it turns animations off */
    if(!reduce){setAnim(false);return}
-   ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.',
+   ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.'+(matchMedia('(prefers-reduced-motion: reduce)').matches?' Nota: nelle impostazioni del tuo dispositivo è attiva la riduzione del movimento.':''),  /* the OS setting no longer switches them off on its own: an explicit choice wins, but the visitor is reminded of it */
      'Attiva','Annulla',()=>{slowAsked=false;setAnim(true)})});
  /* called by aqTick when frames are slow with animations on; returns true while the prompt is showing (quality is not lowered
     until the visitor answers: turning animations off may be enough) */
