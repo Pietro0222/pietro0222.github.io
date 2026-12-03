@@ -3913,7 +3913,7 @@ const NIGHT0=new T.DataTexture(new Uint8Array([0,0,0,255]),1,1);NIGHT0.needsUpda
 /* planet map LOD: the light i/1k/<name>-map.webp (1024 px) is loaded first; the full-size map replaces it when the planet
    covers more than ~300 px on screen (previews made by scripts/optimize_planet_maps.py; missing preview -> full-size map) */
 const texHi=new WeakMap(),texLo=u=>typeof u==='string'&&/^i\/[^/]+-map\.webp$/.test(u)?u.replace(/^i\//,'i/1k/'):null;
-const texL=new T.TextureLoader(),texC={},texOf=p=>texC[p]||(texC[p]=PK[p]?(()=>{const t=new T.Texture();const set=q=>{t.image=q.image;t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.needsUpdate=true;texDirty=true};pkURL(p).then(u=>{const lo=texLo(u);if(!lo){texL.load(u,set);return}texL.load(lo,q=>{set(q);texHi.set(t,u)},undefined,()=>texL.load(u,set))}).catch(()=>{});return t})():texL.load(p,t=>{t.anisotropy=renderer.capabilities.getMaxAnisotropy()}));
+const texL=new T.TextureLoader(),texC={},texOf=p=>texC[p]||(texC[p]=PK[p]?(()=>{const t=new T.Texture();const set=q=>{t.image=q.image;t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.needsUpdate=true;texDirty=true};pkURL(p).then(u=>{const lo=texLo(u);if(!lo){texL.load(u,set);return}texL.load(lo,q=>{set(q);texHi.set(t,u)},undefined,()=>texL.load(u,set))}).catch(()=>{});return t})():texL.load(p,t=>{t.anisotropy=renderer.capabilities.getMaxAnisotropy();texDirty=true}));
 setInterval(()=>{if(!sysGrp||document.hidden)return;const k=renderer.domElement.clientHeight/(2*Math.tan(camera.fov*Math.PI/360)),sc=new T.Vector3(),w=new T.Vector3();
   sysGrp.traverseVisible(o=>{const U=o.material&&o.material.uniforms,t=U&&U.map&&U.map.value;if(!t||!texHi.has(t)||!o.geometry.parameters||!o.geometry.parameters.radius)return;
     const r=o.geometry.parameters.radius*o.getWorldScale(sc).x,d=o.getWorldPosition(w).distanceTo(camera.position);
@@ -3989,7 +3989,7 @@ function buildSystem(id){const V=SYS[id];sysGrp=new T.Group();scene.add(sysGrp);
     const so0=sysObjs.find(x=>x.s.id===id),grpRef=sysGrp;
     if(NC&&NC.img&&so0){const [c0,c1,,c3]=NC.corners,ax=[c1[0]-c0[0],c1[1]-c0[1]],ay=[c3[0]-c0[0],c3[1]-c0[1]],px=so0.s.x-c0[0],py=so0.s.y-c0[1],det=ax[0]*ay[1]-ax[1]*ay[0];
       const u=(px*ay[1]-py*ay[0])/det,v=(ax[0]*py-ax[1]*px)/det,f=V.nebOnly?1:.5,holoC=new T.Color().setRGB(...V.neb.col);
-      const im=new Image();im.onload=()=>{if(sysGrp!==grpRef)return;const N=256,cv=document.createElement('canvas');cv.width=cv.height=N;const g=cv.getContext('2d');
+      const im=new Image();im.onload=()=>{if(sysGrp!==grpRef)return;texDirty=true;/* the tufts arrive after the view may have stopped redrawing */const N=256,cv=document.createElement('canvas');cv.width=cv.height=N;const g=cv.getContext('2d');
         const sx=Math.min(1-f,Math.max(0,u-f/2))*im.width,sy=Math.min(1-f,Math.max(0,v-f/2))*im.height;g.drawImage(im,sx,sy,f*im.width,f*im.height,0,0,N,N);
         const src=g.getImageData(0,0,N,N).data,L=new Float32Array(N*N);let mx=0;for(let k=0;k<N*N;k++){const a=src[k*4+3]/255,l=(src[k*4]*.3+src[k*4+1]*.55+src[k*4+2]*.15)/255*a;L[k]=l;if(l>mx)mx=l}
         // giro 1029 (Pietro: «sembrano solo delle palle luminose; tienile lontane dal sistema, le voglio sul bordo»): la nube sta solo
@@ -4180,7 +4180,7 @@ void main(){if(vF<.003)discard;vec2 o=vec2(mod(vR.y,2.0),floor(vR.y/2.0))*.5;flo
       // generate con ChatGPT e rese ripetibili (img/glavis-interno.jpg: terre, fiumi, laghi e città viste dall'alto; img/glavis-scafo.jpg:
       // piastre dello scafo con luci). Sezione a U: superficie abitata dentro, scafo fuori, pareti alte sui due bordi che salgono verso la stella
       const th=Math.max(.03,r*.0025),WH=H*.08,C=2*Math.PI*r;  /* giro 1531: anello 10 volte più piccolo (altezza e spessore) */
-      const tx=(p,rep,rv)=>{const t=texL.load(p);t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(rep,rv||1);t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.needsUpdate=true;return t};
+      const tx=(p,rep,rv)=>{const t=texL.load(p,()=>{texDirty=true});t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(rep,rv||1);t.anisotropy=renderer.capabilities.getMaxAnisotropy();t.needsUpdate=true;return t};
       const nIn=Math.max(8,Math.round(C/(H*1.5))),nOut=Math.max(8,Math.round(C/(H*1.5)));
       // giro 1119 (Pietro con i fotogrammi del film: «nella parte interna non deve avere quelle cose verdi»): la superficie interna è una
       // città grigio-bianca continua (copertura ChatGPT dai fotogrammi, img/glavis-citta.jpg); una parte dell'anello è in ombra (notte) con
@@ -4666,7 +4666,10 @@ qEl.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();qM
   else if(e.key==='Enter'){e.preventDefault();if(qSel>=0)qGo(qList[qSel])}else if(e.key==='Escape'){e.stopPropagation();qEl.value='';qClose();qEl.blur()}});
 qRes.addEventListener('pointerdown',e=>e.preventDefault());
 qRes.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)qGo(qList[+li.dataset.i])});
-document.getElementById('q-open').onclick=()=>{if(isPhone()&&qBox.classList.contains('open')){qClose();qEl.blur();return}{const c=document.querySelector('.top');if(c&&isPhone()){const t=c.getBoundingClientRect(),q=qBox.getBoundingClientRect();qBox.style.setProperty('--sw',Math.round(t.right-t.left)+'px');qBox.style.setProperty('--sx',Math.round(t.right-q.right)+'px')}}  /* side menu: field spans the whole bar, from its left edge to the right edge of the Menu button */qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
+/* phones: the open field spans the whole bar, from its left edge to the right edge of the Menu button. Every way of opening search
+   (lens, welcome card, '/') measures first: with --sx unset the field was right-aligned to the lens and ran off the left edge */
+function qPlace(){const c=document.querySelector('.top');if(!c||!isPhone())return;const t=c.getBoundingClientRect(),q=qBox.getBoundingClientRect();qBox.style.setProperty('--sw',Math.round(t.right-t.left)+'px');qBox.style.setProperty('--sx',Math.round(t.right-q.right)+'px')}
+document.getElementById('q-open').onclick=()=>{if(isPhone()&&qBox.classList.contains('open')){qClose();qEl.blur();return}qPlace();qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
 qEl.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement!==qEl){qRes.hidden=true;qEl.setAttribute('aria-expanded','false');if(!qEl.value)qBox.classList.remove('open')}},150));
 addEventListener('pointerdown',e=>{if(qBox.classList.contains('open')&&!qBox.contains(e.target))qClose()},true);
 // inquadra un insieme di punti della carta mantenendo la direzione da cui si guarda
@@ -4706,7 +4709,7 @@ function qGo(it){if(!it)return;qEl.value=it.name;qClose();qEl.blur();qUnlit();
     flyTo(c.clone(),c.clone().add(off));pinned=so;hot=null;if(so.s.open&&SYS[so.s.id])showCard(so);else showFullCard(so);pend=true};
   if(sysMode&&!(it.t==='body'&&it.so&&sysMode===it.so.s.id)){exitSystem();setTimeout(go,520)}else go()}
 document.getElementById('brand').onclick=()=>{if(sysMode){exitSystem();return}pinned=null;hot=null;showCard(null);pick('all')};  // giro 1064: il marchio riporta alla vista intera
-addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==qEl&&!/input|textarea/i.test((document.activeElement||{}).tagName||'')){e.preventDefault();if(isPhone())qBox.classList.add('open');qEl.focus()}});
+addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==qEl&&!/input|textarea/i.test((document.activeElement||{}).tagName||'')){e.preventDefault();if(isPhone()){qPlace();qBox.classList.add('open')}qEl.focus()}});
 
 // ---- inquadrature
 let tween=null;
@@ -4922,7 +4925,7 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
   const shut=()=>{try{localStorage.setItem('holomap-benvenuto','1')}catch(e){}w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true)};
   const away=e=>{if(!w.contains(e.target))shut()};addEventListener('pointerdown',away,true);
   w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.w;shut();
-   if(k==='q'){if(matchMedia('(max-width:700px)').matches)qBox.classList.add('open');qEl.focus()}
+   if(k==='q'){if(matchMedia('(max-width:700px)').matches){qPlace();qBox.classList.add('open')}qEl.focus()}
    else if(k==='era')setTimeout(()=>{window.sideMenu(true);setTimeout(()=>document.getElementById('v-era').click(),80)},40);  /* the era list now lives in the side menu */
    else if(k==='sys'){const so=sysObjs.find(o=>o.s.id==='coruscant');if(so&&SYS[so.s.id])enterSystem(so)}})},1300)}
 /* giro 1527 (Pietro approva i link diretti): l'indirizzo segue quello che si guarda.
