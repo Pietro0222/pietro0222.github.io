@@ -4887,11 +4887,11 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
    addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);setTimeout(()=>w.querySelector('.pri').focus({preventScroll:true}),50)};
  b.addEventListener('click',()=>{if(dlg){const k=dlg.dataset.k;close();if(k==='on')return}  /* pressing the button again cancels the warning; with the slow-map prompt open it turns animations off */
    if(!reduce){setAnim(false);return}
-   ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento con lo stesso tasto.',
+   ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.',
      'Attiva','Annulla',()=>{slowAsked=false;setAnim(true)})});
  /* called by aqTick when frames are slow with animations on; returns true if it showed the prompt (quality is not lowered this time) */
  window.animSlow=()=>{if(slowAsked||dlg||document.hidden)return false;slowAsked=true;let ok=false;try{ok=localStorage.getItem(KEY_SLOW)==='ok'}catch(e){}if(ok)return false;
-   ask('slow','La mappa va a scatti','Su questo dispositivo le animazioni sembrano appesantire la pagina. Disattivarle? Potrai riaccenderle con il tasto delle animazioni in alto.',
+   ask('slow','La mappa va a scatti','Su questo dispositivo le animazioni sembrano appesantire la pagina. Disattivarle? Potrai riaccenderle dal Menu in alto a destra.',
      'Disattiva','Lasciale accese',()=>setAnim(false),()=>save(KEY_SLOW,'ok'));return true};
  sync()}
 /* Side menu: the Menu button opens a panel from the right with Animazioni, Macroregioni, Ere and Cerca, each with a clear label.
@@ -4917,7 +4917,7 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
   const away=e=>{if(!w.contains(e.target))shut()};addEventListener('pointerdown',away,true);
   w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.w;shut();
    if(k==='q'){if(matchMedia('(max-width:700px)').matches)qBox.classList.add('open');qEl.focus()}
-   else if(k==='era')setTimeout(()=>document.getElementById('v-era').click(),40);
+   else if(k==='era')setTimeout(()=>{window.sideMenu(true);setTimeout(()=>document.getElementById('v-era').click(),80)},40);  /* the era list now lives in the side menu */
    else if(k==='sys'){const so=sysObjs.find(o=>o.s.id==='coruscant');if(so&&SYS[so.s.id])enterSystem(so)}})},1300)}
 /* giro 1527 (Pietro approva i link diretti): l'indirizzo segue quello che si guarda.
    #hoth  sistema con la scheda · #hoth/gcw  con l'era · #coruscant/entra  dentro il sistema · #/cw  solo l'era · #opera/<id timeline>  luoghi di un'opera */
