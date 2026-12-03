@@ -16,7 +16,10 @@
   window.altezzaVisibile=orig;
   try{Object.defineProperty(window,'innerHeight',{configurable:true,get(){if(!h)misura();return Math.max(h,orig())}})}catch(e){}
   addEventListener('resize',()=>{h=0},true);
-  const vis=()=>document.documentElement.style.setProperty('--vis',orig()+'px');vis();addEventListener('resize',vis);
+  /* dove finiscono gli elementi fissi (la scheda): misurato con un elemento fisso in fondo, non con innerHeight */
+  let fz=null;const vis=()=>{if(!fz&&document.body){fz=document.createElement('div');fz.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:1px;visibility:hidden;pointer-events:none';document.body.appendChild(fz)}
+    document.documentElement.style.setProperty('--vis',(fz?Math.round(fz.getBoundingClientRect().bottom):orig())+'px')};
+  addEventListener('resize',vis);addEventListener('DOMContentLoaded',vis);addEventListener('load',vis);if(window.visualViewport)visualViewport.addEventListener('resize',vis);
   addEventListener('DOMContentLoaded',()=>{for(const c of ['barra-safari-giu','gonna-scheda']){const g=document.createElement('div');g.className=c;g.setAttribute('aria-hidden','true');document.body.appendChild(g)}});
 })();
 </script>
