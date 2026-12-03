@@ -116,6 +116,10 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 .era-lg .oz button:focus-visible{outline:1px solid #ffd84a}.era-lg details{margin-top:8px;font-size:11px;opacity:.85}.era-lg summary{cursor:pointer}
 /* giro 1015 (Pietro: «togli i tasti Tutto, Nucleo Profondo ecc.; anche dentro ai sistemi togli Rotazione») */
 #v-all,#v-deep,#v-cor,#v-koros,#v-rot{display:none!important}
+/* Animations toggle (issue #3): icon + label on desktop, icon only on phones */
+#v-anim{display:inline-flex;align-items:center;gap:6px}#v-anim svg{flex:0 0 auto}#v-anim[aria-pressed="false"] .ao{opacity:.45}
+@media (max-width:700px){#v-anim .tx{display:none}}
+.welcome.aw{z-index:8}.welcome.aw .wb button.pri{background:rgba(111,217,255,.18);border-color:var(--holo)}
 .chip{white-space:nowrap;font-family:var(--f-display);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:7px 11px;cursor:pointer;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .chip:hover{border-color:var(--holo);color:#fff}
 .chip[aria-pressed="true"]{background:rgba(111,217,255,.18);border-color:var(--holo);color:#fff}
@@ -319,6 +323,7 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
     <button class="chip" id="v-cor" aria-pressed="false">Coruscant</button>
     <button class="chip" id="v-koros" aria-pressed="false">Koros</button>
     <button class="chip" id="v-rot" aria-pressed="false">Rotazione</button>
+    <button class="chip" id="v-anim" aria-pressed="false" title="Animazioni della mappa: rotte che scorrono, orbite, nubi e stelle" aria-label="Animazioni"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M8 1.5 9.7 6.3 14.5 8 9.7 9.7 8 14.5 6.3 9.7 1.5 8 6.3 6.3Z" fill="currentColor"/><path class="ao" d="M15.5 11.5 16.3 13.7 18.5 14.5 16.3 15.3 15.5 17.5 14.7 15.3 12.5 14.5 14.7 13.7Z" fill="currentColor"/></svg><span class="tx">Animazioni</span></button>
     <button class="chip" id="v-mac" aria-pressed="false" title="Mostra le macroregioni al posto di regioni e settori">Macroregioni</button>
     <div class="era-dd"><button class="chip" id="v-era" aria-haspopup="menu" aria-expanded="false">Ere<span class="cur"></span></button>
       <div class="era-menu" id="era-menu" role="menu" hidden>
@@ -2607,7 +2612,10 @@ const pkC={},pkU={};
 const pkURL=async p=>{const e=PK[p];if(!e)return p;if(typeof e==='string')return e;if(pkU[p])return pkU[p];const B=await(pkC[e[0]]||(pkC[e[0]]=fetch(e[0]).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()})));return pkU[p]=URL.createObjectURL(new Blob([B.slice(e[1],e[1]+e[2])],{type:e[3]}))};  /* giro 1138: pacchi binari */
 const isrc=p=>PK[p]?(typeof PK[p]==='string'?`src="${PK[p]}" decoding="async"`:pkU[p]?`src="${pkU[p]}"`:`data-pk="${p}"`):`src="${p}"`;  /* giro 1279: immagini nell'archivio dell'artifact (/_blob/id) */
 (function(){
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* issue #3: animations are off by default (lighter page); the visitor's choice is remembered in this browser.
+   reduce=true stops every animation and, with the view still, stops redrawing altogether. */
+let reduce=true;try{reduce=localStorage.getItem('holomap-animazioni')!=='on'}catch(e){}
+let animT=0;  /* animation time: advances only while animations are on, so turning them back on resumes without jumps */
 const T=THREE,[CX,CY]=DATA.center,S=1;
 // giro 1465 (misura: la metà del tempo di calcolo andava nell'aggiornare le posizioni di decine di migliaia di oggetti nascosti):
 // le parti nascoste della scena non si aggiornano; quando tornano visibili si aggiornano per intero
@@ -4752,6 +4760,7 @@ function aqApply(lv){AQ.lv=lv;
   nebK='';pend=true;texDirty=true;try{localStorage.setItem('holomap-aq',String(lv))}catch(e){}}
 function aqTick(raw,now){if(AQ.pendLv!=null){const l=AQ.pendLv;AQ.pendLv=null;aqApply(l);AQ.lastCh=now}if(AQ.gap){AQ.gap=0;return}if(now-AQ.t0<8000||now-AQ.lastCh<3000||document.hidden)return;if(raw>1500){AQ.win.length=0;return}
   AQ.win.push(raw);if(AQ.win.length<45)return;const a=AQ.win.reduce((x,y)=>x+y,0)/AQ.win.length;AQ.win.length=0;AQ.avg=a;
+  if(a>40&&!reduce&&window.animSlow&&animSlow()){AQ.lastCh=now;return}
   if(a>40&&AQ.lv<AQ.max){aqApply(AQ.lv+1);AQ.lastCh=now}}  /* giro 1558: soglia 40 ms (25 al secondo): i telefoni bloccati a 30 al secondo (risparmio energetico, alcune app) non devono scendere per forza */
 {let sv=0;try{sv=+(localStorage.getItem('holomap-aq')||0)}catch(e){}if(sv>1)AQ.pendLv=Math.min(AQ.max,sv-1)}  /* giro 1557: il gradino salvato si applica al primo fotogramma (prima si applicava quando PR_FULL non esisteva ancora: «il proiettore non si è acceso») */
 if(window.__MEAS)window.__aq={AQ,aqApply,aqTick};
@@ -4783,15 +4792,15 @@ function frame(now){
   if(tween){tween.t=Math.min(1,tween.t+dt/1.1);const e=tween.t<.5?2*tween.t*tween.t:1-Math.pow(-2*tween.t+2,2)/2;controls.target.lerpVectors(tween.from[0],tween.to[0],e);camera.position.lerpVectors(tween.from[1],tween.to[1],e);if(tween.t>=1)tween=null}
   camDist=camera.position.distanceTo(controls.target);if(hrGrp.visible&&eraGrp.visible||cwGrp.visible||gcGrp.visible||nrGrp.visible)CWS.value=Math.max(.9,Math.min(6,camDist/110));_pmx.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse);_frus.setFromProjectionMatrix(_pmx);if(!sysMode){nebLOD(camDist);farLOD(camDist);cluLOD(camDist);cullHolo()}
   {const mv=!!tween||ctlDrag||now-moved<(prMov?700:250);if(mv!==prMov){prMov=mv;const pr=mv?PR_LOW:PR_FULL;if(pr!==renderer.getPixelRatio()){renderer.setPixelRatio(pr);composer.setPixelRatio(pr)}}}  /* giro 1465: risoluzione ridotta solo mentre ci si muove */
-  const _fa=performance.now();
+  const _fa=performance.now();if(!reduce)animT+=dt;
   if(!reduce&&flowK===false)for(const f of flows)f.tx.offset.x=(f.tx.offset.x-f.sp*dt)%1;
-  if(swMats.length&&eraGrp.visible&&hrGrp.visible){const tt=performance.now()*.001;for(const m of swMats)m.uniforms.t.value=reduce?0:tt}  // giro 1417: Stormwall
+  if(swMats.length&&eraGrp.visible&&hrGrp.visible){for(const m of swMats)m.uniforms.t.value=animT}  // giro 1417: Stormwall
   if(!reduce){for(const p of pulses){if(!p.visible||!p.parent||!p.parent.visible||!_frus.intersectsSphere(_sph.set(p.position,4)))continue;const u=p.userData;u.t=(u.t+u.sp*dt*10)%1;if(!(u.t>=0&&u.t<=1))u.t=0;try{p.position.copy(u.curve.getPointAt(u.t))}catch(e){p.visible=false}}
     for(const o of BASESPIN)if(o.visible&&o.parent.visible)o.rotation.y+=dt*.8;
     {const v0=Math.max(0,Math.min(1,(camDist-UR_Z0)/(UR_Z1-UR_Z0))),v=v0*v0*(3-2*v0);URX.vis.value=v;URX.cd.value=camDist;URX.rt.value+=dt;if(NEB3.mesh){const k=1-Math.max(0,Math.min(1,(camDist-180)/(330-180)));NEB3.vis.value=k*k*(3-2*k);NEB3.mesh.visible=k>.01&&!sysMode}if(URX.c3)URX.c3.visible=v<.98;URX.on.value=v>.05?1:0;if(v>0){URX.t.value+=dt*v;for(const o of URSPIN)o.rotation.y+=dt*.6}}  // da vicino il Caos (Pietro: «da vicino gli effetti dinamici non si devono vedere»)  // il Caos scorre lentamente (fermo con la riduzione del movimento: siamo nel ramo !reduce)  // giro 1483: emblema delle basi
-    const t=clock.getElapsedTime();for(const m of cloudMats)m.uniforms.t.value=t;for(const w of wellAnim)if(animOK(w.o,w.r))w.f(t);for(const o of nsSpin){o.rotation.y+=dt*o.userData.spin;const ph=Math.abs(Math.cos(o.rotation.y-Math.atan2(camera.position.x-o.getWorldPosition(_nsv).x,camera.position.z-_nsv.z)));const fl=Math.pow(ph,12);o.userData.gl.scale.setScalar((1.1+2.6*fl)*(o.userData.k||1));o.userData.gl.material.opacity=.7+.3*fl;o.userData.gl2.material.opacity=.14+.22*fl}for(const a of snAnim){a.g.scale.setScalar(1+.025*Math.sin(t*.45));const fl=a.dk?.15*Math.sin(t*.7):Math.pow(Math.max(0,Math.sin(t*2.1)),18);a.gl.material.opacity=.55+.45*fl;a.gl.scale.setScalar(1.3+1.6*fl)}for(const o of bhOrb)o.rotation.y+=dt*.35;for(const o of nsOrb)o.g.rotation.y+=dt*o.w;for(const f of nsFlare){const ph=((t+f.off)%f.per)/f.per,fl=ph<.06?Math.sin(ph/.06*Math.PI):0;f.gl.scale.multiplyScalar(1+7*fl);f.gl2.material.opacity+=.5*fl;for(const b of f.blobs){b.u=(b.u+dt*b.v)%1;b.s.position.copy(b.d).multiplyScalar(.3+b.u*4.2);b.s.material.opacity=.5*(1-b.u)*(b.on?1:0);if(b.u<dt*b.v*1.5)b.on=Math.random()<.5}}for(const o of bhFace){o.parent.getWorldQuaternion(_bq);o.quaternion.copy(_bq.invert().multiply(camera.quaternion))}lineMat.opacity=.88+.06*Math.sin(t*7.3)+.04*Math.sin(t*23.1)+(Math.random()<.004?-.35:0);/* giro 1464 (Pietro: «le etichette che si muovono su e giù a visuale ferma fanno sfarfallare le schede»): tolta l'oscillazione verticale di tutto l'ologramma */}
+    const t=animT;for(const m of cloudMats)m.uniforms.t.value=t;for(const w of wellAnim)if(animOK(w.o,w.r))w.f(t);for(const o of nsSpin){o.rotation.y+=dt*o.userData.spin;const ph=Math.abs(Math.cos(o.rotation.y-Math.atan2(camera.position.x-o.getWorldPosition(_nsv).x,camera.position.z-_nsv.z)));const fl=Math.pow(ph,12);o.userData.gl.scale.setScalar((1.1+2.6*fl)*(o.userData.k||1));o.userData.gl.material.opacity=.7+.3*fl;o.userData.gl2.material.opacity=.14+.22*fl}for(const a of snAnim){a.g.scale.setScalar(1+.025*Math.sin(t*.45));const fl=a.dk?.15*Math.sin(t*.7):Math.pow(Math.max(0,Math.sin(t*2.1)),18);a.gl.material.opacity=.55+.45*fl;a.gl.scale.setScalar(1.3+1.6*fl)}for(const o of bhOrb)o.rotation.y+=dt*.35;for(const o of nsOrb)o.g.rotation.y+=dt*o.w;for(const f of nsFlare){const ph=((t+f.off)%f.per)/f.per,fl=ph<.06?Math.sin(ph/.06*Math.PI):0;f.gl.scale.multiplyScalar(1+7*fl);f.gl2.material.opacity+=.5*fl;for(const b of f.blobs){b.u=(b.u+dt*b.v)%1;b.s.position.copy(b.d).multiplyScalar(.3+b.u*4.2);b.s.material.opacity=.5*(1-b.u)*(b.on?1:0);if(b.u<dt*b.v*1.5)b.on=Math.random()<.5}}for(const o of bhFace){o.parent.getWorldQuaternion(_bq);o.quaternion.copy(_bq.invert().multiply(camera.quaternion))}lineMat.opacity=.88+.06*Math.sin(t*7.3)+.04*Math.sin(t*23.1)+(Math.random()<.004?-.35:0);/* giro 1464 (Pietro: «le etichette che si muovono su e giù a visuale ferma fanno sfarfallare le schede»): tolta l'oscillazione verticale di tutto l'ologramma */}
   // giro 953: altezza dei sistemi fuori dalle rotte: quasi a terra da lontano, piena da vicino (passaggio morbido)
-  {const dist=camera.position.distanceTo(controls.target);if(!sysMode){const u=Math.max(0,Math.min(1,Math.log(Math.max(dist,RW_D0)/RW_D0)/Math.log(RW_D1/RW_D0))),us=u*u*(3-2*u);RW.uRS.value=.25+2*us;{let fm=Math.max(0,Math.min(1,(dist-450)/700));fm=fm*fm*(3-2*fm);RW.uRSM.value=RW.uRS.value*(1+1.4*fm);/* giro 1465: niente schiarimento (Pietro: «troppo luminose, così non si vedono i colori»), solo spessore */}RW.uRH.value=.35+.65*us;RW.uT.value=clock.getElapsedTime();{const x=lgFocus&&SECRN.has(lgFocus)?1:Math.max(0,Math.min(1,(900-dist)/200)),a=x*x*(3-2*x);if(a!==SECA.value){SECA.value=a;texDirty=true}SECW.visible=a>.001;routeLOD(dist)}}}
+  {const dist=camera.position.distanceTo(controls.target);if(!sysMode){const u=Math.max(0,Math.min(1,Math.log(Math.max(dist,RW_D0)/RW_D0)/Math.log(RW_D1/RW_D0))),us=u*u*(3-2*u);RW.uRS.value=.25+2*us;{let fm=Math.max(0,Math.min(1,(dist-450)/700));fm=fm*fm*(3-2*fm);RW.uRSM.value=RW.uRS.value*(1+1.4*fm);/* giro 1465: niente schiarimento (Pietro: «troppo luminose, così non si vedono i colori»), solo spessore */}RW.uRH.value=.35+.65*us;RW.uT.value=animT;{const x=lgFocus&&SECRN.has(lgFocus)?1:Math.max(0,Math.min(1,(900-dist)/200)),a=x*x*(3-2*x);if(a!==SECA.value){SECA.value=a;texDirty=true}SECW.visible=a>.001;routeLOD(dist)}}}
   {const dist=camera.position.distanceTo(controls.target),x=Math.max(0,Math.min(1,(320-dist)/(320-70))),tgt=.08+.92*x*x*(3-2*x),f=liftF<0?tgt:liftF+(tgt-liftF)*Math.min(1,dt*8);
     liftBusy=Math.abs(f-liftF)>.0005||Math.abs(RW.uRH.value-rhNow)>.002;if(liftBusy){liftF=f;rhNow=RW.uRH.value;const rh=rhNow;
       /* giro 1560: l'altezza si aggiorna solo per i sistemi visibili e inquadrati; gli altri si segnano e si aggiornano appena entrano in vista
@@ -4816,11 +4825,36 @@ if(secWallMats.length&&secWallMats[0].opacity!==secF)for(const m of secWallMats)
     if(sysMode||k!==lastCamK||pend||now-lab<400){lastCamK=k;labelR.render(scene,camera);labVP.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse)}}
   const _fl2=performance.now();perfT('labels',_fl2-_fl);
   {const c=camera.position,g=controls.target,sg=c.x+c.y*7.3+c.z*13.1+g.x*17.7+g.z*19.9;if(sg!==lastSig){lastSig=sg;moved=now}}
-  sysFrame(dt);if(!sysMode&&now-lab>(AQ.lv>=6&&now-moved<200?400:120)&&(pend||now-moved<450||hot!==lastHot||pinned!==lastPin||(AQ.lv>=6&&lab<moved+200))){  /* giro 1559 (Pietro: «quando dezoomo restano le etichette»): al gradino 6 i nomi non si fermano più del tutto durante il movimento, si ricontrollano ogni 0,4 s invece di 0,12 s */  /* giro 1558: al gradino 6 il controllo dopo l'arresto si fa sempre (prima, con fotogrammi lenti, la finestra 200–450 ms poteva saltare e non comparivano nomi né segnalini) */lab=now;lastHot=hot;lastPin=pinned;updateLOD();layoutLabels();instDirty=true}  /* giro 1560: l'elenco dei nomi si rifà solo quando un nome entra o esce (in man), non a ogni controllo */  // giro 996: a camera ferma non si rifà nulla
+  sysFrame(dt);if(sysMode)pend=false;  /* inside a system the galaxy labels are not laid out, so nothing else clears pend: without this the view was redrawn at full rate forever, even when still (exitSystem sets pend again) */
+  if(!sysMode&&now-lab>(AQ.lv>=6&&now-moved<200?400:120)&&(pend||now-moved<450||hot!==lastHot||pinned!==lastPin||(AQ.lv>=6&&lab<moved+200))){  /* giro 1559 (Pietro: «quando dezoomo restano le etichette»): al gradino 6 i nomi non si fermano più del tutto durante il movimento, si ricontrollano ogni 0,4 s invece di 0,12 s */  /* giro 1558: al gradino 6 il controllo dopo l'arresto si fa sempre (prima, con fotogrammi lenti, la finestra 200–450 ms poteva saltare e non comparivano nomi né segnalini) */lab=now;lastHot=hot;lastPin=pinned;updateLOD();layoutLabels();instDirty=true}  /* giro 1560: l'elenco dei nomi si rifà solo quando un nome entra o esce (in man), non a ogni controllo */  // giro 996: a camera ferma non si rifà nulla
   {const e=performance.now();perfT('layout',e-_fl2);perfFrame(now,e-_f0)}
   requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
 setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
+/* issue #3: Animations button. Off by default; turning them on shows a warning first. The choice is saved, and if the map
+   then runs slowly (average frame over 40 ms, measured by the adaptive quality above) the page offers to turn them off again,
+   so a visitor who turned them on on a slow phone and reloads is not stuck with a sluggish map. */
+{const KEY='holomap-animazioni',KEY_SLOW='holomap-animazioni-lente',b=document.getElementById('v-anim');let dlg=null,slowAsked=false;
+ const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+ const sync=()=>b.setAttribute('aria-pressed',String(!reduce));
+ const setAnim=on=>{reduce=!on;sync();save(KEY,on?'on':'off');if(!on)lineMat.opacity=.88;moved=performance.now();texDirty=true;AQ.win.length=0;AQ.lastCh=performance.now()};
+ const close=()=>{if(!dlg)return;const w=dlg;dlg=null;w.classList.remove('on');setTimeout(()=>w.remove(),300);removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true)};
+ const away=e=>{if(dlg&&!dlg.contains(e.target)&&!b.contains(e.target))close()};
+ const esc=e=>{if(e.key==='Escape'&&dlg){e.stopImmediatePropagation();close()}};
+ const ask=(kind,title,text,yes,no,onYes,onNo)=>{close();const w=document.createElement('div');w.className='welcome aw';w.dataset.k=kind;w.setAttribute('role','alertdialog');w.setAttribute('aria-label',title);
+   w.innerHTML=`<button type="button" class="wx" aria-label="Chiudi">×</button><p class="wt">${title}</p><p class="wd">${text}</p><div class="wb"><button type="button" class="pri" data-a="y">${yes}</button><button type="button" data-a="n">${no}</button></div>`;
+   document.body.querySelectorAll('.welcome:not(.aw)').forEach(x=>x.remove());document.body.appendChild(w);dlg=w;requestAnimationFrame(()=>w.classList.add('on'));
+   w.addEventListener('click',e=>{const x=e.target.closest('button');if(!x)return;close();if(x.dataset.a==='y')onYes();else if(x.dataset.a==='n'&&onNo)onNo()});
+   addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);setTimeout(()=>w.querySelector('.pri').focus({preventScroll:true}),50)};
+ b.addEventListener('click',()=>{if(dlg){const k=dlg.dataset.k;close();if(k==='on')return}  /* pressing the button again cancels the warning; with the slow-map prompt open it turns animations off */
+   if(!reduce){setAnim(false);return}
+   ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento con lo stesso tasto.',
+     'Attiva','Annulla',()=>{slowAsked=false;setAnim(true)})});
+ /* called by aqTick when frames are slow with animations on; returns true if it showed the prompt (quality is not lowered this time) */
+ window.animSlow=()=>{if(slowAsked||dlg||document.hidden)return false;slowAsked=true;let ok=false;try{ok=localStorage.getItem(KEY_SLOW)==='ok'}catch(e){}if(ok)return false;
+   ask('slow','La mappa va a scatti','Su questo dispositivo le animazioni sembrano appesantire la pagina. Disattivarle? Potrai riaccenderle con il tasto delle animazioni in alto.',
+     'Disattiva','Lasciale accese',()=>setAnim(false),()=>save(KEY_SLOW,'ok'));return true};
+ sync()}
 /* giro 1526 (Pietro: benvenuto alla prima apertura): tre strade per cominciare; compare una volta sola per visitatore */
 {let seen=false;try{seen=localStorage.getItem('holomap-benvenuto')==='1'}catch(e){seen=true}
  if(!seen&&!location.hash.replace('#',''))setTimeout(()=>{const w=document.createElement('div');w.className='welcome';w.setAttribute('role','dialog');w.setAttribute('aria-label','Benvenuto in HOLOMAP');
