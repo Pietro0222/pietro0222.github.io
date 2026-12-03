@@ -16,7 +16,8 @@
   window.altezzaVisibile=orig;
   try{Object.defineProperty(window,'innerHeight',{configurable:true,get(){if(!h)misura();return Math.max(h,orig())}})}catch(e){}
   addEventListener('resize',()=>{h=0},true);
-  addEventListener('DOMContentLoaded',()=>{const g=document.createElement('div');g.className='barra-safari-giu';g.setAttribute('aria-hidden','true');document.body.appendChild(g)});
+  const vis=()=>document.documentElement.style.setProperty('--vis',orig()+'px');vis();addEventListener('resize',vis);
+  addEventListener('DOMContentLoaded',()=>{for(const c of ['barra-safari-giu','gonna-scheda']){const g=document.createElement('div');g.className=c;g.setAttribute('aria-hidden','true');document.body.appendChild(g)}});
 })();
 </script>
 <style id="schermo-intero-css">
@@ -27,11 +28,15 @@ html.ios-intero .barra-safari-giu{position:fixed;left:0;right:0;bottom:0;height:
 /* schede, menu laterale, visore e caricamento: il testo resta sopra la barra di Safari,
    lo sfondo continua sotto (un'ombra piena dello stesso colore, che non sposta niente) */
 @media (max-width:700px){
-  html.ios-intero .panel,html.ios-intero .side,html.ios-intero #viewer{position:absolute}
-  html.ios-intero .panel{box-shadow:0 160px 0 160px var(--panel);clip-path:none!important}  /* il taglio degli angoli nasconderebbe il prolungamento */
-  html.ios-intero .side{box-shadow:-18px 0 40px rgba(0,0,0,.45),0 300px 0 0 rgba(4,12,20,.95)}
+  html.ios-intero .side,html.ios-intero #viewer{position:absolute}
+  html.ios-intero .panel{clip-path:none!important}
+  /* la scheda resta fissa (sta dentro la barra in basso); sotto la barra di Safari la continua una fascia dello stesso colore,
+     visibile solo quando una scheda e' aperta */
+  html.ios-intero body:has(#panel:not(.idle):not(.shut)) .gonna-scheda{display:block}
+  html.ios-intero .side{box-shadow:1px 300px 0 0 rgba(4,12,20,.95),0 300px 0 0 var(--line),-18px 0 40px rgba(0,0,0,.45)}  /* sfondo e bordo azzurro continuano sotto */
   html.ios-intero #viewer{box-shadow:0 160px 0 160px #03070d}
 }
+html.ios-intero .gonna-scheda{display:none;position:absolute;left:0;right:0;top:var(--vis,100svh);height:calc(100lvh - var(--vis,100svh));background:var(--panel);z-index:5;pointer-events:none}
 html.ios-intero #loading{box-shadow:0 160px 0 160px var(--void)}
 </style>
 
