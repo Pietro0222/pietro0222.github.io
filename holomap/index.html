@@ -234,7 +234,30 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 .side .sx{all:unset;cursor:pointer;font-size:24px;line-height:1;padding:4px 8px;color:var(--ink-dim)}.side .sx:hover,.side .sx:focus-visible{color:#fff}
 #side .sitem{display:flex;align-items:center;gap:12px;width:100%;box-sizing:border-box;padding:12px 12px;text-align:left;white-space:normal;letter-spacing:normal;text-transform:none;font-size:14px}
 #side .sitem>svg{flex:0 0 auto;color:var(--holo)}
-#side a.sitem.casa{margin-top:auto;text-decoration:none;color:inherit}  /* in fondo al menu: torna al menu del sito */
+#side a.sitem.casa{margin-top:auto;text-decoration:none;color:inherit}
+/* Sistemi esplorabili: pannello che scorre da destra con le lettere; scelta una lettera si apre l'elenco dei sistemi */
+#side{overflow-x:hidden}
+#side #v-sys .sv{width:auto;height:auto;border:0;background:none;border-radius:0}
+#side #v-sys .sv::after{content:'';position:static;display:block;width:8px;height:8px;border-radius:0;background:none;border:solid var(--ink-dim);border-width:0 1.6px 1.6px 0;transform:rotate(-45deg) translate(-1px,-1px)}
+#side .sidx{position:absolute;inset:0;z-index:2;box-sizing:border-box;padding:inherit;background:rgb(4,12,20);overflow-y:auto;overscroll-behavior:contain;transform:translateX(100%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s;display:flex;flex-direction:column;gap:10px}
+#side .sidx.on{transform:none;visibility:visible;transition:transform .28s ease}
+#side .sidx .sh button{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;color:var(--ink-dim);font:inherit;letter-spacing:inherit;text-transform:inherit}
+#side .sidx .sh button:hover,#side .sidx .sh button:focus-visible{color:#fff}
+#side .sidx .sh .ind svg{display:block;flex:0 0 auto}#side .sidx .sh .ind span{display:block;line-height:1}
+#side .sidx h3{margin:0;font-family:var(--f-display);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#eafaff}
+#side .sidx h3 small{display:block;margin-top:4px;font-family:var(--f-data);font-weight:400;font-size:11px;letter-spacing:normal;text-transform:none;color:var(--ink-dim)}
+#side .sidx .lett{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;flex:0 0 auto}  /* 26 lettere su tre righe (9, 9, 8) */
+#side .sidx .lett button{all:unset;cursor:pointer;box-sizing:border-box;height:36px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:rgba(127,169,189,.06);font-family:var(--f-display);font-weight:600;font-size:15px;letter-spacing:.06em;color:#eafaff}
+#side .sidx .lett button:hover:not([disabled]),#side .sidx .lett button:focus-visible{background:rgba(111,217,255,.14);border-color:var(--holo)}
+#side .sidx .lett button[aria-expanded="true"]{color:#ffe08a;border-color:#ffe08a;background:rgba(255,224,138,.08)}
+#side .sidx .lett button[disabled]{opacity:.25;cursor:default}
+#side .sidx .lista{display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);background:var(--panel);padding:6px;flex:1 1 auto;min-height:150px;overflow-y:auto;overscroll-behavior:contain}  /* riquadro fermo: i nomi scorrono dentro */
+#side .sidx .lista[hidden]{display:none}
+#side .sidx .lista .lt{font-family:var(--f-display);font-size:11px;letter-spacing:.22em;color:#ffe08a;padding:4px 10px 6px}
+#side .sidx .lista button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:9px 10px}
+#side .sidx .lista button:hover,#side .sidx .lista button:focus-visible{background:rgba(111,217,255,.12)}
+#side .sidx .lista b{font-family:var(--f-display);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#eafaff}
+#side .sidx .lista small{font-family:var(--f-data);font-size:10.5px;color:var(--ink-dim)}  /* in fondo al menu: torna al menu del sito */
 #side .sitem .st{flex:1 1 auto;display:flex;flex-direction:column;gap:3px;min-width:0}
 #side .sitem b{font-family:var(--f-display);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#eafaff}
 #side .sitem small{font-family:var(--f-data);font-size:11px;line-height:1.4;color:var(--ink-dim)}
@@ -431,6 +454,7 @@ body.insys #side .era-dd,body.insys #side #v-mac{display:none!important}
   #viewer .vdots i{width:6px;height:6px;border-radius:50%;background:rgba(160,220,255,.35)}#viewer .vdots i.on{background:var(--holo)}
 }
 
+@media (min-width:721px){#viewer .vdots{display:none}}  /* giro 1730 (Pietro: «Scarif non mi sembra centrato in versione desktop»): i pallini Prima/Dopo del telefono occupavano una riga della griglia e spingevano in alto il pianeta */
 #panel.hov{pointer-events:none}  /* giro 1540: scheda aperta dal passaggio del cursore */
 
 /* giro 1546 (Pietro, telefono: «Macroregioni ed Ere più vicini al tasto Cerca, equidistanziati; la barra di ricerca non deve coprire
@@ -513,6 +537,7 @@ html .reg{font-size:calc(7.6px*var(--rk,1)*var(--rs,1)*var(--pk,1))}html .cell{f
         <button role="menuitemradio" data-era="gcw" aria-checked="false">Era imperiale</button>
         <button role="menuitemradio" data-era="nr" aria-checked="false">Nuova Repubblica</button>
       </div></div>
+  <button class="chip sitem" id="v-sys" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="2.2" fill="currentColor"/><ellipse cx="10" cy="10" rx="7.5" ry="3.2" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="16.2" cy="8.6" r="1.2" fill="currentColor"/></svg><span class="st"><b>Sistemi esplorabili</b><small class="n">Tutti i sistemi dalla A alla Z</small></span><span class="sv"></span></button>
   <a class="chip sitem casa" href="/"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8 4 2.5 10 8 16M3 10h14.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="st"><b>La Cambusa del Falcon</b><small>Torna al menu principale</small></span></a>
 </aside>
 
@@ -591,7 +616,7 @@ setTimeout(()=>{const l=document.getElementById('loading');if(l&&!l.classList.co
 <script>
 /* HOLOMAP data loader: fetches data/*.json (generated by scripts/split_holomap_data.py)
    while the rest of the page is parsed; the app code runs once DATA and PK are ready */
-window.HOLOMAP_READY=(()=>{const F=[["core","469bbe7321"],["cards","7f7c0f78cd"],["views","e83c1a87a6"],["eras","a4a7488d3d"],["images","afd1d00a85"]];
+window.HOLOMAP_READY=(()=>{const F=[["core","dfab856500"],["cards","88273e712a"],["views","ec73c3f4e1"],["eras","a4a7488d3d"],["images","598192b344"]];
 const get=([n,v])=>fetch('data/'+n+'.json?v='+v).then(r=>{if(!r.ok)throw new Error('data/'+n+'.json: HTTP '+r.status);return r.json()});
 return Promise.all(F.map(get)).then(L=>{const D={};F.forEach(([n],i)=>{if(n!=='images')Object.assign(D,L[i])});window.DATA=D;window.PK=L[F.findIndex(([n])=>n==='images')]})})();
 </script>
@@ -4623,7 +4648,7 @@ function openViewer(b,p){tourCur={body:b,parent:p};const views=[];if(b.img&&b.im
   const draw=()=>{updTb();viewer.innerHTML=`<div class="vbox"><button class="chip vclose" aria-label="Chiudi">Chiudi</button><div class="vimg${k===0&&b.cover?' land full':''}${bg&&k===0&&!b.cover?' moon':''}${k===0&&b.img&&b.img.ring?' ring':''}${k===0&&b.img&&b.img.ring2?' ring2':''}">${bg&&k===0?`<img class="vbg" ${isrc(bg)} alt="">`:''}${b.img&&b.img.full&&k===0?'':views.length?`<img class="vfg" ${isrc(views[k][1])} alt="${esc(b.name)}"${bg&&k===0&&b.img.rot?` style="--rot:${b.img.rot}deg"`:k===0&&b.cover?` style="object-position:${b.coverPos||'50% 50%'}"`:k===0&&b.vsz?` style="max-width:${60*b.vsz}%;max-height:${60*b.vsz}vh"`:''}>`:'<div class="vnone">Immagine non disponibile</div>'}</div>
     <div class="vcard panel"><div class="k">${esc(b.kind)}${p&&!b.station?` di ${esc(p.name)}`:''}</div><div class="n">${esc(b.minor?(b.kind==='Luna'?'Luna non catalogata':'Pianeta non catalogato'):b.name).replace(/-(?=\d)/g,'\u2011')}</div>${b.minor?'':aur(b.url,b.name)}${views.length>1?`<div class="vtabs phtabs">${views.map((v,i)=>`<button class="chip" data-v="${i}" aria-pressed="${i===k}">${v[0]}</button>`).join('')}</div>`:''}${b.desc?`<p class="d">${escD(b.desc)}</p>`:''}${b.info?info3(b.info):dl(b.facts)}${(b.contains||[]).map(c=>`<div class="k sub">${esc(c.kind)}</div><p class="d"><b>${esc(c.name)}</b> — ${esc(c.desc)}</p>`).join('')}${srcBlock(b.fonti)}</div></div>`;
     viewer.querySelector('.vclose').onclick=()=>{viewer.hidden=true};viewer.querySelectorAll('img[data-pk]').forEach(im=>pkURL(im.dataset.pk).then(u=>{im.src=u}).catch(()=>{}));viewer.querySelectorAll('[data-v]').forEach(x=>x.onclick=()=>{k=+x.dataset.v;draw()});phoneViewer(views.length,k,d=>{k=(k+d+views.length)%views.length;draw()});sceneFit()};
-  pickStars();const FS=!!(b.img&&b.img.full);viewer.classList.toggle('scene',FS);viewer.classList.remove('nebbg','nebclr');if(!FS){/* giro 1139 (Pietro: «Galitan e il suo pianeta: sfondo della scheda con la nebulosa Ringali; lo stesso per i corpi di Pijal») */let sv=sysMode&&SYS[sysMode];const inV=V=>V&&(V.bodies||[]).some(x=>x===b||x.id===b.id||(x.moons||[]).some(m=>m===b||m.id===b.id));if(!inV(sv))sv=Object.values(DATA.sysViews||{}).find(inV);viewer.classList.toggle('nebbg',!!(sv&&sv.neb&&sv.neb.bg));viewer.classList.toggle('nebclr',!!(sv&&sv.neb&&sv.neb.bg&&sv.neb.bgc));if(sv&&sv.neb&&sv.neb.bg)viewer.style.setProperty('--stars',`url(${sv.neb.bg})`)}if(FS)pkURL(b.img.p).then(u=>viewer.style.setProperty('--stars',`url(${u})`)).catch(()=>{});  /* giro 1103 (Pietro: «non voglio l'immagine incollata come riquadro: lo sfondo deve essere al posto del cielo stellato») */
+  pickStars();const FS=!!(b.img&&b.img.full);viewer.classList.toggle('scene',FS);viewer.classList.remove('nebbg','nebclr');if(!FS){/* giro 1139 (Pietro: «Galitan e il suo pianeta: sfondo della scheda con la nebulosa Ringali; lo stesso per i corpi di Pijal») */let sv=sysMode&&SYS[sysMode];const inV=V=>V&&(V.bodies||[]).some(x=>x===b||x.id===b.id||(x.moons||[]).some(m=>m===b||m.id===b.id));if(!inV(sv))sv=Object.values(DATA.sysViews||{}).find(inV);const bgU=b.bg||(sv&&sv.neb&&sv.neb.bg);/* giro 1729 (Pietro: «Tanalorr con la nebulosa sullo sfondo»): b.bg = sfondo della scheda solo per quel corpo */viewer.classList.toggle('nebbg',!!bgU);viewer.classList.toggle('nebclr',!!(bgU&&(b.bgc||(sv&&sv.neb&&sv.neb.bgc))));if(bgU)viewer.style.setProperty('--stars',`url(${bgU})`)}if(FS)pkURL(b.img.p).then(u=>viewer.style.setProperty('--stars',`url(${u})`)).catch(()=>{});  /* giro 1103 (Pietro: «non voglio l'immagine incollata come riquadro: lo sfondo deve essere al posto del cielo stellato») */
   draw();viewer.hidden=false}
 // giro 1078 (Pietro: «lo sfondo stellato fallo generare a ChatGPT, diversi, niente di irrealistico o eccessivo»): tre cieli stellati
 // sobri (img/stelle-1..3.jpg); ogni volta che si apre il visore se ne sceglie uno a caso (sfondo del visore sul telefono)
@@ -4948,6 +4973,34 @@ function qMove(d){if(!qList.length)return;qSel=(qSel+d+qList.length)%qList.lengt
   const li=qRes.querySelector('#qo'+qSel);if(li)li.scrollIntoView({block:'nearest'});qEl.setAttribute('aria-activedescendant','qo'+qSel)}
 function qClose(){qRes.hidden=true;qEl.setAttribute('aria-expanded','false');qBox.classList.remove('open')}
 qEl.addEventListener('input',qDraw);qEl.addEventListener('focus',()=>{if(qEl.value)qDraw()});
+/* Sistemi esplorabili (menu laterale): elenco dalla A alla Z dei sistemi in cui si puo' entrare; un tocco porta al sistema come la ricerca */
+{const side=document.getElementById('side'),btn=document.getElementById('v-sys');
+  if(side&&btn){
+    const L=QI.filter(it=>it.t==='sys'&&/^Sistema esplorabile/.test(it.m)).sort((a,b)=>a.name.localeCompare(b.name,'it',{sensitivity:'base'}));
+    const lett=it=>{const c=NRM(it.name).trim().charAt(0).toUpperCase();return /[A-Z]/.test(c)?c:'#'};
+    const G=new Map();for(const it of L){const k=lett(it);if(!G.has(k))G.set(k,[]);G.get(k).push(it)}
+    const K=[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];if(G.has('#'))K.push('#');
+    btn.querySelector('small.n').textContent=L.length+' sistemi, dalla A alla Z';
+    const P=document.createElement('div');P.className='sidx';P.setAttribute('aria-label','Sistemi esplorabili');
+    P.innerHTML='<div class="sh"><button type="button" class="ind"><svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M6.5 1 1.5 6l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Menu</span></button><button type="button" class="sx" aria-label="Chiudi il menu">×</button></div>'+
+      '<h3>Sistemi esplorabili<small>Scegli una lettera</small></h3><div class="lett">'+
+      K.map(k=>`<button type="button" data-k="${k}" aria-expanded="false"${G.has(k)?'':' disabled'}>${k}</button>`).join('')+'</div><div class="lista" hidden></div>';
+    side.appendChild(P);
+    const lista=P.querySelector('.lista');let cur=null;
+    const apri=on=>{P.classList.toggle('on',on);btn.setAttribute('aria-expanded',String(on));if(on)P.scrollTop=0};
+    btn.addEventListener('click',()=>apri(true));
+    P.querySelector('.ind').addEventListener('click',()=>{apri(false);btn.focus()});
+    P.querySelector('.sx').addEventListener('click',()=>{apri(false);window.sideMenu&&window.sideMenu(false)});
+    P.querySelector('.lett').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b||b.disabled)return;const k=b.dataset.k;
+      P.querySelectorAll('.lett button').forEach(x=>x.setAttribute('aria-expanded',String(x===b&&k!==cur)));
+      if(k===cur){cur=null;lista.hidden=true;return}cur=k;
+      const A=G.get(k)||[];lista.innerHTML=`<div class="lt">${esc(k)} · ${A.length} ${A.length===1?'sistema':'sistemi'}</div>`+A.map((it,i)=>`<button type="button" data-i="${i}"><b>${esc(it.name)}</b>${(t=>t?'<small>'+esc(t)+'</small>':'')(it.m.replace(/^Sistema esplorabile,?\s*/,''))}</button>`).join('');
+      lista.hidden=false;lista.scrollTop=0});
+    lista.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b||!cur)return;const it=(G.get(cur)||[])[+b.dataset.i];if(!it)return;
+      apri(false);window.sideMenu&&window.sideMenu(false);qGo(it)});
+    /* chiudendo il menu si torna alla prima pagina */
+    new MutationObserver(()=>{if(!side.classList.contains('on')&&P.classList.contains('on'))apri(false)}).observe(side,{attributes:true,attributeFilter:['class','hidden']});
+  }}
 /* giro 1549 (Pietro, telefono: «i risultati più in basso finiscono sotto la tastiera: altezza massima e scorrimento fino in fondo; scorrendo a volte
    si è mossa la mappa sotto»; «nella barra scrivi solo Cerca»): la tendina arriva al massimo fino al bordo della tastiera (visualViewport) e scorre;
    lo scorrimento resta nella tendina (in cima e in fondo non passa alla pagina né alla mappa) */
