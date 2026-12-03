@@ -4906,12 +4906,16 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
  sync()}
 /* Side menu: the Menu button opens a panel from the right with Animazioni, Macroregioni and Ere, each with a clear label (search stays in the bar).
    It closes with ×, Escape, a tap outside it or after choosing an era; the switches leave it open so their new state can be seen. */
-{const side=document.getElementById('side'),mb=document.getElementById('m-open');let hideT=0;
+{const side=document.getElementById('side'),mb=document.getElementById('m-open'),em=document.getElementById('era-menu'),eb=document.getElementById('v-era');let hideT=0;
+ const eraClose=()=>{if(em.hidden)return false;em.hidden=true;eb.setAttribute('aria-expanded','false');return true};
  const away=e=>{if(!side.contains(e.target)&&!mb.contains(e.target)&&!e.target.closest('.welcome.aw'))show(false)};
- const esc=e=>{if(e.key==='Escape'&&!e.target.closest('#era-menu')&&!document.querySelector('.welcome.aw')){e.stopImmediatePropagation();show(false);mb.focus()}};  /* Escape closes only the menu (on its own it would also leave the system); the era list and the animation prompt handle their own */
+ /* Escape first folds an open era list, then closes the menu (on its own it would also leave the system).
+    Focus inside the era list, the search field and an open animation prompt keep their own Escape */
+ const esc=e=>{if(e.key!=='Escape'||e.target.closest('#era-menu,#search')||document.querySelector('.welcome.aw.on'))return;e.stopImmediatePropagation();if(eraClose()){eb.focus();return}show(false);mb.focus()};
+ /* closing also folds the era list (so it is not found open next time) */
  const show=(on,kb)=>{if(on===(mb.getAttribute('aria-expanded')==='true'))return;mb.setAttribute('aria-expanded',String(on));clearTimeout(hideT);
    if(on){side.hidden=false;side.offsetWidth;side.classList.add('on');addEventListener('pointerdown',away,true);addEventListener('keydown',esc,true);if(kb)setTimeout(()=>side.querySelector('.sitem').focus(),60)}
-   else{side.classList.remove('on');removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true);hideT=setTimeout(()=>{side.hidden=true},260)}};
+   else{eraClose();side.classList.remove('on');removeEventListener('pointerdown',away,true);removeEventListener('keydown',esc,true);hideT=setTimeout(()=>{side.hidden=true},260)}};
  window.sideMenu=show;
  mb.addEventListener('click',e=>show(mb.getAttribute('aria-expanded')!=='true',e.detail===0));
  document.getElementById('m-close').addEventListener('click',()=>{show(false);mb.focus()});
