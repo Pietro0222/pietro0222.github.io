@@ -25,7 +25,7 @@
      hanno una sfumatura colorata in alto che si spegne in 220 px, quindi se la scheda e' bassa la fascia la continua */
   addEventListener('DOMContentLoaded',()=>{const pn=document.getElementById('panel'),g=document.querySelector('.gonna-scheda');if(!pn||!g)return;
     const BASE='rgba(6,18,28,.78)';
-    const aggiorna=()=>{if(!pn.classList.contains('rc')){g.style.background='';return}
+    const aggiorna=()=>{if(!pn.classList.contains('rc')){g.style.background=getComputedStyle(pn).backgroundColor;return}  /* stesso colore e trasparenza della scheda */
       const rc=getComputedStyle(pn).getPropertyValue('--rcol').trim()||'#6fd9ff',h=pn.getBoundingClientRect().height,k=Math.min(1,h/220),resto=Math.max(0,220-h);
       const tinta=`color-mix(in srgb,${rc} 12%,rgba(6,18,28,.86))`;
       g.style.background=`linear-gradient(180deg,color-mix(in srgb,${tinta} ${Math.round((1-k)*100)}%,${BASE}) 0,${BASE} ${Math.round(resto)}px)`};
@@ -43,6 +43,8 @@ html.ios-intero .barra-safari-giu{position:fixed;left:0;right:0;bottom:0;height:
 @media (max-width:700px){
   html.ios-intero .side,html.ios-intero #viewer{position:absolute}
   html.ios-intero .panel{clip-path:none!important}
+  /* il testo che scorre dentro la scheda sfuma in fondo invece di finire tagliato di netto */
+  html.ios-intero .panel.hp>.pb{-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 26px),transparent)}
   /* la scheda resta fissa (sta dentro la barra in basso); sotto la barra di Safari la continua una fascia dello stesso colore,
      visibile solo quando una scheda e' aperta */
   html.ios-intero body:has(#panel:not(.idle):not(.shut)) .gonna-scheda{display:block}
