@@ -21,6 +21,16 @@
     document.documentElement.style.setProperty('--vis',(fz?Math.round(fz.getBoundingClientRect().bottom):orig())+'px')};
   addEventListener('resize',vis);addEventListener('DOMContentLoaded',vis);addEventListener('load',vis);if(window.visualViewport)visualViewport.addEventListener('resize',vis);
   addEventListener('DOMContentLoaded',()=>{for(const c of ['barra-safari-giu','gonna-scheda']){const g=document.createElement('div');g.className=c;g.setAttribute('aria-hidden','true');document.body.appendChild(g)}});
+  /* la fascia sotto la scheda ripete il colore che la scheda ha in fondo: le schede delle regioni e delle rotte
+     hanno una sfumatura colorata in alto che si spegne in 220 px, quindi se la scheda e' bassa la fascia la continua */
+  addEventListener('DOMContentLoaded',()=>{const pn=document.getElementById('panel'),g=document.querySelector('.gonna-scheda');if(!pn||!g)return;
+    const BASE='rgba(6,18,28,.78)';
+    const aggiorna=()=>{if(!pn.classList.contains('rc')){g.style.background='';return}
+      const rc=getComputedStyle(pn).getPropertyValue('--rcol').trim()||'#6fd9ff',h=pn.getBoundingClientRect().height,k=Math.min(1,h/220),resto=Math.max(0,220-h);
+      const tinta=`color-mix(in srgb,${rc} 12%,rgba(6,18,28,.86))`;
+      g.style.background=`linear-gradient(180deg,color-mix(in srgb,${tinta} ${Math.round((1-k)*100)}%,${BASE}) 0,${BASE} ${Math.round(resto)}px)`};
+    new MutationObserver(aggiorna).observe(pn,{attributes:true,attributeFilter:['class','style']});
+    if('ResizeObserver' in window)new ResizeObserver(aggiorna).observe(pn);aggiorna()});
 })();
 </script>
 <style id="schermo-intero-css">
