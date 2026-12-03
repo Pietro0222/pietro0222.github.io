@@ -38,17 +38,21 @@ body{background:var(--void);color:var(--ink);font-family:var(--f-data);overflow:
 .lab.node span{background:rgba(3,10,16,.4);border-left-color:rgba(159,216,238,.4)}
 .subl{font-family:var(--f-display);font-weight:500;font-size:calc(5.6px*var(--zs,1));line-height:1.25;text-align:center;letter-spacing:.24em;text-transform:uppercase;color:color-mix(in srgb,var(--sc,#a6bff0) 55%,#fff);white-space:nowrap;text-shadow:0 0 8px color-mix(in srgb,var(--sc,#a6bff0) 60%,transparent)}  /* giro 1170: colore del settore */
 .subl small{display:block;font-weight:500;font-size:calc(4.3px*var(--zs,1));letter-spacing:.24em;color:color-mix(in srgb,var(--sc,#a6bff0) 80%,#000);opacity:.85}
-.lab.open{color:#ffe2b6}.lab.open span{text-shadow:0 0 6px rgba(255,184,92,.8);border-left-color:rgba(255,184,92,.5)}
+.lab.open,.lab.gol{color:#ffe2b6}.lab.open span,.lab.gol span{text-shadow:0 0 6px rgba(255,184,92,.8);border-left-color:rgba(255,184,92,.5)}
 .lab.minor{font-weight:500;font-size:7px;color:#a7cbdb}
+@media (max-width:640px){:root{--rk:.85}}  /* giro 1569: sul telefono i nomi delle regioni un po' più piccoli, così all'apertura si vedono tutti */
+.lab.apl{color:#ead9ff}.lab.apl span{text-shadow:0 0 6px rgba(207,157,255,.8),0 0 2px #000;border-left-color:rgba(207,157,255,.5)}
 .lab.off{opacity:0}
 .lab.clk span{pointer-events:auto;cursor:pointer}.lab.clk.off span{pointer-events:none}
 .lab.cloudlab span{left:0;transform:none;/* giro 1259: nome centrato sul segnalino (prima era spostato a sinistra di mezza larghezza) */ border-left:none;background:none;font-style:italic;letter-spacing:.32em;color:#d8fbff;text-shadow:0 0 8px rgba(44,203,224,.9),0 0 2px #000}
 .lab.hot{opacity:1!important;color:#fff;font-size:9px}
+/* giro 1574 (Pietro: «l'etichetta di Coruscant appena apro il sito è troppo più grande di quelle delle regioni»): sulla galassia i nomi dei sistemi si rimpiccioliscono con il tavolo come i nomi delle regioni (sul computer all'apertura restano uguali) */
+body:not(.insys) .lab:not(.slab){--ls:clamp(.55,calc(var(--rs,1)*1.05),1);font-size:calc(7.5px*var(--ls))}body:not(.insys) .lab.node:not(.slab),body:not(.insys) .lab.minor:not(.slab){font-size:calc(7px*var(--ls))}body:not(.insys) .lab.hot:not(.slab){font-size:9px}
 .sec{font-family:var(--f-display);font-weight:500;font-size:15px;letter-spacing:.42em;color:rgba(111,217,255,.55);text-transform:uppercase;white-space:nowrap;text-shadow:0 0 10px rgba(111,217,255,.5)}
 .sec.own{color:rgba(246,248,255,.82);font-size:calc(6.5px*var(--zs,1));letter-spacing:.3em;text-shadow:0 0 10px rgba(230,236,255,.45)}
 .sec.off{opacity:0}
 .sec,.subl,.reg{transition:opacity .25s}.reg.off{opacity:0}
-.reg{font-family:var(--f-display);font-weight:600;font-size:calc(8.5px*var(--rs,1));letter-spacing:calc(.1em + .12em*var(--rs,1));text-transform:uppercase;white-space:nowrap;color:color-mix(in srgb,var(--rc) 70%,#fff);background:rgba(3,10,16,.62);border:1px solid color-mix(in srgb,var(--rc) 70%,transparent);padding:calc(3px*var(--rs,1)) calc(6px*var(--rs,1)) calc(3px*var(--rs,1)) calc(8px*var(--rs,1));clip-path:polygon(5px 0,100% 0,100% calc(100% - 5px),calc(100% - 5px) 100%,0 100%,0 5px);text-shadow:0 0 8px color-mix(in srgb,var(--rc) 80%,transparent)}  /* giro 997: nomi delle regioni, come i pulsanti */.subl.off{opacity:0}  /* giro 996: tutti i nomi compaiono e spariscono con una dissolvenza */
+.reg{font-family:var(--f-display);font-weight:600;font-size:calc(7.6px*var(--rk,1)*var(--rs,1));letter-spacing:calc(.09em + .1em*var(--rs,1));text-transform:uppercase;white-space:nowrap;color:color-mix(in srgb,var(--rc) 70%,#fff);background:rgba(3,10,16,.62);border:1px solid color-mix(in srgb,var(--rc) 70%,transparent);padding:calc(2.6px*var(--rk,1)*var(--rs,1)) calc(5px*var(--rk,1)*var(--rs,1)) calc(2.6px*var(--rk,1)*var(--rs,1)) calc(7px*var(--rk,1)*var(--rs,1));clip-path:polygon(5px 0,100% 0,100% calc(100% - 5px),calc(100% - 5px) 100%,0 100%,0 5px);text-shadow:0 0 8px color-mix(in srgb,var(--rc) 80%,transparent)}  /* giro 997: nomi delle regioni, come i pulsanti */.subl.off{opacity:0}  /* giro 996: tutti i nomi compaiono e spariscono con una dissolvenza */
 .sec.core{transition:opacity .25s;font-size:calc(5.6px*var(--zs,1));letter-spacing:.24em;color:rgba(250,226,160,.6);text-shadow:0 0 8px rgba(246,220,148,.35)}
 .sec.nb{font-size:7.5px;letter-spacing:.3em;color:rgba(111,217,255,.32);text-shadow:none}
 .cell.off{opacity:0}
@@ -94,7 +98,14 @@ body.insys .era-lg{display:none!important}body.insys #v-mac,body.insys .era-dd{d
 /* giro 1478 (Pietro: «migliora il layout delle battaglie nelle schede, spiegazioni più ampie, in cima solo con la visione era») */
 /* giro 1523 (Pietro: «la sezione delle battaglie più indipendente; si crea una doppia riga in alto»): riquadro a sé, fondo tinto col colore dell'era e barra a sinistra, senza linea in alto */
 .eb{margin:12px 0 16px;padding:10px 10px 10px 12px;border-left:3px solid var(--ec,#6fd9ff);background:linear-gradient(180deg,color-mix(in srgb,var(--ec,#6fd9ff) 13%,transparent),color-mix(in srgb,var(--ec,#6fd9ff) 4%,transparent) 70%)}
-.eb .k.sub{margin:0;color:var(--ec,#6fd9ff)}.eb .k.sub{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.eb .k.sub span{letter-spacing:.06em;text-transform:none;opacity:.8}.eb .eb-l{font-size:11.5px;line-height:1.5;color:var(--ink);margin:5px 0 8px}.ebl{list-style:none;margin:6px 0 0;padding:0 4px 0 0;max-height:min(40vh,360px);overflow:auto;scrollbar-width:thin}.ebl li{padding:7px 9px 8px 10px;margin:0 0 6px;border-left:2px solid var(--c);background:rgba(4,10,18,.55)}.ebl li:last-child{margin-bottom:0}.ebl .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.ebl b{font-family:var(--f-data);font-size:12px;font-weight:600;line-height:1.3;color:#fff}.ebl .y{font-size:10px;white-space:nowrap;color:var(--ink-dim)}.ebl .w{font-size:10px;letter-spacing:.04em;color:color-mix(in srgb,var(--c) 80%,#fff);margin:2px 0 5px}.ebl p{margin:0;font-size:11.5px;line-height:1.55;color:var(--ink);max-width:60ch}.ebl li.l{opacity:.75}.ebl li.qhit{background:color-mix(in srgb,var(--ec,#6fd9ff) 22%,rgba(4,10,18,.55));transition:background .6s}.ebl .tlk{display:flex;flex-wrap:wrap;align-items:center;gap:4px 5px;margin:7px 0 0}.ebl .tlk span{font-size:9.5px;letter-spacing:.08em;color:var(--ink-dim);margin-right:2px}.ebl .tlk a{display:inline-flex;align-items:center;gap:5px;max-width:100%;font-size:10.5px;line-height:1.25;padding:3px 8px 3px 6px;color:#e9f2fa;text-decoration:none;border:1px solid color-mix(in srgb,var(--ec,#6fd9ff) 45%,transparent);border-radius:2px;background:color-mix(in srgb,var(--ec,#6fd9ff) 9%,rgba(4,10,18,.6));transition:background .15s,border-color .15s}.ebl .tlk a::before{content:'';flex:none;width:9px;height:9px;background:linear-gradient(var(--ec,#6fd9ff),var(--ec,#6fd9ff)) 0 50%/100% 1px no-repeat,radial-gradient(circle,var(--ec,#6fd9ff) 0 1.6px,transparent 2px) 50% 50%/9px 9px no-repeat}.ebl .tlk a:hover,.ebl .tlk a:focus-visible{background:color-mix(in srgb,var(--ec,#6fd9ff) 24%,rgba(4,10,18,.6));border-color:var(--ec,#6fd9ff);outline:none}
+.eb .k.sub{margin:0;color:var(--ec,#6fd9ff)}.eb .k.sub{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.eb .k.sub span{letter-spacing:.06em;text-transform:none;opacity:.8}.eb .eb-l{font-size:11.5px;line-height:1.5;color:var(--ink);margin:5px 0 8px}.ebl{list-style:none;margin:6px 0 0;padding:0 4px 0 0;max-height:min(40vh,360px);overflow:auto;scrollbar-width:thin}.ebl li{padding:7px 9px 8px 10px;margin:0 0 6px;border-left:2px solid var(--c);background:rgba(4,10,18,.55)}.ebl li:last-child{margin-bottom:0}.ebl .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.ebl b{font-family:var(--f-data);font-size:12px;font-weight:600;line-height:1.3;color:#fff}.ebl .y{font-size:10px;white-space:nowrap;color:var(--ink-dim)}.ebl .w{font-size:10px;letter-spacing:.04em;color:color-mix(in srgb,var(--c) 80%,#fff);margin:2px 0 5px}.ebl p{margin:0;font-size:11.5px;line-height:1.55;color:var(--ink);max-width:60ch}.ebl li.l{opacity:.75}.ebl li.qhit{background:color-mix(in srgb,var(--ec,#6fd9ff) 22%,rgba(4,10,18,.55));transition:background .6s}.panel .loc{font-size:10.5px;line-height:1.45;letter-spacing:.05em;color:var(--ink-dim);margin:-2px 0 8px}.panel .d.lead{color:var(--ink)}.panel .grp{margin:14px 0 0}.panel dl.sd{margin:12px 0 0}.panel .orb .ob{margin:10px 0 0;padding:0 0 0 10px;border-left:1px solid color-mix(in srgb,currentColor 18%,transparent)}.panel .orb .ob+.ob{margin-top:14px}.panel .obn{font-size:12.5px;font-weight:600;letter-spacing:.04em;color:var(--ink);margin:0 0 4px}.panel .obk{font-weight:400;font-size:10.5px;letter-spacing:.06em;color:var(--ink-dim);margin-left:8px}.panel .orb .ob .d{margin:2px 0 6px}.panel .grp .k.sub{margin:0 0 6px}.panel.xo .grp .k.sub{color:var(--amber)}.panel .d.note{opacity:.72;font-size:.92em}
+.apx{margin:16px 0 4px;padding-top:11px;border-top:1px solid rgba(207,157,255,.2);--ec:#cf9dff}.panel.xo .apx{--ec:var(--amber);border-top-color:rgba(255,184,92,.22)}.panel.xo .apx summary .k.sub{color:var(--amber)}.panel.ap{border-color:rgba(207,157,255,.4);border-left-color:#cf9dff}.panel.ap .k{color:#cf9dff}.panel.ap .n{color:#ecdcff;text-shadow:0 0 10px rgba(207,157,255,.45)}.panel.ap dt{color:#b39ad3}.panel.ap .aur{color:#b39ad3}.panel.ap .k.sub{color:#cf9dff}.apx summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}.apx summary::-webkit-details-marker{display:none}.apx summary .k.sub{margin:0;color:#cf9dff}.apx summary .apn{font-size:10.5px;color:var(--ink-dim);letter-spacing:.04em}.apx summary .apn::after{content:' ▾'}.apx[open] summary .apn::after{content:' ▴'}.apx .tlk{margin-top:9px}
+.apx .tlk span{font-size:9.5px;letter-spacing:.08em;color:var(--ink-dim);margin-right:2px}
+.apx .tlk a{display:inline-flex;align-items:center;gap:5px;max-width:100%;font-size:10.5px;line-height:1.25;padding:3px 8px 3px 6px;color:#e9f2fa;text-decoration:none;border:1px solid color-mix(in srgb,var(--ec,#6fd9ff) 45%,transparent);border-radius:2px;background:color-mix(in srgb,var(--ec,#6fd9ff) 9%,rgba(4,10,18,.6));transition:background .15s,border-color .15s}
+.apx .tlk a::before{content:'';flex:none;width:9px;height:9px;background:linear-gradient(var(--ec,#6fd9ff),var(--ec,#6fd9ff)) 0 50%/100% 1px no-repeat,radial-gradient(circle,var(--ec,#6fd9ff) 0 1.6px,transparent 2px) 50% 50%/9px 9px no-repeat}
+.apx .tlk a:hover,.apx .tlk a:focus-visible{background:color-mix(in srgb,var(--ec,#6fd9ff) 24%,rgba(4,10,18,.6));border-color:var(--ec,#6fd9ff);outline:none}
+.apx .tlk{display:flex;flex-wrap:wrap;gap:6px 6px;line-height:1.3}.apx summary{padding:2px 0}
+.ebl .tlk{display:flex;flex-wrap:wrap;align-items:center;gap:4px 5px;margin:7px 0 0}.ebl .tlk span{font-size:9.5px;letter-spacing:.08em;color:var(--ink-dim);margin-right:2px}.ebl .tlk a{display:inline-flex;align-items:center;gap:5px;max-width:100%;font-size:10.5px;line-height:1.25;padding:3px 8px 3px 6px;color:#e9f2fa;text-decoration:none;border:1px solid color-mix(in srgb,var(--ec,#6fd9ff) 45%,transparent);border-radius:2px;background:color-mix(in srgb,var(--ec,#6fd9ff) 9%,rgba(4,10,18,.6));transition:background .15s,border-color .15s}.ebl .tlk a::before{content:'';flex:none;width:9px;height:9px;background:linear-gradient(var(--ec,#6fd9ff),var(--ec,#6fd9ff)) 0 50%/100% 1px no-repeat,radial-gradient(circle,var(--ec,#6fd9ff) 0 1.6px,transparent 2px) 50% 50%/9px 9px no-repeat}.ebl .tlk a:hover,.ebl .tlk a:focus-visible{background:color-mix(in srgb,var(--ec,#6fd9ff) 24%,rgba(4,10,18,.6));border-color:var(--ec,#6fd9ff);outline:none}
 .cwb{margin:8px 0 0;padding:0;list-style:none;font-size:12px;max-height:180px;overflow:auto}.cwb li{display:grid;grid-template-columns:12px 1fr;column-gap:7px;margin:3px 0}.cwb li i{width:7px;height:7px;margin-top:5px;transform:rotate(45deg);background:var(--c)}.cwb li span{opacity:.75}.cwb li.l{opacity:.7}
 body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.hutt,body.era-on[data-era=cw] .reg.hutt,body.era-on[data-era=gcw] .reg.hutt,body.era-on[data-era=nr] .reg.hutt{--rc:#3fd46a!important}  /* giro 1431 (Pietro): nell'Alta Repubblica l'etichetta Spazio Hutt è verde come il suo territorio */body.era-on .sec.core{color:rgba(200,214,226,.55);text-shadow:0 0 8px rgba(180,195,210,.3)}body.era-on .subl{--sc:#b4c3d0!important}  /* giro 1418: con un'era accesa niente colori delle regioni */.era-lg h3{margin:0 0 8px;font-family:var(--f-display);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffe08a;font-weight:500}.era-lg h3 span{color:var(--ink);opacity:.7;letter-spacing:.08em;margin-left:6px;font-size:11px}
 .era-lg .row{display:flex;gap:9px;align-items:flex-start;margin:6px 0}.era-lg i{flex:0 0 14px;height:10px;margin-top:4px;background:color-mix(in srgb,var(--c) 45%,transparent);border:1px solid var(--c)}
@@ -179,7 +190,7 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 #viewer .vimg.ring .vfg{max-width:100%;max-height:92vh} /* giro 1087: pianeti con anelli, l'immagine è più larga del disco */
 #viewer .vcard{margin-left:auto}
 #viewer .vnone{font-family:var(--f-display);letter-spacing:.3em;text-transform:uppercase;color:var(--ink-dim);font-size:12px}
-#viewer .vcard{flex:0 0 380px;max-width:none;max-height:calc(100vh - 32px)}#viewer .vclose{position:absolute;top:0;right:396px;z-index:2}  /* giro 1079 (Pietro: «non abbassarla, restringila in larghezza»): altezza piena, larga 380 px */  /* giro 1077 (Pietro: «riduci la scheda quando apri un pianeta o una luna, troppo sproporzionata»): più stretta e alta al massimo il 78% dello schermo, centrata in verticale */  /* giro 1074 (Pietro: «le schede un po' più larghe») */
+#viewer .vcard{flex:0 0 380px;max-width:none;max-height:calc(100vh - 32px)}@media (min-width:721px){#viewer .vcard,#viewer .vcard.hp{margin-top:var(--tb,0px);max-height:calc(100vh - 32px - var(--tb,0px))}}#viewer .vclose{position:absolute;top:0;right:396px;z-index:2}  /* giro 1079 (Pietro: «non abbassarla, restringila in larghezza»): altezza piena, larga 380 px */  /* giro 1077 (Pietro: «riduci la scheda quando apri un pianeta o una luna, troppo sproporzionata»): più stretta e alta al massimo il 78% dello schermo, centrata in verticale */  /* giro 1074 (Pietro: «le schede un po' più larghe») */
 #viewer .vtabs{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 8px}#viewer .vtabs .chip{font-size:10px;padding:5px 8px}
 #viewer .vtabs.phtabs{gap:16px;margin:14px 0 4px;flex-wrap:nowrap}#viewer .phtabs .chip{display:inline-flex;align-items:center;justify-content:center;font-size:9px;line-height:1;padding:5px calc(10px - .16em) 4px 10px;min-height:0;letter-spacing:.16em}/* giro 1145: tasti Vista/Dopo come Prima/Dopo dei sistemi */
 @media (max-width:720px){#viewer .vbox{flex-direction:column;overflow:auto}#viewer .vcard{flex:none;max-width:none}}
@@ -247,6 +258,7 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
   .panel[data-st="peek"]>:not(.k):not(.n):not(.enter):not(.ph){visibility:hidden}
   /* giro 1077 (Pietro: «l'intestazione fissa anche sul telefono») */
   .panel.hp{display:flex;flex-direction:column;overflow:hidden}
+  .panel.shut{display:none!important}  /* giro 1545 (Pietro: «su telefono quando premo chiudi dentro un sistema la tendina non si chiude del tutto»): restava una striscia di 37 px (bordo+margini) */
   .panel.hp>.ph{flex:none;position:relative;padding:0 72px 8px 0;margin-bottom:6px;border-bottom:1px solid rgba(111,217,255,.16)}
   .panel.rc.hp>.ph{border-bottom-color:color-mix(in srgb,var(--rcol) 30%,transparent)}
   .panel.hp>.pb{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:2px 2px 10px 0}
@@ -276,6 +288,21 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 }
 
 #panel.hov{pointer-events:none}  /* giro 1540: scheda aperta dal passaggio del cursore */
+
+/* giro 1546 (Pietro, telefono: «Macroregioni ed Ere più vicini al tasto Cerca, equidistanziati; la barra di ricerca non deve coprire
+   gli altri tasti e il titolo: si apre in una riga sotto, larga fino al bordo sinistro dei tasti») */
+@media (max-width:700px){
+  .top{--cg:6px}.top .chips{gap:var(--cg)}.top>.search{margin-left:calc(var(--cg) - 10px)}
+  .search.open{position:relative;left:auto;right:auto;top:auto;z-index:9}
+  .search.open .sbtn{display:inline-flex}
+  .search.open .sfield{position:absolute;right:0;top:calc(100% + 8px);width:var(--sw,calc(100vw - 32px))}
+  html:has(.search.open) .title{visibility:visible}
+  .search.open #qres{left:auto;right:0;box-sizing:border-box;width:var(--sw,calc(100vw - 32px));top:calc(100% + 58px)}
+}
+@media (max-width:380px){.top{--cg:4px}}
+@media (max-width:350px){.top{--cg:3px}}
+
+@media (max-width:700px){#qres{overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch}}  /* giro 1549 */
 </style>
 
 <div id="stage" aria-label="Tavolo olografico: un dito per spostarsi, due dita per avvicinare e ruotare"></div>
@@ -384,7 +411,7 @@ setTimeout(()=>{const l=document.getElementById('loading');if(l&&!l.classList.co
 <script>
 /* HOLOMAP data loader: fetches data/*.json (generated by scripts/split_holomap_data.py)
    while the rest of the page is parsed; the app code runs once DATA and PK are ready */
-window.HOLOMAP_READY=(()=>{const F=[["core","d491ea697e"],["cards","65f911885c"],["views","e769a4daa3"],["eras","6079e70e7a"],["images","ec9b1e249a"]];
+window.HOLOMAP_READY=(()=>{const F=[["core","7f76d76938"],["cards","4b07a1a0e1"],["views","5cb4316a38"],["eras","6079e70e7a"],["images","5e324a5095"]];
 const get=([n,v])=>fetch('data/'+n+'.json?v='+v).then(r=>{if(!r.ok)throw new Error('data/'+n+'.json: HTTP '+r.status);return r.json()});
 return Promise.all(F.map(get)).then(L=>{const D={};F.forEach(([n],i)=>{if(n!=='images')Object.assign(D,L[i])});window.DATA=D;window.PK=L[F.findIndex(([n])=>n==='images')]})})();
 </script>
@@ -1541,9 +1568,11 @@ return Promise.all(F.map(get)).then(L=>{const D={};F.forEach(([n],i)=>{if(n!=='i
 				_vector.setFromMatrixPosition( object.matrixWorld );
 				_vector.applyMatrix4( _viewProjectionMatrix );
 				const element = object.element;
-				const tr = 'translate(-50%,-50%) translate(' + Math.round( _vector.x * _widthHalf + _widthHalf ) + 'px,' + Math.round( - _vector.y * _heightHalf + _heightHalf ) + 'px)';
-				if ( element._tr !== tr ) { element.style.transform = tr; element._tr = tr; }
-				const dsp = object.visible && _vector.z >= - 1 && _vector.z <= 1 ? '' : 'none';
+				// giro 1554: i nomi ben fuori dallo schermo si spengono e non si spostano (il browser non deve ricalcolarli a ogni fotogramma)
+				const offs = Math.abs( _vector.x ) > 1.7 || Math.abs( _vector.y ) > 1.4; element._offs = offs;
+				if ( ! offs ) { const tr = 'translate(-50%,-50%) translate(' + Math.round( _vector.x * _widthHalf + _widthHalf ) + 'px,' + Math.round( - _vector.y * _heightHalf + _heightHalf ) + 'px)';
+				if ( element._tr !== tr ) { element.style.transform = tr; element._tr = tr; } }
+				const dsp = object.visible && ! offs && _vector.z >= - 1 && _vector.z <= 1 ? '' : 'none';
 				if ( element._dsp !== dsp ) { element.style.display = dsp; element._dsp = dsp; }
 				object._d2 = getDistanceToSquared( camera, object );
 				if ( element.parentNode !== domElement ) domElement.appendChild( element );
@@ -2666,7 +2695,7 @@ function isPhone(){return matchMedia('(max-width:700px)').matches}
 // giro 1075: intestazione fissa delle schede (sul computer): i primi elementi (tasti delle rotte, sopratitolo, riga, nome, Aurebesh)
 // vanno in .ph, il resto in .pb che scorre
 function splitCard(el){if(!el||el.firstElementChild&&el.firstElementChild.classList.contains('ph'))return;const n=el.querySelector(':scope>.n');if(!n){el.classList.remove('hp');return}
-  const kids=[...el.children],head=[],body=[];let past=false;for(const c of kids){if(!past&&(c.classList.contains('rsw')||c.classList.contains('k')&&!c.classList.contains('sub')||c.classList.contains('rline')||c.classList.contains('n')||c.classList.contains('aur')||c.classList.contains('enter')||c.classList.contains('vtabs')))  /* giro 1480: il tasto Entra resta nell'intestazione fissa */head.push(c);else{past=true;body.push(c)}}
+  const kids=[...el.children],head=[],body=[];let past=false;for(const c of kids){if(!past&&(c.classList.contains('rsw')||c.classList.contains('k')&&!c.classList.contains('sub')||c.classList.contains('rline')||c.classList.contains('n')||c.classList.contains('aur')||c.classList.contains('loc')||c.classList.contains('enter')||c.classList.contains('vtabs')))  /* giro 1480: il tasto Entra resta nell'intestazione fissa */head.push(c);else{past=true;body.push(c)}}
   const ph=document.createElement('div');ph.className='ph';head.forEach(c=>ph.appendChild(c));const pb=document.createElement('div');pb.className='pb';body.forEach(c=>pb.appendChild(c));el.replaceChildren(ph,pb);el.classList.add('hp');
   // giro 1076 (Pietro: «il tasto chiudi dentro le schede, tutte»)
   const vc=el.classList.contains('vcard')?viewer.querySelector('.vclose'):null;
@@ -2846,9 +2875,10 @@ LBT=LM;{const vs=L=>L.map(([x,y])=>new T.Vector2(x-CX,y-CY));
 // Regioni Ignote: il Caos (velo del Caos, spazio chiss, pericoli noti, bordo non cartografato), spente finché non si accende «Caratteristiche»
 const UR_Z0=250,UR_Z1=620;const urGrp=new T.Group();urGrp.visible=true;holo.add(urGrp);const URSPIN=[];
 {const B=URX.b.value,geo=new T.PlaneGeometry(B.z,B.w,1,1);geo.rotateX(-Math.PI/2);
-  const mat=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{uM:URX.m,uB:URX.b,uC:URX.c,uT:URX.t,uV:URX.vis,uCs:URX.cs},
-    vertexShader:'varying vec2 vMap;uniform vec2 uC;void main(){vec4 w=modelMatrix*vec4(position,1.0);vMap=w.xz+uC;gl_Position=projectionMatrix*viewMatrix*w;}',
-    fragmentShader:`uniform float uV;uniform vec2 uCs;
+  /* giro 1548 (Pietro: «proviamo ad alleggerire senza esagerare»): la parte ferma del velo del Caos (contorno, sfumature, profondità:
+   6 dei 11 rumori a ogni pixel) si calcola una volta sola in una trama; a ogni fotogramma restano solo i rumori che si muovono */
+const URK=(()=>{const N=(matchMedia('(pointer:coarse)').matches||Math.min(screen.width,screen.height)<820)?1536:2048,rt=new T.WebGLRenderTarget(N,N,{minFilter:T.LinearFilter,magFilter:T.LinearFilter,format:T.RGBAFormat,depthBuffer:false});rt.texture.generateMipmaps=false;
+  const bm=new T.ShaderMaterial({uniforms:{uM:URX.m,uB:URX.b,uC:URX.c},depthTest:false,depthWrite:false,vertexShader:'varying vec2 vMap;uniform vec4 uB;void main(){vMap=uB.xy+uv*uB.zw;gl_Position=vec4(position.xy,0.0,1.0);}',fragmentShader:`uniform float uV;uniform vec2 uCs;
 uniform sampler2D uM;uniform vec4 uB;uniform vec2 uC;uniform float uT;varying vec2 vMap;
 float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
@@ -2861,9 +2891,18 @@ void main(){vec4 mk=texture2D(uM,(vMap-uB.xy)/uB.zw);vec2 dv=vMap-uC;float r0=le
   float ja=(n2-.5)*34.0;float ma=smoothstep(100.0,126.0,ang+ja*.5)*(1.0-smoothstep(232.0,270.0,ang-ja));
   // verso la galassia: le nubi arrivano fino al bordo e lo velano appena, con un orlo frastagliato (niente fascia vuota)
   float bo=mk.r;float nE=fb(vMap*.009+vec2(6.1,2.7));float nJ=fb(vMap*.075+vec2(1.3,8.8));float sK=1.0-smoothstep(150.0,200.0,ang);float nL=fb(vMap*.02+vec2(4.4,9.1));float mi=pow(1.0-smoothstep(.15,.36,bo+.22*(nE-.5)+.42*(nL-.5)+.20*(n3-.5)+.12*(nJ-.5)-.20*sK),1.1)*(1.0-smoothstep(.43,.50,bo));
-  float m=mo*ma*mi;if(m<.004)discard;
-  float dep=(1.0-smoothstep(.05,.9,bo))*(1.0-smoothstep(ro-120.0,ro,r0));
-  float ch=smoothstep(.12,.85,mk.g);
+  float m=mo*ma*mi;float dep=(1.0-smoothstep(.05,.9,bo))*(1.0-smoothstep(ro-120.0,ro,r0));float s=m*255.0;gl_FragColor=vec4(floor(s)/255.0,s-floor(s),dep,1.0);}`});
+  const sc=new T.Scene(),q=new T.Mesh(new T.PlaneGeometry(2,2),bm);q.frustumCulled=false;sc.add(q);const pr=renderer.getRenderTarget();renderer.setRenderTarget(rt);renderer.render(sc,new T.Camera());renderer.setRenderTarget(pr);bm.dispose();q.geometry.dispose();return {value:rt.texture}})();
+  const mat=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{uM:URX.m,uK:URK,uB:URX.b,uC:URX.c,uT:URX.t,uV:URX.vis,uCs:URX.cs},
+    vertexShader:'varying vec2 vMap;uniform vec2 uC;void main(){vec4 w=modelMatrix*vec4(position,1.0);vMap=w.xz+uC;gl_Position=projectionMatrix*viewMatrix*w;}',
+    fragmentShader:`uniform sampler2D uK;
+uniform float uV;uniform vec2 uCs;
+uniform sampler2D uM;uniform vec4 uB;uniform vec2 uC;uniform float uT;varying vec2 vMap;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){float s=0.0,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return s;}
+void main(){vec4 kk=texture2D(uK,(vMap-uB.xy)/uB.zw);float m=kk.r+kk.g/255.0;if(m<.004)discard;float dep=kk.b;vec2 dv=vMap-uC;float r0=length(dv);
+  float ch=0.0;
   vec2 q=vMap*.011;float tt=uT*.035;
   vec2 w=vec2(fb(q+vec2(tt,0.0)),fb(q+vec2(5.2,1.3)-vec2(0.0,tt*.8)));
   float cl=fb(q*.8+w*.9+vec2(tt*.6,-tt*.4));
@@ -2883,7 +2922,7 @@ void main(){vec4 mk=texture2D(uM,(vMap-uB.xy)/uB.zw);vec2 dv=vMap-uC;float r0=le
   float env=pow(max(0.0,sin(uT*.45+ph*40.0)),26.0)*step(.62,ph);env*=.55+.45*step(.4,h(ce+floor(uT*14.0)));
   vec2 dd=vMap-cp;float d2=dot(dd,dd);
   float glow=env*exp(-d2/180.0)*(cloud*.9+.1);
-  float bolt=env*pow(max(0.0,1.0-abs(fb(vMap*.09+ph*17.0)-.5)*18.0),3.0)*exp(-d2/120.0);
+  float bolt=0.0;if(env>1e-4)bolt=env*pow(max(0.0,1.0-abs(fb(vMap*.09+ph*17.0)-.5)*18.0),3.0)*exp(-d2/120.0);
   float dyn=uV*tap*free;
   base*=1.35*(.3+.7*uV);vec3 col=c*base+c*fl*uV+vec3(.78,.74,1.0)*(glow*.35+bolt*.6)*dyn;
   float aa=base+fl*uV+(glow*.25+bolt*.45)*dyn;
@@ -3166,7 +3205,10 @@ const NRWW={e:['Vittoria del Primo Ordine o dei resti imperiali','#ff4d5e'],r:['
 const ERAB={hr:['Alta Repubblica',()=>HRB,HRW,y=>`${y} BBY`],cw:['Guerre dei Cloni',()=>CWB,CWW,y=>`${y} BBY`],gcw:['Era imperiale',()=>GCB,GCW,y=>gcY(y)],nr:['Nuova Repubblica',()=>NRB,NRWW,y=>`${y} ABY`]};
 // giro 1480 (Pietro: «in BBY i numeri vanno al contrario, in ABY in ordine; prima i BBY»): in ordine di tempo (Guerre dei Cloni: anni BBY positivi; altre ere: negativi = BBY)
 const eraT=(b)=>b.y==null||b.y===''?1e9:ERA==='cw'?-b.y:+b.y;
-const TLURL='https://cambusadelfalcon.it/timeline/cronologia-star-wars.html';  /* giro 1525: opere della timeline sulle battaglie */
+const TLURL='https://cambusadelfalcon.it/timeline/cronologia-star-wars.html';
+/* giro 1563 (Pietro): colore lilla per i sistemi non esplorabili che compaiono in opere canoniche della timeline; nelle schede della galassia la sezione «Apparizioni» con i link alle voci della timeline (DATA.tlw, systems[].ap) */
+const APCOL='#cf9dff';function sysCol(kind,s){return kind==='open'||(s&&s.soon)?'#ffb85c':s&&s.ap?APCOL:kind==='stop'?'#bcd6e2':'#6fd9ff'}
+function apBlock(s){const L=(s&&s.ap)||[];if(!L.length||sysMode||ERA)return '';  /* giro 1575 (Pietro): con un'era accesa niente sezione Apparizioni, le opere sono già sulle battaglie */const W=DATA.tlw||[];const a=L.map(i=>W[i]).filter(Boolean).map(([id,ti])=>`<a href="${TLURL}#opera-${encodeURIComponent(id)}" target="_blank" rel="noopener" title="Apri ${esc(ti)} nella timeline di Cambusa del Falcon">${esc(ti)}</a>`).join('');return `<details class="apx"${L.length<=8?' open':''}><summary><span class="k sub">Apparizioni</span><span class="apn">${L.length===1?'1 opera della timeline':L.length+' opere della timeline'}</span></summary><div class="tlk">${a}</div></details>`}  /* giro 1525: opere della timeline sulle battaglie */
 const eraBlock=s=>{const E=ERAB[ERA];if(!E||sysMode)return '';const L=E[1]()[s.id]||[],  /* giro 1482: l'ordine di tempo (anche dentro lo stesso anno) è già nei dati (fix1482) */ln=s[({cw:'cwl',gcw:'gcl',nr:'nrl'})[ERA]];if(!L.length&&!(ln&&/occupat|membro|Consiglio|affiliat|base |mondo d/i.test(ln)))return '';  /* giro 1524: niente scheda d'era se c'è solo l'appartenenza territoriale */return `<section class="eb" style="--ec:${({hr:'#ffd21f',cw:'#7fa8ff',gcw:'#ff9a4a',nr:'#5fc8ff'})[ERA]||'#6fd9ff'}"><div class="k sub">${E[0]}${L.length?`<span>${ERA==='hr'?(L.length===1?'1 evento':L.length+' eventi'):(L.length===1?'1 battaglia':L.length+' battaglie')}</span>`:''}</div>${ln?`<p class="eb-l">${esc(ln)}</p>`:''}${L.length?`<ol class="ebl">${L.map(b=>{const w=E[2][b.w]||E[2][''],t=b.x||b.e;return `<li class="${b.l?'l':''}" style="--c:${w[1]}"><div class="t"><b>${esc(b.n)}</b>${b.y!=null&&b.y!==''?`<span class="y">${E[3](b.y)}</span>`:''}</div><div class="w">${w[0]}${b.l?' (Legends)':''}</div>${t?`<p>${esc(t)}</p>`:''}${b.tl?`<div class="tlk"><span>Nella timeline</span>${b.tl.map(([id,ti])=>`<a href="${TLURL}#opera-${encodeURIComponent(id)}" target="_blank" rel="noopener" title="Apri ${esc(ti)} nella timeline di Cambusa del Falcon">${esc(ti)}</a>`).join('')}</div>`:''}</li>`}).join('')}</ol>`:''}</section>`};
 const nrCard=s=>{const L=NRB[s.id];if(!L||!L.length)return '';return `<ul class="cwb" aria-label="Battaglie dell'era della Nuova Repubblica">${L.map(b=>{const w=NRWW[b.w]||NRWW[''];return `<li><i style="--c:${w[1]}"></i><div>${esc(b.n)} <span>(${b.y} ABY)</span><br><span>${w[0]}</span></div></li>`}).join('')}</ul>`};
 // giro 1418 (Pietro: «quando c'è la visualizzazione ere non voglio si veda il colore delle regioni, solo il colore dei territori»):
@@ -3302,7 +3344,17 @@ const RLV=new Map();{const nb=new Map(order.map(r=>[r.name,new Set()]));
   }
 // giro 1058 (Pietro: «i pallini negli scali non devono compenetrarsi»): fra due livelli c'è più del diametro del pallino più grosso
 const HOf=new Map(order.map(r=>[r.name,LEG.has(r.name)?.6+Math.min(RLV.get(r.name),4)*.18:1.5+RLV.get(r.name)*.74]));  // giro 1397 (Pietro: «alza ancora le Legends, sembrano disegnate sul pavimento»): Legends 0,6–1,32, canoniche da 1,5  // giro 1395 (Pietro: «alza un po' le Legends, su livelli sfalsati»): Legends 0,28–0,92, canoniche da 1,0  // giro 1394 (Pietro: Mumble's sopra la Old Corellian): Legends tutte sotto la quota delle canoniche  // giro 955: quota di ogni rotta (come HRr)
-order.forEach((r,ri)=>{const grp=new T.Group();holo.add(grp);const col=routeCol(r),HRr=HOf.get(r.name);routeH.set(r.name,HRr);  // giro 946: metà altezza
+/* giro 1547 (Pietro: «a zoom ampio lagga… le rotte secondarie da lontano non si vedano, compaiano a un certo zoom senza dover zoomare troppo»):
+   le rotte canoniche non principali stanno in SECW; da distanza 900 in su non si disegnano, fra 900 e 700 compaiono sfumando
+   (uSecA), sotto 700 sono come prima. A zoom galassia i triangoli delle rotte erano ~2,5 milioni su 3,5 */
+/* giro 1550→1551: il caricamento anticipato nella scheda video ora lo fa warmGPU() */
+/* giro 1551 (Pietro: «ancora molti scatti da telefono a zoom medio»): ogni tubo e guaina delle rotte canoniche ha anche una versione leggera
+   (LOD_K volte meno segmenti lungo la rotta, LOD_R lati invece di 8) usata oltre la distanza LOD_D; all'avvio tutte le parti nascoste
+   (secondarie, guaine, pallini, Legends, entrambe le versioni) si disegnano una volta fuori schermo, così non si caricano a metà zoom */
+const LOD_K=3,LOD_R=6,LOD_D=160,LODM=[];let lodLo=null;function routeLOD(dist){const lo=lodLo?dist>LOD_D-15:dist>LOD_D;if(lo===lodLo)return;lodLo=lo;for(const e of LODM)if(e.lo)e.m.geometry=lo?e.lo:e.hi}
+const SECW=new T.Group(),SECA={value:1},SECRN=new Set(order.filter(r=>!r.major&&!LEG.has(r.name)).map(r=>r.name));holo.add(SECW);
+function secWrap(m){if(m.userData.secW)return;m.userData.secW=1;const f=m.onBeforeCompile;m.onBeforeCompile=(sh,rr)=>{if(f)f.call(m,sh,rr);sh.uniforms.uSecA=SECA;sh.fragmentShader=sh.fragmentShader.replace('void main() {','uniform float uSecA;\nvoid main() {').replace('#include <dithering_fragment>','#include <dithering_fragment>\n\tgl_FragColor.a*=uSecA;')};const k='sec|'+String(f);m.customProgramCacheKey=()=>k;m.needsUpdate=true}
+order.forEach((r,ri)=>{const grp=new T.Group();(SECRN.has(r.name)?SECW:holo).add(grp);const col=routeCol(r),HRr=HOf.get(r.name);routeH.set(r.name,HRr);  // giro 946: metà altezza
 
   for(const ln0 of r.lines){const ln=clean(ln0);if(ln.length<2)continue;
     // giro 947 (Pietro: «le rotte parallele diventino una rotta unica a strisce bicolori, stile insegna del barbiere»): dove più
@@ -3350,7 +3402,7 @@ order.forEach((r,ri)=>{const grp=new T.Group();holo.add(grp);const col=routeCol(
       loc.forEach(p=>{p.kk=p[Math.floor(p.length/2)].k});loc.forEach((p,i)=>{if(i)p.prevK=loc[i-1].kk;if(i<loc.length-1)p.nextK=loc[i+1].kk});parts.push(...loc)}
     /* giro 1541: i tratti propri consecutivi di una rotta (stesso materiale) si uniscono in un solo tubo, nello stesso ordine di disegno;
        le guaine di luce (fusione additiva) in una per colore e velocità, con la ripetizione della trama già nelle coordinate */
-    const RUN={m:null,g:[]},SHQ=new Map(),flushRun=()=>{if(RUN.m){RUN.m.geometry=mergeG(RUN.g);RUN.m=null;RUN.g=[]}};if(grp.userData.flush)grp.userData.flush();grp.userData.flush=()=>{flushRun();for(const q of SHQ.values())q.m.geometry=mergeG(q.g);SHQ.clear()};
+    const RUN={m:null,g:[],gl:[]},SHQ=new Map(),flushRun=()=>{if(RUN.m){RUN.m.geometry=mergeG(RUN.g);LODM.push({m:RUN.m,hi:RUN.m.geometry,lo:mergeG(RUN.gl)});RUN.m=null;RUN.g=[];RUN.gl=[]}};if(grp.userData.flush)grp.userData.flush();grp.userData.flush=()=>{flushRun();for(const q of SHQ.values()){q.m.geometry=mergeG(q.g);LODM.push({m:q.m,hi:q.m.geometry,lo:mergeG(q.gl)})}SHQ.clear()};
     for(const sgm of parts){const kk=sgm[Math.floor(sgm.length/2)].k,grp_=kk.split('|');if(grp_[0]!==r.name)continue;const shared=grp_.length>1;
       // giro 952: niente monconi: un pezzetto proprio della rotta, corto, che parte da una tappa non si disegna (la rotta lì è già nel tubo a strisce)
       if(!shared){let L=0;for(let i=1;i<sgm.length;i++)L+=Math.hypot(sgm[i].x-sgm[i-1].x,sgm[i].y-sgm[i-1].y);
@@ -3374,18 +3426,19 @@ order.forEach((r,ri)=>{const grp=new T.Group();holo.add(grp);const col=routeCol(
       const pa=tube.attributes.position,C=new Float32Array(pa.count*3);for(let k=0;k<pa.count;k++){const f=fade(pa.getX(k)/S+CX,pa.getZ(k)/S+CY);C[k*3]=cb.r*f;C[k*3+1]=cb.g*f;C[k*3+2]=cb.b*f}
       if(shared){const pa2=tube.attributes.position;for(let k=0;k<pa2.count;k++){const f=fade(pa2.getX(k)/S+CX,pa2.getZ(k)/S+CY);C[k*3]=C[k*3+1]=C[k*3+2]=f}}
       tube.setAttribute('color',new T.BufferAttribute(C,3));
+      let tubeL=null;if(!LEG.has(r.name)){tubeL=rwR(fastTube(curve,Math.max(4,Math.round(Math.min(900,sgm.length*3)/LOD_K)),R0,LOD_R),R0);const pl=tubeL.attributes.position,CL=new Float32Array(pl.count*3);for(let k=0;k<pl.count;k++){const f=fade(pl.getX(k)/S+CX,pl.getZ(k)/S+CY);if(shared)CL[k*3]=CL[k*3+1]=CL[k*3+2]=f;else{CL[k*3]=cb.r*f;CL[k*3+1]=cb.g*f;CL[k*3+2]=cb.b*f}}tubeL.setAttribute('color',new T.BufferAttribute(CL,3))}  /* giro 1551: versione leggera del tubo (meno segmenti) per lo zoom medio */
       if(shared){flushRun();const cols=grp_.map(n=>routeCol(DATA.routes.find(x=>x.name===n)).clone().lerp(new T.Color('#ffffff'),.18).getStyle());
         const tx=cTex((g,w,h)=>{const N=cols.length*2;for(let x=0;x<w;x++)for(let y=0;y<h;y++){g.fillStyle=cols[((Math.floor((x/w+y/h)*N)%N)+N)%N%cols.length];g.fillRect(x,y,1,1)}},64,64);
         tx.wrapS=tx.wrapT=T.RepeatWrapping;tx.repeat.set(Math.max(1,curve.getLength()/1.6),1);  /* giro 1065: le strisce stanno ferme, il flusso lo fa la guaina di luce (stessa velocità ovunque) */
-        const tm=new T.Mesh(tube,majM(rwM(new T.MeshBasicMaterial({map:tx,vertexColors:true,transparent:true,opacity:.95,depthWrite:false})),r.major));tm.renderOrder=10+HRr*10;tm.userData.route=grp_;routePick.push(tm);grp.add(tm)}
-      else if(!LEG.has(r.name)){if(!RUN.m){const tm=new T.Mesh(tube,majM(rwM(new T.MeshBasicMaterial({vertexColors:true,transparent:true,opacity:.95,depthWrite:false})),r.major));tm.renderOrder=10+HRr*10;tm.userData.route=[r.name];routePick.push(tm);grp.add(tm);RUN.m=tm}RUN.g.push(tube)}
+        const tm=new T.Mesh(tube,majM(rwM(new T.MeshBasicMaterial({map:tx,vertexColors:true,transparent:true,opacity:.95,depthWrite:false})),r.major));tm.renderOrder=10+HRr*10;tm.userData.route=grp_;routePick.push(tm);grp.add(tm);LODM.push({m:tm,hi:tube,lo:tubeL})}
+      else if(!LEG.has(r.name)){if(!RUN.m){const tm=new T.Mesh(tube,majM(rwM(new T.MeshBasicMaterial({vertexColors:true,transparent:true,opacity:.95,depthWrite:false})),r.major));tm.renderOrder=10+HRr*10;tm.userData.route=[r.name];routePick.push(tm);grp.add(tm);RUN.m=tm}RUN.g.push(tube);RUN.gl.push(tubeL)}
       else{const tm=new T.Mesh(tube,LEG.has(r.name)?rwM(new T.MeshBasicMaterial({vertexColors:true,transparent:true,opacity:.9,blending:T.AdditiveBlending,depthWrite:false}),RW_HOLO):majM(rwM(new T.MeshBasicMaterial({vertexColors:true,transparent:true,opacity:.95,depthWrite:false})),r.major));tm.renderOrder=10+HRr*10;tm.userData.route=[r.name];routePick.push(tm);grp.add(tm);if(LEG.has(r.name)){const R1=R0*2.8,hg=rwR(fastTube(curve,Math.min(900,sgm.length*3),R1,8),R1);hg.setAttribute('color',tube.attributes.color);const hm=new T.Mesh(hg,rwM(new T.MeshBasicMaterial({vertexColors:true,transparent:true,opacity:.13,blending:T.AdditiveBlending,depthWrite:false})));hm.renderOrder=tm.renderOrder-.1;grp.add(hm)}}
       // giro 1065 (Pietro: «rendi più evidenti i flussi delle rotte; ora hanno velocità diverse lungo i tratti»): guaina di luce con tratti
       // luminosi ogni FLOW_P unità che scorrono a FLOW_V unità al secondo su tutte le rotte e su tutti i tratti
-      if(!LEG.has(r.name)){const Lc=curve.getLength(),sh=(()=>{/* giro 1541: la guaina ha lo stesso tracciato e gli stessi segmenti del tubo: si ricava dal tubo spostando i vertici lungo la normale (niente secondo calcolo della curva) */const R2=(r.major?.36:.3)*.7*1.32,dR=R2-R0,g=new T.BufferGeometry(),P0=tube.attributes.position.array,N0=tube.attributes.normal.array,PA=new Float32Array(P0.length);for(let i=0;i<PA.length;i++)PA[i]=P0[i]+N0[i]*dR;g.setAttribute('position',new T.BufferAttribute(PA,3));g.setAttribute('normal',tube.attributes.normal.clone());g.setAttribute('uv',tube.attributes.uv.clone());g.setIndex(tube.index.clone());return rwR(g,R2)})(),ftx=flowTex.clone();ftx.needsUpdate=true;ftx.wrapS=ftx.wrapT=T.RepeatWrapping;ftx.repeat.set(Math.max(1,Lc/FLOW_P),1);
+      if(!LEG.has(r.name)){const Lc=curve.getLength(),shOf=tb=>{/* giro 1541: la guaina ha lo stesso tracciato e gli stessi segmenti del tubo: si ricava dal tubo spostando i vertici lungo la normale (niente secondo calcolo della curva) */const R2=(r.major?.36:.3)*.7*1.32,dR=R2-R0,g=new T.BufferGeometry(),P0=tb.attributes.position.array,N0=tb.attributes.normal.array,PA=new Float32Array(P0.length);for(let i=0;i<PA.length;i++)PA[i]=P0[i]+N0[i]*dR;g.setAttribute('position',new T.BufferAttribute(PA,3));g.setAttribute('normal',tb.attributes.normal.clone());g.setAttribute('uv',tb.attributes.uv.clone());g.setIndex(tb.index.clone());return rwR(g,R2)},sh=shOf(tube),shL=shOf(tubeL),ftx=flowTex.clone();ftx.needsUpdate=true;ftx.wrapS=ftx.wrapT=T.RepeatWrapping;ftx.repeat.set(Math.max(1,Lc/FLOW_P),1);
         const fc=shared?new T.Color('#e8f4ff'):col.clone().lerp(new T.Color('#ffffff'),.4);
-        {const rp=Math.max(1,Lc/FLOW_P),spd=rp*FLOW_V/Lc,key=fc.getHexString()+'|'+spd;const uvA=sh.attributes.uv;for(let i=0;i<uvA.count;i++)uvA.array[i*2]*=rp;
-          let q=SHQ.get(key);if(!q){ftx.repeat.set(1,1);const fm=new T.Mesh(sh,rwM(new T.MeshBasicMaterial({map:ftx,color:fc,transparent:true,opacity:.5,blending:T.AdditiveBlending,depthWrite:false})));fm.renderOrder=10+HRr*10+.2;grp.add(fm);flows.push({tx:ftx,sp:spd,m:fm});q={m:fm,g:[]};SHQ.set(key,q)}q.g.push(sh)}}
+        {const rp=Math.max(1,Lc/FLOW_P),spd=rp*FLOW_V/Lc,key=fc.getHexString()+'|'+spd;const uvA=sh.attributes.uv;for(let i=0;i<uvA.count;i++)uvA.array[i*2]*=rp;const uvL=shL.attributes.uv;for(let i=0;i<uvL.count;i++)uvL.array[i*2]*=rp;
+          let q=SHQ.get(key);if(!q){ftx.repeat.set(1,1);const fm=new T.Mesh(sh,rwM(new T.MeshBasicMaterial({map:ftx,color:fc,transparent:true,opacity:.5,blending:T.AdditiveBlending,depthWrite:false})));fm.renderOrder=10+HRr*10+.2;grp.add(fm);flows.push({tx:ftx,sp:spd,m:fm});q={m:fm,g:[],gl:[]};SHQ.set(key,q)}q.g.push(sh);q.gl.push(shL)}}
       // giro 1393 (Pietro: «non mi piace che si vedano quelle linee residue delle rotte quando zoom»): tolte la linea sottile dentro il tubo
       // e la linea a terra (stavano in una geometria fissa e non seguivano l'abbassamento delle quote)
       // capi davanti agli esagoni: un piccolo innesto del colore della rotta
@@ -3398,24 +3451,75 @@ order.forEach((r,ri)=>{const grp=new T.Group();holo.add(grp);const col=routeCol(
   routeObjs.push({r,grp});if(LEG.has(r.name))grp.visible=false;
   const b=document.createElement('button');b.setAttribute('aria-pressed','false');b.innerHTML=`<i style="background:${col.getStyle()};color:${col.getStyle()}"></i>${r.name}${LEG.has(r.name)?' <small>(Legends)</small>':''}`;
   b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';legend.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));if(on)b.setAttribute('aria-pressed','true');focusRoute(on?r.name:null)};legend.appendChild(b)});
+/* giro 1554 (Pietro: «rotte divise a riquadri»): ogni tubo e guaina unito per rotta attraversava mezza galassia e la scheda video lo
+   disegnava tutto anche se se ne vedeva un pezzo; ora si divide in riquadri di ROUT/3 (stessi triangoli, stessi materiali), così i pezzi
+   fuori inquadratura non si disegnano */
+function splitGeo(g,TS){if(!g||!g.index||!g.attributes.position)return null;const idx=g.index.array,P=g.attributes.position.array,nt=idx.length/3,map=new Map();
+  for(let t=0;t<nt;t++){const a=idx[t*3],b=idx[t*3+1],c=idx[t*3+2],cx=(P[a*3]+P[b*3]+P[c*3])/3,cz=(P[a*3+2]+P[b*3+2]+P[c*3+2])/3,k=Math.floor(cx/TS)*4096+Math.floor(cz/TS);let L=map.get(k);if(!L)map.set(k,L=[]);L.push(a,b,c)}
+  const out=new Map(),names=Object.keys(g.attributes),rm=new Int32Array(g.attributes.position.count);
+  for(const [k,L] of map){rm.fill(-1);const ord=[],ni=new Uint32Array(L.length);for(let i=0;i<L.length;i++){const o=L[i];let v=rm[o];if(v<0){v=rm[o]=ord.length;ord.push(o)}ni[i]=v}
+    const n=ord.length,ng=new T.BufferGeometry();for(const nm of names){const A=g.attributes[nm],sz=A.itemSize,src=A.array,dst=new src.constructor(n*sz);for(let v=0;v<n;v++){const o=ord[v]*sz,d=v*sz;for(let q=0;q<sz;q++)dst[d+q]=src[o+q]}ng.setAttribute(nm,new T.BufferAttribute(dst,sz,A.normalized))}
+    ng.setIndex(new T.BufferAttribute(n<65536?Uint16Array.from(ni):ni,1));out.set(k,ng)}
+  return out}
+function tileRoutes(done){const TS=ROUT/TILE_D,todo=LODM.slice(),ne=[];let nt=0,ms=0;const step=()=>{const t0=performance.now();
+  while(todo.length&&performance.now()-t0<8){const e=todo.shift(),m=e.m;const H=(e.hi.index&&e.hi.index.count/3>TILE_MIN)?splitGeo(e.hi,TS):null;if(!H||H.size<2||!m.parent){ne.push(e);continue}const Lo=e.lo?splitGeo(e.lo,TS):null;
+    const g=new T.Group();g.visible=m.visible;m.parent.add(g);m.parent.remove(m);for(const f of flows)if(f.m===m)f.m=g;const pi=routePick.indexOf(m);if(pi>=0)routePick.splice(pi,1);
+    for(const k of new Set([...H.keys(),...(Lo?Lo.keys():[])])){const hi=H.get(k)||Lo.get(k),lo=Lo?(Lo.get(k)||hi):null;const t=new T.Mesh(hi,m.material);t.renderOrder=m.renderOrder;t.userData=m.userData;g.add(t);ne.push({m:t,hi,lo});if(pi>=0)routePick.push(t);nt++}
+    e.hi.dispose();if(e.lo)e.lo.dispose()}
+  ms+=performance.now()-t0;if(todo.length){setTimeout(step,0);return}LODM.length=0;LODM.push(...ne);routeLOD._f=1;lodLo=null;window.__TILES=[nt,Math.round(ms)];done&&done()};step()}
+const TILE_D=3,TILE_MIN=30000;
+SECW.traverse(o=>{if(o.material)secWrap(o.material)});
+function warmGPU(){try{const L=[holo,SECW,HUBI,...flows.map(f=>f.m),...hubGrps,...routeObjs.filter(o=>LEG.has(o.r.name)).map(o=>o.grp)].filter(Boolean),on=[],fc=[];for(const o of L){if(!o.visible){o.visible=true;on.push(o)}}
+  for(const o of [SECW,...flows.map(f=>f.m),...LODM.map(e=>e.m),...routeObjs.filter(o=>LEG.has(o.r.name)).map(o=>o.grp)])if(o)o.traverse(q=>{if(q.frustumCulled){q.frustumCulled=false;fc.push(q)}});const rt=new T.WebGLRenderTarget(4,4),pr=renderer.getRenderTarget(),was=lodLo;renderer.setRenderTarget(rt);
+  for(const lo of [false,true]){for(const e of LODM)if(e.lo)e.m.geometry=lo?e.lo:e.hi;renderer.render(scene,camera)}
+  renderer.setRenderTarget(pr);rt.dispose();for(const e of LODM)if(e.lo)e.m.geometry=was?e.lo:e.hi;for(const q of fc)q.frustumCulled=true;for(const o of on)o.visible=false;
+  const hid=[];scene.traverse(o=>{if(!o.visible){o.visible=true;hid.push(o)}});const t0=performance.now();renderer.compile(scene,camera);for(const o of hid)o.visible=false;window.__WARM=performance.now()-t0}catch(e){console.warn('warmGPU',e)}}  /* e i programmi di tutto ciò che compare a zoom diversi (nebulose, sbuffi, getti…) si preparano subito */
+requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(()=>tileRoutes(warmGPU),30)));  /* giro 1554: prima i riquadri delle rotte (a pezzi, senza bloccare), poi il caricamento anticipato */
 document.getElementById('lg-t').onclick=e=>{const on=!legend.classList.contains('open');legend.classList.toggle('open',on);e.currentTarget.setAttribute('aria-expanded',String(on))};
-{const k=document.createElement('div');k.className='keys';k.innerHTML='<span><b class="dot" style="background:var(--amber);box-shadow:0 0 6px var(--amber)"></b>esplorabile</span><span><b class="dot" style="background:#bcd6e2"></b>scalo di rotta</span><span><b class="dot" style="background:var(--holo);box-shadow:0 0 6px var(--holo)"></b>altro sistema</span><span><b class="oct"></b>stazione</span>';legend.appendChild(k)}
+{const k=document.createElement('div');k.className='keys';k.innerHTML='<span><b class="dot" style="background:var(--amber);box-shadow:0 0 6px var(--amber)"></b>esplorabile</span><span><b class="dot" style="background:#cf9dff;box-shadow:0 0 6px #cf9dff"></b>compare nella timeline</span><span><b class="dot" style="background:#bcd6e2"></b>scalo di rotta</span><span><b class="dot" style="background:var(--holo);box-shadow:0 0 6px var(--holo)"></b>altro sistema</span><span><b class="oct"></b>stazione</span>';legend.appendChild(k)}
 function focusRoute(name){lgFocus=name;lgVis(camera.position.distanceTo(controls.target));for(const o of routeObjs)o.grp.traverse(x=>{if(x.material){if(x.material.userData.o===undefined)x.material.userData.o=x.material.opacity;x.material.opacity=(!name||o.r.name===name)?x.material.userData.o:.06}})}
 // esagoni delle tappe e dei nodi (giro 926): uno per rotta, alla quota della rotta e nel suo colore, piccoli; una colonna li unisce
+/* giro 1551: i pallini delle tappe (migliaia) usano poche sfere condivise invece di una ciascuno: stesso aspetto, molto meno da caricare */
+const _hs=new Map();function hubSph(r,a,b){const k=r+'|'+a+'|'+b;let g=_hs.get(k);if(!g){g=new T.SphereGeometry(r,a,b);_hs.set(k,g)}return g}
 for(const h of hubs){const fd=fade(h.x,h.y);if(fd<=0)continue;const g=new T.Group();g.position.copy(P(h.x,h.y,0));holo.add(g);hubGrps.push(g);
   // giro 952 (Pietro: «in Byss c'è ancora il pallino rosso»): il pallino di una rotta c'è solo se un tubo arriva alla sua quota
   const rs=[...h.routes].filter(n=>routeH.has(n)&&(!h.used||h.used.has(n)));let top=0;
   for(const rn of rs){const rr=DATA.routes.find(x=>x.name===rn),c2=routeCol(rr),y=(h.shY&&h.shY[rn])??routeH.get(rn);top=Math.max(top,y);
     // giro 945 (Pietro: «togliamo gli esagoni, facciamoli come pallini colorati lungo l'asta del sistema»): un pallino del colore
     // della rotta, alla sua quota, sull'asta del sistema
-    const dot=new T.Mesh(new T.SphereGeometry((rr.major?.36:.3)*.7*1.35,14,10),rwM(new T.MeshBasicMaterial({color:c2,transparent:true,opacity:fd}),RW_DOT));dot.position.set(0,y,0);dot.renderOrder=10+y*10+.5;g.add(dot)}
+    const dot=new T.Mesh(hubSph((rr.major?.36:.3)*.7*1.35,14,10),rwM(new T.MeshBasicMaterial({color:c2,transparent:true,opacity:fd}),RW_DOT));dot.position.set(0,y,0);dot.renderOrder=10+y*10+.5;g.add(dot)}
   h.top=top;
   if(h.lroutes)for(const rn of h.lroutes){if(h.used&&!h.used.has(rn))continue;const o=routeObjs.find(q=>q.r.name===rn);if(!o||!routeH.has(rn))continue;const y=(h.shY&&h.shY[rn])??routeH.get(rn),c2=routeCol(o.r);
-    h.ltop=Math.max(h.ltop||0,y);const dot=new T.Mesh(new T.SphereGeometry(.3*.7*.8,12,9),rwM(new T.MeshBasicMaterial({color:c2.clone().lerp(new T.Color('#ffffff'),.15),transparent:true,opacity:fd}),RW_DOT));  /* giro 1389 (Pietro: «le Legends finiscono sul tondino del sistema»): pallino del loro colore ben visibile */dot.position.copy(P(h.x,h.y,y));dot.renderOrder=10+y*10+.5;o.grp.add(dot);
+    h.ltop=Math.max(h.ltop||0,y);const dot=new T.Mesh(hubSph(.3*.7*.8,12,9),rwM(new T.MeshBasicMaterial({color:c2.clone().lerp(new T.Color('#ffffff'),.15),transparent:true,opacity:fd}),RW_DOT));  /* giro 1389 (Pietro: «le Legends finiscono sul tondino del sistema»): pallino del loro colore ben visibile */dot.position.copy(P(h.x,h.y,y));dot.renderOrder=10+y*10+.5;o.grp.add(dot);
     if(y>top)o.grp.add(new T.Line(new T.BufferGeometry().setFromPoints([P(h.x,h.y,top),P(h.x,h.y,y)]),new T.LineBasicMaterial({color:0x9fd8ee,transparent:true,opacity:.4*fd})))}
   const pil=new T.Line(new T.BufferGeometry().setFromPoints([new T.Vector3(0,0,0),new T.Vector3(0,top,0)]),new T.LineBasicMaterial({color:0x9fd8ee,transparent:true,opacity:.4*fd}));g.add(pil);
   if(h.junction&&h.junction.name&&h.junction.name!=='Incrocio'){const d=document.createElement('div');d.className='lab node';  // giro 1163: gli incroci senza nome non hanno l'etichetta
 d.innerHTML=`<span>${h.junction.name}</span>`;const o=new T.CSS2DObject(d);o.position.set(0,top+.6,0);g.add(o);h.lab=d;h.labObj=o}}
+
+/* giro 1560 (Pietro: «gli scatti sono quasi tutti nello zoom»; «fai tutto purché non cambi la resa»): i pallini e le aste delle tappe
+   (migliaia, uno o due disegni ciascuno) restano nei loro gruppi ma non si disegnano; li disegnano poche copie a istanze, una per forma
+   e ordine di disegno, con colore e trasparenza di ciascuno. Stesse posizioni (anche l'altezza che cambia con lo zoom), stessi colori */
+const HUBI=new T.Group();holo.add(HUBI);const HUBM=[];let HUBP=null;
+{const G=new Map(),pl=[],hsG=new Set(_hs.values());
+  for(const g of hubGrps)for(const o of g.children){
+    if(o.isMesh&&hsG.has(o.geometry)&&o.position.x===0&&o.position.z===0){const k=o.geometry.uuid+'|'+o.renderOrder;let e=G.get(k);if(!e)G.set(k,e={geo:o.geometry,ro:o.renderOrder,L:[]});e.L.push([g,o])}
+    else if(o.isLine&&!o.isLineSegments&&o.geometry.attributes.position&&o.geometry.attributes.position.count===2)pl.push([g,o])}
+  const opM=(m,cache)=>{const f=m.onBeforeCompile;m.onBeforeCompile=sh=>{if(f&&f!==T.Material.prototype.onBeforeCompile)f(sh);sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nattribute float aOp;varying float vOp;').replace('#include <project_vertex>','vOp=aOp;\n#include <project_vertex>');
+    sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nvarying float vOp;').replace('#include <color_fragment>','#include <color_fragment>\n\tdiffuseColor.a*=vOp;')};m.customProgramCacheKey=()=>cache;return m};
+  for(const e of G.values()){const n=e.L.length,geo=e.geo.clone(),A=new Float32Array(n);const m=opM(rwM(new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:1}),RW_DOT),'hubdot');
+    const im=new T.InstancedMesh(geo,m,n);im.renderOrder=e.ro;im.frustumCulled=false;const B=new Float32Array(n*4);
+    e.L.forEach(([g,o],i)=>{im.setColorAt(i,o.material.color);A[i]=o.material.opacity;B[i*4]=g.position.x;B[i*4+1]=g.position.y;B[i*4+2]=g.position.z;B[i*4+3]=o.position.y;o.layers.disableAll()});
+    geo.setAttribute('aOp',new T.InstancedBufferAttribute(A,1));im.instanceColor.needsUpdate=true;HUBI.add(im);HUBM.push({im,B,n})}
+  if(pl.length){const n=pl.length,P=new Float32Array(n*6),A=new Float32Array(n*2),B=new Float32Array(n*4),geo=new T.BufferGeometry();
+    pl.forEach(([g,o],i)=>{const p=o.geometry.attributes.position.array;B[i*4]=g.position.x;B[i*4+1]=g.position.y;B[i*4+2]=g.position.z;B[i*4+3]=p[4];A[i*2]=A[i*2+1]=o.material.opacity;o.layers.disableAll()});
+    geo.setAttribute('position',new T.BufferAttribute(P,3));geo.setAttribute('aOp',new T.BufferAttribute(A,1));const m=opM(new T.LineBasicMaterial({color:pl[0][1].material.color.getHex(),transparent:true,opacity:1}),'hubpil');
+    const ls=new T.LineSegments(geo,m);ls.frustumCulled=false;HUBI.add(ls);HUBP={ls,P,B,n}}}
+let hubRh=null;function hubInstUpd(rh){if(rh===hubRh)return;hubRh=rh;
+  for(const {im,B,n} of HUBM){const E=im.instanceMatrix.array;for(let i=0;i<n;i++){const o=i*16,b=i*4;E[o]=1;E[o+1]=0;E[o+2]=0;E[o+3]=0;E[o+4]=0;E[o+5]=rh;E[o+6]=0;E[o+7]=0;E[o+8]=0;E[o+9]=0;E[o+10]=1;E[o+11]=0;E[o+12]=B[b];E[o+13]=B[b+1]+rh*B[b+3];E[o+14]=B[b+2];E[o+15]=1}im.instanceMatrix.needsUpdate=true}
+  if(HUBP){const {P,B,n}=HUBP;for(let i=0;i<n;i++){const b=i*4,o=i*6;P[o]=P[o+3]=B[b];P[o+1]=B[b+1];P[o+4]=B[b+1]+rh*B[b+3];P[o+2]=P[o+5]=B[b+2]}HUBP.ls.geometry.attributes.position.needsUpdate=true;HUBP.ls.geometry.computeBoundingSphere()}}
+hubInstUpd(1);
+const LSTALE=[];function liftOne(so,f,rh){const ff=f*(so.rh?rh:1);for(const o of so.lift){if(o.isLine&&!o.userData.pos){o.scale.y=ff}else o.position.y=so.H*ff}}
+function rhOne(so,f,rh){const y=Math.max((so.s.open?2.1:1.5)*f,(so.H-.75)*rh+.45);for(const o of so.lift){if(o.isLine&&!o.userData.pos){o.scale.y=y/so.H}else o.position.y=y}}
 
 // ---- sistemi: colonna di luce e punto luminoso; gli scali escono dal loro esagono
 // giro 1401 (Pietro: «da telefono il sito crasha»): le immagini delle nebulose in memoria video erano ~900 MB; ora si rimpiccioliscono prima di caricarle (telefono 512 px e 10 px/unità, computer 1024 px e 22 px/unità)
@@ -3443,7 +3547,7 @@ function mkWell(par,o){const RW=o.RW,D=o.D,r0=o.r0||RW*.19,yr=r=>-D*(1/(1+(r/r0)
 const _GC={},_MC={},gget=(k,f)=>_GC[k]||(_GC[k]=f()),mget=(k,f)=>_MC[k]||(_MC[k]=f());
 for(const s of DATA.systems){
   const hub=hubAt(s.x,s.y),myRoutes=hub?[...hub.routes]:[];
-  const kind=s.open?'open':myRoutes.length?'stop':'minor',col=new T.Color(kind==='open'?'#ffb85c':kind==='stop'?'#bcd6e2':'#6fd9ff');const kk=kind+(s.unc?'U':'');  /* giro 1200: verdi i sistemi con posizione non certa — tolto al giro 1258 (Pietro: «rimetti azzurri i sistemi colorati di verde») */
+  const kind=s.open?'open':myRoutes.length?'stop':'minor',col=new T.Color(sysCol(kind,s));const kk=kind+(s.unc?'U':'')+(kind!=='open'&&s.soon?'G':kind!=='open'&&s.ap?'A':'');  /* giro 1572: oro anche i 182 da aprire (s.soon) */  /* giro 1563: lilla i non esplorabili che compaiono in opere della timeline */  /* giro 1200: verdi i sistemi con posizione non certa — tolto al giro 1258 (Pietro: «rimetti azzurri i sistemi colorati di verde») */
   const H=Math.max(myRoutes.length?(hub.top||HR)+.75:kind==='open'?2.1:1.5,s.nebH||0,hub&&hub.ltop?hub.ltop+.75:0),grp=new T.Group();grp.position.copy(P(s.x,s.y,0));holo.add(grp);  // giro 964: sopra la nebulosa
   if(s.cloud){ // giro 961 (Pietro): Nebulosa Ringali — nube olografica nello spazio che occupava nel vecchio sito, solo il nome
     const C=(DATA.nebClouds||[]).find(c=>c.id===s.id);
@@ -3623,21 +3727,21 @@ for(const s of DATA.systems){
     {const base=new T.Mesh(gget('ring',()=>new T.RingGeometry(.65*K,.85*K,24)),mget('ring'+kk,()=>new T.MeshBasicMaterial({color:col,transparent:true,opacity:.5,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide})));base.rotation.x=-Math.PI/2;base.position.y=.05;grp.add(base)}
   }
   const snR=s.sn?((DATA.supernovae||[]).find(b=>b.id===s.id)||{r:2.6}).r:0,snY=Math.max(1.8,snR*.9);const hR=s.sn?snR:s.neb||s.clu?3.5:s.well||s.pclu?2.6:s.cloud?1.6:1.3;const hit=new T.Mesh(gget('hit'+hR,()=>new T.SphereGeometry(hR,8,6)),mget('hit',()=>new T.MeshBasicMaterial({visible:false})));hit.position.y=s.bh?.6:s.sn?snY:s.cloud?1.6:s.neb||s.clu?1.5:H;hit.userData.sys=s;grp.add(hit);pickers.push(hit);
-  const d=document.createElement('div');d.className='lab '+kind;d.innerHTML=`<span>${s.name}</span>`;const lo=new T.CSS2DObject(d);lo.position.set(0,s.neb||s.clu?3.2:s.bh?2.2:s.sn?snY+snR+.3:s.ns?3.2:s.cloud?1.8:s.pclu?3.1:s.wreck?2.2:s.poi?2.1:H,0);grp.add(lo);if(s.neb&&DATA.swarmInfo){const c=P(DATA.swarmInfo.cx,DATA.swarmInfo.cy,0).sub(grp.position);lo.position.x=c.x;lo.position.z=c.z;hit.position.x=c.x;hit.position.z=c.z}if(s.cloud){const NC=(DATA.nebClouds||[]).find(c=>c.id===s.id);if(NC&&NC.lab){const c=P(NC.lab[0],NC.lab[1],0).sub(grp.position);lo.position.x=c.x;lo.position.z=c.z;hit.position.x=c.x;hit.position.z=c.z}}  /* giro 1461: zone vuote col nome al centro della forma */  /* giro 1187 (Pietro): il nome dello Starswarm Cluster resta sulla nube di stelle anche se il punto del sistema è sul punto canon */if(s.cloud&&!s.ns&&!s.bh)d.classList.add('cloudlab');  /* giro 999 (Pietro): nome dei buchi neri come quello degli ammassi */  // giro 989 (Pietro): nome degli ammassi come quello dello Starswarm
+  const d=document.createElement('div');d.className='lab '+kind+(kind!=='open'&&s.soon?' gol':kind!=='open'&&s.ap?' apl':'');d.innerHTML=`<span>${s.name}</span>`;  /* giro 1567: nome lilla per i sistemi lilla */const lo=new T.CSS2DObject(d);lo.position.set(0,s.neb||s.clu?3.2:s.bh?2.2:s.sn?snY+snR+.3:s.ns?3.2:s.cloud?1.8:s.pclu?3.1:s.wreck?2.2:s.poi?2.1:H,0);grp.add(lo);if(s.neb&&DATA.swarmInfo){const c=P(DATA.swarmInfo.cx,DATA.swarmInfo.cy,0).sub(grp.position);lo.position.x=c.x;lo.position.z=c.z;hit.position.x=c.x;hit.position.z=c.z}if(s.cloud){const NC=(DATA.nebClouds||[]).find(c=>c.id===s.id);if(NC&&NC.lab){const c=P(NC.lab[0],NC.lab[1],0).sub(grp.position);lo.position.x=c.x;lo.position.z=c.z;hit.position.x=c.x;hit.position.z=c.z}}  /* giro 1461: zone vuote col nome al centro della forma */  /* giro 1187 (Pietro): il nome dello Starswarm Cluster resta sulla nube di stelle anche se il punto del sistema è sul punto canon */if(s.cloud&&!s.ns&&!s.bh)d.classList.add('cloudlab');  /* giro 999 (Pietro): nome dei buchi neri come quello degli ammassi */  // giro 989 (Pietro): nome degli ammassi come quello dello Starswarm
   const so={s,grp,lab:d,kind,H,routes:myRoutes,obj:lo};sysObjs.push(so);
   // giro 1064 (Pietro: «tutta l'etichetta della nebulosa sia premibile, non solo un punto alla sua destra»)
   if(s.cloud||s.neb||s.clu){d.classList.add('clk');const sp=d.firstElementChild;sp.addEventListener('pointerenter',()=>{renderer.domElement.style.cursor='pointer';if(!pinned)showCard(so)});
     sp.addEventListener('pointerleave',()=>{if(!pinned&&hot!==so)showCard(hot)});sp.addEventListener('click',e=>{e.stopPropagation();labPick(so)})}
   // giro 953 (Pietro: «i sistemi che non sono parte di una rotta si elevino progressivamente con lo zoom fino all'altezza attuale»)
   if(!s.neb&&!s.cloud&&!s.clu&&!s.well&&!s.pclu&&!s.wreck&&!s.poi&&!myRoutes.length){so.lift=grp.children.filter(o=>o!==grp.children.find(c=>c.geometry&&c.geometry.type==='RingGeometry'));lifters.push(so);so.rh=!!(hub&&hub.ltop)}
-  else if(myRoutes.length&&!s.neb&&!s.cloud&&!s.clu&&!s.well&&!s.pclu&&!s.wreck&&!s.poi){so.lift=grp.children.filter(o=>o!==grp.children.find(c=>c.geometry&&c.geometry.type==='RingGeometry'));rhSys.push(so)}}  // giro 1392: i segnalini dei sistemi sulle rotte scendevano con le quote delle rotte; giro 1464 (Pietro: «sono le rotte a doversi abbassare, non i punti sistema», poi «ora sono troppo alti»): il tondino sta all'altezza dei sistemi senza rotte, e solo se la rotta abbassata è più alta resta appena sopra di lei
+  else if(myRoutes.length&&!s.neb&&!s.cloud&&!s.clu&&!s.well&&!s.pclu&&!s.wreck&&!s.poi){so.lift=grp.children.filter(o=>o!==grp.children.find(c=>c.geometry&&c.geometry.type==='RingGeometry'));rhSys.push(so);so.isRh=true}}  // giro 1392: i segnalini dei sistemi sulle rotte scendevano con le quote delle rotte; giro 1464 (Pietro: «sono le rotte a doversi abbassare, non i punti sistema», poi «ora sono troppo alti»): il tondino sta all'altezza dei sistemi senza rotte, e solo se la rotta abbassata è più alta resta appena sopra di lei
 // giro 978 (Pietro: «se comincia a pesare, ottimizza al massimo: oggetti che compaiono con lo zoom; da vicino solo una porzione
 // della mappa»): da vicino si costruiscono a schermo solo i sistemi attorno al punto guardato (il raggio cresce con la distanza
 // della camera); gli altri diventano un punto di luce in un'unica nuvola. Da lontano i sistemi minori sono solo punti, mentre
 // scali ed esplorabili restano interi. I nomi dei sistemi nascosti escono dalla pagina.
 const lodPos=[],lodCol=[];let lodN=0;
 for(const so of sysObjs){if(so.s.cloud||so.s.neb||so.s.clu)continue;const p=so.grp.position;lodPos.push(p.x,.25,p.z);lodCol.push(0,0,0);
-  so.dotCol=new T.Color(so.kind==='open'?'#ffb85c':so.kind==='stop'?'#bcd6e2':'#6fd9ff').multiplyScalar(.75);so.dot=lodN++}
+  so.dotCol=new T.Color(sysCol(so.kind,so.s)).multiplyScalar(.75);so.dot=lodN++}
 const lodG=new T.BufferGeometry();lodG.setAttribute('position',new T.Float32BufferAttribute(lodPos,3));const lodC=new T.Float32BufferAttribute(lodCol,3);lodG.setAttribute('color',lodC);
 const lodMat=new T.PointsMaterial({size:2.4,map:glowTex,vertexColors:true,transparent:true,blending:T.AdditiveBlending,depthWrite:false});holo.add(new T.Points(lodG,lodMat));
 // giro 1092 (Pietro: «ricrea il modello 3D minimale della Stazione Kebro in stile olografico»; giro 1093: «a livello sistema, non
@@ -3676,7 +3780,7 @@ let FARL=false;function updateLOD(){const dist=camera.position.distanceTo(contro
   for(const so of sysObjs){const p=so.grp.position,d=Math.hypot(p.x-tg.x,p.z-tg.z),lim=so.kind==='minor'?Rmin:(farS&&so.kind==='stop'&&!so.s.station&&!so.s.poi&&!so.s.well&&!so.s.wreck&&!so.s.pclu&&!so.s.bh&&!so.s.ns&&!so.s.sn?0:Rbig);
     const show=so===hot||so===pinned||so.s.cloud||so.s.neb||so.s.clu||(so.shown?d<lim*1.06+1.5:d<lim);
     if(show===so.shown)continue;so.shown=show;so.grp.visible=show;
-    if(!show&&so.obj.parent)so.grp.remove(so.obj);
+    if(!show&&so.obj.parent){so.grp.remove(so.obj);labelR.markDirty()}
     if(so.dot!==undefined){const c=so.dotCol;if(show)lodC.setXYZ(so.dot,0,0,0);else lodC.setXYZ(so.dot,c.r,c.g,c.b);ch=true}}
   if(ch)lodC.needsUpdate=true}
 _tagR=true;LBT=LR;
@@ -3780,12 +3884,13 @@ function mkBody(b,size){let o;
     o=new T.Mesh(new T.SphereGeometry(size*1.7,12,10),new T.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}));
     const m=mkKebroHolo(),sp=new T.Group();sp.add(m);sp.scale.setScalar(size*1.25);o.add(sp);sysAnim.push({spin:m,w:.25,axis:'y'})}
   else if(b.station){o=new T.Mesh(new T.OctahedronGeometry(size,0).scale(1,1.5,1),new T.MeshBasicMaterial({color:0x9fd8ee}))}
-  else if(b.img&&b.img.m){const G=b.gl||{};o=new T.Mesh(new T.SphereGeometry(size,64,40),new T.ShaderMaterial({uniforms:{map:{value:texOf(b.img.m)},s:{value:new T.Vector3()},li:{value:G.lights??.35},lc:{value:new T.Color(G.lc||'#ffc070')},atm:{value:new T.Color(G.atm||'#9ecbff')},ap:{value:G.ap??.5},nm:{value:NIGHT0},nk:{value:G.nk??0},lv:{value:G.lv??0},gs:{value:b.g3d?1:0}},
+  else if(b.img&&b.img.m){const G=b.gl||{};o=new T.Mesh(new T.SphereGeometry(size,64,40),new T.ShaderMaterial({uniforms:{map:{value:texOf(b.img.m)},s:{value:new T.Vector3()},li:{value:G.lights??.35},lc:{value:new T.Color(G.lc||'#ffc070')},atm:{value:new T.Color(G.atm||'#9ecbff')},ap:{value:G.ap??.5},nm:{value:NIGHT0},nk:{value:G.nk??0},lv:{value:G.lv??0},gs:{value:b.g3d?1:0},ts:{value:G.tsoft??0}},
       vertexShader:'varying vec3 vN;varying vec3 vW;varying vec2 vU;void main(){vU=uv;vN=normalize(mat3(modelMatrix)*normal);vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}',
-      fragmentShader:'uniform sampler2D map;uniform sampler2D nm;uniform float nk;uniform float lv;uniform float gs;uniform vec3 s;uniform float li;uniform vec3 lc;uniform vec3 atm;uniform float ap;varying vec3 vN;varying vec3 vW;varying vec2 vU;void main(){vec3 n=normalize(vN),L=normalize(s-vW),V=normalize(cameraPosition-vW);'+
+      fragmentShader:'uniform float ts;uniform sampler2D map;uniform sampler2D nm;uniform float nk;uniform float lv;uniform float gs;uniform vec3 s;uniform float li;uniform vec3 lc;uniform vec3 atm;uniform float ap;varying vec3 vN;varying vec3 vW;varying vec2 vU;void main(){vec3 n=normalize(vN),L=normalize(s-vW),V=normalize(cameraPosition-vW);'+
         'vec3 tx=texture2D(map,vU).rgb;float d=dot(n,L),day=smoothstep(-.06,.22,d);float lum=dot(tx,vec3(.3,.55,.15));float mu=max(dot(n,V),0.);'+
-        'vec3 col=tx*(.2+.92*max(d,0.)*(.85+.15*day))*mix(1.,.4+.6*pow(mu,.5),gs);vec3 nt=texture2D(nm,vU).rgb;col+=lc*pow(nt.r,1.2)*nk*.72*(1.-smoothstep(-.04,.36,d));col+=tx*vec3(1.6,.8,.4)*nt.g*lv*(.3+.7*(1.-day));'+
+        'float dw=mix(max(d,0.),pow(clamp((d+.22)/1.22,0.,1.),1.15),step(.001,ts));vec3 col=tx*((.2-.09*ts)+.92*dw*(.85+.15*day))*mix(1.,.4+.6*pow(mu,.5),gs);vec3 nt=texture2D(nm,vU).rgb;float ngt=1.-smoothstep(mix(-.04,-.16,ts),mix(.36,.30,ts),d);col+=lc*pow(nt.r,mix(1.2,1.15,ts))*nk*.72*ngt+vec3(.9,.75,.55)*pow(max(nt.r-.5,0.),1.6)*nk*.9*ts*ngt+atm*exp(-pow((d+.03)/.13,2.))*.16*ts;col+=tx*vec3(1.6,.8,.4)*nt.g*lv*(.3+.7*(1.-day));'+
         'float fr=pow(1.-max(dot(n,V),0.),2.6);col+=atm*fr*ap*(1.-.6*gs)*(.15+.85*smoothstep(-.25,.35,d));gl_FragColor=vec4(col,1.);}'}));
+    /* giro 1576 (Pietro, Empress Teta): ts = crepuscolo morbido (gl.tsoft): luce che avvolge, fascia tenue del colore dell'atmosfera, luci graduali con nuclei più chiari */
     /* giro 1189 (Pietro: «i pianeti gassosi sembrano troppo 2D, appiccicati allo schermo; rifai quelli del Nucleo Profondo»): asse inclinato (le bande si incurvano) e oscuramento al bordo */
     if(b.g3d){o.rotation.order='ZYX';o.rotation.z=+b.g3d||.3}
     /* giro 1193 (Pietro: «Byss procedi»): canon «avvolto da un bagliore inquietante prodotto dal suo sole»: alone luminoso attorno al pianeta */
@@ -4162,7 +4267,7 @@ document.querySelector('.chips').appendChild(nextB);nextB.onclick=()=>{if(sysMod
 // dalle sue lune, nell'ordine in cui sono costruiti; si saltano gli oggetti nascosti (fasi Prima/Dopo).
 let tourI=-1,tourSys=null,lastSys=null;
 function tourList(){const out=[],seen=new Set();for(const m of sysPick){let vis=true;for(let q=m;q;q=q.parent)if(q.visible===false){vis=false;break}if(!vis)continue;
-  const u=m.userData,key=u.star||u.body;if(!key||seen.has(key))continue;seen.add(key);out.push(u.star?{star:u.star}:{body:u.body,parent:u.parent})}const ns=out.filter(o=>o.star).length;return ns>1?out:out.filter(o=>!o.star)}  /* una sola stella: è già nella scheda del sistema */
+  const u=m.userData,key=u.star||u.body;if(!key||seen.has(key)||(u.body&&u.body.nocard))continue;seen.add(key);out.push(u.star?{star:u.star}:{body:u.body,parent:u.parent})}const ns=out.filter(o=>o.star).length;return ns>1?out:out.filter(o=>!o.star)}  /* una sola stella: è già nella scheda del sistema */
 function tourOpen(o){viewer.hidden=true;if(o.star)showSysCard({star:o.star});else if(o.body.belt||!(o.body.img&&o.body.img.p))showSysCard(o);else openViewer(o.body,(o.body.station||(o.body.img&&o.body.img.grp))?null:o.parent)}
 // giro 1218: i tasti ‹ › delle schede partono dall'oggetto aperto in quel momento (anche se aperto toccandolo)
 let tourCur=null;
@@ -4185,13 +4290,13 @@ function exitSystem(){if(!sysMode)return;fadeEl.classList.add('on');viewer.hidde
     holo.visible=true;document.body.classList.remove('insys');labelR.domElement.classList.remove('sysmode');controls.minDistance=sysSave.min;controls.maxDistance=sysSave.max;controls.target.copy(sysSave.t);camera.position.copy(sysSave.p);controls.update();
     backB.hidden=true;nextB.hidden=true;stepB.hidden=true;for(const b of Object.values(chips))b.hidden=false;showCard(null);pend=true;setTimeout(()=>fadeEl.classList.remove('on'),60)},450)}
 backB.onclick=exitSystem;
-function showSysCard(o){panel.classList.remove('hov');tourCur=o||null;panel.classList.remove('idle','shut');panel.classList.remove('xo','rc');const V=SYS[sysMode]||{};
+function showSysCard(o){panel.classList.remove('hov');tourCur=o||null;panel.classList.remove('idle','shut');panel.classList.remove('xo','rc','ap');const V=SYS[sysMode]||{};
   if(o.sys||o.star){const st=o.star||{};panel.innerHTML=`<div class="k">${o.star&&o.star.bh?'Buco nero':(V.kind||'Sistema')}</div><div class="n">${esc(V.name)}${V.alias?` <small class="al">sistema di ${esc(V.alias)}</small>`:''}</div>${aur(o.star&&o.star.url?o.star.url:V.url,V.name)}${V.phases?`<div class="vtabs phtabs">${V.phases.map(([id,l])=>`<button class="chip" data-ph="${id}" aria-pressed="${id===sysPhase}">${esc(l)}</button>`).join('')}</div>`:''}${V.desc?`<p class="d">${esc(V.desc)}</p>`:''}${V.info?info3(V.info):dl(V.facts)}${st.name&&!st.minor?`<div class="k sub">${esc(st.name)}</div>${st.desc?`<p class="d">${esc(st.desc)}</p>`:''}${dl(st.facts)}`:''}${(V.feats||[]).length?`<div class="k sub">Altri luoghi</div><dl>${V.feats.map(f=>`<dt>${esc(f.kind)}</dt><dd>${esc(f.name)}</dd>`).join('')}</dl>`:''}`;return}
   const b=o.body,p=o.parent;panel.innerHTML=`<div class="k">${esc(b.kind)}${p?` di ${esc(p.name)}`:''}</div><div class="n">${esc(b.minor?(b.kind==='Luna'?'Luna non catalogata':'Pianeta non catalogato'):b.name).replace(/-(?=\d)/g,'\u2011')}</div>${b.minor?'':aur(b.url,b.name)}${b.desc?`<p class="d">${esc(b.desc)}</p>`:''}${b.info?info3(b.info):dl(b.facts)}${b.img&&b.img.p?'<div class="hint">Clic per aprire l’immagine</div>':''}`}
 /* giro 1145 (Pietro: «Kortatka e Dybbron III: il "dopo" troppo grande rispetto al "prima"; i pulsanti alla stessa distanza dal sottotitolo aurebesh come nelle schede dei sistemi»): la vista «Dopo» non riempie più il riquadro (era la classe della vecchia vista dalla superficie), tasti come quelli delle fasi */
 function openViewer(b,p){tourCur={body:b,parent:p};const views=[];if(b.img&&b.img.p)views.push([b.img.a?'Prima':'Vista',b.img.p]);if(b.img&&b.img.a)views.push(['Dopo',b.img.a]);
   const bg=p&&p.img?(p.img.o||p.img.p):null;let k=0;
-  const draw=()=>{viewer.innerHTML=`<div class="vbox"><button class="chip vclose" aria-label="Chiudi">Chiudi</button><div class="vimg${bg&&k===0?' moon':''}${k===0&&b.img&&b.img.ring?' ring':''}${k===0&&b.img&&b.img.ring2?' ring2':''}">${bg&&k===0?`<img class="vbg" ${isrc(bg)} alt="">`:''}${b.img&&b.img.full&&k===0?'':views.length?`<img class="vfg" ${isrc(views[k][1])} alt="${esc(b.name)}"${bg&&k===0&&b.img.rot?` style="--rot:${b.img.rot}deg"`:''}>`:'<div class="vnone">Immagine non disponibile</div>'}</div>
+  const draw=()=>{updTb();viewer.innerHTML=`<div class="vbox"><button class="chip vclose" aria-label="Chiudi">Chiudi</button><div class="vimg${bg&&k===0?' moon':''}${k===0&&b.img&&b.img.ring?' ring':''}${k===0&&b.img&&b.img.ring2?' ring2':''}">${bg&&k===0?`<img class="vbg" ${isrc(bg)} alt="">`:''}${b.img&&b.img.full&&k===0?'':views.length?`<img class="vfg" ${isrc(views[k][1])} alt="${esc(b.name)}"${bg&&k===0&&b.img.rot?` style="--rot:${b.img.rot}deg"`:''}>`:'<div class="vnone">Immagine non disponibile</div>'}</div>
     <div class="vcard panel"><div class="k">${esc(b.kind)}${p?` di ${esc(p.name)}`:''}</div><div class="n">${esc(b.minor?(b.kind==='Luna'?'Luna non catalogata':'Pianeta non catalogato'):b.name).replace(/-(?=\d)/g,'\u2011')}</div>${b.minor?'':aur(b.url,b.name)}${views.length>1?`<div class="vtabs phtabs">${views.map((v,i)=>`<button class="chip" data-v="${i}" aria-pressed="${i===k}">${v[0]}</button>`).join('')}</div>`:''}${b.desc?`<p class="d">${esc(b.desc)}</p>`:''}${b.info?info3(b.info):dl(b.facts)}${(b.contains||[]).map(c=>`<div class="k sub">${esc(c.kind)}</div><p class="d"><b>${esc(c.name)}</b> — ${esc(c.desc)}</p>`).join('')}</div></div>`;
     viewer.querySelector('.vclose').onclick=()=>{viewer.hidden=true};viewer.querySelectorAll('img[data-pk]').forEach(im=>pkURL(im.dataset.pk).then(u=>{im.src=u}).catch(()=>{}));viewer.querySelectorAll('[data-v]').forEach(x=>x.onclick=()=>{k=+x.dataset.v;draw()});phoneViewer(views.length,k,d=>{k=(k+d+views.length)%views.length;draw()})};
   pickStars();const FS=!!(b.img&&b.img.full);viewer.classList.toggle('scene',FS);viewer.classList.remove('nebbg');if(!FS){/* giro 1139 (Pietro: «Galitan e il suo pianeta: sfondo della scheda con la nebulosa Ringali; lo stesso per i corpi di Pijal») */let sv=sysMode&&SYS[sysMode];const inV=V=>V&&(V.bodies||[]).some(x=>x===b||x.id===b.id||(x.moons||[]).some(m=>m===b||m.id===b.id));if(!inV(sv))sv=Object.values(DATA.sysViews||{}).find(inV);viewer.classList.toggle('nebbg',!!(sv&&sv.neb&&sv.neb.bg));if(sv&&sv.neb&&sv.neb.bg)viewer.style.setProperty('--stars',`url(${sv.neb.bg})`)}if(FS)pkURL(b.img.p).then(u=>viewer.style.setProperty('--stars',`url(${u})`)).catch(()=>{});  /* giro 1103 (Pietro: «non voglio l'immagine incollata come riquadro: lo sfondo deve essere al posto del cielo stellato») */
@@ -4199,6 +4304,8 @@ function openViewer(b,p){tourCur={body:b,parent:p};const views=[];if(b.img&&b.im
 // giro 1078 (Pietro: «lo sfondo stellato fallo generare a ChatGPT, diversi, niente di irrealistico o eccessivo»): tre cieli stellati
 // sobri (img/stelle-1..3.jpg); ogni volta che si apre il visore se ne sceglie uno a caso (sfondo del visore sul telefono)
 const STARBG=['img/cielo-1.jpg','img/cielo-2.jpg','img/cielo-3.jpg'];/* giro 1083 (Pietro: «troppo scuro, stelle irrealistiche»): nuovi cieli in stile fotografia astronomica */let starK=-1;
+/* giro 1546 (Pietro, computer: «le schede si sovrappongono con i tasti»): la scheda del visore parte sotto la barra in alto (tasti Torna alla galassia / Sistema successivo / Avanti) */
+function updTb(){const t=document.querySelector('.top');if(!t)return;viewer.style.setProperty('--tb',Math.max(0,Math.round(t.getBoundingClientRect().bottom)-16+10)+'px')}addEventListener('resize',()=>{if(viewer.innerHTML)updTb()});
 function pickStars(){let k=Math.floor(Math.random()*STARBG.length);if(k===starK)k=(k+1)%STARBG.length;starK=k;viewer.style.setProperty('--stars',`url(${STARBG[k]})`)}
 viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.hidden=true});addEventListener('keydown',e=>{if(e.key==='Escape'){if(!viewer.hidden)viewer.hidden=true;else if(sysMode)exitSystem()}});
 const _sv=new T.Vector3(),_sv2=new T.Vector3();
@@ -4236,20 +4343,33 @@ const layOk=R=>!R.lay||(R.lay==='era'?(!MACRO&&(inG(R.par,nrGrp)?(ERA==='nr'&&nr
 const sysL=LABS.filter(R=>R.kind==='sys').sort((a,b)=>rank[a.so.kind]-rank[b.so.kind]).concat(LABS.filter(R=>R.kind==='node'));
 const _wp=new T.Vector3();
 function man(R,on,now){  // aggiunge/toglie il nome dalla pagina con la dissolvenza; vero quando il nome è pronto per essere mostrato
-  if(on){R.die=0;if(!R.obj.parent){R.par.add(R.obj);R.el.classList.add('off');R.fresh=true;pend=true;return false}
+  if(on){R.die=0;if(!R.obj.parent){R.par.add(R.obj);labelR.markDirty();R.el.classList.add('off');R.fresh=true;pend=true;return false}
     if(R.fresh){if(R.el.isConnected)R.fresh=false;else{pend=true;return false}}return true}
-  if(R.obj.parent){R.el.classList.add('off');R.el.classList.remove('hot');if(!R.die)R.die=now+320;if(now>=R.die){R.par.remove(R.obj);R.die=0;R.fresh=false}else pend=true}
+  if(R.obj.parent){R.el.classList.add('off');R.el.classList.remove('hot');if(!R.die)R.die=now+320;if(now>=R.die){R.par.remove(R.obj);labelR.markDirty();R.die=0;R.fresh=false}else pend=true}
   return false}
 const _lv=new T.Vector3(),labVP=new T.Matrix4();
-function labProj(R){_lv.setFromMatrixPosition(R.obj.matrixWorld).applyMatrix4(labVP);return [(_lv.x*.5+.5)*innerWidth,(-_lv.y*.5+.5)*innerHeight]}
-function labRect(R){if(R.cw===undefined||R.chot!==R.el.classList.contains('hot')||R.cww!==innerWidth)return null;const [x,y]=labProj(R),l=x+R.ox,t=y+R.oy;return {left:l,top:t,right:l+R.cw,bottom:t+R.chh,width:R.cw}}
-function labMeasure(R){const r=(R.el.firstElementChild||R.el).getBoundingClientRect();if(r.width){const [x,y]=labProj(R);R.ox=r.left-x;R.oy=r.top-y;R.cw=r.width;R.chh=r.height;R.chot=R.el.classList.contains('hot');R.cww=innerWidth}return r}
+/* giro 1553: leggere innerWidth/innerHeight dopo aver cambiato le classi dei nomi obbligava il browser a rifare subito l'impaginazione di
+   tutta la pagina (il costo maggiore del controllo dei nomi): le misure della finestra si tengono in variabili aggiornate al ridimensionamento */
+let VW=innerWidth,VH=innerHeight,VPH=isPhone();addEventListener('resize',()=>{VW=innerWidth;VH=innerHeight;VPH=isPhone()});
+function labProj(R){_lv.setFromMatrixPosition(R.obj.matrixWorld).applyMatrix4(labVP);return [(_lv.x*.5+.5)*VW,(-_lv.y*.5+.5)*VH]}
+function labRect(R){if(R.cw===undefined||R.chot!==R.el.classList.contains('hot')||R.cww!==VW)return null;const [x,y]=labProj(R),l=x+R.ox,t=y+R.oy;return {left:l,top:t,right:l+R.cw,bottom:t+R.chh,width:R.cw}}
+function labMeasure(R){const r=(R.el.firstElementChild||R.el).getBoundingClientRect();if(r.width){const [x,y]=labProj(R);R.ox=r.left-x;R.oy=r.top-y;R.cw=r.width;R.chh=r.height;R.chot=R.el.classList.contains('hot');R.cww=VW}return r}
+/* giro 1553: misura dei nomi di settori, sottosettori e regioni senza leggere la pagina a ogni giro: grandezza e scarto dal punto si misurano
+   una volta (e di nuovo se cambiano scala, finestra o classi), poi il riquadro si ricava dalla proiezione arrotondata come fa il disegno dei nomi */
+function labBox(R){const el=R.el;if(el._offs)return {width:0,offs:true};if(!el.isConnected||el.style.display==='none')return {width:0};const k=layoutLabels._zs+'|'+(layoutLabels._rs||0)+'|'+VW+'x'+VH+'|'+document.body.className+'|'+document.documentElement.className+'|'+el.className.replace(/\boff\b/,'').replace(/\s+/g,' ').trim()+'|'+el.textContent;
+  _lv.setFromMatrixPosition(R.obj.matrixWorld).applyMatrix4(labVP);const x=Math.round(_lv.x*VW/2+VW/2),y=Math.round(-_lv.y*VH/2+VH/2);
+  if(R._bk!==k){const r=el.getBoundingClientRect();if(!r.width)return r;R._bk=k;R._bx=r.left-x;R._by=r.top-y;R._bw=r.width;R._bh=r.height;return r}
+  const l=x+R._bx,t=y+R._by;return {left:l,top:t,right:l+R._bw,bottom:t+R._bh,width:R._bw}}
 function layoutLabels(){const now=performance.now();pend=false;const dist=camera.position.distanceTo(controls.target);{const zs=(Math.round(Math.min(1.8,Math.max(1,(369/dist)**.4))*20)/20).toFixed(2);if(zs!==layoutLabels._zs){layoutLabels._zs=zs;labelR.domElement.style.setProperty('--zs',zs)}}  /* giro 1538 (Pietro: «su Safari il sito scatta quando si zooma»): la grandezza dei nomi dei settori cambia a gradini di 0,05 e solo sul contenitore dei nomi (prima a ogni passo su tutta la pagina: Safari ricalcolava gli stili di tutto) */  // giro 950: crescita più contenuta  // giro 948: i nomi dei settori crescono con lo zoom
   const lv=LVL(dist);
   // giro 966 (Pietro: «le etichette non appaiano oltre una certa distanza»): un nome si mostra solo entro un raggio dal punto guardato
   const far=Math.max(40,dist*.62),tg=controls.target;
   const tooFar=R=>{_wp.copy(R.obj.position);R.par.localToWorld(_wp);return Math.hypot(_wp.x-tg.x,_wp.z-tg.z)>far};
-  const boxes=[],subl=[],cand=[],secc=[];  // giro 1021: prima si decidono i nomi, poi si misurano tutti insieme, poi si scrive (un solo ricalcolo della pagina)
+  const boxes=[],subl=[],cand=[],secc=[];  /* giro 1553 (Pietro: «a rallentare sono le etichette dei settori»): i controlli di sovrapposizione cercano solo nelle celle
+     di 64 px vicine (BG nomi già posati, DG tondini dei sistemi) invece di confrontare ogni nome con tutti: stesse regole, stessi risultati */
+  const CS=64,BG=new Map(),DG=new Map(),gAdd=(G,b)=>{const i0=Math.floor(b.left/CS),i1=Math.floor(b.right/CS),j0=Math.floor(b.top/CS),j1=Math.floor(b.bottom/CS);for(let i=i0;i<=i1;i++)for(let j=j0;j<=j1;j++){const k=i*65536+j;let a=G.get(k);if(!a)G.set(k,a=[]);a.push(b)}},
+    gHit=(G,r,px,py)=>{const i0=Math.floor((r.left-px)/CS),i1=Math.floor((r.right+px)/CS),j0=Math.floor((r.top-py)/CS),j1=Math.floor((r.bottom+py)/CS);for(let i=i0;i<=i1;i++)for(let j=j0;j<=j1;j++){const a=G.get(i*65536+j);if(a)for(const q of a)if(r.left<q.right+px&&r.right>q.left-px&&r.top<q.bottom+py&&r.bottom>q.top-py)return true}return false},
+    bAdd=b=>{boxes.push(b);gAdd(BG,b)};  // giro 1021: prima si decidono i nomi, poi si misurano tutti insieme, poi si scrive (un solo ricalcolo della pagina)
   for(const R of LABS){if(R.kind==='sys'||R.kind==='node'||R.kind==='secc')continue;
     const ok=man(R,R.tier<=lv&&lv<=R.max&&!tooFar(R)&&layOk(R),now);R._ok=ok;if(ok&&R.kind!=='reg')R.el.classList.remove('off');  /* giro 1432 (Pietro: «l'etichetta Colonie sfarfalla»): i nomi delle regioni si accendono solo dopo il controllo delle sovrapposizioni, senza spegnersi e riaccendersi a ogni fotogramma */
     if(ok&&R.kind==='subl')subl.push(R)}
@@ -4261,33 +4381,33 @@ function layoutLabels(){const now=performance.now();pend=false;const dist=camera
   // giro 1061 (Pietro: «non appaiono tutti i nomi dei settori»): per i nomi dei settori il raggio attorno al punto guardato è più ampio (tutto lo schermo)
   const farS=Math.max(60,dist*1.15),tooFarS=R=>{_wp.copy(R.obj.position);R.par.localToWorld(_wp);return Math.hypot(_wp.x-tg.x,_wp.z-tg.z)>farS};
   for(const R of LABS){if(R.kind!=='secc')continue;if(man(R,R.tier<=lv&&!tooFarS(R)&&layOk(R),now))secc.push(R)}
-  for(const R of subl){const r=R.el.getBoundingClientRect();if(r.width)boxes.push(r)}
+  for(const R of subl){const r=labBox(R);if(r.width)bAdd(r)}
   // giro 1168 (Pietro: «le etichette sono troppo grandi»): i nomi delle regioni si rimpiccioliscono con il tavolo sullo schermo
   // (6–8,5 px) e, se si toccano, si nasconde quello che viene dopo (riappare avvicinandosi)
-  {const c0=new T.Vector3(0,0,0).applyMatrix4(labVP),c1=new T.Vector3(ROUT,0,0).applyMatrix4(labVP),rpx=Math.abs(c1.x-c0.x)*.5*innerWidth;
+  {const c0=new T.Vector3(0,0,0).applyMatrix4(labVP),c1=new T.Vector3(ROUT,0,0).applyMatrix4(labVP),rpx=Math.abs(c1.x-c0.x)*.5*VW;
     const rs=Math.max(.55,Math.min(1,rpx/520));  /* giro 1169 (Pietro: «ancora troppo grandi»): 4,7–8,5 px */if(Math.abs(rs-(layoutLabels._rs||0))>.01){layoutLabels._rs=rs;document.documentElement.style.setProperty('--rs',rs.toFixed(3))}
-    for(const R of LABS){if(R.kind!=='reg'||!R.obj.parent||!R._ok)continue;const r=R.el.getBoundingClientRect();if(!r.width)continue;
-      const hit=boxes.some(q=>r.left<q.right+3&&r.right>q.left-3&&r.top<q.bottom+2&&r.bottom>q.top-2);
-      if(hit!==R.el.classList.contains('off'))R.el.classList.toggle('off',hit);if(!hit)boxes.push(r)}}
+    for(const R of LABS){if(R.kind!=='reg'||!R.obj.parent||!R._ok)continue;const r=labBox(R);if(!r.width)continue;
+      const was=R.el.classList.contains('off'),hit=was?gHit(BG,r,6,4):gHit(BG,r,3,2);  /* giro 1563 (Pietro: «l'etichetta Colonie sfarfalla ancora a zoom minimo»): isteresi, un nome nascosto ricompare solo con 3 px di margine in più (giro 1567: prima 8, troppo: i nomi restavano spenti), così sul confine non si accende e spegne a ogni controllo */
+      if(hit!==was)R.el.classList.toggle('off',hit);if(!hit)bAdd(r)}}
   // giro 1021: la posizione dei nomi dei sistemi già misurati si ricava dalla proiezione (nessuna lettura della pagina); si misurano solo i nuovi
-  const rs=cand.map(([R])=>labRect(R)||labMeasure(R)),rs2=secc.map(R=>R.el.getBoundingClientRect()),ops=[];
-  const PX=isPhone()?12:4,PY=isPhone()?7:2;
-  cand.forEach(([R,fav],i)=>{const r=rs[i],el=R.el;if(!r.width){ops.push([el,'off',false]);return}
-    const hitBox=boxes.some(q=>r.left<q.right+PX&&r.right>q.left-PX&&r.top<q.bottom+PY&&r.bottom>q.top-PY);
-    const show=fav||!hitBox;ops.push([el,'off',!show],[el,'hot',!!fav]);if(show)boxes.push(r)});
+  const rs=cand.map(([R])=>labRect(R)||labMeasure(R)),rs2=secc.map(R=>labBox(R)),ops=[];
+  const PX=VPH?12:4,PY=VPH?7:2;
+  cand.forEach(([R,fav],i)=>{const r=rs[i],el=R.el;if(!r.width){if(!el._offs)ops.push([el,'off',false]);return}
+    const hitBox=gHit(BG,r,PX,PY);
+    const show=fav||!hitBox;ops.push([el,'off',!show],[el,'hot',!!fav]);if(show)bAdd(r)});
   // giro 1062 (Pietro: «nomi di settori che si sovrappongono ai tondini dei sistemi»): i tondini dei sistemi costruiti (in cima
   // all'asta e alla base) sono ostacoli per i nomi dei settori; ogni nome prova i suoi punti di riserva dentro il settore (da
   // sectorfix.py) e prende il primo libero; se nessuno è libero si nasconde
-  const dotB=[],pr=v=>{v.applyMatrix4(labVP);return [(v.x*.5+.5)*innerWidth,(-v.y*.5+.5)*innerHeight,v.z]};
-  if(secc.length)for(const so of sysObjs){if(so.s.cloud||so.s.neb||so.s.clu||!so.shown)continue;const g=so.grp;
-    for(const h of [0,so.lift?so.H*Math.max(liftF,0):so.H]){_wp.set(0,h,0);g.localToWorld(_wp);const [x,y,z]=pr(_wp);if(z>1||x<-40||y<-40||x>innerWidth+40||y>innerHeight+40)continue;const e=h?5:6;dotB.push({left:x-e,right:x+e,top:y-e,bottom:y+e})}}
+  const dotB=[],pr=v=>{v.applyMatrix4(labVP);return [(v.x*.5+.5)*VW,(-v.y*.5+.5)*VH,v.z]};
+  const VE=labVP.elements,IW=VW,IH=VH;if(secc.length)for(const so of sysObjs){if(so.s.cloud||so.s.neb||so.s.clu||!so.shown)continue;const g=so.grp;
+    const M=g.matrixWorld.elements;for(const h of [0,so.lift?so.H*Math.max(liftF,0):so.H]){const wx=M[4]*h+M[12],wy=M[5]*h+M[13],wz=M[6]*h+M[14],iw=1/(VE[3]*wx+VE[7]*wy+VE[11]*wz+VE[15]),x=((VE[0]*wx+VE[4]*wy+VE[8]*wz+VE[12])*iw*.5+.5)*IW,y=(-(VE[1]*wx+VE[5]*wy+VE[9]*wz+VE[13])*iw*.5+.5)*IH,z=(VE[2]*wx+VE[6]*wy+VE[10]*wz+VE[14])*iw;if(z>1||x<-40||y<-40||x>IW+40||y>IH+40)continue;const e=h?5:6;const b={left:x-e,right:x+e,top:y-e,bottom:y+e};dotB.push(b);gAdd(DG,b)}}
   const ovl=(r,q)=>r.left<q.right&&r.right>q.left&&r.top<q.bottom&&r.bottom>q.top;
-  secc.forEach((R,i)=>{const r=rs2[i];if(!r.width){ops.push([R.el,'off',false]);return}
+  secc.forEach((R,i)=>{const r=rs2[i];if(!r.width){if(!r.offs)ops.push([R.el,'off',false]);return}
     const cs=R.el._cands||[];_wp.copy(R.obj.position);R.par.localToWorld(_wp);const a0=pr(_wp);let ok=null;
     for(const c of (cs.length?cs:[R.obj.position]).slice(0,1))  /* giro 1063 (Pietro: «non voglio che i nomi dei settori continuino a spostarsi»): posto fisso, il migliore; se è coperto il nome si nasconde */{_wp.copy(c);R.par.localToWorld(_wp);const a=pr(_wp),dx=a[0]-a0[0],dy=a[1]-a0[1];
-      const q={left:r.left+dx,right:r.right+dx,top:r.top+dy,bottom:r.bottom+dy};if(!boxes.some(b=>ovl(q,b))&&!dotB.some(b=>ovl(q,b))){ok=[c,q];break}}
+      const q={left:r.left+dx,right:r.right+dx,top:r.top+dy,bottom:r.bottom+dy};if(!gHit(BG,q,0,0)&&!gHit(DG,q,0,0)){ok=[c,q];break}}
     if(ok&&ok[0]!==R.obj.position&&!ok[0].equals(R.obj.position)){R.obj.position.copy(ok[0]);pend=true}
-    ops.push([R.el,'off',!ok]);if(ok)boxes.push(ok[1])});
+    ops.push([R.el,'off',!ok]);if(ok)bAdd(ok[1])});
   for(const [el,c,v] of ops)if(el.classList.contains(c)!==v)el.classList.toggle(c,v)}
 
 // ---- schede
@@ -4301,7 +4421,7 @@ function labPick(so){if(sysMode)return;if(so.s.open&&SYS[so.s.id]&&pinned===so){
 const rIsLeg=r=>r.tier==='legends';
 const rKind=r=>r.name.startsWith('Iperrotta ')?'Collegamento iperspaziale':r.name==='Collegamenti del Moddell'?'Collegamenti iperspaziali':r.major?'Rotta iperspaziale principale':'Rotta iperspaziale secondaria';
 function showRouteCard(name,names){const r=DATA.routes.find(x=>x.name===name);if(!r)return;const L=(DATA.routeLore||{})[name]||{};
-  const col=routeCol(r).getStyle();panel.classList.remove('idle','xo');panel.classList.add('rc');panel.style.setProperty('--rcol',col);
+  const col=routeCol(r).getStyle();panel.classList.remove('idle','xo','ap');panel.classList.add('rc');panel.style.setProperty('--rcol',col);
   const lore=(L.lore||[]).length?L.lore.map(t=>`<p class="d">${esc(t)}</p>`).join(''):`<p class="d none">Nessuna storia registrata per questa rotta.</p>`;
   const stops=(L.stops||[]).filter(Boolean),byName=new Map(sysObjs.map(so=>[so.s.name,so]));
   /* giro 1146 (Pietro: «i tasti delle tappe dopo un po' non sono premibili»): le tappe col nome del pianeta (Corellia, Hosnian Prime, Onderon…) aprono il loro sistema; quelle fuori dalle regioni disegnate restano testo */
@@ -4316,27 +4436,66 @@ function showRouteCard(name,names){const r=DATA.routes.find(x=>x.name===name);if
   panel.querySelectorAll('[data-rt]').forEach(b=>b.onclick=e=>{e.stopPropagation();pinned={route:b.dataset.rt,names};showCard(pinned)});
   panel.querySelectorAll('[data-st]').forEach(b=>b.onclick=e=>{e.stopPropagation();const so=byName.get(b.dataset.st);if(so)qGo({t:'sys',name:so.s.name,so})})}
 function lgFold(){if(innerWidth<=1100)document.querySelectorAll('.era-lg.open').forEach(x=>{x.classList.remove('open');const h=x.querySelector('h3');if(h)h.setAttribute('aria-expanded','false')})}  // giro 1480: scheda e legenda non si sovrappongono
-function showFullCard(o){panel.classList.toggle('hov',!!o&&o!==pinned);lgFold();const s=o.s,C=CARDS[s.id];if(!C){showCard(o);return}panel.classList.remove('idle','shut');panel.classList.remove('xo','rc');
-  panel.classList.toggle('xo',!!(s.open&&SYS[s.id]));panel.innerHTML=`<div class="k">${esc(s.open&&SYS[s.id]?'Sistema esplorabile':C.kind||s.kind||'Sistema')}</div><div class="n">${esc(s.name)}</div>${aur(C.url,s.name)}${s.open&&SYS[s.id]?'<button class="chip enter">Entra nel sistema</button>':''}${eraBlock(s)}${C.desc?C.desc.split(/\n\s*\n/).map(q=>`<p class="d">${esc(q)}</p>`).join(''):''}${info3(C.info)}${C.note?`<p class="d" style="opacity:.72;font-size:.92em">${esc(C.note)}</p>`:''}${(C.bodies||[]).length?`<div class="k sub">Corpi del sistema</div>${C.bodies.map(b=>`<p class="d"><b>${esc(b.name)}</b>${b.kind?` · ${esc(b.kind)}`:''}${b.desc?` — ${esc(b.desc)}`:''}</p>`).join('')}`:''}`}
+/* giro 1563 (Pietro: «troppe cose ripetitive, un layout che non mi convince: sistema in modo più chiaro e più d'impatto le schede a livello galassia senza cambiare troppo lo stile»):
+   una sola scheda per tutti i sistemi della galassia. Intestazione: tipo, nome, aurebesh, riga di posizione (settore · regione · quadrante), tasto Entra.
+   Poi l'era, la descrizione (il primo paragrafo in evidenza), i dati in tre gruppi senza doppioni (Nello spazio, Ambiente, Abitanti: niente
+   regione/settore/quadrante ripetuti, niente «Non catalogate», specie unite, corpi una volta sola e senza descrizioni), le Apparizioni e in fondo
+   «Posizione stimata». Il passaggio del cursore mostra la versione breve (posizione, prima frase, rotte); il clic quella completa. */
+const REGN=s=>s.hutt?'Spazio Hutt':s.wild?'Spazio Selvaggio':s.unk?'Regioni Ignote':s.outer?'Orlo Esterno':s.mid?'Orlo Intermedio':s.core?'Mondi del Nucleo':s.col?'Colonie':s.inn?'Orlo Interno':s.exp?'Regione di Espansione':'';
+function sysRoutes(o,s){/* giro 1323: scali delle sole fonti Legends e rotte terziarie Legends segnati */const h=hubAt(s.x,s.y),lg=h&&h.lroutes?[...h.lroutes]:[],rs=[...new Set(o.routes||[])].map(n=>{const r=DATA.routes.find(q=>q.name===n);return esc(n)+(r&&r.lsids&&r.lsids.includes(s.id)?' (scalo Legends)':'')}).concat(lg.map(n=>esc(n)+' (rotta Legends)'));return rs}
+const G_SPACE=/^(Stelle|Corpi in orbita|Lune|Pianeta|Stazioni|Stazioni spaziali|Stazioni in orbita.*|Asteroidi|Campi di asteroidi|Altri oggetti|Nebulos[ae]|Comete|Sistema|Durata dell’anno|Dove|Posizione)$/;
+const G_SKIP=/^(Regione|Settore|Sottosettore|Griglia galattica|Macroregione|Rotte)$/;
+const NRMW=t=>String(t).toLowerCase().normalize('NFD').replace(/[^a-z]/g,'').slice(0,5);
+function galFacts(o,s,C){const I=(C&&C.info)||{},sp=[],env=[],peo=[],seen=new Set(),put=(G,a,b)=>{if(!b||seen.has(a))return;seen.add(a);G.push([a,b])};
+  const mac=s.mac&&MACN[s.mac]||((I.astro||[]).find(q=>q[0]==='Macroregione')||[])[1];if(mac)put(sp,'Macroregione',mac);
+  if(ERA==='hr'&&s.hrl)put(sp,'Alta Repubblica',s.hrl);
+  const rs=sysRoutes(o,s);if(rs.length){seen.add('Rotte');sp.push(['Rotte',rs.join(', '),1])}else{const r=((I.astro||[]).find(q=>q[0]==='Rotte')||[])[1];if(r)put(sp,'Rotte',r)}
+  for(const [a,b] of [...(I.astro||[]),...(I.fisiche||[])]){if(G_SKIP.test(a))continue;if(G_SPACE.test(a))put(sp,a==='Pianeta'?'Corpi in orbita':a,b);else put(env,a,b)}
+  if(!['Corpi in orbita','Lune'].some(k=>seen.has(k))&&C&&(C.bodies||[]).length)put(sp,'Corpi in orbita',C.bodies.map(b=>b.name).join(', '));
+  for(let i=sp.length-1;i>=0;i--){const [a,b]=sp[i];if((a==='Lune'&&seen.has('Corpi in orbita'))||(a==='Stelle'&&/^1\b/.test(String(b)))||(a==='Corpi in orbita'&&NRMW(b)===NRMW(s.name)&&!/[,—]/.test(b)))sp.splice(i,1)}
+  {const cp=(sp.find(q=>q[0]==='Corpi in orbita')||[])[1];if(cp)for(let i=sp.length-1;i>=0;i--){const [a,b]=sp[i];if(/^(Asteroidi|Campi di asteroidi|Stazioni|Stazioni spaziali|Stazioni in orbita.*|Altri oggetti|Comete|Lune)$/.test(a)&&String(b).split(/\s*[,—]\s*/).every(x=>!x||cp.includes(x.replace(/^\d+\s*\(|\)$/g,''))))sp.splice(i,1)}}
+  const S=I.sociali||[],nat=[];for(const [a,b] of S)if(/^(Specie native|Nativi|Mondo natale di)$/.test(a))for(const x of String(b).split(/,\s*/))if(x&&!nat.some(y=>NRMW(y)===NRMW(x)))nat.push(x);
+  if(nat.length)put(peo,'Specie native',nat.join(', '));for(const [a,b] of S){if(/^(Specie native|Nativi|Mondo natale di)$/.test(a))continue;put(peo,a,b)}
+  const grp=(t,G)=>G.length?`<div class="grp"><div class="k sub">${t}</div><dl>${G.map(([a,b,h])=>`<dt>${esc(a)}</dt><dd>${h?b:esc(b)}</dd>`).join('')}</dl></div>`:'';
+  /* giro 1565 (Pietro: «le informazioni dei pianeti nella scheda sistema non hanno senso; per gli esplorabili sono già dentro; per i non esplorabili deve capirsi quali sono del sistema e quali del pianeta»):
+     esplorabili: solo i dati del sistema; non esplorabili: «Il sistema» e un gruppo col nome del pianeta (ambiente e abitanti) */
+  /* giro 1566 (Pietro: «non serve il titolo "Il sistema", è già indicato sopra: basta la descrizione e le informazioni; sotto una sezione "Oggetti in orbita" con l'elenco dei pianeti e le informazioni di ciascuno»):
+     i dati del sistema subito sotto la descrizione, senza titolo; nei non esplorabili segue «Oggetti in orbita», un elemento per corpo (nome, tipo, descrizione; il corpo principale con i suoi dati) */
+  const dlx=G=>G.length?`<dl class="sd">${G.map(([a,b,h])=>`<dt>${esc(a)}</dt><dd>${h?b:esc(b)}</dd>`).join('')}</dl>`:'';
+  if(s.open&&SYS[s.id])return dlx(sp);
+  const B=(C&&C.bodies)||[],KN=b=>!b.kind||/^Oggetto/.test(b.kind)?'Corpo celeste':b.kind,ED=env.concat(peo),cl=t=>(t||'').replace(/\s*\(?aspetto stimato\)?\.?/gi,'').trim();
+  const pb=B.find(b=>NRMW(b.name)===NRMW(s.name))||(B.length===1?B[0]:null)||B.find(b=>/^(Pianeta|Oggetto)/.test(b.kind||''))||B[0]||null;
+  let items=B.map(b=>({n:b.name,k:KN(b),d:cl(b.desc),D:b===pb?ED:[]}));
+  if(!items.length&&ED.length){const cp=([...(I.fisiche||[]),...(I.astro||[])].find(q=>/^(Corpi in orbita|Pianeta)$/.test(q[0]))||[])[1];items=[{n:cp&&!/[,—(]/.test(cp)?cp:s.name,k:'',d:'',D:ED}]}
+  const ob=items.length?`<div class="grp orb"><div class="k sub">Oggetti in orbita</div>${items.map(x=>`<div class="ob"><div class="obn">${esc(x.n)}${x.k?`<span class="obk">${esc(x.k)}</span>`:''}</div>${x.d?`<p class="d">${esc(x.d)}</p>`:''}${x.D.length?`<dl>${x.D.map(([a,v])=>`<dt>${esc(a)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`:''}</div>`).join('')}</div>`:'';
+  /* giro 1570: con l'elenco dei corpi niente righe doppie (Asteroidi, Stazioni, Lune… già in «Oggetti in orbita») */
+  return dlx(B.length?sp.filter(q=>!/^(Corpi in orbita|Pianeta|Lune|Asteroidi|Campi di asteroidi|Stazioni|Stazioni spaziali|Stazioni in orbita.*|Altri oggetti|Comete)$/.test(q[0])):items.length?sp.filter(q=>q[0]!=='Corpi in orbita'):sp)+ob}
+function galCard(o,full){const s=o.s,X=!!(s.open&&SYS[s.id]),C=CARDS[s.id]||SYS[s.id]||null;
+  panel.classList.remove('idle','shut','rc');panel.classList.toggle('xo',X||!!s.soon);panel.classList.toggle('ap',!!(s.ap&&!X&&!s.soon));
+  const sec=(s.hutt||!s.sector||/^non-catalogato/.test(s.sector)||coreName[s.sector]==='Nessuno')?'':(secName[s.sector]||coreName[s.sector]||s.sector);
+  const loc=[sec&&'Settore '+sec,s.sub&&'Sottosettore '+s.sub,REGN(s),s.grid&&'Quadrante '+s.grid].filter(Boolean).map(esc).join(' · ')+(s.exact||s.stop?'':' · Posizione stimata');  /* giro 1565: «posizione stimata» in alto con regione e quadrante */
+  const P=(C&&C.desc?C.desc.split(/\n\s*\n/).map(q=>q.trim()).filter(Boolean):[]);
+  const head=`<div class="k">${esc(X?'Sistema esplorabile':(CARDS[s.id]&&CARDS[s.id].kind)||s.kind||'Sistema')}</div><div class="n">${esc(s.name)}</div>${aur(C&&C.url,s.name)}${loc?`<div class="loc">${loc}</div>`:''}${X?'<button class="chip enter">Entra nel sistema</button>':''}`;
+  const pos='';
+  if(!full){const lead=P.length?(P[0].match(/^.{40,}?[.!?](?=\s|$)/)||[P[0]])[0]:'',rs=sysRoutes(o,s);
+    panel.innerHTML=head+eraBlock(s)+(lead?`<p class="d lead">${esc(lead)}</p>`:'')+(rs.length?`<dl><dt>Rotte</dt><dd>${rs.join(', ')}</dd></dl>`:'')+pos;return}
+  panel.innerHTML=head+eraBlock(s)+P.map((q,i)=>`<p class="d${i?'':' lead'}">${esc(q)}</p>`).join('')+galFacts(o,s,C)+(C&&C.note?`<p class="d note">${esc(C.note)}</p>`:'')+apBlock(s)+pos}
+function showFullCard(o){panel.classList.toggle('hov',!!o&&o!==pinned);lgFold();const s=o.s;if(s.corr||!(CARDS[s.id]||SYS[s.id])){showCard(o);return}galCard(o,true)}
 function showCard(o){panel.classList.toggle('hov',!!o&&o!==pinned);  /* giro 1540 (Pietro: «se il sistema sta dove compare la scheda, la scheda sfarfalla»): la scheda aperta dal solo passaggio del cursore non prende il cursore (ci passa attraverso); diventa cliccabile quando è fissata */
-  panel.classList.remove('rc','shut');if(o&&o.route){showRouteCard(o.route,o.names);return}panel.classList.toggle('idle',!o);panel.classList.toggle('xo',!!(o&&o.s&&o.s.open&&SYS[o.s.id]));  /* giro 1058: scheda gialla per i sistemi esplorabili */if(!o){panel.innerHTML='<div class="hint">Passa sopra un sistema per leggerne la scheda. Clic per fissarla.</div>';return}
+  panel.classList.remove('rc','shut','ap');if(o&&o.route){showRouteCard(o.route,o.names);return}panel.classList.toggle('idle',!o);panel.classList.toggle('xo',!!(o&&o.s&&(o.s.open&&SYS[o.s.id]||o.s.soon)));if(!o){panel.innerHTML='<div class="hint">Passa sopra un sistema per leggerne la scheda. Clic per fissarla.</div>';return}
   const s=o.s;if(s.corr){panel.innerHTML=`<div class="k">Corridoio iperspaziale</div><div class="n">${s.name}</div>${aur(null,s.name)}<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attraversarla</dd><dt>Tracciato</dt><dd>Stimato</dd></dl>`;return}
-  if(s.bh&&CARDS[s.id]){showFullCard(o);return}  /* giro 1147: i buchi neri mostrano la loro scheda completa */
-  panel.innerHTML=`<div class="k">${s.open?'Sistema esplorabile':s.kind}</div><div class="n">${s.name}</div>${aur(SYS[s.id]&&SYS[s.id].url,s.name)}${s.open&&SYS[s.id]?'<button class="chip enter">Entra nel sistema</button>':''}${eraBlock(s)}<dl>
-  ${(s.hutt||!s.sector||/^non-catalogato/.test(s.sector)||coreName[s.sector]==='Nessuno')?'':`<dt>Settore</dt><dd>${secName[s.sector]||coreName[s.sector]||s.sector}</dd>`}${s.hutt?'<dt>Regione</dt><dd>Spazio Hutt</dd>':s.wild?'<dt>Regione</dt><dd>Spazio Selvaggio</dd>':s.unk?'<dt>Regione</dt><dd>Regioni Ignote</dd>':s.outer?'<dt>Regione</dt><dd>Orlo Esterno</dd>':s.mid?'<dt>Regione</dt><dd>Orlo Intermedio</dd>':s.core?'<dt>Regione</dt><dd>Mondi del Nucleo</dd>':s.col?'<dt>Regione</dt><dd>Colonie</dd>':s.inn?'<dt>Regione</dt><dd>Orlo Interno</dd>':s.exp?'<dt>Regione</dt><dd>Regione di Espansione</dd>':''}${s.mac&&MACN[s.mac]?`<dt>Macroregione</dt><dd>${MACN[s.mac]}</dd>`:''}${ERA==='hr'&&s.hrl?`<dt>Alta Repubblica</dt><dd>${s.hrl}</dd>`:''}<dt>Quadrante</dt><dd>${s.grid||'—'}</dd>
-  ${s.sub?`<dt>Sottosettore</dt><dd>${s.sub}</dd>`:''}
-  ${(()=>{/* giro 1323: scali delle sole fonti Legends e rotte terziarie Legends segnati */const h=hubAt(s.x,s.y),lg=h&&h.lroutes?[...h.lroutes]:[],rs=[...new Set(o.routes)].map(n=>{const r=DATA.routes.find(q=>q.name===n);return esc(n)+(r&&r.lsids&&r.lsids.includes(s.id)?' (scalo Legends)':'')}).concat(lg.map(n=>esc(n)+' (rotta Legends)'));return rs.length?`<dt>Rotte</dt><dd>${rs.join(', ')}</dd>`:''})()}
-  ${s.exact||s.stop?'':'<dt>Posizione</dt><dd>Stimata</dd>'}</dl>`}  /* giro 1483 (Pietro: «lascerei solo "posizione stimata"», «Punto della DK via») */
+  if(s.bh&&CARDS[s.id]){galCard(o,true);return}  /* giro 1147: i buchi neri mostrano la loro scheda completa */
+  galCard(o,o===pinned)}
 // giro 1086 (Pietro: «non riesco ad aprire Galitan, mi seleziona i detriti»): nel sistema hanno la precedenza i corpi visibili
 // (pianeti, lune, stelle) sui volumi invisibili di fasce e campi di detriti
 let sysPhase=null;
 panel.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ph]');if(b){e.stopPropagation();setSysPhase(b.dataset.ph)}});
 function setSysPhase(ph){sysPhase=ph;if(!sysGrp)return;for(const o of sysGrp.children){if(!o.userData.ph)continue;const on=o.userData.ph===ph;o.visible=on;o.traverse(x=>{if(x.isCSS2DObject){x.visible=on;if(x.element)x.element.style.display=on?'':'none'}})}
   panel.querySelectorAll('[data-ph]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.ph===ph))}
-function sysHit(){const hs=ray.intersectObjects(sysPick,false).filter(q=>{for(let o=q.object;o;o=o.parent)if(o.visible===false)return false;return true});return hs.find(q=>q.object.material&&q.object.material.visible!==false&&!(q.object.userData.body&&q.object.userData.body.belt))||hs[0]}
+function sysHit(){const hs=ray.intersectObjects(sysPick,false).filter(q=>{if(q.object.userData.body&&q.object.userData.body.nocard)return false;for(let o=q.object;o;o=o.parent)if(o.visible===false)return false;return true});  /* giro 1561: i corpi senza scheda (nocard) non si aprono */return hs.find(q=>q.object.material&&q.object.material.visible!==false&&!(q.object.userData.body&&q.object.userData.body.belt))||hs[0]}
 const _fw=new T.Vector3(),_fs=new T.Vector3();const ray=new T.Raycaster(),mouse=new T.Vector2();let downAt=null;
 // giro 1063: se non c'è un sistema sotto il cursore, la rotta (in un tratto a strisce comune, la prima del gruppo; ripremendo, la successiva)
-const routeHit=()=>{const h=ray.intersectObjects(routePick.filter(m=>m.parent.visible&&m.material.opacity>.2),false)[0];if(!h)return null;const ns=h.object.userData.route;
+const routeHit=()=>{const h=ray.intersectObjects(routePick.filter(m=>{for(let q=m.parent;q;q=q.parent)if(!q.visible)return false;return true}).filter(m=>m.material.opacity>.2),false)[0];if(!h)return null;const ns=h.object.userData.route;
   const cur=pinned&&pinned.route&&ns.includes(pinned.route)?ns[(ns.indexOf(pinned.route)+1)%ns.length]:ns[0];return {route:cur,names:ns}};
 let routeHover=null;
 renderer.domElement.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;mouse.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(mouse,camera);
@@ -4408,8 +4567,8 @@ const QI=[];
   const seen=new Set();
   for(const [sid,V] of Object.entries(SYS)){const so=soById.get(sid);if(!so)continue;const sn=so.s.name;
     for(const st of V.stars||[])if(!st.minor&&st.name&&!/non catalogata/i.test(st.name)&&NRM(st.name)!==NRM(sn))QI.push({t:'body',name:st.name,so,star:1,m:'Stella del sistema '+sn});
-    for(const b of V.bodies||[]){if(!b.minor&&b.name){QI.push({t:'body',name:b.name,so,body:b.name,m:(b.kind||'Corpo')+' del sistema '+sn});seen.add(sid+'|'+NRM(b.name))}
-      for(const mo of b.moons||[])if(!mo.minor&&mo.name){QI.push({t:'body',name:mo.name,so,body:mo.name,parent:b.name,m:(mo.kind||'Luna')+' di '+b.name+', sistema '+sn});seen.add(sid+'|'+NRM(mo.name))}}}
+    for(const b of V.bodies||[]){if(!b.minor&&b.name&&!b.nocard){QI.push({t:'body',name:b.name,so,body:b.name,m:(b.kind||'Corpo')+' del sistema '+sn});seen.add(sid+'|'+NRM(b.name))}
+      for(const mo of b.moons||[])if(!mo.minor&&mo.name&&!mo.nocard){QI.push({t:'body',name:mo.name,so,body:mo.name,parent:b.name,m:(mo.kind||'Luna')+' di '+b.name+', sistema '+sn});seen.add(sid+'|'+NRM(mo.name))}}}
   for(const [sid,C] of Object.entries(CARDS)){const so=soById.get(sid);if(!so)continue;const sn=so.s.name;
     for(const b of C.bodies||[])if(b.name&&NRM(b.name)!==NRM(sn)&&!seen.has(sid+'|'+NRM(b.name)))QI.push({t:'body',name:b.name,so,m:(b.kind||'Corpo')+' del sistema '+sn})}
   for(const x of DATA.coreSectors||[])if(!x.nc&&x.name)QI.push({t:'sec',name:x.name,pts:x.parts,m:'Settore'});
@@ -4439,11 +4598,21 @@ function qMove(d){if(!qList.length)return;qSel=(qSel+d+qList.length)%qList.lengt
   const li=qRes.querySelector('#qo'+qSel);if(li)li.scrollIntoView({block:'nearest'});qEl.setAttribute('aria-activedescendant','qo'+qSel)}
 function qClose(){qRes.hidden=true;qEl.setAttribute('aria-expanded','false');qBox.classList.remove('open')}
 qEl.addEventListener('input',qDraw);qEl.addEventListener('focus',()=>{if(qEl.value)qDraw()});
+/* giro 1549 (Pietro, telefono: «i risultati più in basso finiscono sotto la tastiera: altezza massima e scorrimento fino in fondo; scorrendo a volte
+   si è mossa la mappa sotto»; «nella barra scrivi solo Cerca»): la tendina arriva al massimo fino al bordo della tastiera (visualViewport) e scorre;
+   lo scorrimento resta nella tendina (in cima e in fondo non passa alla pagina né alla mappa) */
+{const fitQ=()=>{if(!isPhone()){qRes.style.maxHeight='';return}if(qRes.hidden)return;const vv=window.visualViewport,bot=vv?vv.offsetTop+vv.height:innerHeight,t=qRes.getBoundingClientRect().top;qRes.style.maxHeight=Math.max(96,Math.round(bot-t-10))+'px'};
+  qEl.addEventListener('input',fitQ);qEl.addEventListener('focus',()=>setTimeout(fitQ,0));if(window.visualViewport){visualViewport.addEventListener('resize',fitQ);visualViewport.addEventListener('scroll',fitQ)}addEventListener('resize',fitQ);
+  let ly=0;qRes.addEventListener('touchstart',e=>{ly=e.touches[0].clientY;e.stopPropagation()},{passive:true});
+  qRes.addEventListener('touchmove',e=>{e.stopPropagation();const y=e.touches[0].clientY,dy=y-ly;ly=y;const top=qRes.scrollTop<=0,end=qRes.scrollTop+qRes.clientHeight>=qRes.scrollHeight-1;if((dy>0&&top)||(dy<0&&end)||qRes.scrollHeight<=qRes.clientHeight)e.preventDefault()},{passive:false});
+  qBox.addEventListener('touchmove',e=>{if(!qRes.contains(e.target))e.preventDefault()},{passive:false});
+  const ph=()=>{qEl.placeholder=isPhone()?'Cerca':'Cerca sistemi, pianeti, settori, rotte'};ph();matchMedia('(max-width:700px)').addEventListener('change',ph)}
+
 qEl.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();qMove(1)}else if(e.key==='ArrowUp'){e.preventDefault();qMove(-1)}
   else if(e.key==='Enter'){e.preventDefault();if(qSel>=0)qGo(qList[qSel])}else if(e.key==='Escape'){e.stopPropagation();qEl.value='';qClose();qEl.blur()}});
 qRes.addEventListener('pointerdown',e=>e.preventDefault());
 qRes.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)qGo(qList[+li.dataset.i])});
-document.getElementById('q-open').onclick=()=>{qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
+document.getElementById('q-open').onclick=()=>{if(isPhone()&&qBox.classList.contains('open')){qClose();qEl.blur();return}{const c=document.querySelector('.top .chips');if(c&&isPhone())qBox.style.setProperty('--sw',Math.round(qBox.getBoundingClientRect().right-c.getBoundingClientRect().left)+'px')}qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
 qEl.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement!==qEl){qRes.hidden=true;qEl.setAttribute('aria-expanded','false');if(!qEl.value)qBox.classList.remove('open')}},150));
 addEventListener('pointerdown',e=>{if(qBox.classList.contains('open')&&!qBox.contains(e.target))qClose()},true);
 // inquadra un insieme di punti della carta mantenendo la direzione da cui si guarda
@@ -4515,7 +4684,7 @@ const rot=document.getElementById('v-rot');rot.onclick=()=>{controls.autoRotate=
 /* giro 1541 (prova prestazioni): i segni dei sistemi (pallino, alone, anello a terra, asta) erano ~2.500 oggetti disegnati uno per uno.
    Restano nella scena come prima (posizioni, salita con lo zoom, comparsa per distanza, tutto come ora) ma non si disegnano: li
    disegnano poche copie «a istanze» (una per forma e materiale) che prima di ogni fotogramma ne copiano posizione e visibilità. */
-const INST=[];const _ivis=o=>{for(let q=o;q;q=q.parent){if(!q.visible)return false;if(q===scene)return true}return false};
+const INST=[];let instDirty=true,instT=0;const _ivis=o=>{for(let q=o;q;q=q.parent){if(!q.visible)return false;if(q===scene)return true}return false};
 {const groups=new Map();
   for(const so of sysObjs)for(const o of so.grp.children){if(!(o.isMesh||o.isSprite||o.isLine)||o.isLineSegments||!o.material||o.material.visible===false||o.material.isShaderMaterial||o.renderOrder!==0||o.onBeforeRender!==T.Object3D.prototype.onBeforeRender||o.material.onBeforeCompile!==T.Material.prototype.onBeforeCompile)continue;
     const k=(o.isSprite?'S':o.isLine?'L':'M')+'|'+(o.isLine?'':o.geometry.uuid)+'|'+o.material.uuid;let L=groups.get(k);if(!L)groups.set(k,L=[]);L.push(o)}
@@ -4536,9 +4705,9 @@ function instSync(){for(const E of INST){const L=E.L;let n=0;  /* solo i segni v
   const im=E.inst;for(let i=0;i<L.length;i++){const o=L[i];if(_ivis(o))im.setMatrixAt(n++,o.matrixWorld)}im.count=n;im.visible=n>0;im.instanceMatrix.needsUpdate=true}}
 scene.autoUpdate=false;
 const composer=(()=>{const pr=renderer.getPixelRatio();if(!(renderer.capabilities.isWebGL2&&T.WebGLMultisampleRenderTarget))return new T.EffectComposer(renderer);
-  const rt=new T.WebGLMultisampleRenderTarget(innerWidth*pr,innerHeight*pr,{minFilter:T.LinearFilter,magFilter:T.LinearFilter,format:T.RGBAFormat});rt.samples=4;rt.texture.name='EffectComposer.rt1';
+  const rt=new T.WebGLMultisampleRenderTarget(innerWidth*pr,innerHeight*pr,{minFilter:T.LinearFilter,magFilter:T.LinearFilter,format:T.RGBAFormat});rt.samples=matchMedia('(pointer:coarse)').matches?2:4;rt.texture.name='EffectComposer.rt1';  /* giro 1554: sul telefono bordi lisci con 2 campioni invece di 4 */
   const c=new T.EffectComposer(renderer,rt);c.setPixelRatio(pr);c.setSize(innerWidth,innerHeight);return c})();composer.addPass(new T.RenderPass(scene,camera));
-const bloom=new T.UnrealBloomPass(new T.Vector2(innerWidth,innerHeight),.42,.3,.86);composer.addPass(bloom);{const bs=bloom.setSize.bind(bloom);bloom.setSize=(w,h)=>bs(Math.min(w,innerWidth),Math.min(h,innerHeight));bloom.setSize(innerWidth*renderer.getPixelRatio(),innerHeight*renderer.getPixelRatio())}  /* giro 1465: bagliore calcolato a risoluzione 1× (è sfocato comunque) */
+const bloom=new T.UnrealBloomPass(new T.Vector2(innerWidth,innerHeight),.42,.3,.86);composer.addPass(bloom);{const bs=bloom.setSize.bind(bloom),BK=matchMedia('(pointer:coarse)').matches?.75:1;  /* giro 1548 (PROVA): sul telefono il bagliore si calcola al 75% (è sfocato comunque) */bloom.setSize=(w,h)=>bs(Math.round(Math.min(w,innerWidth)*BK*(window.AQBK||1)),Math.round(Math.min(h,innerHeight)*BK*(window.AQBK||1)));bloom.setSize(innerWidth*renderer.getPixelRatio(),innerHeight*renderer.getPixelRatio())}  /* giro 1465: bagliore calcolato a risoluzione 1× (è sfocato comunque) */
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;fitCam();renderer.setSize(innerWidth,innerHeight);composer.setSize(innerWidth,innerHeight);labelR.setSize(innerWidth,innerHeight);pend=true});
 
 // ---- animazione: impulsi lungo le rotte, tremolio dell'ologramma, rotazione lenta
@@ -4557,56 +4726,80 @@ let nebK='',nebFull=0,nebOn=0,farK=null,cullK='',nCull=0;const CULL=[];const _bx
 function cullHolo(){const c=camera.position,k=c.x.toFixed(1)+','+c.y.toFixed(1)+','+c.z.toFixed(1)+','+controls.target.x.toFixed(1)+','+controls.target.z.toFixed(1)+','+holo.children.length;if(k===cullK)return;cullK=k;nCull=0;CULL.length=0;
   for(const o of holo.children){if(o.isCSS2DObject)continue;if(o._bs===undefined){_bx.setFromObject(o);o._bs=_bx.isEmpty()?null:_bx.getBoundingSphere(new T.Sphere());if(o._bs)o._bs.radius+=3}
     const cl=!!o._bs&&!_frus.intersectsSphere(o._bs);if(cl){nCull++;CULL.push(o)}o._cull=cl}}
-let cluK=null;function cluLOD(dist){const h=cluK?dist>400:dist>430;if(h===cluK)return;cluK=h;for(const so of sysObjs){const s=so.s;if(s.clu||s.neb||s.bh||s.ns||s.sn||s.well||s.pclu||s.wreck||s.poi||s.station)for(const o of so.grp.children)if(!o.isCSS2DObject&&!(o.material&&o.material.visible===false))o.visible=!h}for(const o of OBJX)o.visible=!h}  // giro 1465 (Pietro: «anche per i cluster… anzi per tutti gli oggetti»): a zoom minimo niente ammassi, buchi neri, pulsar, supernove, pozzi, relitti, pianeti, punti d'interesse, stazioni, campi di asteroidi, corridoi
-function farLOD(dist){const far=farK?dist>350:dist>380;if(far===farK)return;farK=far;for(const g of hubGrps)g.visible=!far;for(const p of pulses)p.visible=!far;for(const f of flows)if(f.m)f.m.visible=!far}  // giro 1465: da lontano niente pallini delle tappe né impulsi
+let cluK=null;function cluLOD(dist){const h=cluK?dist>400:dist>430;if(h===cluK)return;cluK=h;instDirty=true;for(const so of sysObjs){const s=so.s;if(s.clu||s.neb||s.bh||s.ns||s.sn||s.well||s.pclu||s.wreck||s.poi||s.station)for(const o of so.grp.children)if(!o.isCSS2DObject&&!(o.material&&o.material.visible===false))o.visible=!h}for(const o of OBJX)o.visible=!h}  // giro 1465 (Pietro: «anche per i cluster… anzi per tutti gli oggetti»): a zoom minimo niente ammassi, buchi neri, pulsar, supernove, pozzi, relitti, pianeti, punti d'interesse, stazioni, campi di asteroidi, corridoi
+let flowK=null;function farLOD(dist){{const ff=flowK?dist>230:dist>250;if(ff!==flowK){flowK=ff;for(const f of flows)if(f.m)f.m.visible=!ff}}  /* giro 1554 (Pietro): le scie di luce delle rotte compaiono più da vicino (250 invece di 380) */
+  const far=farK?dist>350:dist>380;if(far===farK)return;farK=far;instDirty=true;HUBI.visible=!far;for(const g of hubGrps)g.visible=!far;for(const p of pulses)p.visible=!far}  // giro 1465: da lontano niente pallini delle tappe né impulsi
 const _ng=new Map();
 function nebLOD(dist){const tg=controls.target,k=Math.round(dist*2)+'|'+Math.round(tg.x)+'|'+Math.round(tg.z)+'|'+NEBL.length;if(k===nebK)return;nebK=k;
-  const sm=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)},fade=1-sm((dist-380)/50),near=dist<=200,R=Math.max(60,dist*1.1);nebFull=0;nebOn=0;
+  const sm=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)},fade=1-sm((dist-380)/50),near=dist<=200&&AQ.lv<4,R=Math.max(60,dist*1.1);nebFull=0;nebOn=0;
   for(const e of NEBL){if(fade<=.001){e.mesh.visible=false;continue}
     let full=false;if(near){let d=_ng.get(e.grp);if(d===undefined){e.grp.getWorldPosition(_av);d=_av.clone();_ng.set(e.grp,d)}full=Math.hypot(d.x-tg.x,d.z-tg.z)<R}
     if(e.v||e.L===0){e.mesh.visible=true;e.m.uniforms.op.value=(e.v||full?e.op0:Math.min(1,e.op0*1.35))*fade;nebOn++}
     else{e.mesh.visible=full;if(full){e.m.uniforms.op.value=e.op0*fade;nebOn++}}
     if(full&&e.L===0)nebFull++}
   for(const p of NEBP)p.visible=fade>.5&&dist<=250}
+/* giro 1555 (Pietro: «non c'è modo di ottimizzare a seconda del dispositivo?»): qualità adattiva. Mentre si usa la mappa si misura il
+   tempo fra un fotogramma e l'altro; se per ~45 fotogrammi la media supera 40 ms (sotto 25 al secondo) si scende di un gradino:
+   1 risoluzione ×0,83 · 2 risoluzione 1× · 3 bagliore a metà · 4 bagliore spento e nebulose con meno strati · 5 bordi lisci spenti
+   (solo dopo il bagliore: senza bordi lisci le linee sottili accese dal bagliore si vedrebbero molto di più) · 6 nomi ricontrollati più di rado durante il movimento (ogni 0,4 s). Non si risale durante la visita; il gradino si ricorda su quel dispositivo e alla visita dopo si
+   riparte da un gradino più su (così, se il telefono va meglio, la qualità torna piano piano) */
+const AQ={lv:0,max:6,win:[],t0:performance.now(),lastCh:0,avg:0};
+function aqApply(lv){AQ.lv=lv;
+  PR_FULL=lv>=2?Math.min(PR_BASE,1):lv>=1?Math.max(1,Math.round(PR_BASE*.83*4)/4):PR_BASE;PR_LOW=Math.min(PR_FULL,1.5);
+  const pr=prMov?PR_LOW:PR_FULL;if(renderer.getPixelRatio()!==pr){renderer.setPixelRatio(pr);composer.setPixelRatio(pr)}
+  const sm=lv>=5?0:(matchMedia('(pointer:coarse)').matches?2:4);for(const rt of [composer.renderTarget1,composer.renderTarget2])if(rt&&rt.samples!==undefined&&rt.samples!==sm){rt.samples=sm;rt.dispose()}
+  window.AQBK=lv>=3?.5:1;bloom.enabled=lv<4;composer.setSize(innerWidth,innerHeight);
+  nebK='';pend=true;texDirty=true;try{localStorage.setItem('holomap-aq',String(lv))}catch(e){}}
+function aqTick(raw,now){if(AQ.pendLv!=null){const l=AQ.pendLv;AQ.pendLv=null;aqApply(l);AQ.lastCh=now}if(AQ.gap){AQ.gap=0;return}if(now-AQ.t0<8000||now-AQ.lastCh<3000||document.hidden)return;if(raw>1500){AQ.win.length=0;return}
+  AQ.win.push(raw);if(AQ.win.length<45)return;const a=AQ.win.reduce((x,y)=>x+y,0)/AQ.win.length;AQ.win.length=0;AQ.avg=a;
+  if(a>40&&AQ.lv<AQ.max){aqApply(AQ.lv+1);AQ.lastCh=now}}  /* giro 1558: soglia 40 ms (25 al secondo): i telefoni bloccati a 30 al secondo (risparmio energetico, alcune app) non devono scendere per forza */
+{let sv=0;try{sv=+(localStorage.getItem('holomap-aq')||0)}catch(e){}if(sv>1)AQ.pendLv=Math.min(AQ.max,sv-1)}  /* giro 1557: il gradino salvato si applica al primo fotogramma (prima si applicava quando PR_FULL non esisteva ancora: «il proiettore non si è acceso») */
+if(window.__MEAS)window.__aq={AQ,aqApply,aqTick};
 const PERF={on:false,el:null,acc:{},n:0,t0:performance.now(),worst:0,gpu:null,gq:null,gpuMs:0};
 function perfT(k,ms){if(PERF.on)PERF.acc[k]=(PERF.acc[k]||0)+ms}
 addEventListener('keydown',e=>{const t=(document.activeElement||{}).tagName||'';if(/input|textarea|select/i.test(t)||e.metaKey||e.ctrlKey||e.altKey)return;
-  if(e.key==='p'||e.key==='P'){PERF.on=!PERF.on;if(!PERF.el){PERF.el=document.createElement('div');PERF.el.style.cssText='position:fixed;right:10px;bottom:10px;z-index:99;background:rgba(4,10,18,.88);color:#bfe8ff;font:11px/1.45 ui-monospace,Menlo,monospace;padding:8px 10px;border:1px solid #2b4a66;white-space:pre;pointer-events:none';document.body.appendChild(PERF.el)}
+  if(e.key==='p'||e.key==='P')perfToggle()});
+/* giro 1554 (Pietro: misuratore anche sul telefono): si apre e si chiude anche tenendo premuto il logo per un secondo; sul telefono sta in alto */
+function perfToggle(){{PERF.on=!PERF.on;if(!PERF.el){PERF.el=document.createElement('div');PERF.el.style.cssText='position:fixed;right:10px;'+(isPhone()?'top:calc(56px + env(safe-area-inset-top,0px))':'bottom:10px')+';z-index:99;background:rgba(4,10,18,.88);color:#bfe8ff;font:11px/1.45 ui-monospace,Menlo,monospace;padding:8px 10px;border:1px solid #2b4a66;white-space:pre;pointer-events:none';document.body.appendChild(PERF.el)}
     PERF.el.hidden=!PERF.on;PERF.acc={};PERF.n=0;PERF.worst=0;PERF.t0=performance.now();
-    if(PERF.on&&PERF.gpu===null){const gl=renderer.getContext();PERF.gpu=gl.getExtension('EXT_disjoint_timer_query_webgl2')||false;PERF.gl=gl}}});
+    if(PERF.on&&PERF.gpu===null){const gl=renderer.getContext();PERF.gpu=gl.getExtension('EXT_disjoint_timer_query_webgl2')||false;PERF.gl=gl}}}
+{const b=document.getElementById('brand');let tm=0,lp=false;if(b){b.addEventListener('pointerdown',()=>{lp=false;clearTimeout(tm);tm=setTimeout(()=>{lp=true;perfToggle()},1000)});for(const ev of ['pointerup','pointerleave','pointercancel'])b.addEventListener(ev,()=>clearTimeout(tm));b.addEventListener('click',e=>{if(lp){lp=false;e.stopImmediatePropagation();e.preventDefault()}},true);b.addEventListener('contextmenu',e=>{if(lp||isPhone())e.preventDefault()})}}
 function perfFrame(now,ms){if(!PERF.on)return;PERF.n++;PERF.worst=Math.max(PERF.worst,ms);
   if(now-PERF.t0>700){const n=PERF.n,a=PERF.acc,f=k=>((a[k]||0)/n).toFixed(1).padStart(5);const inf=renderer.info.render;
-    PERF.el.textContent='HOLOMAP · misuratore (tasto P)\n'+(n*1000/(now-PERF.t0)).toFixed(0).padStart(3)+' fotogrammi/s   peggiore '+PERF.worst.toFixed(0)+' ms\n'+
+    PERF.el.textContent='HOLOMAP · misuratore (tasto P o logo premuto)\n'+(n*1000/(now-PERF.t0)).toFixed(0).padStart(3)+' fotogrammi/s   peggiore '+PERF.worst.toFixed(0)+' ms\n'+
       'animazioni   '+f('anim')+' ms\nscena (CPU)  '+f('render')+' ms\nscheda video '+(PERF.gpu?PERF.gpuMs.toFixed(1).padStart(5)+' ms':'  n.d.')+'\nnomi         '+f('labels')+' ms\nnomi: posti  '+f('layout')+' ms\naltro        '+f('other')+' ms\n'+
-      'disegni '+inf.calls+'   triangoli '+(inf.triangles/1000).toFixed(0)+'k\nnebulose: strati '+nebOn+', nubi intere '+nebFull+'\nfuori vista '+nCull+'/'+holo.children.length+'\nrisoluzione '+renderer.getPixelRatio()+'×   distanza '+camDist.toFixed(0);
+      'disegni '+inf.calls+'   triangoli '+(inf.triangles/1000).toFixed(0)+'k\nnebulose: strati '+nebOn+', nubi intere '+nebFull+'\nfuori vista '+nCull+'/'+holo.children.length+'\nrisoluzione '+renderer.getPixelRatio()+'×   distanza '+camDist.toFixed(0)+'\nqualità '+(6-AQ.lv)+'/6'+(AQ.avg?'   media '+AQ.avg.toFixed(0)+' ms':'');
     PERF.acc={};PERF.n=0;PERF.worst=0;PERF.t0=now}}
 function gpuBegin(){if(!PERF.on||!PERF.gpu)return;const gl=PERF.gl;if(PERF.gq){const q=PERF.gq;if(gl.getQueryParameter(q,gl.QUERY_RESULT_AVAILABLE)&&!gl.getParameter(PERF.gpu.GPU_DISJOINT_EXT)){PERF.gpuMs=gl.getQueryParameter(q,gl.QUERY_RESULT)/1e6;gl.deleteQuery(q);PERF.gq=null}else return}
   PERF.gq=gl.createQuery();gl.beginQuery(PERF.gpu.TIME_ELAPSED_EXT,PERF.gq);PERF.gqOpen=true}
 function gpuEnd(){if(PERF.gqOpen){PERF.gl.endQuery(PERF.gpu.TIME_ELAPSED_EXT);PERF.gqOpen=false}}
-const PR_FULL=Math.min(2,devicePixelRatio),PR_LOW=Math.min(PR_FULL,1.5);let prMov=false,ctlDrag=false,lastDraw=0;
+let PR_FULL=Math.min(matchMedia('(pointer:coarse)').matches?1.5:2,devicePixelRatio)/* giro 1554: sul telefono 1,5× da fermo */,PR_LOW=Math.min(PR_FULL,1.5);const PR_BASE=PR_FULL;let prMov=false,ctlDrag=false,lastDraw=0;
 controls.addEventListener('start',()=>{ctlDrag=true});controls.addEventListener('end',()=>{ctlDrag=false});
 let lastCamK='',last=performance.now(),lab=0,lastSig=NaN,moved=0,lastHot=null,lastPin=null;const clock=new T.Clock();
 function frame(now){
-  if(!tween&&!ctlDrag&&!pend&&now-moved>600&&hot===lastHot&&pinned===lastPin&&(now-lastDraw<32||(reduce&&lastDraw>0&&!liftBusy&&!prMov&&!texDirty))){requestAnimationFrame(frame);return}  /* giro 1541: senza animazioni (movimento ridotto) a vista ferma non si ridisegna nulla */  /* giro 1465: a vista ferma al massimo ~30 fotogrammi al secondo */
-  lastDraw=now;texDirty=false;const _f0=performance.now();const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(!tween&&!ctlDrag&&!pend&&now-moved>600&&hot===lastHot&&pinned===lastPin&&(now-lastDraw<32||(reduce&&lastDraw>0&&!liftBusy&&!prMov&&!texDirty))){AQ.gap=1;requestAnimationFrame(frame);return}  /* giro 1541: senza animazioni (movimento ridotto) a vista ferma non si ridisegna nulla */  /* giro 1465: a vista ferma al massimo ~30 fotogrammi al secondo */
+  aqTick(now-last,now);lastDraw=now;texDirty=false;const _f0=performance.now();const dt=Math.min(.05,(now-last)/1000);last=now;
   if(!viewer.hidden){requestAnimationFrame(frame);return}  /* giro 1084: con il visore aperto la scena 3D dietro non si disegna (più leggero; chiudendo riparte subito) */
   if(tween){tween.t=Math.min(1,tween.t+dt/1.1);const e=tween.t<.5?2*tween.t*tween.t:1-Math.pow(-2*tween.t+2,2)/2;controls.target.lerpVectors(tween.from[0],tween.to[0],e);camera.position.lerpVectors(tween.from[1],tween.to[1],e);if(tween.t>=1)tween=null}
   camDist=camera.position.distanceTo(controls.target);if(hrGrp.visible&&eraGrp.visible||cwGrp.visible||gcGrp.visible||nrGrp.visible)CWS.value=Math.max(.9,Math.min(6,camDist/110));_pmx.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse);_frus.setFromProjectionMatrix(_pmx);if(!sysMode){nebLOD(camDist);farLOD(camDist);cluLOD(camDist);cullHolo()}
   {const mv=!!tween||ctlDrag||now-moved<(prMov?700:250);if(mv!==prMov){prMov=mv;const pr=mv?PR_LOW:PR_FULL;if(pr!==renderer.getPixelRatio()){renderer.setPixelRatio(pr);composer.setPixelRatio(pr)}}}  /* giro 1465: risoluzione ridotta solo mentre ci si muove */
   const _fa=performance.now();
-  if(!reduce&&!farK)for(const f of flows)f.tx.offset.x=(f.tx.offset.x-f.sp*dt)%1;
+  if(!reduce&&flowK===false)for(const f of flows)f.tx.offset.x=(f.tx.offset.x-f.sp*dt)%1;
   if(swMats.length&&eraGrp.visible&&hrGrp.visible){const tt=performance.now()*.001;for(const m of swMats)m.uniforms.t.value=reduce?0:tt}  // giro 1417: Stormwall
   if(!reduce){for(const p of pulses){if(!p.visible||!p.parent||!p.parent.visible||!_frus.intersectsSphere(_sph.set(p.position,4)))continue;const u=p.userData;u.t=(u.t+u.sp*dt*10)%1;if(!(u.t>=0&&u.t<=1))u.t=0;try{p.position.copy(u.curve.getPointAt(u.t))}catch(e){p.visible=false}}
     for(const o of BASESPIN)if(o.visible&&o.parent.visible)o.rotation.y+=dt*.8;
     {const v0=Math.max(0,Math.min(1,(camDist-UR_Z0)/(UR_Z1-UR_Z0))),v=v0*v0*(3-2*v0);URX.vis.value=v;URX.cd.value=camDist;URX.rt.value+=dt;if(NEB3.mesh){const k=1-Math.max(0,Math.min(1,(camDist-180)/(330-180)));NEB3.vis.value=k*k*(3-2*k);NEB3.mesh.visible=k>.01&&!sysMode}if(URX.c3)URX.c3.visible=v<.98;URX.on.value=v>.05?1:0;if(v>0){URX.t.value+=dt*v;for(const o of URSPIN)o.rotation.y+=dt*.6}}  // da vicino il Caos (Pietro: «da vicino gli effetti dinamici non si devono vedere»)  // il Caos scorre lentamente (fermo con la riduzione del movimento: siamo nel ramo !reduce)  // giro 1483: emblema delle basi
     const t=clock.getElapsedTime();for(const m of cloudMats)m.uniforms.t.value=t;for(const w of wellAnim)if(animOK(w.o,w.r))w.f(t);for(const o of nsSpin){o.rotation.y+=dt*o.userData.spin;const ph=Math.abs(Math.cos(o.rotation.y-Math.atan2(camera.position.x-o.getWorldPosition(_nsv).x,camera.position.z-_nsv.z)));const fl=Math.pow(ph,12);o.userData.gl.scale.setScalar((1.1+2.6*fl)*(o.userData.k||1));o.userData.gl.material.opacity=.7+.3*fl;o.userData.gl2.material.opacity=.14+.22*fl}for(const a of snAnim){a.g.scale.setScalar(1+.025*Math.sin(t*.45));const fl=a.dk?.15*Math.sin(t*.7):Math.pow(Math.max(0,Math.sin(t*2.1)),18);a.gl.material.opacity=.55+.45*fl;a.gl.scale.setScalar(1.3+1.6*fl)}for(const o of bhOrb)o.rotation.y+=dt*.35;for(const o of nsOrb)o.g.rotation.y+=dt*o.w;for(const f of nsFlare){const ph=((t+f.off)%f.per)/f.per,fl=ph<.06?Math.sin(ph/.06*Math.PI):0;f.gl.scale.multiplyScalar(1+7*fl);f.gl2.material.opacity+=.5*fl;for(const b of f.blobs){b.u=(b.u+dt*b.v)%1;b.s.position.copy(b.d).multiplyScalar(.3+b.u*4.2);b.s.material.opacity=.5*(1-b.u)*(b.on?1:0);if(b.u<dt*b.v*1.5)b.on=Math.random()<.5}}for(const o of bhFace){o.parent.getWorldQuaternion(_bq);o.quaternion.copy(_bq.invert().multiply(camera.quaternion))}lineMat.opacity=.88+.06*Math.sin(t*7.3)+.04*Math.sin(t*23.1)+(Math.random()<.004?-.35:0);/* giro 1464 (Pietro: «le etichette che si muovono su e giù a visuale ferma fanno sfarfallare le schede»): tolta l'oscillazione verticale di tutto l'ologramma */}
   // giro 953: altezza dei sistemi fuori dalle rotte: quasi a terra da lontano, piena da vicino (passaggio morbido)
-  {const dist=camera.position.distanceTo(controls.target);if(!sysMode){const u=Math.max(0,Math.min(1,Math.log(Math.max(dist,RW_D0)/RW_D0)/Math.log(RW_D1/RW_D0))),us=u*u*(3-2*u);RW.uRS.value=.25+2*us;{let fm=Math.max(0,Math.min(1,(dist-450)/700));fm=fm*fm*(3-2*fm);RW.uRSM.value=RW.uRS.value*(1+1.4*fm);/* giro 1465: niente schiarimento (Pietro: «troppo luminose, così non si vedono i colori»), solo spessore */}RW.uRH.value=.35+.65*us;RW.uT.value=clock.getElapsedTime()}}
+  {const dist=camera.position.distanceTo(controls.target);if(!sysMode){const u=Math.max(0,Math.min(1,Math.log(Math.max(dist,RW_D0)/RW_D0)/Math.log(RW_D1/RW_D0))),us=u*u*(3-2*u);RW.uRS.value=.25+2*us;{let fm=Math.max(0,Math.min(1,(dist-450)/700));fm=fm*fm*(3-2*fm);RW.uRSM.value=RW.uRS.value*(1+1.4*fm);/* giro 1465: niente schiarimento (Pietro: «troppo luminose, così non si vedono i colori»), solo spessore */}RW.uRH.value=.35+.65*us;RW.uT.value=clock.getElapsedTime();{const x=lgFocus&&SECRN.has(lgFocus)?1:Math.max(0,Math.min(1,(900-dist)/200)),a=x*x*(3-2*x);if(a!==SECA.value){SECA.value=a;texDirty=true}SECW.visible=a>.001;routeLOD(dist)}}}
   {const dist=camera.position.distanceTo(controls.target),x=Math.max(0,Math.min(1,(320-dist)/(320-70))),tgt=.08+.92*x*x*(3-2*x),f=liftF<0?tgt:liftF+(tgt-liftF)*Math.min(1,dt*8);
     liftBusy=Math.abs(f-liftF)>.0005||Math.abs(RW.uRH.value-rhNow)>.002;if(liftBusy){liftF=f;rhNow=RW.uRH.value;const rh=rhNow;
-      for(const so of lifters){const ff=f*(so.rh?rh:1);for(const o of so.lift){if(o.isLine&&!o.userData.pos){o.scale.y=ff}else o.position.y=so.H*ff}}
-      for(const so of rhSys){const y=Math.max((so.s.open?2.1:1.5)*f,(so.H-.75)*rh+.45);for(const o of so.lift){if(o.isLine&&!o.userData.pos){o.scale.y=y/so.H}else o.position.y=y}}
-      for(const o of routeObjs)o.grp.scale.y=rh;for(const g of hubGrps)g.scale.y=rh;for(const p of pulses)p.scale.y=2.8*K/rh}
+      /* giro 1560: l'altezza si aggiorna solo per i sistemi visibili e inquadrati; gli altri si segnano e si aggiornano appena entrano in vista
+         (prima di disegnare), così il risultato sullo schermo è lo stesso */
+      for(const so of lifters){if(so.grp&&(so.grp._cull||!so.grp.visible)){if(!so._ls){so._ls=1;LSTALE.push(so)}continue}liftOne(so,f,rh)}
+      for(const so of rhSys){if(so.grp&&(so.grp._cull||!so.grp.visible)){if(!so._ls){so._ls=1;LSTALE.push(so)}continue}rhOne(so,f,rh)}
+      for(const o of routeObjs)o.grp.scale.y=rh;for(const g of hubGrps)g.scale.y=rh;hubInstUpd(rh);instDirty=true;for(const p of pulses)p.scale.y=2.8*K/rh}
+    if(LSTALE.length&&liftF>=0){let w=0;for(let i=0;i<LSTALE.length;i++){const so=LSTALE[i];if(so.grp._cull||!so.grp.visible){LSTALE[w++]=so;continue}so._ls=0;if(so.isRh)rhOne(so,liftF,rhNow);else liftOne(so,liftF,rhNow)}LSTALE.length=w}
     // giro 996: in vista intera i confini interni dei settori si attenuano e compaiono i nomi delle regioni; avvicinandosi il contrario
     const sm=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)},fs=sm((dist-480)/170),secF=1-.3*fs;  // giro 997: attenuazione più leggera (il tavolo era troppo buio)
     scene.fog.density=Math.min(.0011,.42/dist);  // giro 1168 (Pietro: «a zoom minimo si vedano già i colori delle regioni»): la nebbia era pensata per il tavolo piccolo e da lontano copriva tutto
@@ -4616,14 +4809,14 @@ function frame(now){
 if(secWallMats.length&&secWallMats[0].opacity!==secF)for(const m of secWallMats){m.opacity=secF;m.color.setScalar(secF)}
 }
   const _fr=performance.now();perfT('anim',_fr-_fa);perfT('other',_fa-_f0);
-  controls.update();scene.updateMatrixWorld();instSync();renderer.info.autoReset=false;renderer.info.reset();const _hid=[];if(!sysMode)for(const o of CULL)if(o._cull&&o.visible){o.visible=false;_hid.push(o)}  /* giro 1465: le parti fuori vista non si visitano nemmeno nel disegno (rimesse subito dopo) */
+  controls.update();scene.updateMatrixWorld();if(instDirty||pend||sysMode||now-instT>300){instSync();instDirty=false;instT=now}  /* giro 1560: le copie a istanze si riallineano solo quando qualcosa è cambiato (altezze, soglie, nomi e sistemi aggiornati, azioni) e comunque ogni 0,3 s */renderer.info.autoReset=false;renderer.info.reset();const _hid=[];if(!sysMode)for(const o of CULL)if(o._cull&&o.visible){o.visible=false;_hid.push(o)}  /* giro 1465: le parti fuori vista non si visitano nemmeno nel disegno (rimesse subito dopo) */
   gpuBegin();composer.render();gpuEnd();for(const o of _hid)o.visible=true;const _fl=performance.now();perfT('render',_fl-_fr);
   // giro 1021: sulla galassia i nomi si riposizionano solo se la vista si è mossa o i nomi sono cambiati (prima a ogni fotogramma)
   {const c=camera.position,q=camera.quaternion,k=c.x.toFixed(2)+','+c.y.toFixed(2)+','+c.z.toFixed(2)+','+q.x.toFixed(4)+','+q.y.toFixed(4)+','+q.w.toFixed(4)+','+innerWidth+'x'+innerHeight;
     if(sysMode||k!==lastCamK||pend||now-lab<400){lastCamK=k;labelR.render(scene,camera);labVP.multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse)}}
   const _fl2=performance.now();perfT('labels',_fl2-_fl);
   {const c=camera.position,g=controls.target,sg=c.x+c.y*7.3+c.z*13.1+g.x*17.7+g.z*19.9;if(sg!==lastSig){lastSig=sg;moved=now}}
-  sysFrame(dt);if(!sysMode&&now-lab>120&&(pend||now-moved<450||hot!==lastHot||pinned!==lastPin)){lab=now;lastHot=hot;lastPin=pinned;updateLOD();labelR.markDirty();layoutLabels()}  // giro 996: a camera ferma non si rifà nulla
+  sysFrame(dt);if(!sysMode&&now-lab>(AQ.lv>=6&&now-moved<200?400:120)&&(pend||now-moved<450||hot!==lastHot||pinned!==lastPin||(AQ.lv>=6&&lab<moved+200))){  /* giro 1559 (Pietro: «quando dezoomo restano le etichette»): al gradino 6 i nomi non si fermano più del tutto durante il movimento, si ricontrollano ogni 0,4 s invece di 0,12 s */  /* giro 1558: al gradino 6 il controllo dopo l'arresto si fa sempre (prima, con fotogrammi lenti, la finestra 200–450 ms poteva saltare e non comparivano nomi né segnalini) */lab=now;lastHot=hot;lastPin=pinned;updateLOD();layoutLabels();instDirty=true}  /* giro 1560: l'elenco dei nomi si rifà solo quando un nome entra o esce (in man), non a ogni controllo */  // giro 996: a camera ferma non si rifà nulla
   {const e=performance.now();perfT('layout',e-_fl2);perfFrame(now,e-_f0)}
   requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
