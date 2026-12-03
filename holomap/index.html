@@ -243,15 +243,15 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 #side .sidx.on{transform:none;visibility:visible;transition:transform .28s ease}
 #side .sidx .sh button{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;color:var(--ink-dim);font:inherit;letter-spacing:inherit;text-transform:inherit}
 #side .sidx .sh button:hover,#side .sidx .sh button:focus-visible{color:#fff}
-#side .sidx .sh .ind::before{content:'';width:8px;height:8px;border:solid currentColor;border-width:0 0 1.6px 1.6px;transform:rotate(45deg)}
+#side .sidx .sh .ind svg{display:block;flex:0 0 auto}#side .sidx .sh .ind span{display:block;line-height:1}
 #side .sidx h3{margin:0;font-family:var(--f-display);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#eafaff}
 #side .sidx h3 small{display:block;margin-top:4px;font-family:var(--f-data);font-weight:400;font-size:11px;letter-spacing:normal;text-transform:none;color:var(--ink-dim)}
-#side .sidx .lett{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;position:sticky;top:-1px;z-index:1;background:rgb(4,12,20);padding:6px 0 8px;margin:-6px 0 -8px}
+#side .sidx .lett{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;flex:0 0 auto}
 #side .sidx .lett button{all:unset;cursor:pointer;box-sizing:border-box;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:rgba(127,169,189,.06);font-family:var(--f-display);font-weight:600;font-size:15px;letter-spacing:.06em;color:#eafaff}
 #side .sidx .lett button:hover:not([disabled]),#side .sidx .lett button:focus-visible{background:rgba(111,217,255,.14);border-color:var(--holo)}
 #side .sidx .lett button[aria-expanded="true"]{color:#ffe08a;border-color:#ffe08a;background:rgba(255,224,138,.08)}
 #side .sidx .lett button[disabled]{opacity:.25;cursor:default}
-#side .sidx .lista{display:grid;gap:2px;border:1px solid var(--line);background:var(--panel);padding:6px}
+#side .sidx .lista{display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);background:var(--panel);padding:6px;flex:1 1 auto;min-height:150px;overflow-y:auto;overscroll-behavior:contain}  /* riquadro fermo: i nomi scorrono dentro */
 #side .sidx .lista[hidden]{display:none}
 #side .sidx .lista .lt{font-family:var(--f-display);font-size:11px;letter-spacing:.22em;color:#ffe08a;padding:4px 10px 6px}
 #side .sidx .lista button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:9px 10px}
@@ -4981,7 +4981,7 @@ qEl.addEventListener('input',qDraw);qEl.addEventListener('focus',()=>{if(qEl.val
     const K=[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];if(G.has('#'))K.push('#');
     btn.querySelector('small.n').textContent=L.length+' sistemi, dalla A alla Z';
     const P=document.createElement('div');P.className='sidx';P.setAttribute('aria-label','Sistemi esplorabili');
-    P.innerHTML='<div class="sh"><button type="button" class="ind">Menu</button><button type="button" class="sx" aria-label="Chiudi il menu">×</button></div>'+
+    P.innerHTML='<div class="sh"><button type="button" class="ind"><svg viewBox="0 0 8 12" width="8" height="12" aria-hidden="true"><path d="M6.5 1 1.5 6l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Menu</span></button><button type="button" class="sx" aria-label="Chiudi il menu">×</button></div>'+
       '<h3>Sistemi esplorabili<small>Scegli una lettera</small></h3><div class="lett">'+
       K.map(k=>`<button type="button" data-k="${k}" aria-expanded="false"${G.has(k)?'':' disabled'}>${k}</button>`).join('')+'</div><div class="lista" hidden></div>';
     side.appendChild(P);
@@ -4994,7 +4994,7 @@ qEl.addEventListener('input',qDraw);qEl.addEventListener('focus',()=>{if(qEl.val
       P.querySelectorAll('.lett button').forEach(x=>x.setAttribute('aria-expanded',String(x===b&&k!==cur)));
       if(k===cur){cur=null;lista.hidden=true;return}cur=k;
       const A=G.get(k)||[];lista.innerHTML=`<div class="lt">${esc(k)} · ${A.length} ${A.length===1?'sistema':'sistemi'}</div>`+A.map((it,i)=>`<button type="button" data-i="${i}"><b>${esc(it.name)}</b>${(t=>t?'<small>'+esc(t)+'</small>':'')(it.m.replace(/^Sistema esplorabile,?\s*/,''))}</button>`).join('');
-      lista.hidden=false});
+      lista.hidden=false;lista.scrollTop=0});
     lista.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b||!cur)return;const it=(G.get(cur)||[])[+b.dataset.i];if(!it)return;
       apri(false);window.sideMenu&&window.sideMenu(false);qGo(it)});
     /* chiudendo il menu si torna alla prima pagina */
