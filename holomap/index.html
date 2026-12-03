@@ -4899,8 +4899,9 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
    if(!reduce){setAnim(false);return}
    ask('on','Attivare le animazioni?','Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.',
      'Attiva','Annulla',()=>{slowAsked=false;setAnim(true)})});
- /* called by aqTick when frames are slow with animations on; returns true if it showed the prompt (quality is not lowered this time) */
- window.animSlow=()=>{if(slowAsked||dlg||document.hidden)return false;slowAsked=true;let ok=false;try{ok=localStorage.getItem(KEY_SLOW)==='ok'}catch(e){}if(ok)return false;
+ /* called by aqTick when frames are slow with animations on; returns true while the prompt is showing (quality is not lowered
+    until the visitor answers: turning animations off may be enough) */
+ window.animSlow=()=>{if(dlg&&dlg.dataset.k==='slow')return true;if(slowAsked||dlg||document.hidden)return false;slowAsked=true;let ok=false;try{ok=localStorage.getItem(KEY_SLOW)==='ok'}catch(e){}if(ok)return false;
    ask('slow','La mappa va a scatti','Su questo dispositivo le animazioni sembrano appesantire la pagina. Disattivarle? Potrai riaccenderle dal Menu in alto a destra.',
      'Disattiva','Lasciale accese',()=>setAnim(false),()=>save(KEY_SLOW,'ok'));return true};
  sync()}
