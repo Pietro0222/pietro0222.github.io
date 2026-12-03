@@ -4544,7 +4544,7 @@ function showCard(o){panel.classList.toggle('hov',!!o&&o!==pinned);  /* giro 154
 // (pianeti, lune, stelle) sui volumi invisibili di fasce e campi di detriti
 let sysPhase=null;
 panel.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ph]');if(b){e.stopPropagation();setSysPhase(b.dataset.ph)}});
-function setSysPhase(ph){sysPhase=ph;if(!sysGrp)return;for(const o of sysGrp.children){if(!o.userData.ph)continue;const on=o.userData.ph===ph;o.visible=on;o.traverse(x=>{if(x.isCSS2DObject){x.visible=on;if(x.element)x.element.style.display=on?'':'none'}})}
+function setSysPhase(ph){sysPhase=ph;if(!sysGrp)return;pend=true;/* the view may have stopped redrawing: show the new phase */for(const o of sysGrp.children){if(!o.userData.ph)continue;const on=o.userData.ph===ph;o.visible=on;o.traverse(x=>{if(x.isCSS2DObject){x.visible=on;if(x.element)x.element.style.display=on?'':'none'}})}
   panel.querySelectorAll('[data-ph]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.ph===ph))}
 function sysHit(){const hs=ray.intersectObjects(sysPick,false).filter(q=>{if(q.object.userData.body&&q.object.userData.body.nocard)return false;for(let o=q.object;o;o=o.parent)if(o.visible===false)return false;return true});  /* giro 1561: i corpi senza scheda (nocard) non si aprono */return hs.find(q=>q.object.material&&q.object.material.visible!==false&&!(q.object.userData.body&&q.object.userData.body.belt))||hs[0]}
 const _fw=new T.Vector3(),_fs=new T.Vector3();const ray=new T.Raycaster(),mouse=new T.Vector2();let downAt=null;
