@@ -120,7 +120,10 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
    The Menu button sits at the right end of the top bar, with search just to its left (Claudio: «la ricerca lasciala in alto, a sinistra del menu»). */
 .top .mbtn{order:4;display:inline-flex;align-items:center;gap:7px;flex:0 0 auto}.top .mbtn[aria-expanded="true"]{background:rgba(111,217,255,.18);border-color:var(--holo);color:#fff}
 @media (max-width:350px){.top .mbtn .tx{display:none}}
-@media (min-width:701px){.hud.top .chips{order:2;margin-left:auto}.hud.top .search{order:3;margin-left:0}}  /* as on phones: system buttons, then search, then Menu (search always right next to the Menu button) */
+@media (min-width:701px){.hud.top .chips{order:2;margin-left:auto}.hud.top .search{order:3;margin-left:0}}
+/* issue #2: between 701 and 1100 px «Torna alla galassia» was an empty box: the giro 1480 rule that shows its ‹ icon there was undone by the
+   plain `.backb .ico{display:none}` written further down (same specificity, the later one wins), so both icon and text were hidden */
+@media (min-width:701px) and (max-width:1100px){.top .chips .backb .ico{display:inline}}  /* as on phones: system buttons, then search, then Menu (search always right next to the Menu button) */
 .side{position:fixed;top:0;right:0;bottom:0;z-index:10;width:min(340px,calc(100vw - 48px));box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;
   padding:calc(12px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) 14px;
   background:rgba(4,12,20,.95);border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(0,0,0,.45);backdrop-filter:blur(8px);
