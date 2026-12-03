@@ -3805,8 +3805,10 @@ _tagR=true;LBT=LR;
   const WALLQ={};
   for(const W of WALLS){const pos=[],uv=[],col=[],mine=[];const c=W.col;
     for(const pts of W.loops){const n=pts.length;for(let i=0;i<n;i++){const [X0,Y0]=pts[i],[X1,Y1]=pts[(i+1)%n];mine.push([X0,Y0,X1,Y1]);
-      const ns=Math.max(1,Math.ceil(Math.hypot(X1-X0,Y1-Y0)/.25));for(let k=0;k<ns;k++){const x0=X0+(X1-X0)*k/ns,y0=Y0+(Y1-Y0)*k/ns,x1=X0+(X1-X0)*(k+1)/ns,y1=Y0+(Y1-Y0)*(k+1)/ns;
-      const a=P(x0,y0),b=P(x1,y1);  // giro 1059 (Pietro: «non mi piace l'interruzione delle pareti; lasciale intere senza buchi»): nessun tratto saltato
+      /* One quad per border edge. The walls used to be cut every .25 units (left over from the skip test removed in giro 1059/1543):
+         P is linear, the texture only fades vertically and the colour is flat, so the result is identical with ~10x fewer vertices
+         (the sector walls alone were 1.9 million vertices, ~60 MB, enough to crash the page on phones) */
+      {const a=P(X0,Y0),b=P(X1,Y1);  // giro 1059 (Pietro: «non mi piace l'interruzione delle pareti; lasciale intere senza buchi»): nessun tratto saltato
       pos.push(a.x,0,a.z,b.x,0,b.z,b.x,H,b.z,a.x,0,a.z,b.x,H,b.z,a.x,H,a.z);uv.push(0,0,1,0,1,1,0,0,1,1,0,1);for(let q=0;q<6;q++)col.push(c.r,c.g,c.b)}}}
     if(!pos.length)continue;  /* giro 1543: l'indice dei tratti già murati (put/near/taken) non serve più dal giro 1059 (nessun tratto saltato) */
     const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setAttribute('color',new T.Float32BufferAttribute(col,3));
