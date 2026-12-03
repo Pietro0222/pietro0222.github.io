@@ -55,10 +55,14 @@ html.ios-intero .barra-safari-giu{position:fixed;left:0;right:0;bottom:0;height:
      visibile solo quando una scheda e' aperta */
   html.ios-intero body:has(#panel:not(.idle):not(.shut)) .gonna-scheda{display:block}
   html.ios-intero .side{box-shadow:1px 300px 0 0 rgba(4,12,20,.95),0 300px 0 0 var(--line),-18px 0 40px rgba(0,0,0,.45)}  /* sfondo e bordo azzurro continuano sotto */
-  html.ios-intero #viewer{box-shadow:0 160px 0 160px #03070d}
+  html.ios-intero #viewer{box-shadow:0 160px 0 160px rgb(5,16,25)}  /* = colore della scheda (var(--panel) sopra #03070d) */
 }
 html.ios-intero .gonna-scheda{display:none;position:absolute;left:0;right:0;top:var(--vis,100svh);height:calc(100lvh - var(--vis,100svh));background:var(--panel);z-index:5;pointer-events:none}
 html.ios-intero #loading{box-shadow:0 160px 0 160px var(--void)}
+/* sfumatura di ingresso nel sistema: alta quanto lo schermo intero */
+html.ios-intero #sysfade{position:absolute;top:0;left:0;right:0;bottom:auto;height:100lvh}
+/* niente scorrimento orizzontale (nomi sul bordo, menu chiuso fuori a destra) */
+html.ios-intero,html.ios-intero body{overflow-x:clip}html.ios-intero #labels{overflow:hidden}
 </style>
 
 <meta charset="utf-8">
@@ -4812,7 +4816,7 @@ renderer.domElement.addEventListener('pointerup',e=>{if(!downAt||Math.hypot(e.cl
 // Scheda che sale dal basso: chiusa (solo striscia col nome), a metà schermo, a tutto schermo. Si trascina dalla parte alta;
 // un tocco sulla parte alta la fa salire; trascinata in giù si chiude. Sul computer non cambia nulla.
 let shSt='closed',shDrag=null;
-function shH(st){if(st==='closed')return 0;if(st==='half')return Math.round(innerHeight*.52);if(st==='full'){const H=(window.altezzaVisibile||(()=>innerHeight))(),tb=document.querySelector('.hud.top');return Math.round(Math.min(H*.9,H-(tb?tb.getBoundingClientRect().bottom+10:0)))}
+function shH(st){if(st==='closed')return 0;if(st==='half')return Math.round(innerHeight*.52);if(st==='full'){const H=(window.altezzaVisibile||(()=>innerHeight))(),tb=[...document.querySelectorAll('.hud.top,.era-lg')].filter(e=>e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden').reduce((m,e)=>Math.max(m,e.getBoundingClientRect().bottom),0);return Math.round(Math.min(H*.9,H-(tb?tb+10:0)))}
   const ph=panel.querySelector(':scope>.ph'),n=panel.querySelector('.n'),en=panel.querySelector('.enter'),last=ph||(en&&en.offsetParent?en:n);return last?Math.min((window.altezzaVisibile||(()=>innerHeight))()*.4,last.getBoundingClientRect().bottom-panel.getBoundingClientRect().top+12+(parseFloat(getComputedStyle(panel).paddingBottom)||0)):104}
 function setSheet(st){shSt=st;panel.dataset.st=st;if(!isPhone()){panel.style.height='';return}if(st!=='closed')document.querySelectorAll('.era-lg.open').forEach(x=>x.classList.remove('open'));  /* giro 1480: sul telefono la scheda aperta chiude la legenda delle ere (non si sovrappongono) */panel.style.height=shH(st)+'px';if(st!=='full'&&st!=='half'){panel.scrollTop=0;const pb=panel.querySelector(':scope>.pb');if(pb)pb.scrollTop=0}}
 function closeSheet(){if(sysMode){sysHot=null;panel.classList.add('idle','shut')}  /* giro 1081: la scheda del sistema si chiude (si riapre premendo il sole) */else{pinned=null;hot=null;showCard(null)}setSheet('closed')}
