@@ -150,6 +150,8 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 #side .era-menu{position:static;width:auto;min-width:0;max-height:none;margin:4px 0 0 30px;backdrop-filter:none}
 body.insys #side .era-dd,body.insys #side #v-mac{display:none!important}
 .welcome.aw{z-index:11}.welcome.aw .wb button.pri{background:rgba(111,217,255,.18);border-color:var(--holo)}
+/* phones: the search lens lives in the menu (Cerca); while the field is open the lens stays in the bar as its close button */
+@media (max-width:700px){.search:not(.open) .sbtn{display:none!important}.top .search.open .sfield,.top .search.open #qres{right:calc(0px - var(--sx,0px))}}  /* field and results reach the right edge of the bar (past the Menu button) */
 .chip{white-space:nowrap;font-family:var(--f-display);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:7px 11px;cursor:pointer;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .chip:hover{border-color:var(--holo);color:#fff}
 .chip[aria-pressed="true"]{background:rgba(111,217,255,.18);border-color:var(--holo);color:#fff}
@@ -4659,7 +4661,7 @@ qEl.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();qM
   else if(e.key==='Enter'){e.preventDefault();if(qSel>=0)qGo(qList[qSel])}else if(e.key==='Escape'){e.stopPropagation();qEl.value='';qClose();qEl.blur()}});
 qRes.addEventListener('pointerdown',e=>e.preventDefault());
 qRes.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)qGo(qList[+li.dataset.i])});
-document.getElementById('q-open').onclick=()=>{if(isPhone()&&qBox.classList.contains('open')){qClose();qEl.blur();return}{const c=document.querySelector('.top');if(c&&isPhone())qBox.style.setProperty('--sw',Math.round(qBox.getBoundingClientRect().right-c.getBoundingClientRect().left)+'px')}  /* side menu: field spans from the left edge of the bar to the search box */qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
+document.getElementById('q-open').onclick=()=>{if(isPhone()&&qBox.classList.contains('open')){qClose();qEl.blur();return}{const c=document.querySelector('.top');if(c&&isPhone()){const t=c.getBoundingClientRect(),q=qBox.getBoundingClientRect();qBox.style.setProperty('--sw',Math.round(t.right-t.left)+'px');qBox.style.setProperty('--sx',Math.round(t.right-q.right)+'px')}}  /* side menu: field spans the whole bar, from its left edge to the right edge of the Menu button */qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
 qEl.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement!==qEl){qRes.hidden=true;qEl.setAttribute('aria-expanded','false');if(!qEl.value)qBox.classList.remove('open')}},150));
 addEventListener('pointerdown',e=>{if(qBox.classList.contains('open')&&!qBox.contains(e.target))qClose()},true);
 // inquadra un insieme di punti della carta mantenendo la direzione da cui si guarda
