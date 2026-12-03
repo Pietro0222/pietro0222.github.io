@@ -22,6 +22,9 @@
   window.altezzaVisibile=orig;
   try{Object.defineProperty(window,'innerHeight',{configurable:true,get(){if(!attivo())return orig();if(!h)misura();return Math.max(h,orig())}})}catch(e){}
   addEventListener('resize',()=>{h=0},true);
+  /* la mappa e' piu' alta della parte visibile (continua sotto la barra di Safari): la pagina non deve mai scorrere.
+     Su iPhone uno scorrimento iniziato dentro una scheda arrivata in fondo passava alla pagina intera */
+  addEventListener('scroll',()=>{if(attivo()&&(scrollY||scrollX))scrollTo(0,0)},{passive:true});
   /* dove finiscono gli elementi fissi (la scheda): misurato con un elemento fisso in fondo, non con innerHeight */
   let fz=null;const vis=()=>{if(!fz&&document.body){fz=document.createElement('div');fz.style.cssText='position:fixed;left:0;bottom:0;width:1px;height:1px;visibility:hidden;pointer-events:none';document.body.appendChild(fz)}
     document.documentElement.style.setProperty('--vis',(fz?Math.round(fz.getBoundingClientRect().bottom):orig())+'px')};
@@ -66,7 +69,7 @@ html.ios-intero #loading{position:absolute;top:0;left:0;right:0;bottom:auto;heig
 /* sfumatura di ingresso nel sistema: alta quanto lo schermo intero */
 html.ios-intero #sysfade{position:absolute;top:0;left:0;right:0;bottom:auto;height:100lvh}
 /* niente scorrimento orizzontale (nomi sul bordo, menu chiuso fuori a destra) */
-html.ios-intero,html.ios-intero body{overflow-x:clip}html.ios-intero #labels{overflow:hidden}
+html.ios-intero,html.ios-intero body{overflow-x:clip}html.ios-intero{overscroll-behavior:none}html.ios-intero #viewer .vcard,html.ios-intero #viewer .vbox,html.ios-intero .side{overscroll-behavior:contain}html.ios-intero #labels{overflow:hidden}
 </style>
 
 <meta charset="utf-8">
