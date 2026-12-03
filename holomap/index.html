@@ -4669,6 +4669,7 @@ qRes.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(li)
 /* phones: the open field spans the whole bar, from its left edge to the right edge of the Menu button. Every way of opening search
    (lens, welcome card, '/') measures first: with --sx unset the field was right-aligned to the lens and ran off the left edge */
 function qPlace(){const c=document.querySelector('.top');if(!c||!isPhone())return;const t=c.getBoundingClientRect(),q=qBox.getBoundingClientRect();qBox.style.setProperty('--sw',Math.round(t.right-t.left)+'px');qBox.style.setProperty('--sx',Math.round(t.right-q.right)+'px')}
+addEventListener('resize',()=>{if(qBox.classList.contains('open'))qPlace()});  /* rotating the phone with search open: measure again */
 document.getElementById('q-open').onclick=()=>{if(isPhone()&&qBox.classList.contains('open')){qClose();qEl.blur();return}qPlace();qBox.classList.add('open');qEl.focus();if(qEl.value)qDraw()};
 qEl.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement!==qEl){qRes.hidden=true;qEl.setAttribute('aria-expanded','false');if(!qEl.value)qBox.classList.remove('open')}},150));
 addEventListener('pointerdown',e=>{if(qBox.classList.contains('open')&&!qBox.contains(e.target))qClose()},true);
