@@ -13,6 +13,7 @@
   const orig=()=>d&&d.get?d.get.call(window):document.documentElement.clientHeight;
   let p=null,h=0;
   const misura=()=>{if(!p&&document.body){p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;height:100lvh;visibility:hidden;pointer-events:none';document.body.appendChild(p)}h=p?p.offsetHeight:0};
+  window.altezzaVisibile=orig;
   try{Object.defineProperty(window,'innerHeight',{configurable:true,get(){if(!h)misura();return Math.max(h,orig())}})}catch(e){}
   addEventListener('resize',()=>{h=0},true);
   addEventListener('DOMContentLoaded',()=>{const g=document.createElement('div');g.className='barra-safari-giu';g.setAttribute('aria-hidden','true');document.body.appendChild(g)});
@@ -26,6 +27,7 @@ html.ios-intero .barra-safari-giu{position:fixed;left:0;right:0;bottom:0;height:
 /* schede, menu laterale, visore e caricamento: il testo resta sopra la barra di Safari,
    lo sfondo continua sotto (un'ombra piena dello stesso colore, che non sposta niente) */
 @media (max-width:700px){
+  html.ios-intero .panel,html.ios-intero .side,html.ios-intero #viewer{position:absolute}
   html.ios-intero .panel{box-shadow:0 160px 0 160px var(--panel);clip-path:none!important}  /* il taglio degli angoli nasconderebbe il prolungamento */
   html.ios-intero .side{box-shadow:-18px 0 40px rgba(0,0,0,.45),0 300px 0 0 rgba(4,12,20,.95)}
   html.ios-intero #viewer{box-shadow:0 160px 0 160px #03070d}
@@ -172,7 +174,7 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 #side .sitem[aria-pressed="true"]{background:rgba(111,217,255,.14)}
 /* on/off switch drawn from aria-pressed */
 #side .sitem .sv{flex:0 0 auto;position:relative;width:34px;height:18px;border-radius:9px;border:1px solid var(--line);background:rgba(127,169,189,.12);transition:background .2s}
-#side .sitem .sv::after{content:'';position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:var(--ink-dim);transition:transform .2s,background .2s}
+#side .sitem .sv::after{content:'';position:absolute;top:3px;left:3px;width:12px;height:12px;border-radius:50%;background:var(--ink-dim);transition:transform .2s,background .2s}
 #side .sitem[aria-pressed="true"] .sv{background:rgba(111,217,255,.35);border-color:var(--holo)}
 #side .sitem[aria-pressed="true"] .sv::after{transform:translateX(16px);background:#fff}
 #v-anim[aria-pressed="false"] .ao{opacity:.45}
@@ -4784,8 +4786,8 @@ renderer.domElement.addEventListener('pointerup',e=>{if(!downAt||Math.hypot(e.cl
 // Scheda che sale dal basso: chiusa (solo striscia col nome), a metà schermo, a tutto schermo. Si trascina dalla parte alta;
 // un tocco sulla parte alta la fa salire; trascinata in giù si chiude. Sul computer non cambia nulla.
 let shSt='closed',shDrag=null;
-function shH(st){if(st==='closed')return 0;if(st==='half')return Math.round(innerHeight*.52);if(st==='full')return Math.round(innerHeight*.9);
-  const ph=panel.querySelector(':scope>.ph'),n=panel.querySelector('.n'),en=panel.querySelector('.enter'),last=ph||(en&&en.offsetParent?en:n);return last?Math.min(innerHeight*.4,last.getBoundingClientRect().bottom-panel.getBoundingClientRect().top+12+(parseFloat(getComputedStyle(panel).paddingBottom)||0)):104}
+function shH(st){if(st==='closed')return 0;if(st==='half')return Math.round(innerHeight*.52);if(st==='full'){const H=(window.altezzaVisibile||(()=>innerHeight))(),tb=document.querySelector('.hud.top');return Math.round(Math.min(H*.9,H-(tb?tb.getBoundingClientRect().bottom+10:0)))}
+  const ph=panel.querySelector(':scope>.ph'),n=panel.querySelector('.n'),en=panel.querySelector('.enter'),last=ph||(en&&en.offsetParent?en:n);return last?Math.min((window.altezzaVisibile||(()=>innerHeight))()*.4,last.getBoundingClientRect().bottom-panel.getBoundingClientRect().top+12+(parseFloat(getComputedStyle(panel).paddingBottom)||0)):104}
 function setSheet(st){shSt=st;panel.dataset.st=st;if(!isPhone()){panel.style.height='';return}if(st!=='closed')document.querySelectorAll('.era-lg.open').forEach(x=>x.classList.remove('open'));  /* giro 1480: sul telefono la scheda aperta chiude la legenda delle ere (non si sovrappongono) */panel.style.height=shH(st)+'px';if(st!=='full'&&st!=='half'){panel.scrollTop=0;const pb=panel.querySelector(':scope>.pb');if(pb)pb.scrollTop=0}}
 function closeSheet(){if(sysMode){sysHot=null;panel.classList.add('idle','shut')}  /* giro 1081: la scheda del sistema si chiude (si riapre premendo il sole) */else{pinned=null;hot=null;showCard(null)}setSheet('closed')}
 function afterCard(){splitCard(panel);if(!isPhone()){panel.style.height='';return}
