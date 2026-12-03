@@ -1,6 +1,37 @@
 <!doctype html>
 <html lang="it">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script id="schermo-intero">
+/* PROVA (ramo prova-telefono): su iPhone/iPad la mappa continua sotto la barra di stato e sotto la barra di Safari.
+   La scena e le etichette sono alte quanto lo schermo intero (100lvh) e non sono fisse: cosi' Safari non riempie
+   le barre di colore pieno. innerHeight restituisce l'altezza dello schermo intero, cosi' tutta la mappa
+   (telecamera, bagliore, etichette) si dimensiona su quella. */
+(function(){
+  if(!(window.CSS&&CSS.supports('-webkit-touch-callout','none'))&&!/[?&]ios=1/.test(location.search))return;
+  document.documentElement.classList.add('ios-intero');
+  const d=Object.getOwnPropertyDescriptor(window,'innerHeight')||Object.getOwnPropertyDescriptor(Window.prototype,'innerHeight');
+  const orig=()=>d&&d.get?d.get.call(window):document.documentElement.clientHeight;
+  let p=null,h=0;
+  const misura=()=>{if(!p&&document.body){p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;height:100lvh;visibility:hidden;pointer-events:none';document.body.appendChild(p)}h=p?p.offsetHeight:0};
+  try{Object.defineProperty(window,'innerHeight',{configurable:true,get(){if(!h)misura();return Math.max(h,orig())}})}catch(e){}
+  addEventListener('resize',()=>{h=0},true);
+  addEventListener('DOMContentLoaded',()=>{const g=document.createElement('div');g.className='barra-safari-giu';g.setAttribute('aria-hidden','true');document.body.appendChild(g)});
+})();
+</script>
+<style id="schermo-intero-css">
+html.ios-intero #stage,html.ios-intero #labels,html.ios-intero .scan,html.ios-intero .vign{position:absolute;top:0;left:0;right:0;bottom:auto;height:100lvh}
+/* in basso: striscia trasparente che Safari "tocca" per decidere il colore della barra: resta trasparente e si vede la mappa */
+html.ios-intero .barra-safari-giu{position:fixed;left:0;right:0;bottom:0;height:4px;z-index:2147483646;pointer-events:auto;background:transparent}
+/* schede, menu laterale, visore e caricamento: il testo resta sopra la barra di Safari,
+   lo sfondo continua sotto (un'ombra piena dello stesso colore, che non sposta niente) */
+@media (max-width:700px){
+  html.ios-intero .panel{box-shadow:0 160px 0 160px var(--panel)}
+  html.ios-intero .side{box-shadow:-18px 0 40px rgba(0,0,0,.45),0 300px 0 0 rgba(4,12,20,.95)}
+  html.ios-intero #viewer{box-shadow:0 160px 0 160px #03070d}
+}
+html.ios-intero #loading{box-shadow:0 160px 0 160px var(--void)}
+</style>
+
 <meta charset="utf-8">
 <title>HOLOMAP · Cambusa del Falcon</title>
 <meta name="claude:viewport-fit-sides" content="cover">
