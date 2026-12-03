@@ -4336,7 +4336,8 @@ function tourStep(d){
 const stepB=document.createElement('button');stepB.className='chip nextb stepb';stepB.hidden=true;stepB.innerHTML='<span class="tx">Avanti</span><span class="ico" aria-hidden="true"> »</span>';
 stepB.title='Avanti: oggetto successivo (freccia destra)';stepB.setAttribute('aria-label','Oggetto successivo');
 document.querySelector('.chips').appendChild(stepB);stepB.onclick=()=>tourStep(1);
-addEventListener('keydown',e=>{const t=(document.activeElement||{}).tagName||'';if(/input|textarea|select/i.test(t)||e.metaKey||e.ctrlKey||e.altKey)return;
+addEventListener('keydown',e=>{const ae=document.activeElement,t=(ae||{}).tagName||'';if(/input|textarea|select/i.test(t)||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(ae&&ae.closest&&ae.closest('#side,.welcome'))return;  /* arrows and N/B on a menu item or a prompt button must not jump through the tour */
   if(e.key==='ArrowRight'||e.key==='n'||e.key==='N'){e.preventDefault();tourStep(1)}else if(sysMode&&(e.key==='ArrowLeft'||e.key==='b'||e.key==='B')){e.preventDefault();tourStep(-1)}});
 
 function exitSystem(){if(!sysMode)return;fadeEl.classList.add('on');viewer.hidden=true;
