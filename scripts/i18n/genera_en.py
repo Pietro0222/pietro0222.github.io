@@ -87,6 +87,7 @@ REGEX = [  # Pietro: niente timeline nella versione inglese -> via la voce lilla
          # riconoscere il corpo che da' il nome al sistema con i nomi italiani (campo nit dei dati inglesi)
          ("FL.find(([b])=>NRMW(b.name)===NRMW(s.name))", "FL.find(([b])=>NRMW(b.nit||b.name)===NRMW(s.nit||s.name))"),
          ("FL.filter(([b])=>NRMW(b.name)!==NRMW(s.name))", "FL.filter(([b])=>NRMW(b.nit||b.name)!==NRMW(s.nit||s.name))"),
+         ("(a==='Orbiting bodies'&&NRMW(b)===NRMW(s.name)&&", "(a==='Orbiting bodies'&&NRMW((C&&C.nitv&&C.nitv[b])||b)===NRMW(s.nit||s.name)&&"),
          ('/^[^.]{0,60}\\bstimat[aoie]\\.?$/i', '/^[^.]{0,60}\\bestimated\\b[^.]{0,40}\\.?$/i'),
          ('/occupat|membro|Consiglio|affiliat|base |mondo d/i', '/occupied|occupation|member|Council|affiliat|aligned|\\bbase\\b|homeworld|\\bworld\\b/i'),
          ('/^Clic per entrare/', '/^Click to enter/'), ('/^Clic per/', '/^Click to/'),

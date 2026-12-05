@@ -50,6 +50,17 @@ def traduci(o, T, chiave, stat):
         # nome italiano accanto a quello inglese: il codice riconosce il corpo che da' il nome al sistema confrontando
         # l'inizio dei nomi («Felne» / «Sole del sistema Felne»); in inglese «Felne system's sun» lo ingannerebbe
         if isinstance(o.get('name'), str) and r.get('name') != o['name']: r['nit'] = o['name']
+        # stessa cosa per la riga «Corpi in orbita»/«Pianeta» e per l'elenco dei corpi (nitv: valore inglese → italiano)
+        if isinstance(o.get('info'), dict):
+            nv = {}
+            for g in ('astro', 'fisiche'):
+                for ri, rr in zip(o['info'].get(g) or [], r['info'].get(g) or []):
+                    if isinstance(ri, list) and len(ri) >= 2 and ri[0] in ('Corpi in orbita', 'Pianeta') and rr[1] != ri[1]: nv[rr[1]] = ri[1]
+            bi, be = o.get('bodies') or [], r.get('bodies') or []
+            if bi and len(bi) == len(be):
+                ji, je = ', '.join(b.get('name', '') for b in bi), ', '.join(b.get('name', '') for b in be)
+                if ji != je: nv[je] = ji
+            if nv: r['nitv'] = nv
         return r
     if isinstance(o, list):
         if chiave == 'p' and o and all(isinstance(v, str) and ' ' in v and len(v) > 30 for v in o):   # paragrafi delle schede delle regioni (regLore)
