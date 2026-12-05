@@ -173,6 +173,11 @@ SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempest
               ('Nel 5 ABY i caccia TIE della 204ª Ala Caccia Imperiale vi recuperarono relitti dagli anelli orbitali.', "Nel 5 ABY l'incrociatore portacaccia Aerie della 204ª Ala Caccia Imperiale vi recuperò relitti di caccia TIE dagli anelli orbitali."),
               ('D.A.G.G.R.', 'D.A.A.G.R.'),
               ('Mand’alor', "Mand'alor"),
+              ('e le Geonosiane si ripresero le bombe', 'e le due non riuscirono a riprendersi le bombe dai Geonosiani'),
+              ('era più grande della prima, larga 160 km, e fu costruita', 'era più grande della prima, che misurava 160 km di diametro, e fu costruita'),
+              ('compresa il tenente anziano della Marina Imperiale Iden Versio', 'compresa la tenente anziana della Marina Imperiale Iden Versio'),
+              ('e Palpatine cercò di proteggerlo dalle conseguenze politiche', 'e Palpatine cercò di proteggere Tarkin dalle conseguenze politiche'),
+              ("dall'Tecno Unione", 'dalla Tecno Unione'),
               ('62% Zygerrian, 14% Thalassian', '62% Zygerrian, 21% umani, 14% Thalassian'),   # Kowak, infobox Wookieepedia
               ('il pirata ishi tib Pendewqell vi si rifugiò.', 'il pirata ishi tib Pendewqell pensò di rifugiarvisi.'),   # Wasco, Wookieepedia
               ('colpita nel 232 BBY da un\'Emergenza del Grande Disastro', 'colpita nel 232 BBY da un\'Emersione del Grande Disastro'),

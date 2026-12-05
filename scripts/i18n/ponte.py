@@ -69,6 +69,11 @@ PONTE = [
     ('Nel 5 ABY i caccia TIE della 204ª Ala Caccia Imperiale vi recuperarono relitti dagli anelli orbitali.', "Nel 5 ABY l'incrociatore portacaccia Aerie della 204ª Ala Caccia Imperiale vi recuperò relitti di caccia TIE dagli anelli orbitali.", None, None),
     ('D.A.G.G.R.', 'D.A.A.G.R.', None, None),
     ('Mand’alor', "Mand'alor", None, None),
+    ('e le Geonosiane si ripresero le bombe', 'e le due non riuscirono a riprendersi le bombe dai Geonosiani', None, None),
+    ('era più grande della prima, larga 160 km, e fu costruita', 'era più grande della prima, che misurava 160 km di diametro, e fu costruita', None, None),
+    ('compresa il tenente anziano della Marina Imperiale Iden Versio', 'compresa la tenente anziana della Marina Imperiale Iden Versio', None, None),
+    ('e Palpatine cercò di proteggerlo dalle conseguenze politiche', 'e Palpatine cercò di proteggere Tarkin dalle conseguenze politiche', None, None),
+    ("dall'Tecno Unione", 'dalla Tecno Unione', None, None),
     ('62% Zygerrian, 14% Thalassian', '62% Zygerrian, 21% umani, 14% Thalassian', '62% Zygerrian, 14% Thalassian', '62% Zygerrian, 21% Human, 14% Thalassian'),
     ('il pirata ishi tib Pendewqell vi si rifugiò.', 'il pirata ishi tib Pendewqell pensò di rifugiarvisi.', None, None),
     ('colpita nel 232 BBY da un\'Emergenza del Grande Disastro', 'colpita nel 232 BBY da un\'Emersione del Grande Disastro', None, None),
@@ -85,14 +90,14 @@ for f in sorted(glob.glob(os.path.join(QUI, 'memoria', '*.json'))):
     if f.endswith('zz_ponte.json'): continue
     for x in json.load(open(f)): mem.setdefault(x['it'], x['en'])
 out = []
-for a, b, ea, eb in PONTE:
-    for it, en in mem.items():
-        if a in it:
-            nit = it.replace(a, b)
-            if eb is not None and ea is None: nen = eb           # frase intera nuova
-            elif ea is not None: nen = en.replace(ea, eb)   # se il revisore l'ha gia' tolta, resta com'e'
-            else: nen = en
-            if nen is None: print('ATTENZIONE: traduzione da aggiornare a mano per', nit[:80]); continue
-            out.append({'it': nit, 'en': nen})
+# le correzioni si applicano in sequenza alla stessa frase (come in correzioni_dati.py): si compongono
+for it, en in mem.items():
+    nit, nen = it, en
+    for a, b, ea, eb in PONTE:
+        if a in nit:
+            nit = nit.replace(a, b)
+            if eb is not None and ea is None: nen = eb            # frase intera nuova
+            elif ea is not None: nen = nen.replace(ea, eb)        # se il revisore l'ha gia' cambiata, resta com'e'
+    if nit != it and nit not in mem: out.append({'it': nit, 'en': nen})
 json.dump(out, open(os.path.join(QUI, 'memoria', 'zz_ponte.json'), 'w'), ensure_ascii=False, indent=0)
 print(len(out), 'frasi corrette collegate alla traduzione')
