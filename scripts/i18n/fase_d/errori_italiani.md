@@ -36,3 +36,6 @@
 - l09629 (Lonera): secondo paragrafo ripetuto (una volta «senatrice», una «senatore»): togliere l'ultimo.
 - l09656 (Cymoon 1): titolo «Caratteristiche» sopra la storia → «Storia».
 - l09731 (Jarbanov): furono i caccia TIE a recuperare i relitti; Wookieepedia: fu l'incrociatore portacaccia Aerie a raccogliere i relitti di nove TIE dagli anelli.
+- l10058 (Banchii): «Tempio Jedi (Giardino Sacro)» — Wookieepedia ha solo "Jedi temple".
+- l10043: «Accademia Imperiale di Coruscant» → «Accademia Reale Imperiale di Coruscant».
+- Mustafar (l10124 ¶138): frase su Sole Nero e Vigo quasi ripetuta nel paragrafo dopo, non presente in Wookieepedia.

@@ -164,6 +164,15 @@ SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempest
               ('dal direttore Luta', 'dalla direttrice Luta'),
               ('Leia Organa lo corruppe', 'Leia Organa la corruppe'),
               ("per entrare nell'Corpo Caccia", 'per entrare nel Corpo Caccia'),
+              ('mandò il suo protetto, il tenente comandante Ellian Zahra, a eliminarlo, prestandogli', 'mandò la sua protetta, il tenente comandante Ellian Zahra, a eliminarlo, prestandole'),
+              ('guidati dal corelliano Kalifa, che fu ucciso,', 'guidati dalla corelliana Kalifa, che fu uccisa,'),
+              ("la governatrice Arihnda Pryce e l'agente Kallus tesero una trappola", "la governatrice Arihnda Pryce e l'istruttore Goran tesero una trappola"),
+              ("dell'Accademia Imperiale di Coruscant", "dell'Accademia Reale Imperiale di Coruscant"),
+              ('Tempio Jedi (Giardino Sacro), Un insediamento, Un villaggio banchiiano', 'Tempio Jedi, Un insediamento, Un villaggio banchiiano'),
+              ("Il governatore Arihnda Pryce e l'istruttore Goran", "La governatrice Arihnda Pryce e l'istruttore Goran"),
+              ('Nel 5 ABY i caccia TIE della 204ª Ala Caccia Imperiale vi recuperarono relitti dagli anelli orbitali.', "Nel 5 ABY l'incrociatore portacaccia Aerie della 204ª Ala Caccia Imperiale vi recuperò relitti di caccia TIE dagli anelli orbitali."),
+              ('D.A.G.G.R.', 'D.A.A.G.R.'),
+              ('Mand’alor', "Mand'alor"),
               ('62% Zygerrian, 14% Thalassian', '62% Zygerrian, 21% umani, 14% Thalassian'),   # Kowak, infobox Wookieepedia
               ('il pirata ishi tib Pendewqell vi si rifugiò.', 'il pirata ishi tib Pendewqell pensò di rifugiarvisi.'),   # Wasco, Wookieepedia
               ('colpita nel 232 BBY da un\'Emergenza del Grande Disastro', 'colpita nel 232 BBY da un\'Emersione del Grande Disastro'),
