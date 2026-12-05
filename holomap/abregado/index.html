@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it" data-sistema="abregado">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Abregado · HOLOMAP, mappa della galassia di Star Wars</title>
+<meta name="description" content="Il sistema Abregado si trovava nei Mondi del Nucleo e comprendeva la stella Anza e il pianeta Abregado-rae. Era noto per la battaglia combattuta nelle prime…">
+<link rel="canonical" href="https://cambusadelfalcon.it/holomap/abregado/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:title" content="Abregado · HOLOMAP">
+<meta property="og:description" content="Il sistema Abregado si trovava nei Mondi del Nucleo e comprendeva la stella Anza e il pianeta Abregado-rae. Era noto per la battaglia combattuta nelle prime…">
+<meta property="og:url" content="https://cambusadelfalcon.it/holomap/abregado/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/abregado2-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Accensione del proiettore…</div>
+<article class="porta"><h1>Abregado</h1><p>Abregado si trova nei Mondi del Nucleo, nel quadrante K-13 della Griglia Galattica Standard.</p><p>Il sistema Abregado si trovava nei Mondi del Nucleo e comprendeva la stella Anza e il pianeta Abregado-rae. Era noto per la battaglia combattuta nelle prime fasi delle Guerre dei Cloni, che lasciò dietro di sé un campo di detriti.</p><p>Nel 22 BBY il Consiglio Jedi, allarmato dalle voci su un&#x27;arma segreta separatista che seminava il caos nella galassia, incaricò il Maestro Plo Koon di indagare. Koon rintracciò l&#x27;arma, l&#x27;incrociatore pesante classe Subjugator Malevolence del conte Dooku e del generale Grievous, proprio ad Abregado. Prima di attaccare con la sua ammiraglia Triumphant e due Star Destroyer classe Venator contattò Anakin Skywalker e Ahsoka Tano nel vicino sistema Bith, che però non potevano raggiungerlo, e le comunicazioni furono disturbate dalla nave nemica. Prima ancora di arrivare a tiro, la flotta repubblicana fu investita dall&#x27;onda d&#x27;urto di un cannone ionico che la lasciò senza energia: i due Venator vennero fatti a pezzi dai turbolaser e la Triumphant fu evacuata. Quattro capsule si salvarono, ma una esplose subito contro un detrito; Koon era su un&#x27;altra insieme al comandante Wolffe, a Boost e al sergente Sinker.</p><p>Per mantenere segreta la posizione della Malevolence, Dooku inviò un cacciatore di capsule a eliminare i superstiti; due capsule furono distrutte con i loro occupanti. Quando toccò a quella di Koon, il Jedi uscì a combattere con Sinker e Boost mentre Wolffe teneva attivo il segnale di soccorso, e riuscirono ad annientare i droidi e il loro vascello, rivelando però al nemico di essere vivi. Skywalker e Ahsoka, disobbedendo al Consiglio e al cancelliere Palpatine, li raggiunsero con la Twilight; la Malevolence li individuò per colpa di un droide medico rimasto acceso e sparò di nuovo, ma il cargo balzò nell&#x27;iperspazio prima dell&#x27;onda ionica. Tornati nel sistema Bith, i Jedi riferirono al Consiglio l&#x27;esistenza della nuova arma, con grande rabbia di Dooku e Grievous.</p><p><a href="../#abregado">Apri Abregado nella mappa di HOLOMAP</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it" data-sistema="turrak">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Turrak · HOLOMAP, mappa della galassia di Star Wars</title>
+<meta name="description" content="Il sistema Turrak era un sistema stellare del settore Tamarin, nell&#x27;Orlo Esterno, che conteneva il pianeta Turrak, illuminato da due soli, con un&#x27;atmosfera…">
+<link rel="canonical" href="https://cambusadelfalcon.it/holomap/turrak/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:title" content="Turrak · HOLOMAP">
+<meta property="og:description" content="Il sistema Turrak era un sistema stellare del settore Tamarin, nell&#x27;Orlo Esterno, che conteneva il pianeta Turrak, illuminato da due soli, con un&#x27;atmosfera…">
+<meta property="og:url" content="https://cambusadelfalcon.it/holomap/turrak/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-turrak-turrak-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Accensione del proiettore…</div>
+<article class="porta"><h1>Turrak</h1><p>Turrak si trova nell&#x27;Orlo Esterno, nel settore Tamarin, nel quadrante N-19 della Griglia Galattica Standard.</p><p>Il sistema Turrak era un sistema stellare del settore Tamarin, nell&#x27;Orlo Esterno, che conteneva il pianeta Turrak, illuminato da due soli, con un&#x27;atmosfera di Tipo I e oceani, una flora che comprendeva frutti e una fauna che includeva uccelli. Turrak era il pianeta natale della specie Scalvi e ospitava anche i Crulkon; durante l&#x27;Alta Repubblica fu visitato dal Gran Maestro Jedi Yoda, giunto in risposta a una richiesta d&#x27;aiuto degli Scalvi.</p><p><a href="../#turrak">Apri Turrak nella mappa di HOLOMAP</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>
