@@ -19,9 +19,10 @@
 - l04455 (The Ring), l04593 (Recluse's Nebula), l04311 (Marcol Void): dettagli non presenti negli articoli Wookieepedia (nana nera in gas verde; striature come lividi; trenta anni luce).
 - l05207 (Phatrong): titoli «Storia» e «Abitanti» scambiati (il paragrafo sotto «Storia» parla dei Kyuzo).
 - Kerig'En, Ord Hout, Ord Ibanna, Tuerto: settore Brema nei dati, Sullust negli articoli dei sistemi (Wookieepedia incoerente). Muunilinst: Obtrexta nei dati e nell'articolo del sistema, Albarrio in quello del pianeta.
-- l05372 (Sarlucif): Orlo Esterno nei dati, Wild Space su Wookieepedia.
+- l05372 (Sarlucif): Orlo Esterno nei dati (carta DK?), Wild Space su Wookieepedia — lasciato com è, la carta DK è la fonte per le posizioni.
 - l05478 (Zastiga, testo breve): «i piani per la battaglia di Endor»; testo lungo e Wookieepedia: rivelarono che si costruiva una seconda Morte Nera.
-- l05594 (Iskalon, testo breve): la Tantive IV che passa da Iskalon verso Tatooine non è negli articoli canon (forse Legends).
 - l05804 (Eclipse): fonti.json punta all'evento astronomico; il testo descrive un oggetto del Nucleo Profondo (forse Eclipse Legends).
 - l05867 (Naporar): «il pianeta Csaplar» — Csaplar è la capitale di Csilla, non un pianeta.
 - l06134: Triellus Trade Route «Molavar e Tatooine» nella scheda del gigante gassoso, «tra Roon e Tatooine» nel testo del sistema.
+- Possibili dettagli Legends (non negli articoli canon): l06402 Chiloon Rift (nebulosa con uno dei campi di asteroidi più ricchi), l06605 Maramere (pianeta Maramere, stella Karthakk, specie Mere, 900 milioni di abitanti), l06530 Solay (sistema decuplo con dieci soli), l06473 Kaderin (mari blu), l06467 Lioaoi (pozzo gravitazionale).
+- Dalna—Sump con trattino lungo in l06385, corto altrove.

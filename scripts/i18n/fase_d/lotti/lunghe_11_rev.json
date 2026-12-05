@@ -1,0 +1,290 @@
+[
+ {
+  "id": "l05318",
+  "en_proposta": "The Taldorrah system, in the Baroli sector of the Expansion Region, contained the terrestrial astronomical object Taldorrah. There the Trandoshan bounty hunter Bossk claimed a bounty, a feat that his sister Doshanalawook recorded in a chronicle of his life, which Bossk saw, astonished, in 3 ABY aboard the gunship Liswarr.",
+  "motivo": "'recorded in the history of his life that Bossk saw' reads as 'recorded that Bossk saw'; the relative clause refers to the chronicle (source: 'a comprehensive personal history of Bossk's life … when Bossk first saw this record … he was astonished').",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05324",
+  "en_proposta": "An uninhabited gas giant in the Lower Tion, marked by Maz Kanata on her map.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05334",
+  "en_proposta": "An icy world where Commander Wanten feared he would be exiled.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05360",
+  "en_proposta": "A rainswept planet, base of the luxury landspeeder company Arlen-Dempler.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05372",
+  "en_proposta": "The Sarlucif system was a star system in Wild Space, located in grid square S-4 of the Standard Galactic Grid.",
+  "motivo": "Source contradicts the Italian (translator's doubt confirmed): Wookieepedia 'Sarlucif system' infobox region = Wild Space, text 'located in the Wild Space … grid square S-4'; no Outer Rim. Italian fix: «Il sistema Sarlucif era un sistema stellare dello Spazio Selvaggio, situato nel quadrante S-4 della Griglia Galattica Standard.» (check the system's region field in the data too).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05422",
+  "en_proposta": "A jungle planet where, at the start of the Clone Wars, the Separatists attempted to establish a foothold.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05431",
+  "en_proposta": "A desert planet with three moons, two green and one violet; in 21 ABY Dathan, Miramir, and the young Rey arrived there.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05432",
+  "en_proposta": "The third moon of Torrenoteer Minor, bright violet unlike the other two.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05442",
+  "en_proposta": "The Daclavian system, in the Perkell sector of the Mid Rim, contained Daclavian 3, which, like Kalimahr and Jedha, was a site for pilgrims from across the galaxy.",
+  "motivo": "Ambiguity: 'pilgrims …, like Kalimahr and Jedha' makes Kalimahr and Jedha pilgrims; source: 'a location that, akin to Kalimahr and Jedha, was a site for pilgrims across the galaxy'.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05443",
+  "en_proposta": "Like Kalimahr and Jedha, a destination for pilgrims from across the galaxy.",
+  "motivo": "Same ambiguity as l05442 (Kalimahr and Jedha read as pilgrims); missing article in the original form.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05447",
+  "en_proposta": "The site of an Imperial depot and of a mine of phrik, a nearly indestructible metal.",
+  "motivo": "'a phrik mine, a nearly indestructible metal' makes the mine the metal; card description with article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05450",
+  "en_proposta": "The homeworld of the Moogans; during the Clone Wars it was controlled by the Commerce Guild, which operated ore facilities there.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05452",
+  "en_proposta": "The Thodia system, in the Perkell sector of the Mid Rim, in grid square Q-7 of the Standard Galactic Grid, was the home of the Thodians.",
+  "motivo": "A star system is not a 'homeworld' (same choice as the lunghe_08 review for «patria»); source: Thodians 'originated from the Thodia system'.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05464",
+  "en_proposta": "A planet of the Grava system around which the moon Grava orbited. Uncatalogued.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05465",
+  "en_proposta": "A moon where the Empire operated an asylum, later inhabited by the Brotherhood of Wire and Bone.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05475",
+  "en_proposta": "A small, rocky, low-gravity planet on the edge of the Outer Rim.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05478",
+  "en_proposta": "Frequented by traders; here Mon Mothma and Ackbar revealed at a secret meeting that the Empire was building a second Death Star.",
+  "motivo": "Source contradicts the Italian (translator's doubt confirmed): Wookieepedia 'Zastiga': 'a secret Rebel Alliance meeting where … Mon Mothma and Admiral Gial Ackbar revealed to senior Rebel leaders that the Galactic Empire was constructing a second Death Star' (as the long text l05477 says); nothing about plans for the Battle of Endor. Italian fix: «Frequentato da mercanti; qui Mon Mothma e Ackbar rivelarono in una riunione segreta che l'Impero stava costruendo una seconda Morte Nera.»",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05483",
+  "en_proposta": "The homeworld of the Valgauthians, humans famed as berserkers when boarding ships and sought after by pirate crews.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05496",
+  "en_proposta": "The Aridus system, in the Narvath sector of the Expansion Region and along the Gamor Run, contained the planet Aridus. During the Clone Wars the planet was under Separatist control, and Republic High Command sent at least one commando squad there to coordinate with local freedom fighters.",
+  "motivo": "Route name already ends in 'Run': never add 'hyperspace route' after it (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05505",
+  "en_proposta": "The homeworld of the Enami; after the fall of Starlight Beacon the Hutt Clan sent a force there.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05511",
+  "en_proposta": "The Relik system was a star system in the Steniplis sector of the Outer Rim, located along the Lipsec Run between the Ena and Rycep systems. It contained the Moons of Relik, which the human Jedi Knight Azlin Rell and his astromech droid C-9 visited in 382 BBY, two months into a tour of the Outer Rim.",
+  "motivo": "Route name already ends in 'Run': never add 'hyperspace route' after it (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05512",
+  "en_proposta": "The Rikmania system was a star system in the Steniplis sector of the Outer Rim that contained Rikmania, a terrestrial celestial body that was home to the Rikmania way station.",
+  "motivo": "Doubling ('the way station known as the Rikmania way station'); source infobox: 'Rikmania way station'.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05516",
+  "en_proposta": "A location inhabited by the Ayelina and the Ludmere. In 232 BBY Avar Kriss, Nib Assek, and her Padawan Burryaga negotiated a trade agreement between the two peoples there, averting a diplomatic crisis.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05521",
+  "en_proposta": "A volcanic world with smoke-filled air, breathable only for a short time; the Rebel Alliance kept a secret surveillance outpost there.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05559",
+  "en_proposta": "The Dubrillion system was a star system in the Myto sector of the Outer Rim that contained the celestial body Dubrillion and was crossed by the Veragi Trade Route.",
+  "motivo": "Doubling: a route whose name ends in Trade Route takes no 'hyperspace route' after it (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05570",
+  "en_proposta": "The Andasala system was a star system in the Cor'ric sector of the Outer Rim and the Trailing Sectors, along the Llanic Spice Run, that contained the terrestrial astronomical object Andasala. During the reign of the Galactic Empire, a large skirmish between the Void Wings and the Night Fangs was fought there, leaving only a single survivor; in 3 ABY a member of the Rokana Raiders pirates told a comrade about it while guarding the Khepi Tomb with him, in the Khepi system. Between 4 and 9 ABY a group of Klatooinian raiders struck Andasala with a modified AT-ST stolen from an Imperial outpost on Dom-Bradden.",
+  "motivo": "Route name already ends in 'Run': never add 'hyperspace route' after it (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05582",
+  "en_proposta": "An isolated planet still considered Wild Space in 15 BBY.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05590",
+  "en_proposta": "A rocky planet; in 9 BBY Han Solo was captured there by Zuckuss and 4-LOM.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05593",
+  "en_proposta": "The Iskalon system, in the Trans-Nebular sector of the Mid Rim, contained the ocean planet Iskalon. The pirate queen Maz Kanata hid part of the spoils of her reign there in a buried vault equipped with an antitamper subspace alarm, which, as of when she began writing her smuggler's guide, had never sounded. During the Imperial era the planet was the site of the Iskalon uprising.",
+  "motivo": "'up to when' is unidiomatic; source: 'As of when she began writing the book …, the alarm … had not sounded'.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05599",
+  "en_proposta": "The Dreivus system, in the Oeiros sector of the Expansion Region, contained Dreivus, a terrestrial world where, by 3 ABY, the Rebel Alliance's 61st Mobile Infantry had fought and then celebrated.",
+  "motivo": "«entro il 3 ABY … combatté» → past perfect after 'by N ABY' (shared rule); source: 'once fought sometime by the year 3 ABY. The company celebrated after'.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05600",
+  "en_proposta": "Dreivus was a terrestrial astronomical object in the system of the same name, in the Oeiros sector, where the Expansion Region overlapped the Slice, at coordinates P-10 of the Standard Galactic Grid. By 3 ABY the Rebel Alliance's 61st Mobile Infantry had fought there and celebrated afterward, and the soldier Hazram Namir had made an impression on some fire dancers. In 3 ABY the soldier Twitch brought up that fighting aboard the corvette Thunderstrike, and a few days later, during repairs at Heap Nine, Namir talked about it again with the Besalisk Gadren, who remembered the dancers.",
+  "motivo": "«Entro il 3 ABY … combatté» → past perfect after 'By N ABY' (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05612",
+  "en_proposta": "A jungle world where Darth Vader pursued Rebel spies carrying Imperial intelligence.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05619",
+  "en_proposta": "A station where Mapo lived, later used by the Empire as a refueling depot and finally destroyed.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05621",
+  "en_proposta": "The Kalinda system, in the Vilonis sector of the Mid Rim, was linked to the Kira and Naboo systems by the Enarc Run.",
+  "motivo": "Route name already ends in 'Run': never add 'hyperspace route' after it (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05631",
+  "en_proposta": "The site of a Rebel Alliance base before the move to Reamma.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05637",
+  "en_proposta": "A volcanic world on the Cerean Reach, home of the Advozse, whose villages were often destroyed by eruptions.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05698",
+  "en_proposta": "The Ezaraa system was a star system in the Spinward sector of the Outer Rim that contained the celestial body Ezaraa, homeworld of the sentient species of the same name.\n\nSociety and culture\nThe Ezaraa were warlike carnivores, described by the smuggler Han Solo as “religious types,” whose culture revolved around combat and killing. United in the Dominion of the Ezaraa, they dreamed of overthrowing the Galactic Empire, replacing it with their own rule, and feeding on the other species, which they deemed inferior, while they regarded their enemies as heretics; in reality the Dominion controlled barely two continents of their planet.\n\nEzaraa in the galaxy\nTo arm themselves they sought every possible means: one of their emissaries tried in vain to obtain a favor from the queen of the Citadel of Ktath'atn, while others took part in the auction of the kyber crystal containing the Eternal Rur, organized by Doctor Chelli Aphra. When Rur took possession of a droid, the Ezaraa attacked it, but one of them was killed and the survivors retreated; one of them then confronted Darth Vader, who cut the Ezaraa down.",
+  "motivo": "Invented gender: Wookieepedia (Ezaraa) never states the warrior's gender ('Vader slaid the Ezaraa', 'cut down the Ezaraa'); shared rule: no his/her/him when the source gives none.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05699",
+  "en_proposta": "The homeworld of the Ezaraa, warlike carnivores who wanted to replace the Empire with their own rule.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05716",
+  "en_proposta": "The Hadi system was located in the Kalamith sector, in an area where the Outer Rim and the New Territories overlapped. In 3 ABY news reached it of an attack by the D'Armin Syndicate on a supply ship of the Tagge Corporation, the company of the House of Tagge led by Lady Domina Tagge, causing a drop for the company in the system. The next day Lady Tagge, filled in on the attack by her secretary Lapin Tagge, ordered a battleship to be detached to deal with the syndicate's forces at the celestial body Feriae Junction.",
+  "motivo": "'ordered a battleship cut off' is ungrammatical/misleading; Italian «ordinò di distaccare una nave da battaglia per affrontare…».",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05728",
+  "en_proposta": "The site of the Suraz engagement between the First Order and Poe Dameron's Rapier Squadron.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05730",
+  "en_proposta": "The Toprawa system was a star system in the Kalamith sector of the Outer Rim that contained Toprawa, a remote terrestrial planet located in a sparsely populated area not rich in resources, close to Serenno. The Hydian Way connected it to Junction and the Pho Ph'eah system. Covered in lush forests, from space it appeared light and dark green; it orbited a sun and had multiple moons.\n\nHistory\nPrecisely because of its remoteness the planet avoided the attention of the Galactic Republic and later of the Galactic Empire, which nonetheless kept a research station near Toprawa City to develop military technology, including upgrading fighters. Even so, the world was affected by criminal syndicates and cartels.\n\nSila Kott grew up in Toprawa City, the daughter of a family of pilots who ran a transport business. When a laser being tested at the Imperial station hit the family freighter, killing her father and her three brothers, Kott left the planet to join the Rebel Alliance, against the advice of her friend Lante, an engineer who worked for the Empire. After Kott's death at the Battle of Endor, a flight school in her name was established on Toprawa.",
+  "motivo": "'nonetheless' repeated in two consecutive sentences.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05746",
+  "en_proposta": "The Oseon system was a star system in the Centrality of the Outer Rim and the Slice that comprised the Oseon Belt and a subtropical moon located within it. A hyperspace route connected it to the Junkfort Station and Marleyvane systems, while the Sanity Skip linked it to the Kessel system. The deadly radiation wave known as the Flamewind of Oseon and the clothing material called Oseon leatherette were also named after the system.\n\nHistory\nThe pirate queen Maz Kanata marked the system as a location of interest on a galactic map included in her Smuggler's Guide, denoting the Sanity Skip as one of the “real” routes used by smugglers instead of the official ones. By 10 BBY the gambler Lando Calrissian, having acquired the guide, had noted the Oseon among the casinos that had not yet banned him, and in the same period had won the ownership of the Oseon Belt's subtropical moon in a card game.\n\nBy thirteen years later the gambler Zana Gatta, who had taken part in a match of gaamja in the Oseon Belt, had been expelled from the system for apparently breaking the rules of the game; the following year a Rodian told the thief Kay Vess about the episode.",
+  "motivo": "«Entro il 10 BBY … annotò … vinse» and «Non oltre tredici anni dopo … fu espulsa» → past perfect after 'By …' (shared rule); 'told the episode to' is unidiomatic.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05809",
+  "en_proposta": "The homeworld of the Troig; the podrace announcer Fodesinbeed Annodue hailed from there.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05829",
+  "en_proposta": "The Syni system was a star system in Wild Space that contained the terrestrial astronomical object Syni IV. During the era of the Galactic Empire, Syni IV hosted an Imperial garrison; while commanding it, General Sotorus Ramda crushed a local insurrection before his death in 1 BBY.",
+  "motivo": "Clumsy relative construction ('a garrison, while in command of which'); source: 'prior to his death in 1 BBY, … Ramda crushed a local insurrection on Syni IV while commanding the garrison'.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05840",
+  "en_proposta": "A planet of a trinary star system with a vortex moon and iron jungles; in the last years of the Republic it was home to one of the few remaining Alvadorjian clans.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05851",
+  "en_proposta": "A planet of the Chiss Ascendancy that took in part of the inhabitants of Csilla forced offworld by the climate.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05852",
+  "en_proposta": "The Catlia system was a star system in Chiss Space, in the Unknown Regions, located in grid square G-8 of the Standard Galactic Grid.",
+  "motivo": "Shared decision (lunghe_12 review): «del settore Spazio Chiss» → 'in Chiss Space' (no 'sector'), as in the other Chiss entries of this batch.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05858",
+  "en_proposta": "A fleet depot of the Clarr family, anchored by the cruiser Orisson.",
+  "motivo": "Shared rule: short card descriptions start with an article.",
+  "gravita": "miglioramento"
+ }
+]
