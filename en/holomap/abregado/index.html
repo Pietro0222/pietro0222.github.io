@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-sistema="abregado">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Abregado · HOLOMAP, Star Wars galaxy map</title>
+<meta name="description" content="The Abregado system was located in the Core Worlds and contained the star Anza and the planet Abregado-rae. It was known for the battle fought there in the…">
+<link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/abregado/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/abregado/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/abregado/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/abregado/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Abregado · HOLOMAP">
+<meta property="og:description" content="The Abregado system was located in the Core Worlds and contained the star Anza and the planet Abregado-rae. It was known for the battle fought there in the…">
+<meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/abregado/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/abregado2-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Powering up the holoprojector…</div>
+<article class="porta"><h1>Abregado</h1><p>Abregado is located in the Core Worlds, in grid square K-13 of the Standard Galactic Grid.</p><p>The Abregado system was located in the Core Worlds and contained the star Anza and the planet Abregado-rae. It was known for the battle fought there in the early stages of the Clone Wars, which left a debris field behind.</p><p>In 22 BBY the Jedi Council, concerned by rumors of a secret Separatist weapon sowing chaos across the galaxy, sent Master Plo Koon to investigate. Koon tracked the weapon, Count Dooku and General Grievous&#x27;s Subjugator-class heavy cruiser Malevolence, to Abregado. Before engaging with his flagship Triumphant and two Venator-class Star Destroyers, he contacted Anakin Skywalker and Ahsoka Tano in the nearby Bith system, who were unable to reach him, and communications were disrupted by the enemy ship. Before the Republic fleet was even in firing range, it was hit by the shockwave of an ion cannon that left it without power: the two Venators were torn apart by turbolasers and the Triumphant was evacuated. Four escape pods got away, but one immediately detonated against a piece of debris; Koon was in another with Commander Wolffe, Boost and Sergeant Sinker.</p><p>To keep the position of the Malevolence secret, Dooku sent a pod hunter to eliminate the survivors; two pods were destroyed along with their occupants. When Koon&#x27;s pod was found, the Jedi went out to fight with Sinker and Boost while Wolffe kept the distress signal active, and they managed to wipe out the droids and their vessel, though this revealed to the enemy that they were alive. Skywalker and Ahsoka, defying the Council and Chancellor Palpatine, reached them in the Twilight; the Malevolence detected them because of a medical droid that had been left switched on and fired again, but the freighter jumped to hyperspace ahead of the ion wave. Back in the Bith system, the Jedi reported the existence of the new weapon to the Council, to the fury of Dooku and Grievous.</p><p><a href="../#abregado">Open Abregado in the HOLOMAP galaxy map</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

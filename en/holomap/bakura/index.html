@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-sistema="bakura">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bakura · HOLOMAP, Star Wars galaxy map</title>
+<meta name="description" content="The Bakura system was a star system of Wild Space that contained the planet Bakura, connected to Cermau and the Endor system by the Bakura Trace hyperspace…">
+<link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/bakura/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/bakura/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/bakura/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/bakura/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Bakura · HOLOMAP">
+<meta property="og:description" content="The Bakura system was a star system of Wild Space that contained the planet Bakura, connected to Cermau and the Endor system by the Bakura Trace hyperspace…">
+<meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/bakura/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-bakura-bakura-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Powering up the holoprojector…</div>
+<article class="porta"><h1>Bakura</h1><p>Bakura is located in Wild Space, in grid square G-16 of the Standard Galactic Grid.</p><p>The Bakura system was a star system of Wild Space that contained the planet Bakura, connected to Cermau and the Endor system by the Bakura Trace hyperspace route. The planet was close enough to Batuu to be recommended by the writer and adventurer Eloc Throno as a destination for a day trip; its capital, Salis D&#x27;aar, had a circular layout that was easy to get around and by around 34–35 ABY was much larger than Black Spire Outpost. Bakura was also the place of origin of the Bakuran fire philodendron plant.</p><p>History</p><p>For a long time Bakura almost entirely ignored nearby Endor, until the Sanctuary Pipeline route was built. Between 3 and 4 ABY a battle between the Rebel Alliance and the Galactic Empire was fought in Bakuran space, won by the Rebels thanks above all to Blue Squadron. Among its inhabitants was Dana Galvason, a freighter captain, who helped the Alliance during the Galactic Civil War with the YT-2000 freighter Bakuran Blade.</p><p><a href="../#bakura">Open Bakura in the HOLOMAP galaxy map</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

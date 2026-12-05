@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-sistema="shu-torun">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shu-Torun · HOLOMAP, Star Wars galaxy map</title>
+<meta name="description" content="The Shu-Torun system was a star system in the Chaama sector of the Mid Rim, in grid square J-7 of the Standard Galactic Grid. It included the volcanic planet…">
+<link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/shu-torun/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/shu-torun/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/shu-torun/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/shu-torun/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Shu-Torun · HOLOMAP">
+<meta property="og:description" content="The Shu-Torun system was a star system in the Chaama sector of the Mid Rim, in grid square J-7 of the Standard Galactic Grid. It included the volcanic planet…">
+<meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/shu-torun/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-shu-torun-shu-torun-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Powering up the holoprojector…</div>
+<article class="porta"><h1>Shu-Torun</h1><p>Shu-Torun is located in the Mid Rim, in the Chaama sector, in grid square J-7 of the Standard Galactic Grid.</p><p>The Shu-Torun system was a star system in the Chaama sector of the Mid Rim, in grid square J-7 of the Standard Galactic Grid. It included the volcanic planet Shu-Torun, a mining world ruled by a monarchy of ore-dukes that supplied ores to the Galactic Empire under its rule. During the Galactic Civil War Queen Trios betrayed the Rebel Alliance and was killed by Leia Organa during the rebel attack on the Spike, which the Partisans overloaded in order to destroy the planet.</p><p><a href="../#shu-torun">Open Shu-Torun in the HOLOMAP galaxy map</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>
