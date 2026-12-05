@@ -1,0 +1,98 @@
+[
+ {
+  "id": "l04393",
+  "en_proposta": "The Adalog system, in the Mytaranor sector of the Mid Rim and the Slice, contained the terrestrial celestial body Adalog. By 1 BBY, the rebel operative Cassian Andor had gone there to follow a lead about a weapon being built by the Galactic Empire, but the lead had proved useless.",
+  "motivo": "«Entro l'1 BBY … vi si recò» → past perfect after \"By 1 BBY\" (shared rule); source: \"visited Adalog by 1 BBY\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l04470",
+  "en_proposta": "The Kowak system was a star system in the Sevetta sector of the Outer Rim, located along the Slavers' Chain; the Givin Drusil Bephorin identified it in her calculations as a possible location of the Rebel Alliance fleet. Its planet, Kowak, was a humid, ocean-rich terrestrial world, the homeworld of the Kowakian monkey-lizards, the Kowakian ape-lizards and the mole-fleas. Ruled by a colonial governorship and affiliated with the Zygerrian Slave Empire, it imported foodstuffs and exported slaves, and hosted the palace from which the Zygerrian Prince Sono Molec ruled the slave empire.",
+  "motivo": "Wrong antecedent: \"which\" makes the Slavers' Chain the possible fleet location; Wookieepedia (Kowak system): the SYSTEM was what Drusil Bephorin calculated as a possible location of the Alliance Fleet. The Italian is equally ambiguous: suggest «…situato lungo la Slavers' Chain; la givin Drusil Bephorin lo individuò nei suoi calcoli come possibile posizione della flotta dell'Alleanza Ribelle» (also «il Givin» → «la givin»: Drusil Bephorin is female).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l04472",
+  "en_proposta": "200,000 - 400,000 enslaved sentients, 21% Human, 19% Twi'lek, 15% Wookiee, 14% Rodian, 9% Togruta, 6% Ugnaught, 5% Other, 40,000 - 60,000 free sentients, 62% Zygerrian, 21% Human, 14% Thalassian, 3% Other",
+  "motivo": "Source omission confirmed (translator's doubt): Wookieepedia Kowak infobox lists free sentients as 62% Zygerrian, 21% Human, 14% Thalassian, 3% Other (sum 100%; the Italian sums to 79%). Italian fix: insert «21% umani» after «62% Zygerrian» (probably lost by de-duplication of the repeated «21% umani» value in the data pipeline).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l04660",
+  "en_proposta": "A planet of the Anthan system around which the moon Anthan 14 orbited. Uncatalogued.",
+  "motivo": "Source structural error (translator's doubt confirmed): on Wookieepedia (Anthan system, Anthan 14, Anthan Prime) Anthan 14 is a moon of the gas giant Anthan Prime, which is already a body of this system card; there is no separate uncatalogued planet. Italian fix in cards.json (sysCards.anthan.bodies): delete the four «Pianeta non catalogato» placeholder bodies (l04660, l04661, l04663, l04664) and move the moons Anthan 1, 12, 13, 14 under «Anthan Prime» (set its moons/hasMoons). The English text is then obsolete; no wording change needed if the body is kept.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l04661",
+  "en_proposta": "A planet of the Anthan system around which the moon Anthan 13 orbited. Uncatalogued.",
+  "motivo": "Source structural error (translator's doubt confirmed): on Wookieepedia (Anthan system, Anthan 13, Anthan Prime) Anthan 13 is a moon of the gas giant Anthan Prime, which is already a body of this system card; there is no separate uncatalogued planet. Italian fix in cards.json (sysCards.anthan.bodies): delete the four «Pianeta non catalogato» placeholder bodies (l04660, l04661, l04663, l04664) and move the moons Anthan 1, 12, 13, 14 under «Anthan Prime» (set its moons/hasMoons). The English text is then obsolete; no wording change needed if the body is kept.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l04663",
+  "en_proposta": "A planet of the Anthan system around which the moon Anthan 12 orbited. Uncatalogued.",
+  "motivo": "Source structural error (translator's doubt confirmed): on Wookieepedia (Anthan system, Anthan 12, Anthan Prime) Anthan 12 is a moon of the gas giant Anthan Prime, which is already a body of this system card; there is no separate uncatalogued planet. Italian fix in cards.json (sysCards.anthan.bodies): delete the four «Pianeta non catalogato» placeholder bodies (l04660, l04661, l04663, l04664) and move the moons Anthan 1, 12, 13, 14 under «Anthan Prime» (set its moons/hasMoons). The English text is then obsolete; no wording change needed if the body is kept.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l04664",
+  "en_proposta": "A planet of the Anthan system around which the moon Anthan 1 orbited. Uncatalogued.",
+  "motivo": "Source structural error (translator's doubt confirmed): on Wookieepedia (Anthan system, Anthan 1, Anthan Prime) Anthan 1 is a moon of the gas giant Anthan Prime, which is already a body of this system card; there is no separate uncatalogued planet. Italian fix in cards.json (sysCards.anthan.bodies): delete the four «Pianeta non catalogato» placeholder bodies (l04660, l04661, l04663, l04664) and move the moons Anthan 1, 12, 13, 14 under «Anthan Prime» (set its moons/hasMoons). The English text is then obsolete; no wording change needed if the body is kept.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l04621",
+  "en_proposta": "The Ord Tiddell system was a star system in the Tennuutta sector, in the Mid Rim, in grid square Q-7 of the Standard Galactic Grid, within the Near Perlemian area, and contained the terrestrial planet Ord Tiddell. In 19 BBY, a satellite above the planet, connected to several hyperspace relays, was used by the Imperial Intelligence operative Haki Zeophrine to receive the coded messages of her apprentice Chemish Runazha. During the Mid Rim Offensive, which began around 1 ABY, the Rebel Alliance took over Ord Tiddell, where Lieutenant Caluan Ematt served; when the campaign collapsed in 2 ABY, it was one of the first worlds to be evacuated, under attack by the Empire. In 4 ABY, a Cynabar's InfoNet news report listed it among the four worlds where a rebel summit might be held or a new headquarters might arise.",
+  "motivo": "Ambiguity: \"stationed above the planet, which … used\" attaches \"which\" to the planet; the Italian «un satellite …, che … usava» refers to the satellite (source: Ord Tiddell satellite).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l04679",
+  "en_proposta": "The Derenzil system was a star system in Wild Space that contained the swamp planet Derenzil, the site of a short-lived civil war fought by 22 BBY, in which both sides were supplied with highly specialized aquatic sonic weapons by the Geonosians of Geonosis, in the Outer Rim. The weapons were produced in a factory near the Stalgasin hive, which was equipped with a fighter hangar due to the risks of the project and had been abandoned by 22 BBY.",
+  "motivo": "Ambiguity: \"the project, which by 22 BBY had been abandoned\" — the Italian «che … risultava ormai abbandonata» (feminine) refers to the factory (source: \"by 22 BBY, the factory was abandoned\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l04431",
+  "en_proposta": "A hot desert planet on the edge of the Ivax Nebula, once ruled by the Hutts of the Gnuda kajidic; once abandoned, it was left with security droids and ro hypa farmers.",
+  "motivo": "The current English says the Hutts \"left behind … ro hypa farmers\", which Wookieepedia (Mataou) does not say: the Hutts left the security droids, and the planet was then inhabited by ro hypa farmers. Proposed wording follows the (loose) Italian without that misattribution. Optional Italian clarification: «…; abbandonato dagli Hutt, che vi lasciarono i droidi di sicurezza, era abitato da allevatori di ro hypa».",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l04449",
+  "en_proposta": "Burnin Konn was one of the Mining Worlds of the Anoat sector: the chromium and dolovite mines had reduced the planet to a nearly uninhabitable rocky wasteland, scored by crags and buffeted by winds charged with carbon dust. Its inhabitants, all immigrants, lived in cities such as Arcis, Ashheap and Chakonnis.\n\nDescription\nThe mines destroyed the indigenous flora and reduced the planet to a nearly uninhabitable rocky wasteland, scored by deep ore-rich crags and buffeted by deadly winds charged with carbon dust. The inhabitants, all immigrants, mostly humans and Nothoiins, lived in cities such as Arcis and Ashheap, powered by geothermal reactors that harnessed the intense volcanic activity.\n\nDuring the Iron Blockade imposed by Imperial Governor Ubrik Adelhard, the population had to turn to crime bosses to acquire essential goods. Three months after the Battle of Endor, the planet was struck by Operation: Cinder: the troops of General Valin Hess planted bombs on the reactors, and the explosions triggered eruptions that destroyed the city of Chakonnis, killing civilians and thousands of Imperial soldiers, while other cities sank into the lava. Among the few survivors was the sniper Migs Mayfeld, who later, on Morak, killed Hess when the latter proved unrepentant.",
+  "motivo": "«cecchino» = sniper, the word of the English original (Burnin Konn: \"serving as a sniper in the division\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l04440",
+  "en_proposta": "A mining planet where Ugnaughts worked, though they feared spiny nexus.",
+  "motivo": "Awkward split relative clause (\"where Ugnaughts worked who feared\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l04722",
+  "en_proposta": "The Gesaral Beta system was a star system in the Gordian Reach, in the Outer Rim, that contained the planet Gesaral Beta, affiliated with the Galactic Empire. According to Leo Leonis, the planet had rain so dangerous that it could kill a human.",
+  "motivo": "Word order: \"rain fell on the planet so dangerous that…\" is unidiomatic; source: \"it had rain so dangerous that it was capable of killing a human\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l04433",
+  "en_proposta": "The Mexeluine system was a star system in the Anoat sector, in the Outer Rim, along the Corellian Trade Spine, that contained the planet of the same name, Mexeluine. During the Iron Blockade, the blockade imposed by the Galactic Empire on the Anoat sector, six mercantile guild leaders of the planet wanted to meet to discuss the blockade, and an individual known as “the Smuggler” was contacted to mediate the meeting and maintain order among their guards, and dispatched unbiased members of their crew to Mexeluine.",
+  "motivo": "Dangling relative clause (\"… was contacted, who dispatched\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l04415",
+  "en_proposta": "The Bendeluum system was a star system in the Javin sector, in the Outer Rim, also placed in the Anoat sector, that contained the planet Bendeluum, located along the Corellian Trade Spine and the base of the Nothoiin cartel, an independent criminal organization. At the time of the Iron Blockade, the planet was torn by gang wars that disrupted business and endangered citizens, so much so that some merchants offered crystals to anyone who would put an end to the violence.",
+  "motivo": "\"the independent criminal organization Nothoiin cartel\" lacks an article and reads unnaturally; source: \"The independent Nothoiin cartel criminal organization was based there.\"",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l04629",
+  "en_proposta": "The At Attin system was a star system in the Quelii sector of the Outer Rim, in grid square N-6 of the Standard Galactic Grid. It included the planet At Attin, hidden for centuries beneath the Barrier by the Old Republic.",
+  "motivo": "\"a Barrier\" (capitalised with indefinite article) is inconsistent; Wookieepedia names it the Barrier (At Attin). Alternatively lowercase \"a barrier\" to mirror the Italian.",
+  "gravita": "miglioramento"
+ }
+]

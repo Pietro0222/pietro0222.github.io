@@ -5,3 +5,4 @@
 - "Era" maiuscola nel testo corrente → era.
 - specie con maiuscola nel testo corrente ("Human" fuori dalle righe delle schede) → minuscola.
 - "the moon X Moon", "X Trade Route hyperspace route" → forme senza doppioni.
+- «settore Spazio Chiss» / «settore Ammasso Minos» → "in Chiss Space" / "in the Minos Cluster" (forma Wookieepedia, senza "sector").

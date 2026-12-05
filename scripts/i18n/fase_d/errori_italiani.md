@@ -14,3 +14,13 @@
 - l03100 e righe delle schede: «Carawak Sea» (Wookieepedia: Sea of Carawak) — nome inglese, lasciato.
 - l04119/l04121/l04123/l04125/l04127 (Trymant): cinque «Pianeta del sistema Trymant attorno al quale orbitava la luna X. Non catalogato.» — le lune orbitano tutte Trymant IV (pianeti segnaposto: struttura del sistema, da sistemare in MAPPA).
 - l04175 (Wasco, testo breve): «Pendewqell vi si rifugiò»; testo lungo e Wookieepedia: pensò di fuggirci ma fu ucciso prima.
+- l04472 (Kowak, popolazione): manca «21% umani» (infobox: 62% Zygerrian, 21% Human, 14% Thalassian, 3% altri).
+- l04660/l04661/l04663/l04664 (Anthan): pianeti segnaposto «non catalogati» con le lune Anthan 14/13/12/1, che orbitano tutte Anthan Prime (struttura, MAPPA).
+- l04455 (The Ring), l04593 (Recluse's Nebula), l04311 (Marcol Void): dettagli non presenti negli articoli Wookieepedia (nana nera in gas verde; striature come lividi; trenta anni luce).
+- l05207 (Phatrong): titoli «Storia» e «Abitanti» scambiati (il paragrafo sotto «Storia» parla dei Kyuzo).
+- Kerig'En, Ord Hout, Ord Ibanna, Tuerto: settore Brema nei dati, Sullust negli articoli dei sistemi (Wookieepedia incoerente). Muunilinst: Obtrexta nei dati e nell'articolo del sistema, Albarrio in quello del pianeta.
+- l05372 (Sarlucif): Orlo Esterno nei dati, Wild Space su Wookieepedia.
+- l05478 (Zastiga, testo breve): «i piani per la battaglia di Endor»; testo lungo e Wookieepedia: rivelarono che si costruiva una seconda Morte Nera.
+- l05594 (Iskalon, testo breve): la Tantive IV che passa da Iskalon verso Tatooine non è negli articoli canon (forse Legends).
+- l05804 (Eclipse): fonti.json punta all'evento astronomico; il testo descrive un oggetto del Nucleo Profondo (forse Eclipse Legends).
+- l05867 (Naporar): «il pianeta Csaplar» — Csaplar è la capitale di Csilla, non un pianeta.

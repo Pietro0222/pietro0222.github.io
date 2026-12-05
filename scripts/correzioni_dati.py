@@ -117,18 +117,26 @@ SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempest
               ('navigatore Talortai Udi Dis', 'navigatore talortai Udi Dis'), ('nel 204ª Ala Caccia', 'nella 204ª Ala Caccia'),
               ('fu inventato la lama di fase', 'fu inventata la lama di fase'), ('del 204ª Ala Caccia', 'della 204ª Ala Caccia'),
               ('Unione Tecnologica', 'Tecno Unione'),
+              ("situato lungo la Slavers' Chain, che il Givin Drusil Bephorin individuò nei suoi calcoli", "situato lungo la Slavers' Chain; la givin Drusil Bephorin lo individuò nei suoi calcoli"),
+              ('62% Zygerrian, 14% Thalassian', '62% Zygerrian, 21% umani, 14% Thalassian'),   # Kowak, infobox Wookieepedia
+              ('il pirata ishi tib Pendewqell vi si rifugiò.', 'il pirata ishi tib Pendewqell pensò di rifugiarvisi.'),   # Wasco, Wookieepedia
+              ('colpita nel 232 BBY da un\'Emergenza del Grande Disastro', 'colpita nel 232 BBY da un\'Emersione del Grande Disastro'),
               ('esseri che i nativi credevano divini', 'esseri che i nativi credevano spiriti'),   # Ridlay, Wookieepedia: spirits
               ('vicino alla Nihil Zona di Occlusione', 'vicino alla Zona di Occlusione dei Nihil'),
               ('il Maestro Jedi Jora Malli andava matto', 'la Maestra Jedi Jora Malli andava matta'),   # Wookieepedia: she/her
               ('; la pagina non vi colloca alcun sistema.', '.'),   # nota redazionale rimasta nel testo (Black Nebula)
               ('dove si rifugiarono Lourna Dee e altri Nihil.', 'dove Lourna Dee e alcuni Jedi si recarono in cerca di Muglan Tarantyne.'),  # Lanjer, Wookieepedia
               ]
+def _sost(v):
+    for a, bb in SOST_TESTI:
+        if a in v: v = v.replace(a, bb); fatte.append('testo: ' + bb[:60])
+    return v
 def testi(o):
     for k, v in list(o.items()):
-        if isinstance(v, str):
-            for a, bb in SOST_TESTI:
-                if a in v: v = v.replace(a, bb); fatte.append('grammatica: ' + bb)
-            o[k] = v
+        if isinstance(v, str): o[k] = _sost(v)
+        elif isinstance(v, list):   # righe delle schede [etichetta, valore]
+            for riga in v:
+                if isinstance(riga, list) and len(riga) == 2 and isinstance(riga[1], str): riga[1] = _sost(riga[1])
 for d in (cards, views):
     cammina(d, testi)
 salva('cards', cards); salva('views', views)
