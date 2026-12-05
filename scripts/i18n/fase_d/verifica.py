@@ -18,7 +18,7 @@ PAIA = [
     (r'stazion', r'station', re.I, ('kind',)),
     (r'relitt', r'wreck', re.I, ('kind',)),
     (r'^lune\b', r'^(uncatalogued )?moons\b', re.I, ('name',)),
-    (r'\b(due|tre|quattro|cinque|sei|sette|otto)\s+lune\b', r'\b(two|three|four|five|six|seven|eight)\s+moons\b', 0, ('desc',)),
+    (r'\b(due|tre|quattro|cinque|sei|sette|otto)\s+lune\b', r'\b(two|three|four|five|six|seven|eight)\s+(?:[a-z-]+\s+)?moons\b', 0, ('desc',)),
     (r'^Oggetto', r'^(Unspecified )?[Aa]stronomical object', 0, ('kind',)),
     (r'^Lun', r'^Moon', 0, ('kind',)),
     (r'^(Pianeta|Oggetto)', r'^(Planet|Minor planet|(Unspecified )?[Aa]stronomical object)\b', 0, ('kind',)),
