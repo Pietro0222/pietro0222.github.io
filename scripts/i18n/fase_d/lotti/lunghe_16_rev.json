@@ -1,0 +1,110 @@
+[
+ {
+  "id": "l08125",
+  "en_proposta": "The Geroon system was a star system in the Unknown Regions that contained the planet Geroon, the homeworld of the species of the same name.",
+  "motivo": "Source error: the stray second paragraph comes from the Legends Geroon article, where Feesa says the remaining wolvkils (a predator, allegedly native per the impostor Bearsh) perished with their homeworld; as written it wrongly says the Geroon species died out. Italian fix: delete the paragraph «Gli ultimi esemplari erano morti insieme al loro mondo natale.» (or rewrite it as «Secondo Bearsh vi vivevano i wolvkil, i cui ultimi esemplari erano morti insieme al pianeta»).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08129",
+  "en_proposta": "The Voniss system was a star system in the Mid Rim, in the freestanding subsectors, that contained the celestial body of the same name, swept by dust storms.",
+  "motivo": "Official term is “freestanding subsectors” (Wookieepedia Legends infobox sector = Freestanding subsectors; canon article “Freestanding subsectors”; already used in lunghe_13). The canon system article lacks it, but the Italian follows the Legends planet article, so keep the info with the official name.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08141",
+  "en_proposta": "The Nopsin system was a star system in the Mid Rim that contained the planet Nopsin, located in the freestanding subsectors.",
+  "motivo": "Official term is “freestanding subsectors” (Wookieepedia Legends infobox sector = Freestanding subsectors; canon article “Freestanding subsectors”; already used in lunghe_13). The canon system article lacks it, but the Italian follows the Legends planet article, so keep the info with the official name.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08149",
+  "en_proposta": "The Theal system was a star system in the Mid Rim, in the freestanding subsectors, that contained the planet Theal.",
+  "motivo": "Official term is “freestanding subsectors” (Wookieepedia Legends infobox sector = Freestanding subsectors; canon article “Freestanding subsectors”; already used in lunghe_13). The canon system article lacks it, but the Italian follows the Legends planet article, so keep the info with the official name.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08179",
+  "en_proposta": "The Nacon system was a star system in the Deep Core, in grid square L-10 of the Standard Galactic Grid, along the Koros Trunk Line. It was home to the celestial body Nacon, with an ammonia-rich atmosphere, the homeworld of the Elnacons.",
+  "motivo": "Wookieepedia species plural is “Elnacons” (article lead).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08180",
+  "en_proposta": "Nacon was a celestial body in the system of the same name, where the Deep Core overlapped with the Interior, in grid square L-10. The Koros Trunk Line connected it to the Coruscant and Empress Teta systems. Its atmosphere was rich in ammonia. It was the homeworld of the Elnacons, such as Dava Cassamam, a deep cloud-miner who operated on gas giants and, like the rest of her species, had to wear a special breathing apparatus away from home. An artist's journal, later restored and displayed at the Graf Archive no earlier than 34 ABY, devoted an entry to the Elnacons, listing their homeworld as unknown.",
+  "motivo": "Wookieepedia species plural is “Elnacons”.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08217",
+  "en_proposta": "Lespectus was a Core Worlds planet in the system of the same name, in grid square M-10 of the Standard Galactic Grid; a hyperspace route connected it to the Fedalle and Kuat systems. It was the homeworld of two Moldwarp: Draiven Bosh, who lived during the High Republic era, and Edmo Ectacle, who was born around 22 BBY. In 34 ABY, the historian Eloc Throno noted its position on a galactic map included in his Traveler's Guide to Batuu. The same year, at the time of the First Order occupation of Batuu, the pirate Hondo Ohnaka had a stolen identity profile of Ectacle that mentioned Lespectus, as did a bounty posting on Ectacle that was still outstanding.",
+  "motivo": "Wookieepedia uses “Moldwarp” as the plural (“Moldwarp were a scaled sentient species”; Lespectus article: “the Moldwarp males”).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08178",
+  "en_proposta": "Kalist VI, also known simply as Kalist, was a barren, rocky planet in the Kalist system, in the dregs of the Deep Core and in the Interior, in grid square K-12 of the Standard Galactic Grid.\n\nAfter beginning to work with the scoundrel Jaylen Vrax in 19 BBY, the BX-series droid commando JX394ND-5777, later known as ND-5, participated in several successful operations, including one at Kalist, which he recalled upon being reactivated in 10 BBY. During the Imperial era, the Galactic Empire maintained a high-surveillance penal colony there, with no judges or courts, where prisoners received only life sentences. The guards beat the prisoners with steel bars and, for the sake of humor, forced them to serve on firing squads, relishing the pleas of the condemned to their friends and family not to shoot.\n\nKalist VI was the homeworld of the rebel pilot Dak Ralter, who was born to a family of human political prisoners in the Scargon region. Having escaped the planet with bright ambitions, he joined Rogue Squadron of the Alliance to Restore the Republic to help bring about the downfall of the Empire, but he was killed in the Battle of Hoth in 3 ABY. In 34 ABY, Chandrila Star Line's Star Cruiser Halcyon passed by the planet on a cruise from the Chandrila system, in the Core Worlds, to the Outer Rim, displaying its position on the screens aboard.",
+  "motivo": "ND-5's Wookieepedia infobox: pronouns He/him (masculine programming); “it” is wrong.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08033",
+  "en_proposta": "The Gozgo system was a star system in Hutt Space, the location of the Moons of Gozgo, a group of at least two moons often named in a common curse. The curse was used by Cikatro Vizago, Kemlin and Orka.",
+  "motivo": "Shared rule: «Lune di X» → “Moons of X” also in running text (Wookieepedia article title “Moons of Gozgo”).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07947",
+  "en_proposta": "The Dotharian system was a star system located deep within Hutt Space, along the Hollastin Run that ran from Circumtore to Syvris, and contained the planet Dotharian, a terrestrial world covered in rocky cliffs with plant life on its surface. By 3 ABY, the planet had become the home of the Mourner's Wail criminal syndicate, led by the human Lord Khamdek from a fortress that he considered the most fortified in the entire sector.\n\nHistory\nAround 3 ABY, the former bounty hunter T'onga infiltrated the fortress to obtain information about Nakano Lash, who had resurfaced after killing Khamdek's son and heir Khamus years earlier. Caught after killing several guards, T'onga was spared by Khamdek and was able to ask him about Lash, whom she intended to track down and kill.",
+  "motivo": "Italian «la più fortificata» = source “the most fortified in the entire sector”.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07953",
+  "en_proposta": "The Circumtore system was a star system in Hutt Space that contained the planet of the same name, with its unusual ring shape, connected by hyperspace routes to Rorak, Nar Kaaga and Hollastin and, outside Hutt Space, to Daalang. The chef Strono Tuggs was unsure whether Circumtore had formed naturally or had been constructed artificially.",
+  "motivo": "Omission: «dall'insolita forma ad anello» – “unusual” was dropped (source: “Despite the planet's unusual shape”).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08076",
+  "en_proposta": "The Hoxim system was a star system in the Unknown Regions, the area known to its inhabitants as the Chaos, and contained Hoxim, an unclaimed and uninhabited terrestrial planet. The world, with a breathable atmosphere, was covered in forests and grasslands, crossed by rivers and lakes, with mountain ranges and some stretches of desert; various creatures lived in the woods, but the soil was too acidic to support plants edible to Chiss.\n\nHistory\nBy 18 BBY, the Agbui had set up a purported mining settlement there for nyix, a valuable metal used to fortify the hulls of warships. It was a deception by Haplif, an ally of the Grysk “Jixtus”: by flooding the market of Celwis with underpriced nyix jewelry and having plenty of the metal shown to Lakjip, who had been sent to scout the mines, he convinced the Xodlak, Pommrio and Erighal families of the Chiss Ascendancy to vie for the planet, in the hope of sparking a civil war.\n\nThe fleets of the three families met above Hoxim, but Senior Captain Thrawn, having deduced the plot, destroyed the mine, making it look like an accident and staged an attack on his Springhawk with remotely piloted gunboats captured from the Watith, allowing the three families to achieve glory by “rescuing” it instead of fighting one another.",
+  "motivo": "Unidiomatic phrasing for «facendolo sembrare un incidente».",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08102",
+  "en_proposta": "The Sunrise system was a star system in the Unknown Regions, so named by the Chiss Senior Captain Mitth'raw'nuruodo, “Thrawn.” Its planet, Sunrise, was a poorly developed world of mountains, forests and rivers, with a compound built near a nyix mine, inhabited by the people led by the matriarch known as the Magys; the dead of this species, joined with the energy of the beyond, made it difficult for starships to reach the system.\n\nAt some point prior to 18 BBY, the Grysk operative Jixtus sent the Agbui, a telepathic species, to the planet; they sparked a civil war and devastated Sunrise, forcing the Magys and two hundred refugees to flee to Rapacc, where they met Thrawn. Later, the Grysks and the Chiss clashed above the planet; when Jixtus, having allied himself with the Kilji Illumine, attacked with his entire fleet to take back the Magys, he was defeated, and Sunrise was liberated.",
+  "motivo": "«si scontrarono sopra il pianeta» = a space battle above it; “fought over” reads as “fought for possession of”. Also word order “so named”.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08174",
+  "en_proposta": "Ryndellia was a location in the Ryndellia system, in the Ryndellian sector, in grid square O-17 of the Standard Galactic Grid. In 22 BBY, during the Clone Wars, the Separatist General Grievous's Subjugator-class heavy cruiser Malevolence destroyed a Republic medical convoy of Pelta-class frigates and a Venator-class Star Destroyer there.",
+  "motivo": "Unnatural word order (“destroyed there a …”).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08183",
+  "en_proposta": "Aldraig was a terrestrial celestial body in the system of the same name, in the Alderaan sector of the Core Worlds, in grid square M-10 of the Standard Galactic Grid. Factories producing Imperial rations stood there; the TIE fighter pilot Yrica Quell, of the 204th Imperial Fighter Wing, remembered the astringent aftertaste of Aldraig factory-stamped rations.\n\nIn 1 BBY, a shipment of UT-60D U-wings was scheduled to be taken from Aldraig to Coruscant. Imperial Senator Bail Organa, intent on seizing it for the Rebel Alliance, arranged for a data clerk on Aldraig to mistakenly route it via Baylagon, and the ships secretly fell into rebel hands. The Imperial Security Bureau launched an inquiry led by Chief Investigator Axvering; Organa, feigning compliance, wrote to him confirming that the shipment had left Aldraig, apologized for the clerk's error and offered to compensate for the extra fuel.\n\nA copy of the letter was sent to Mon Mothma and General Airen Cracken: conscious that the U-wings would eventually be seen fighting against the Empire, Organa asked for further assistance in covering his tracks. The document was included in The Rebel Files, the archive of non-electronic documents compiled by the archivist Hendri Underholt, buried during an Imperial bombardment on Durkteel in 4 ABY and recovered in 34 ABY. The archive thus fell into the hands of General Leia Organa, who annotated her father's letter, remarking that it was easier to steal from an enemy than to ask a friend.",
+  "motivo": "American spelling (rule) and consistency with l08218/source: “inquiry”.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08233",
+  "en_proposta": "The Giju system was a star system in Herglic Space, in the Colonies and the Interior, in grid square L-13 of the Standard Galactic Grid; it contained the planet Giju. It was a terminus of the Giju Run, which connected it to the Bardotta system, and lay on the Herglic Alley, leading to Byblos on the Corellian Run, and on the Rimma Trade Route, which connected it to Dentaal and Ghorman; for this reason, numerous travelers passed through it, and by 10 BBY Maz Kanata had marked it as a point of interest in the Smuggler's Guide.\n\nHistory\nIn 0 ABY, three Red Squadron pilots escorted out of the system a transport carrying a group of underground Rebel Alliance leaders. Amid the crowded space lanes above Giju, they fought a patrol of TIE fighters and destroyed several of them until the transport jumped to hyperspace; Luke Skywalker then reached Devaron through a series of randomly chosen jumps.",
+  "motivo": "Glossary «Luogo d'interesse» → Point of interest; Maz Kanata's map is rendered “point of interest” elsewhere in the batch (l07948, l08131) and in the source.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08234",
+  "en_proposta": "Giju was a terrestrial planet that appeared blue in color, in Herglic Space, between the Colonies and the Interior, in grid square L-13 of the Standard Galactic Grid. A terminus of the Giju Run to Bardotta, it was connected by the Herglic Alley to Byblos on the Corellian Run and by the Rimma Trade Route to Dentaal and Ghorman. For this reason, it received many visitors, served by tapcafes and cantinas, and by 10 BBY Maz Kanata had marked it as a point of interest in the Smuggler's Guide.\n\nIn 374 BBY, the Sector Central Utility Records archive was established there, containing information on the inhabitants of the Sern sector; it remained independent even under the Empire. After the Clone Wars, the Separatist droids G3-R44 and R0-E0, whose memories had not been completely wiped, were assigned there, in the Kristom district.\n\nIn 10 BBY, the criminals Jaylen Vrax and ND-5 went there in search of the Imperial Security Bureau agent Madel Nureth. Having landed the freighter Successor in a spaceport just outside Kristom, with a pass of only three hours, they split up: ND-5, stalled by the archive's bureaucracy, got help from G3-R44 by pretending to act on behalf of the long-dead General Grievous, and in return ordered him to remain undercover on Giju with R0-E0. Vrax followed the Trandoshan Kranash to the Factory Arms Cantina and Gambling House, in Kristom's manufacturing district, but got nothing; the Toydarian Gentro instead revealed to him that the Nureth he was looking for was an accountant, in exchange for a drink and a future favor, and the archive's files placed her on Sern Prime, for which the two departed immediately.\n\nIn 0 ABY, three Red Squadron pilots escorted out of the system a transport carrying underground Rebel Alliance leaders, destroying several TIEs amid the crowded lanes before the convoy jumped to hyperspace; Luke Skywalker then reached Devaron through a zigzag pattern of jumps. Shortly before the Alliance established itself on Hoth, that planet was missing from a star chart titled Giju plot 773/B; in 9 ABY, Giju fell within the borders of the New Republic, and between 33 and 34 ABY, C-3PO told the Resistance pilot Jessika Pava about Red Squadron's mission. Between 34 and 35 ABY, the chef Strono Tuggs visited several tapcafes and cantinas on the planet, discovering many variations of the local drink Giju Glug, and in his 35 ABY Ultimate Cookbook he published his favorite version, with Blutopia pearls. In Kristom, the planet's second largest urban district, one could meet Gran, humans, Twi'leks, Trandoshans, Toydarians and Gamorreans, and even hear the language of the Anx spoken.",
+  "motivo": "Glossary «Luogo d'interesse» → Point of interest; consistency with l07948, l08131.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08211",
+  "en_proposta": "Harloff Minor was a planet in the system of the same name, in the Core Worlds, very near Coruscant and, like it, in grid square L-9 of the Standard Galactic Grid. Heavily traveled and with very high levels of air traffic, it was considered a center of commerce and culture in the galaxy: it had a variety of climates, large equatorial cities and restaurants of galactic renown.\n\nUnder the Galactic Empire, in 3 BBY, Harloff Minor was one of four candidates, along with Iloh, Lonera and Arreyel, to host an Imperial Academy for aeronautical engineering and design; in the debate before the Apprentice Legislature, Legislator Harp Allor of Chandrila advocated for it. In 28 ABY, during the Amaxine warrior crisis, Rinnrivin Di, the head of a Nikto crime cartel, was present there: Senator Leia Organa, who had been investigating his ties to the Amaxines, tracked him down and met him in a Nikto restaurant.",
+  "motivo": "«i suoi legami» = ties/connections; “relation” is unidiomatic.",
+  "gravita": "miglioramento"
+ }
+]

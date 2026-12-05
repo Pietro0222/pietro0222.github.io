@@ -18,7 +18,7 @@ PAIA = [
     (r'stazion', r'station', re.I, ('kind',)),
     (r'relitt', r'wreck', re.I, ('kind',)),
     (r'^lune\b', r'^(uncatalogued )?moons\b', re.I, ('name',)),
-    (r'\b(due|tre|quattro|cinque|sei|sette|otto)\s+lune\b', r'\b(two|three|four|five|six|seven|eight)\s+(?:[a-z-]+\s+)?moons\b', 0, ('desc',)),
+    (r'\b(due|tre|quattro|cinque|sei|sette|otto)\s+lune\b', r'\b(two|three|four|five|six|seven|eight)\s+(?:[a-z-]+\s+)?moons\b', 0, ('desc_lune',)),
     (r'^Oggetto', r'^(Unspecified )?[Aa]stronomical object', 0, ('kind',)),
     (r'^Lun', r'^Moon', 0, ('kind',)),
     (r'^(Pianeta|Oggetto)', r'^(Planet|Minor planet|(Unspecified )?[Aa]stronomical object)\b', 0, ('kind',)),
@@ -32,6 +32,9 @@ valori = collections.defaultdict(set)
 def w(o, k):
     if isinstance(o, str): valori[k].add(o)
     elif isinstance(o, dict):
+        # il conteggio delle lune dalla descrizione vale solo per i gruppi di lune («Lune di X»)
+        if isinstance(o.get('name'), str) and re.match(r'(?i)^lune\b', o['name']) and isinstance(o.get('desc'), str):
+            valori['desc_lune'].add(o['desc'])
         for kk, v in o.items(): w(v, kk)
     elif isinstance(o, list):
         for v in o: w(v, k)

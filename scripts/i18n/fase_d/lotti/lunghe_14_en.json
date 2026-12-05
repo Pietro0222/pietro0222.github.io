@@ -277,7 +277,7 @@
  {
   "id": "l06818",
   "it": "Il sistema Carosi era un sistema stellare del settore Nembus, nell'Orlo Esterno, in cui si trovava Carosi Eight.",
-  "en": "The Carosi system was a star system in the Nembus sector of the Outer Rim, which contained Carosi Eight."
+  "en": "The Carosi system was a star system in the Nembus sector of the Outer Rim that contained Carosi Eight."
  },
  {
   "id": "l06819",
@@ -683,7 +683,7 @@
  {
   "id": "l06899",
   "it": "Il sistema Virgillia era un sistema stellare del settore Koradin, in una zona in cui l'Orlo Esterno si sovrapponeva ai Western Reaches; la rotta iperspaziale Rotta di Lipsec lo collegava ai sistemi Lipsec e Shuraden. Durante la Guerra Civile Galattica il governo del sistema, sostenuto dall'Impero Galattico, combatté un'aspra guerra civile contro la Virgillian Free Alignment, uno dei primi alleati dell'Alleanza Ribelle, che alla fine ebbe la meglio.\n\nIn seguito Virgillia entrò a far parte della Nuova Repubblica e divenne uno dei più strenui sostenitori della Resistenza. Entro il 34 ABY ne portava il nome la classe Free Virgillia Bunkerbuster, un tipo di corvetta della Corellian Engineering Corporation armata di pesanti bombe al plasma di progettazione virgilliana, a cui apparteneva la nave della Resistenza Ninka.",
-  "en": "The Virgillia system was a star system in the Koradin sector, in an area where the Outer Rim overlapped the Western Reaches; the Lipsec Run hyperspace route connected it to the Lipsec and Shuraden systems. During the Galactic Civil War the system's government, backed by the Galactic Empire, fought a bitter civil war against the Virgillian Free Alignment, one of the early allies of the Rebel Alliance, which ultimately prevailed.\n\nLater Virgillia became a member of the New Republic and one of the strongest supporters of the Resistance. By 34 ABY its name had been given to the Free Virgillia-class Bunkerbuster, a type of Corellian Engineering Corporation corvette armed with Virgillian-designed heavy plasma bombs, to which the Resistance vessel Ninka belonged."
+  "en": "The Virgillia system was a star system in the Koradin sector, in an area where the Outer Rim overlapped the Western Reaches; the Lipsec Run hyperspace route connected it to the Lipsec and Shuraden systems. During the Galactic Civil War the system's government, backed by the Galactic Empire, fought a bitter civil war against the Virgillian Free Alignment, one of the early allies of the Rebel Alliance; the Free Alignment ultimately prevailed.\n\nLater Virgillia became a member of the New Republic and one of the strongest supporters of the Resistance. By 34 ABY its name had been given to the Free Virgillia-class Bunkerbuster, a type of Corellian Engineering Corporation corvette armed with Virgillian-designed heavy plasma bombs, to which the Resistance vessel Ninka belonged."
  },
  {
   "id": "l06900",
@@ -1074,7 +1074,7 @@
  {
   "id": "l06977",
   "it": "Lo Spazioporto Borgo (Borgo Prime, detto anche Starport Borgo o Port Borgo) era un asteroide dell'Orlo Esterno, sulla Rotta di Braxant, che fungeva da porto franco per fuorilegge; l'ex regina dei pirati Maz Kanata lo segnò sulla mappa del libro poi noto come Smuggler's Guide. Durante l'Impero vi operava un gruppo chiamato Dark Wing, in cui era praticamente impossibile entrare. Attorno al 9 ABY il porto era controllato dal pirata shistavanen Brutus e dalla sua ciurma, quando vi arrivarono i ragazzi KB, Wim, Neel e Fern a bordo della Onyx Cinder, partiti per errore dal loro pianeta natale, At Attin.",
-  "en": "Borgo Prime, also known as Starport Borgo or Port Borgo, was an asteroid in the Outer Rim, on the Braxant Run, that served as a shadowport for outlaws; the former pirate queen Maz Kanata marked it on the map of the book later known as the Smuggler's Guide. During the Empire a group called the Dark Wing operated there, which was basically impossible to join. Around 9 ABY the port was under the control of the Shistavanen pirate Brutus and their crew when the children KB, Wim, Neel and Fern arrived aboard the Onyx Cinder, having left their homeworld, At Attin, by mistake.",
+  "en": "Borgo Prime, also known as Starport Borgo or Port Borgo, was an asteroid in the Outer Rim, on the Braxant Run, that served as a shadowport for outlaws; the former pirate queen Maz Kanata marked it on the map of the book later known as the Smuggler's Guide. During the Empire a group called the Dark Wing, which was basically impossible to join, operated there. Around 9 ABY the port was under the control of the Shistavanen pirate Brutus and their crew when the children KB, Wim, Neel and Fern arrived aboard the Onyx Cinder, having left their homeworld, At Attin, by mistake.",
   "dubbio": "The Italian opens with «Lo Spazioporto Borgo (Borgo Prime, detto anche Starport Borgo o Port Borgo)»: literal English would double “Starport Borgo”, so it is rendered as “Borgo Prime, also known as Starport Borgo or Port Borgo”."
  },
  {
@@ -1126,5 +1126,1615 @@
   "id": "l06987",
   "it": "Il sistema Evas era un sistema stellare dell'Orlo Intermedio, situato nel settore Belshar e nel quadrante I-7 della Griglia Galattica Standard.",
   "en": "The Evas system was a star system of the Mid Rim, located in the Belshar sector and in grid square I-7 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l06988",
+  "it": "Il sistema Nora, nel settore Belshar dell'Orlo Intermedio, ospitava le Cytocaves of Nora, dove entro il 9 ABY erano stati creati esseri senzienti tramite ingegneria genetica.",
+  "en": "The Nora system, in the Belshar sector of the Mid Rim, was home to the Cytocaves of Nora, where by 9 ABY sentient beings had been genetically engineered."
+ },
+ {
+  "id": "l06989",
+  "it": "Le Cytocaves of Nora erano una località del sistema Nora, nell'Orlo Intermedio, dove si creavano esseri senzienti con l'ingegneria genetica. Nel 9 ABY, su Arvala-7, l'ugnaught Kuiil, che aveva lavorato nelle fattorie genetiche dell'Impero, giudicò Grogu troppo «evoluto» per essere stato creato in laboratorio e disse invece all'ex assaltatrice d'élite Cara Dune che lei sembrava cresciuta proprio nelle Cytocaves of Nora; Dune rispose con un mezzo sorriso.",
+  "en": "The Cytocaves of Nora were a location in the Nora system, in the Mid Rim, where sentient beings were genetically engineered. In 9 ABY, on Arvala-7, the Ugnaught Kuiil, who had worked in the Empire's gene farms, judged Grogu too “evolved” to have been engineered in a lab and instead told the former shock trooper Cara Dune that she looked like she had been grown right in the Cytocaves of Nora; Dune responded with a half-smile."
+ },
+ {
+  "id": "l06990",
+  "it": "Il sistema Ord Varee era un sistema stellare del settore Belshar dell'Orlo Intermedio, situato nel quadrante J-7 della Griglia Galattica Standard.",
+  "en": "The Ord Varee system was a star system in the Belshar sector of the Mid Rim, located in grid square J-7 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l06991",
+  "it": "Il sistema Farstine, nel settore Ryndellian dell'Orlo Intermedio, si trovava lungo la Rotta Commerciale Triellus, all'inizio della Rotta dei Cinque Veli.",
+  "en": "The Farstine system, in the Ryndellian sector of the Mid Rim, was situated along the Triellus Trade Route, at the head of the Five Veils Route."
+ },
+ {
+  "id": "l06992",
+  "it": "Il sistema Ninzam si trovava nel settore Ryndellian dell'Orlo Intermedio.",
+  "en": "The Ninzam system was located in the Ryndellian sector of the Mid Rim."
+ },
+ {
+  "id": "l06993",
+  "it": "Il sistema Regulgo era un sistema stellare del settore Ryndellian dell'Orlo Intermedio, situato nel quadrante P-17 della Griglia Galattica Standard.",
+  "en": "The Regulgo system was a star system in the Ryndellian sector of the Mid Rim, located in grid square P-17 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l06994",
+  "it": "Il sistema Sterdic, nel settore Ryndellian dell'Orlo Intermedio, al confine con l'Orlo Esterno, conteneva il pianeta Sterdic IV, chiamato anche Sterdic Four o semplicemente Sterdic. Diciassette giorni dopo la battaglia di Endor, l'Alleanza Ribelle liberò dal dominio imperiale Cawa City, una città del pianeta.",
+  "en": "The Sterdic system, in the Ryndellian sector of the Mid Rim, on the edge of the Outer Rim, contained the planet Sterdic IV, also known as Sterdic Four or simply Sterdic. Seventeen days after the Battle of Endor, the Rebel Alliance liberated Cawa City, a city on the planet, from Imperial rule."
+ },
+ {
+  "id": "l06995",
+  "it": "Ai margini dell'Orlo Esterno; l'Alleanza liberò dall'Impero la sua Cawa City.",
+  "en": "On the edge of the Outer Rim; the Alliance liberated its Cawa City from the Empire."
+ },
+ {
+  "id": "l06996",
+  "it": "Il sistema Thannt, nel settore Ryndellian dell'Orlo Intermedio, conteneva Thannt, un oggetto astronomico terrestre sede di una biofattoria. Tra l'1 BBY e circa l'1 ABY il ricercato dottor Cornelius Evazan vi rubò un pluripleq, una creatura bioingegnerizzata.",
+  "en": "The Thannt system, in the Ryndellian sector of the Mid Rim, contained Thannt, a terrestrial astronomical object that was the site of a biofarm. Between 1 BBY and around 1 ABY the fugitive Doctor Cornelius Evazan stole a pluripleq, a bioengineered creature, from there."
+ },
+ {
+  "id": "l06997",
+  "it": "Il sistema Hendrix era un sistema stellare del settore Iska dell'Orlo Intermedio.",
+  "en": "The Hendrix system was a star system in the Iska sector of the Mid Rim."
+ },
+ {
+  "id": "l06998",
+  "it": "Il sistema Iska era un sistema stellare del settore Iska dell'Orlo Intermedio, nel quadrante K-17 della Griglia Galattica Standard. Il sistema e il settore condividevano il nome con i pirati Iska, un gruppo criminale che l'ammiraglio Terrinald Screed della Marina Imperiale aveva cacciato da Fanha e sconfitto a Tosste entro il 4 BBY.",
+  "en": "The Iska system was a star system in the Iska sector of the Mid Rim, in grid square K-17 of the Standard Galactic Grid. The system and the sector shared their name with the Iska pirates, a criminal group that Admiral Terrinald Screed of the Imperial Navy had driven from Fanha and defeated at Tosste by 4 BBY."
+ },
+ {
+  "id": "l06999",
+  "it": "Il Ravager's Rift era una regione di spazio dell'Orlo Intermedio, situata nel settore Iska. Nel 5 ABY, mentre sei flotte della Nuova Repubblica agli ordini dell'ammiraglio Gial Ackbar erano schierate lungo la Spina Commerciale Corelliana, pronte a spostarsi rapidamente verso i Western Reaches, l'ammiraglio Ho'ror'te si spinse nel profondo del Rift per raccogliere alleati non schierati che rinforzassero le flotte di Ackbar; entrambi riferirono poi il loro operato all'Alto Comando della Nuova Repubblica.",
+  "en": "The Ravager's Rift was a region of space in the Mid Rim, located in the Iska sector. In 5 ABY, as six New Republic fleets under Admiral Gial Ackbar were deployed along the Corellian Trade Spine, ready to be rapidly relocated to the Western Reaches, Admiral Ho'ror'te ventured deep into the Rift to gather unaligned allies to reinforce Ackbar's fleets; both later reported their efforts to the New Republic High Command."
+ },
+ {
+  "id": "l07000",
+  "it": "Il sistema Threfal si trovava nel settore Iska dell'Orlo Intermedio.",
+  "en": "The Threfal system was located in the Iska sector of the Mid Rim."
+ },
+ {
+  "id": "l07001",
+  "it": "Il sistema Dytrew, nel settore Haserian dell'Orlo Intermedio, conteneva la località di Dytrew, legata ai Keepers of Dytrew. La Maestra Jedi Vernestra Rwoh vi si recò e aiutò i Keepers a respingere una creatura feroce che attaccava i loro villaggi, ricevendo in cambio una pietra solare.",
+  "en": "The Dytrew system, in the Haserian sector of the Mid Rim, contained the location of Dytrew, associated with the Keepers of Dytrew. Jedi Master Vernestra Rwoh visited it and helped the Keepers repel a vicious creature that was attacking their villages, receiving a sunstone in return."
+ },
+ {
+  "id": "l07002",
+  "it": "Sede dei Custodi di Dytrew: Vernestra Rwoh li aiutò contro una creatura che attaccava i villaggi e ricevette in cambio una pietra solare.",
+  "en": "Home of the Keepers of Dytrew: Vernestra Rwoh helped them against a creature that was attacking their villages and received a sunstone in return."
+ },
+ {
+  "id": "l07003",
+  "it": "Il sistema Eriscot era un sistema stellare del settore Haserian dell'Orlo Intermedio, nel quadrante Q-14 della Griglia Galattica Standard.",
+  "en": "The Eriscot system was a star system in the Haserian sector of the Mid Rim, in grid square Q-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07004",
+  "it": "Il sistema Haseria era un sistema stellare del settore Haserian dell'Orlo Intermedio, situato nel quadrante P-15 della Griglia Galattica Standard.",
+  "en": "The Haseria system was a star system in the Haserian sector of the Mid Rim, located in grid square P-15 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07005",
+  "it": "Il sistema Hope Station, nel settore Haserian dell'Orlo Intermedio e della Slice, conteneva Hope Station, legata all'Alleanza Ribelle durante la Guerra Civile Galattica. Nel 3 ABY, mentre la 61ª Fanteria Mobile e altri reparti ribelli scortavano la flotta dell'Alleanza fuori dall'Orlo Intermedio, Hope Station andò perduta, insieme a Talrezan Four e Unroola Dawn, come il capitano Micha Evon riferì ai suoi ufficiali.",
+  "en": "The Hope Station system, in the Haserian sector of the Mid Rim and the Slice, contained Hope Station, affiliated with the Rebel Alliance during the Galactic Civil War. In 3 ABY, while the 61st Mobile Infantry and other rebel groups escorted the Alliance Fleet out of the Mid Rim, Hope Station was lost, along with Talrezan Four and Unroola Dawn, as Captain Micha Evon informed his officers."
+ },
+ {
+  "id": "l07006",
+  "it": "Il sistema Lolet, nel settore Haserian dell'Orlo Intermedio, conteneva il pianeta Lolet, dotato di almeno due lune. Quando il governo del pianeta violò il Regolamento 16-ME, che imponeva di rifornire di carburante i piloti imperiali, un convoglio dell'Impero Galattico rimase bloccato nel sistema e l'Apprentice Legislature fu incaricata di decidere la punizione.",
+  "en": "The Lolet system, in the Haserian sector of the Mid Rim, contained the planet Lolet, which had at least two moons. When the planet's government violated Regulation 16-ME, which required supplying fuel to Imperial pilots, a Galactic Empire convoy was left stranded in the system and the Apprentice Legislature was chosen to decide the punishment."
+ },
+ {
+  "id": "l07007",
+  "it": "Il governo violò il Regolamento 16-ME negando carburante ai piloti imperiali; la Legislatura degli Apprendisti dovette decidere la punizione.",
+  "en": "The government violated Regulation 16-ME by denying fuel to Imperial pilots; the Apprentice Legislature had to decide the punishment."
+ },
+ {
+  "id": "l07008",
+  "it": "Il sistema Monastery, nel settore Haserian dell'Orlo Intermedio, conteneva il pianeta Monastery.",
+  "en": "The Monastery system, in the Haserian sector of the Mid Rim, contained the planet Monastery."
+ },
+ {
+  "id": "l07009",
+  "it": "Monastery era un pianeta del sistema omonimo, nel settore Haserian dell'Orlo Intermedio, nel quadrante Q-16 della Griglia Galattica Standard.",
+  "en": "Monastery was a planet in the system of the same name, in the Haserian sector of the Mid Rim, in grid square Q-16 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07010",
+  "it": "Il sistema Orkellia era un sistema stellare situato nel settore Haserian dell'Orlo Intermedio, nel quadrante Q-15 della Griglia Galattica Standard.",
+  "en": "The Orkellia system was a star system located in the Haserian sector of the Mid Rim, in grid square Q-15 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07011",
+  "it": "Il sistema Orsis era un sistema stellare dell'Orlo Intermedio, situato nel settore Haserian e nel quadrante Q-15 della Griglia Galattica Standard.",
+  "en": "The Orsis system was a star system of the Mid Rim, located in the Haserian sector and in grid square Q-15 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07012",
+  "it": "Il sistema Phibia si trovava nel settore Haserian dell'Orlo Intermedio.",
+  "en": "The Phibia system was located in the Haserian sector of the Mid Rim."
+ },
+ {
+  "id": "l07013",
+  "it": "Il sistema Tonnis era un sistema stellare del settore Tonnis, nell'Orlo Interno.",
+  "en": "The Tonnis system was a star system in the Tonnis sector of the Inner Rim."
+ },
+ {
+  "id": "l07014",
+  "it": "Il sistema Opatajji era un sistema stellare del settore Alsaka, situato nei Mondi del Nucleo e nell'Interior.",
+  "en": "The Opatajji system was a star system in the Alsaka sector, located in the Core Worlds and the Interior."
+ },
+ {
+  "id": "l07015",
+  "it": "Il sistema Bizikia era un sistema stellare del settore Kwymar, situato nell'Orlo Esterno e nei New Territories.",
+  "en": "The Bizikia system was a star system in the Kwymar sector, located in the Outer Rim and the New Territories."
+ },
+ {
+  "id": "l07016",
+  "it": "Il sistema Doniphon era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che prendeva nome dal pianeta Doniphon, situato lungo la Via Hydiana e caratterizzato da colline, pianure e fiumi.",
+  "en": "The Doniphon system was a star system in the Kwymar sector of the Outer Rim, named after the planet Doniphon, located along the Hydian Way and featuring hills, plains and rivers."
+ },
+ {
+  "id": "l07017",
+  "it": "Il sistema Gralack era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che conteneva Gralack, un corpo celeste di tipo terrestre su cui sorgevano diverse strutture, tra cui un teatro. Lì il mutaforma Clawdite Tunga Arpagion mise in scena uno spettacolo che rievocava l'ammutinamento su Mon Cala, finché degli stormtrooper imperiali non interruppero la rappresentazione giudicandola illegale e sovversiva.\n\nStoria\nMentre Arpagion e gli altri attori cercavano di fuggire, i soldati scambiarono Luke Skywalker per il mutaforma: Luke li abbatté con la spada laser, mentre Leia Organa e Han Solo aiutavano gli attori a scappare e reclutavano Arpagion per una missione su Shu-Torun.",
+  "en": "The Gralack system was a star system in the Kwymar sector of the Outer Rim that contained Gralack, a terrestrial celestial body on which several structures stood, including a theater. There the Clawdite shapeshifter Tunga Arpagion staged a play that retold the Mutiny on Mon Cala, until Imperial stormtroopers interrupted the performance, claiming it was illegal and treasonous.\n\nHistory\nAs Arpagion and the other actors tried to escape, the troopers mistook Luke Skywalker for the shapeshifter: Luke cut them down with his lightsaber, while Leia Organa and Han Solo helped the actors escape and recruited Arpagion for a mission to Shu-Torun."
+ },
+ {
+  "id": "l07018",
+  "it": "Il sistema Jelucan era un sistema stellare del settore Kwymar, nell'Orlo Esterno, attraversato dalla Via Hydiana, che conteneva il pianeta Jelucan. Era un mondo freddo, roccioso e montuoso, dove i muunyak servivano a trasportare merci sul terreno impervio e da cui si estraeva la Jelucani fogstone, usata per scolpire statue.\n\nDescrizione\nColonizzato tardi, intorno al 511 BBY, da esuli rimasti fedeli al loro re (i First Wavers, stabilitisi nelle valli remote), circa 350 anni dopo accolse una seconda ondata di coloni umani e alieni che avviarono attività minerarie e si arricchirono in centri urbani come Valentia. Le due comunità si guardavano con reciproca diffidenza.\n\nStoria\nDurante le Guerre dei Cloni Jelucan si schierò con la Confederazione dei Sistemi Indipendenti; dopo la guerra rimase per breve tempo indipendente, finché nell'11 BBY fu annesso dall'Impero Galattico con una cerimonia alla presenza del Grand Moff Tarkin. Lo sfruttamento minerario imperiale lo rese fortemente inquinato. Il pianeta diede i natali a Thane Kyrell e Ciena Ree, amanti che combatterono su fronti opposti nella Guerra Civile Galattica, e alla battaglia di Jakku era ancora sotto controllo imperiale.",
+  "en": "The Jelucan system was a star system in the Kwymar sector of the Outer Rim, crossed by the Hydian Way, that contained the planet Jelucan. It was a cold, rocky and mountainous world, where muunyaks were used to carry supplies across the rugged terrain and where Jelucani fogstone, used to sculpt statues, was mined.\n\nDescription\nSettled relatively late, around 511 BBY, by exiles who had remained loyal to their king (the First Wavers, who settled in the remote valleys), about 350 years later it received a second wave of human and alien settlers who established mining operations and grew wealthy in urban centers such as Valentia. The two communities distrusted each other.\n\nHistory\nDuring the Clone Wars Jelucan sided with the Confederacy of Independent Systems; after the war it was briefly left independent, until in 11 BBY it was annexed by the Galactic Empire in a ceremony attended by Grand Moff Tarkin. Imperial mining left it heavily polluted. The planet was the homeworld of Thane Kyrell and Ciena Ree, lovers who fought on opposite sides of the Galactic Civil War, and at the time of the Battle of Jakku it was still under Imperial control."
+ },
+ {
+  "id": "l07019",
+  "it": "The Fortress, Accademia preparatoria di Jelucan, Stepson's Gorge, Wavers' Peak",
+  "en": "The Fortress, Jelucan preparatory academy, Stepson's Gorge, Wavers' Peak"
+ },
+ {
+  "id": "l07020",
+  "it": "Ciena Ree, Dalven Kyrell, Ganaire Kyrell, Mothar Drik, Nierre, Oris Kyrell, Paron Ree, Thane Kyrell, Verine Ree, Wynnet Ree",
+  "en": "Ciena Ree, Dalven Kyrell, Ganaire Kyrell, Mothar Drik, Nierre, Oris Kyrell, Paron Ree, Thane Kyrell, Verine Ree, Wynnet Ree"
+ },
+ {
+  "id": "l07021",
+  "it": "Il sistema Korlings era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che conteneva il pianeta omonimo.",
+  "en": "The Korlings system was a star system in the Kwymar sector of the Outer Rim that contained the planet of the same name."
+ },
+ {
+  "id": "l07022",
+  "it": "Il sistema Listehol era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che conteneva l'oggetto astronomico Listehol, legato allo Zygerrian Slave Empire. Situato lungo la Via Hydiana, Listehol era il capolinea della rotta iperspaziale Rotta di Listehol, che lo collegava a Mirial, ed era il mondo natale del tiranno barone Yasto Attsmun, capitano dell'Undisputed Victor su Cantonica.",
+  "en": "The Listehol system was a star system in the Kwymar sector of the Outer Rim that contained the astronomical object Listehol, linked to the Zygerrian Slave Empire. Located on the Hydian Way, Listehol was the head of the Listehol Run hyperspace route, which linked it to Mirial, and was the homeworld of the tyrant Baron Yasto Attsmun, captain of the Undisputed Victor on Cantonica."
+ },
+ {
+  "id": "l07023",
+  "it": "Sulla Via Hydiana, capo della Rotta di Listehol che porta a Mirial.",
+  "en": "On the Hydian Way, head of the Listehol Run, which leads to Mirial."
+ },
+ {
+  "id": "l07024",
+  "it": "Il sistema Lyjdaa era un sistema stellare del settore Kwymar, compreso nell'Orlo Esterno e nei New Territories. Qui la Squadron Five del 204ª Ala Caccia Imperiale dell'Impero Galattico subì perdite gravissime sei mesi prima della missione del 4 ABY per recuperare lo Star Destroyer imperiale Celerity. In seguito a quelle perdite, su richiesta del maggiore Soran Keize del 204th, il comandante Teso Broosh passò alla Squadron Five per assumerne il comando.",
+  "en": "The Lyjdaa system was a star system in the Kwymar sector, part of the Outer Rim and the New Territories. There Squadron Five of the Galactic Empire's 204th Imperial Fighter Wing took severe casualties six months before the 4 ABY mission to recover the Imperial Star Destroyer Celerity. In the aftermath of those losses, at the request of the 204th's Major Soran Keize, Commander Teso Broosh transferred to Squadron Five to take command of it."
+ },
+ {
+  "id": "l07025",
+  "it": "Il sistema Picutorion era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che conteneva il corpo celeste Picutorion, sospettato di essere una base ribelle. Nel 3 ABY un rapporto dell'Imperial Security Bureau lo incluse tra gli obiettivi delle ricognizioni dei droidi sonda Viper, individuati incrociando le zone di attività sospetta con le aree disabitate preferite dai Ribelli.",
+  "en": "The Picutorion system was a star system in the Kwymar sector of the Outer Rim that contained the celestial body Picutorion, a suspected rebel base. In 3 ABY an Imperial Security Bureau report included it among the targets of Viper probe droid surveys, identified by cross-referencing areas of suspicious activity with the unsettled areas favored by the rebels."
+ },
+ {
+  "id": "l07026",
+  "it": "Sospetta base ribelle segnalata nel 3 ABY dall'ISB per le sonde Viper.",
+  "en": "A suspected rebel base flagged in 3 ABY by the ISB for the Viper probes."
+ },
+ {
+  "id": "l07027",
+  "it": "Il sistema Protazk era un sistema stellare del settore Kwymar, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+  "en": "The Protazk system was a star system in the Kwymar sector of the Outer Rim and the New Territories, located in grid square Q-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07028",
+  "it": "Il sistema Rakrir era un sistema stellare del settore Kwymar, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+  "en": "The Rakrir system was a star system in the Kwymar sector of the Outer Rim and the New Territories, located in grid square Q-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07029",
+  "it": "Il sistema Seelos era un sistema stellare del settore Kwymar, nell'Orlo Esterno, nel quadrante Q-4 della Griglia Galattica Standard. Comprendeva il pianeta Seelos, un mondo desertico di grandi pianure saline, dove nell'era dell'Impero vissero il capitano Rex e i comandanti Wolffe e Gregor.",
+  "en": "The Seelos system was a star system in the Kwymar sector of the Outer Rim, in grid square Q-4 of the Standard Galactic Grid. It contained the planet Seelos, a desert world with great salt plains, where Captain Rex and Commanders Wolffe and Gregor lived during the Imperial era."
+ },
+ {
+  "id": "l07030",
+  "it": "Il sistema Sipo era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che conteneva l'oggetto astronomico omonimo. Sipo ospitava un centro di detenzione minorile, in cui Cassian Andor, cresciuto su Ferrix dopo essere stato adottato e portato via dal suo mondo natale Kenari, trascorse tre anni a partire dai tredici, imparando a riconoscere i tatuaggi carcerari come il Krayt Head e il By The Hand.\n\nNel 5 BBY Andor, che lavorava come mercenario con il nome di Clem nella squadra ribelle incaricata dell'infiltrazione su Aldhani, raccontò ad Arvel Skeen del suo periodo a Sipo, che gli aveva permesso di riconoscere i tatuaggi di quest'ultimo.",
+  "en": "The Sipo system was a star system in the Kwymar sector of the Outer Rim that contained the astronomical object of the same name. Sipo housed a juvenile detention center, where Cassian Andor, raised on Ferrix after being adopted and taken from his homeworld Kenari, spent three years beginning at the age of thirteen, learning to recognize prison tattoos such as the Krayt Head and the By The Hand.\n\nIn 5 BBY Andor, who was working as a mercenary under the name Clem in the rebel team tasked with the infiltration on Aldhani, told Arvel Skeen about his time at Sipo, which had allowed him to recognize Skeen's tattoos."
+ },
+ {
+  "id": "l07031",
+  "it": "Il sistema Tantive era un sistema stellare situato nel settore Kwymar, nell'Orlo Esterno.",
+  "en": "The Tantive system was a star system located in the Kwymar sector of the Outer Rim."
+ },
+ {
+  "id": "l07032",
+  "it": "Il sistema Telos era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che conteneva il corpo celeste Telos, situato lungo la Via Hydiana. Durante la campagna di Salient vi era di stanza un gruppo da battaglia imperiale al comando dell'ammiraglio Utu, alla quale il Moff Wilhuff Tarkin chiese di inviare a Salient tutte le navi disponibili; Utu sperava di poter inviare due Star Destroyer.",
+  "en": "The Telos system was a star system in the Kwymar sector of the Outer Rim that contained the celestial body Telos, located along the Hydian Way. During the campaign at Salient an Imperial battle group was stationed there under the command of Admiral Utu, whom Moff Wilhuff Tarkin asked to send all available ships to Salient; Utu hoped to be able to send two Star Destroyers."
+ },
+ {
+  "id": "l07033",
+  "it": "Sulla Via Hydiana; durante la campagna del Salient vi stazionava il gruppo da battaglia dell'ammiraglio Utu.",
+  "en": "On the Hydian Way; during the campaign at Salient Admiral Utu's battle group was stationed there."
+ },
+ {
+  "id": "l07034",
+  "it": "Il sistema Vendara era un sistema stellare del settore Kwymar, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+  "en": "The Vendara system was a star system in the Kwymar sector of the Outer Rim and the New Territories, located in grid square Q-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07035",
+  "it": "Il sistema Haaridin era un sistema stellare del settore Kwymar, nell'Orlo Esterno.",
+  "en": "The Haaridin system was a star system in the Kwymar sector of the Outer Rim."
+ },
+ {
+  "id": "l07036",
+  "it": "Il sistema Rya era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che conteneva il corpo celeste Rya.",
+  "en": "The Rya system was a star system in the Kwymar sector of the Outer Rim that contained the celestial body Rya."
+ },
+ {
+  "id": "l07037",
+  "it": "Il sistema Tandhor era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che comprendeva la località di Tandhor-Six.",
+  "en": "The Tandhor system was a star system in the Kwymar sector of the Outer Rim that contained the location of Tandhor-Six."
+ },
+ {
+  "id": "l07038",
+  "it": "Qui operò il mascalzone Kendoh Voss, capo della banda di Kendoh.",
+  "en": "The scoundrel Kendoh Voss, leader of the Kendoh Gang, operated here."
+ },
+ {
+  "id": "l07039",
+  "it": "Il sistema Artus Prime era un sistema stellare del settore Kwymar, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+  "en": "The Artus Prime system was a star system in the Kwymar sector of the Outer Rim and the New Territories, located in grid square Q-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07040",
+  "it": "Il sistema Kestos Minor era un sistema stellare del settore Kwymar, nell'Orlo Esterno, che conteneva il corpo celeste omonimo. Kestos Minor fu rappresentato nel Senato Galattico della Repubblica Galattica dal senatore Ivor Drake e, in seguito, nel Senato Imperiale dell'Impero Galattico.",
+  "en": "The Kestos Minor system was a star system in the Kwymar sector of the Outer Rim that contained the celestial body of the same name. Kestos Minor was represented in the Galactic Senate of the Galactic Republic by Senator Ivor Drake and later in the Imperial Senate of the Galactic Empire."
+ },
+ {
+  "id": "l07041",
+  "it": "Rappresentato in Senato da Ivor Drake, prima repubblicano e poi imperiale.",
+  "en": "Represented in the Senate by Ivor Drake, first in the Republic and then in the Empire."
+ },
+ {
+  "id": "l07042",
+  "it": "Il sistema Teagan era un sistema stellare del settore Kwymar, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+  "en": "The Teagan system was a star system in the Kwymar sector of the Outer Rim and the New Territories, located in grid square Q-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07043",
+  "it": "Il sistema Werncin era un sistema stellare del settore Kwymar, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+  "en": "The Werncin system was a star system in the Kwymar sector of the Outer Rim and the New Territories, located in grid square Q-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07044",
+  "it": "Il sistema Alui si trovava nel settore Alui, parte dell'Orlo Intermedio e dei Trailing Sectors.",
+  "en": "The Alui system was located in the Alui sector, part of the Mid Rim and the Trailing Sectors."
+ },
+ {
+  "id": "l07045",
+  "it": "Il sistema Cirtappa era un sistema stellare del settore Alui dell'Orlo Intermedio, situato nel quadrante O-17 della Griglia Galattica Standard.",
+  "en": "The Cirtappa system was a star system in the Alui sector of the Mid Rim, located in grid square O-17 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07046",
+  "it": "Il sistema Cyclor, nel settore Alui dell'Orlo Intermedio, conteneva il pianeta Cyclor, mondo natale della specie insettoide dei Cyclorriani. Relativamente piccolo, il pianeta appariva verde e marrone visto dallo spazio ed era circondato da vasti cantieri navali in orbita.",
+  "en": "The Cyclor system, in the Alui sector of the Mid Rim, contained the planet Cyclor, homeworld of the insectoid Cyclorrian species. Relatively small, the planet appeared green and brown from space and was orbited by vast shipyards."
+ },
+ {
+  "id": "l07047",
+  "it": "Piccolo pianeta verde e marrone, patria degli insettoidi Cyclorrian, circondato da grandi cantieri navali orbitali.",
+  "en": "A small green and brown planet, homeworld of the insectoid Cyclorrians, orbited by large shipyards."
+ },
+ {
+  "id": "l07048",
+  "it": "Il sistema Draik era un sistema stellare del settore Alui dell'Orlo Intermedio, nel quadrante O-17 della Griglia Galattica Standard.",
+  "en": "The Draik system was a star system in the Alui sector of the Mid Rim, in grid square O-17 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07049",
+  "it": "Il sistema Duzay era un sistema stellare del settore Alui dell'Orlo Intermedio, situato nel quadrante O-17 della Griglia Galattica Standard.",
+  "en": "The Duzay system was a star system in the Alui sector of the Mid Rim, located in grid square O-17 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07050",
+  "it": "Il sistema Ocahont, nel settore Alui dell'Orlo Intermedio, conteneva il pianeta Ocahont, a sei ore di viaggio nell'iperspazio da Pamarthe. Nel 3 BBY il pianeta ospitava una grande base ribelle.",
+  "en": "The Ocahont system, in the Alui sector of the Mid Rim, contained the planet Ocahont, six hours' hyperspace travel from Pamarthe. In 3 BBY the planet was the location of a large rebel base."
+ },
+ {
+  "id": "l07051",
+  "it": "A sei ore d'iperspazio da Pamarthe; nel 3 BBY ospitava una grande base ribelle.",
+  "en": "Six hours' hyperspace travel from Pamarthe; in 3 BBY it was the location of a large rebel base."
+ },
+ {
+  "id": "l07052",
+  "it": "Il sistema Tanto Winn, nel settore Alui dell'Orlo Intermedio, conteneva l'oggetto astronomico Tanto Winn, i cui abitanti avevano tutti gli occhi verdi. Da lì proveniva Jane, una bambina che viaggiò a bordo della Wayward Current nel suo viaggio verso Canto Bight.",
+  "en": "The Tanto Winn system, in the Alui sector of the Mid Rim, contained the astronomical object Tanto Winn, whose inhabitants all had green eyes. It was the homeworld of Jane, a girl who traveled aboard the Wayward Current on its journey to Canto Bight."
+ },
+ {
+  "id": "l07053",
+  "it": "Tutti i suoi abitanti avevano gli occhi verdi; ne veniva Jane, una bambina a bordo della Wayward Current diretta a Canto Bight.",
+  "en": "All its inhabitants had green eyes; it was the homeworld of Jane, a girl aboard the Wayward Current bound for Canto Bight."
+ },
+ {
+  "id": "l07054",
+  "it": "Il sistema Tovash Tchii, nel settore Alui dell'Orlo Intermedio, lungo la Rotta Commerciale Triellus, conteneva il corpo celeste Tovash Tchii.\n\nDopo la battaglia di Crait, quando il Millennium Falcon era a corto di carburante, Nien Nunb propose di fare rifornimento su Tovash Tchii; Chewbacca preferì però un vecchio scalo di contrabbandieri, per non attirare l'attenzione del Primo Ordine.",
+  "en": "The Tovash Tchii system, in the Alui sector of the Mid Rim, along the Triellus Trade Route, contained the celestial body Tovash Tchii.\n\nAfter the Battle of Crait, when the Millennium Falcon was low on fuel, Nien Nunb suggested refueling at Tovash Tchii; Chewbacca, however, preferred an old smuggler way station, so as not to draw the attention of the First Order."
+ },
+ {
+  "id": "l07055",
+  "it": "Sulla Rotta Commerciale Triellus; dopo Crait Nien Nunb propose di rifornirsi lì il Millennium Falcon.",
+  "en": "On the Triellus Trade Route; after Crait Nien Nunb suggested refueling the Millennium Falcon there."
+ },
+ {
+  "id": "l07056",
+  "it": "Il sistema Feddasyr era un sistema stellare del settore Elus, nell'Orlo Interno e nella zona detta Slice, situato nel quadrante N-12 della Griglia Galattica Standard.",
+  "en": "The Feddasyr system was a star system in the Elus sector, in the Inner Rim and the area known as the Slice, located in grid square N-12 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07057",
+  "it": "Il sistema Farquar si trovava nel settore Kurost dell'Orlo Intermedio.",
+  "en": "The Farquar system was located in the Kurost sector of the Mid Rim."
+ },
+ {
+  "id": "l07058",
+  "it": "Il sistema Grange, nel settore Kurost dell'Orlo Intermedio, conteneva Grange, un pianeta agricolo che diede i natali a Galen Erso, il quale attirò l'attenzione degli osservatori del Republic Futures Program attivi in quel settore. Durante le Guerre dei Cloni il pianeta, strategico perché vicino a punti di salto iperspaziale verso settori remoti, fu assediato dalla Confederazione dei Sistemi Indipendenti nel 21 BBY.",
+  "en": "The Grange system, in the Kurost sector of the Mid Rim, contained Grange, an agrarian planet that was the homeworld of Galen Erso, who drew the attention of Republic Futures Program scouts active in that sector. During the Clone Wars the planet, strategically important because it was close to hyperspace jump points to remote sectors, was besieged by the Confederacy of Independent Systems in 21 BBY."
+ },
+ {
+  "id": "l07059",
+  "it": "Pianeta agricolo, mondo natale di Galen Erso; nelle Guerre dei Cloni era strategico per i suoi punti di salto iperspaziale.",
+  "en": "An agrarian planet, homeworld of Galen Erso; in the Clone Wars it was strategically important for its hyperspace jump points."
+ },
+ {
+  "id": "l07060",
+  "it": "Il sistema Kurost era un sistema stellare del settore Kurost, nell'Orlo Intermedio, situato nel quadrante Q-11 della Griglia Galattica Standard.",
+  "en": "The Kurost system was a star system in the Kurost sector of the Mid Rim, located in grid square Q-11 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07061",
+  "it": "Il sistema Nanth'ri, nel settore Kurost dell'Orlo Intermedio, conteneva il pianeta Nanth'ri; si trovava lungo il Trax Tube ed era il capolinea occidentale della Rotta Commerciale Nanth'ri.",
+  "en": "The Nanth'ri system, in the Kurost sector of the Mid Rim, contained the planet Nanth'ri; it sat along the Trax Tube and was the western endpoint of the Nanth'ri Trade Route."
+ },
+ {
+  "id": "l07062",
+  "it": "Sulla Trax Tube, capolinea occidentale della Rotta Commerciale Nanth'ri.",
+  "en": "On the Trax Tube, western endpoint of the Nanth'ri Trade Route."
+ },
+ {
+  "id": "l07063",
+  "it": "Il sistema Peluchia era un sistema stellare del settore Kurost dell'Orlo Intermedio, situato nel quadrante Q-11 della Griglia Galattica Standard.",
+  "en": "The Peluchia system was a star system in the Kurost sector of the Mid Rim, located in grid square Q-11 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07064",
+  "it": "Il sistema Prospera Jang era un sistema stellare del settore Kurost dell'Orlo Intermedio, nel quadrante Q-11 della Griglia Galattica Standard.",
+  "en": "The Prospera Jang system was a star system in the Kurost sector of the Mid Rim, in grid square Q-11 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07065",
+  "it": "Il sistema Thulia era un sistema stellare del settore Kurost dell'Orlo Intermedio, situato nel quadrante Q-12 della Griglia Galattica Standard.",
+  "en": "The Thulia system was a star system in the Kurost sector of the Mid Rim, located in grid square Q-12 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07066",
+  "it": "Il sistema Vyron era un sistema stellare del settore Kurost dell'Orlo Intermedio.",
+  "en": "The Vyron system was a star system in the Kurost sector of the Mid Rim."
+ },
+ {
+  "id": "l07067",
+  "it": "Il sistema Gmar Askilon era un sistema stellare del settore Krenhner, nell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+  "en": "The Gmar Askilon system was a star system in the Krenhner sector of the Inner Rim, in grid square L-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07068",
+  "it": "Il sistema Krenhner era un sistema stellare del settore Krenhner, nell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+  "en": "The Krenhner system was a star system in the Krenhner sector of the Inner Rim, in grid square L-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07069",
+  "it": "Il sistema Findris era un sistema stellare del settore Haldeen, nelle Colonie, situato nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Findris system was a star system in the Haldeen sector of the Colonies, located in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07070",
+  "it": "Il sistema Haldeen era un sistema stellare situato nel settore Haldeen delle Colonie, nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Haldeen system was a star system located in the Haldeen sector of the Colonies, in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07071",
+  "it": "Il sistema Guudria era un sistema stellare dello Spazio Selvaggio.",
+  "en": "The Guudria system was a star system in Wild Space."
+ },
+ {
+  "id": "l07072",
+  "it": "Il sistema Yanibar era un sistema stellare dello Spazio Selvaggio, situato nel quadrante R-19 della Griglia Galattica Standard.",
+  "en": "The Yanibar system was a star system in Wild Space, located in grid square R-19 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07073",
+  "it": "Il sistema Breshig era un sistema stellare del settore Mandalore, nell'Orlo Esterno e nei New Territories, situato nel quadrante O-7 della Griglia Galattica Standard.",
+  "en": "The Breshig system was a star system in the Mandalore sector of the Outer Rim and the New Territories, located in grid square O-7 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07074",
+  "it": "Il sistema Cheravh era un sistema stellare del settore Mandalore, nell'Orlo Esterno, che conteneva il pianeta Cheravh.",
+  "en": "The Cheravh system was a star system in the Mandalore sector of the Outer Rim that contained the planet Cheravh."
+ },
+ {
+  "id": "l07075",
+  "it": "Il sistema Concord Dawn era un sistema stellare del settore Mandalore, nell'Orlo Esterno, nel quadrante O-7 della Griglia Galattica Standard, controllato dai Protettori mandaloriani. Comprendeva il pianeta Concord Dawn, con almeno tre lune: sulla terza sorgeva l'accampamento dei Protettori. Nel 3 BBY i ribelli chiesero di attraversare il sistema e Fenn Rau, capo dei Protettori, concesse loro il passaggio.",
+  "en": "The Concord Dawn system was a star system in the Mandalore sector of the Outer Rim, in grid square O-7 of the Standard Galactic Grid, controlled by the Mandalorian Protectors. It contained the planet Concord Dawn, with at least three moons: the third was the location of the Protectors Camp. In 3 BBY the rebels sought passage through the system and Fenn Rau, leader of the Protectors, granted it to them."
+ },
+ {
+  "id": "l07076",
+  "it": "Il sistema Draboon era un sistema stellare del settore Mandalore, nell'Orlo Esterno, che conteneva Draboon, un corpo celeste terrestre popolato dagli acari velenosi detti venom-mite e da cui si esportava lapislazzuli.\n\nIntorno al 42 BBY, durante la guerra civile mandaloriana, la duchessa Satine Kryze fu posta sotto la protezione del Maestro Jedi Qui-Gon Jinn e del suo Padawan Obi-Wan Kenobi, che la portarono via da Mandalore per sottrarla ai cacciatori di taglie. Nel corso di quasi un anno di fuga i tre giunsero su Draboon, dove Satine e Kenobi furono assaliti da uno sciame di venom-mite: il giovane portò in salvo la duchessa, ma la lasciò cadere bruscamente, procurandole una cicatrice permanente. Terminata la guerra civile e instaurato il governo pacifista dei Nuovi Mandaloriani, sul ponte panoramico dello yacht di lusso Coronet, costruito su misura per la duchessa, fu impiegato il lapislazzuli di Draboon.",
+  "en": "The Draboon system was a star system in the Mandalore sector of the Outer Rim that contained Draboon, a terrestrial celestial body populated by the poisonous mites known as venom-mites and which exported lapis.\n\nAround 42 BBY, during the Mandalorian Civil War, Duchess Satine Kryze came under the protection of Jedi Master Qui-Gon Jinn and his Padawan Obi-Wan Kenobi, who removed her from Mandalore to keep her from bounty hunters. During nearly a year on the run the three reached Draboon, where Satine and Kenobi were set upon by a swarm of venom-mites: the young man carried the duchess to safety, but dropped her unceremoniously, leaving her with a permanent scar. After the end of the civil war and the establishment of the pacifist New Mandalorian government, Draboon lapis was used on the promenade of the luxury yacht Coronet, custom-made for the duchess."
+ },
+ {
+  "id": "l07077",
+  "it": "Il sistema Gargon si trovava nel settore Mandalore, nell'Orlo Esterno, e conteneva l'omonimo pianeta terrestre, un mondo montuoso. Gargon fu colonizzato dai Vecchi Mandaloriani esiliati da Mandalore dai pacifisti Nuovi Mandaloriani dopo la guerra civile combattuta tra il 41 e il 40 BBY; sul pianeta vissero come mercenari al servizio del miglior offerente, come i Mandaloriani facevano da millenni.\n\nAi tempi dell'Impero Galattico, la predona Enfys Nest e i suoi Cloud-Riders assaltarono un deposito imperiale di spezie mediche su Gargon, portando via la spezia già lavorata a scopo medicinale e lasciando quella grezza, potenzialmente più preziosa. Dopo l'incursione l'Impero cominciò a capire che Nest stava accumulando risorse per finanziare una ribellione.",
+  "en": "The Gargon system was located in the Mandalore sector of the Outer Rim and contained the terrestrial planet of the same name, a mountainous world. Gargon was settled by Old Mandalorians exiled from Mandalore by the pacifistic New Mandalorians after the civil war fought between 41 and 40 BBY; on the planet they lived as mercenaries working for the highest bidder, as Mandalorians had done for millennia.\n\nIn the time of the Galactic Empire, the marauder Enfys Nest and her Cloud-Riders raided an Imperial medical spice cache on Gargon, taking the medicinally processed spice and leaving the potentially more valuable raw spice. After the raid the Empire began to piece together that Nest was amassing resources to fund a rebellion."
+ },
+ {
+  "id": "l07078",
+  "it": "Il sistema Gefthaine era un sistema stellare del settore Mandalore, nell'Orlo Esterno e nei New Territories, situato nel quadrante O-7 della Griglia Galattica Standard.",
+  "en": "The Gefthaine system was a star system in the Mandalore sector of the Outer Rim and the New Territories, located in grid square O-7 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07079",
+  "it": "Il sistema Harswee era un sistema stellare del settore Mandalore, nell'Orlo Esterno. Dopo la guerra civile mandaloriana e l'insediamento del governo dei Nuovi Mandaloriani, i tappeti tessuti a telaio provenienti da Harswee furono scelti, insieme ad altre ricchezze del settore Mandalore, per decorare la Promenade, il grande salone del Coronet, lo yacht di lusso costruito per la duchessa.",
+  "en": "The Harswee system was a star system in the Mandalore sector of the Outer Rim. After the Mandalorian Civil War and the installment of the New Mandalorian government, loom-woven carpets from Harswee were chosen, along with other riches of the Mandalore sector, to decorate the Promenade, the grand hall of the Coronet, the luxury yacht built for the Duchess."
+ },
+ {
+  "id": "l07080",
+  "it": "Il sistema Hrthging era un sistema stellare del settore Mandalore, nell'Orlo Esterno, che conteneva il pianeta Hrthging.",
+  "en": "The Hrthging system was a star system in the Mandalore sector of the Outer Rim that contained the planet Hrthging."
+ },
+ {
+  "id": "l07081",
+  "it": "Il sistema Jakelia era un sistema stellare situato nel settore Mandalore, nell'Orlo Esterno.",
+  "en": "The Jakelia system was a star system located in the Mandalore sector of the Outer Rim."
+ },
+ {
+  "id": "l07082",
+  "it": "Il sistema New Kleyman, detto anche sistema Krownest, era un sistema stellare del settore Mandalore, nell'Orlo Esterno, nel quadrante O-7 della Griglia Galattica Standard. Comprendeva il pianeta Krownest.",
+  "en": "The New Kleyman system, also known as the Krownest system, was a star system in the Mandalore sector of the Outer Rim, in grid square O-7 of the Standard Galactic Grid. It contained the planet Krownest."
+ },
+ {
+  "id": "l07083",
+  "it": "Il sistema Mandalore, detto anche sistema mandaloriano, era un sistema stellare del settore Mandalore, nell'Orlo Esterno, che comprendeva il pianeta Mandalore, mondo natale del popolo mandaloriano, la sua luna Concordia e il pianeta Kalevala. Pur essendo formalmente membro della Repubblica Galattica, durante le Guerre dei Cloni si dichiarò neutrale ed entrò nel Consiglio dei Sistemi Neutrali guidato da Satine Kryze, duchessa dei Nuovi Mandaloriani, mentre il sistema era governato dal primo ministro Almec.",
+  "en": "The Mandalore system, also known as the Mandalorian system, was a star system in the Mandalore sector of the Outer Rim that contained the planet Mandalore, homeworld of the Mandalorian people, its moon Concordia and the planet Kalevala. Although nominally a member of the Galactic Republic, during the Clone Wars it declared itself neutral and joined the Council of Neutral Systems led by Satine Kryze, duchess of the New Mandalorians, while the system was governed by Prime Minister Almec."
+ },
+ {
+  "id": "l07084",
+  "it": "Il sistema Ordo era un sistema stellare del settore Mandalore, nell'Orlo Esterno, che conteneva il pianeta omonimo, un mondo mandaloriano. Su Ordo sorgeva l'Archaic Arsenal, che custodiva un'antica lancia mandaloriana detta rally master.\n\nAl tempo dell'Impero Galattico il signore del crimine Dryden Vos, del sindacato Crimson Dawn, fece rubare la lancia per la propria collezione privata. Per un certo periodo gli abitanti di Ordo sospettarono del furto la gente di Krownest, altro mondo mandaloriano, che però più o meno nello stesso periodo aveva subito a sua volta un furto da parte di Vos allo Scabbard Monument.",
+  "en": "The Ordo system was a star system in the Mandalore sector of the Outer Rim that contained the planet of the same name, a Mandalorian world. Ordo was home to the Archaic Arsenal, which housed an ancient Mandalorian lance known as the rally master.\n\nDuring the reign of the Galactic Empire, the crime lord Dryden Vos of the Crimson Dawn syndicate had the lance stolen for his private collection. For a while the inhabitants of Ordo suspected the people of Krownest, a fellow Mandalorian world, of the theft, but Krownest had itself been burglarized by Vos at the Scabbard Monument around the same time."
+ },
+ {
+  "id": "l07085",
+  "it": "Mondo mandaloriano con l'Arsenale Arcaico, che custodiva un'antica lancia mandaloriana.",
+  "en": "A Mandalorian world with the Archaic Arsenal, which housed an ancient Mandalorian lance."
+ },
+ {
+  "id": "l07086",
+  "it": "Il sistema Vorpa'ya era un sistema stellare del settore Mandalore, nell'Orlo Esterno e nei New Territories, situato nel quadrante O-7 della Griglia Galattica Standard.",
+  "en": "The Vorpa'ya system was a star system in the Mandalore sector of the Outer Rim and the New Territories, located in grid square O-7 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07087",
+  "it": "Il sistema Zanbar era un sistema stellare del settore Mandalore, nell'Orlo Esterno, nel quadrante O-7 della Griglia Galattica Standard. Comprendeva la luna paludosa Zanbar e il pianeta attorno a cui orbitava.",
+  "en": "The Zanbar system was a star system in the Mandalore sector of the Outer Rim, in grid square O-7 of the Standard Galactic Grid. It contained the swamp moon Zanbar and the planet it orbited."
+ },
+ {
+  "id": "l07088",
+  "it": "Il sistema Exegol era un remoto e isolato sistema stellare delle Regioni Ignote. Attorno alla sua unica stella, anch'essa chiamata Exegol, orbitava il pianeta omonimo, un antico mondo dei Sith noto nei testi antichi come Ixigul. Un tempo verde e fertile, fu devastato dai Sith e ridotto a una distesa rocciosa e desertica, avvolta da una fitta nube rossa di gas e detriti, la Red Honeycomb Zone, che ostacolava la navigazione.",
+  "en": "The Exegol system was a lonely and distant star system in the Unknown Regions. Its single star, also called Exegol, was orbited by the planet of the same name, an ancient world of the Sith known in ancient texts as Ixigul. Once verdant and green, it was laid waste by the Sith and reduced to a rocky, desert expanse, shrouded in a thick red cloud of gas and debris, the Red Honeycomb Zone, which hindered navigation."
+ },
+ {
+  "id": "l07089",
+  "it": "Il sistema Palliduva era un sistema stellare situato nello Spazio Selvaggio e nella Slice, non assegnato ad alcun settore, da cui era originaria la specie senziente dei Palliduvan.",
+  "en": "The Palliduva system was a star system located in Wild Space and the Slice, not assigned to any sector, to which the sentient Palliduvan species was native."
+ },
+ {
+  "id": "l07090",
+  "it": "Il sistema Crandel era un sistema stellare dello Spazio Selvaggio, non assegnato ad alcun settore, che conteneva il mondo Crandel, dove il Ghost si recò durante una missione di rifornimento.",
+  "en": "The Crandel system was a star system in Wild Space, not assigned to any sector, that contained the world Crandel, where the Ghost traveled on a supply run."
+ },
+ {
+  "id": "l07091",
+  "it": "Il sistema Ashkas-kov era un sistema stellare del settore Shelsha, nelle Colonie, nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Ashkas-kov system was a star system in the Shelsha sector of the Colonies, in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07092",
+  "it": "Il sistema Briston era un sistema stellare del settore Shelsha, nelle Colonie, al quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Briston system was a star system in the Shelsha sector of the Colonies, in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07093",
+  "it": "Il sistema Chaastern era un sistema stellare del settore Shelsha, nelle Colonie, situato nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Chaastern system was a star system in the Shelsha sector of the Colonies, located in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07094",
+  "it": "Il sistema Chekria era un sistema stellare del settore Shelsha, nelle Colonie, che conteneva il pianeta Chekria, bersaglio di attacchi da parte dei pirati.",
+  "en": "The Chekria system was a star system in the Shelsha sector of the Colonies that contained the planet Chekria, a target of pirate attacks."
+ },
+ {
+  "id": "l07095",
+  "it": "Il sistema Drunost era un sistema stellare del settore Shelsha, nelle Colonie, nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Drunost system was a star system in the Shelsha sector of the Colonies, in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07096",
+  "it": "Il sistema Gepparin era un sistema stellare del settore Shelsha, nelle Colonie, situato nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Gepparin system was a star system in the Shelsha sector of the Colonies, located in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07097",
+  "it": "Il sistema Minkring era un sistema stellare del settore Shelsha, nelle Colonie, al quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Minkring system was a star system in the Shelsha sector of the Colonies, in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07098",
+  "it": "Il sistema Purnham era un sistema stellare del settore Shelsha, nelle Colonie, nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Purnham system was a star system in the Shelsha sector of the Colonies, in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07099",
+  "it": "Il sistema Ranklinge era un sistema stellare del settore Shelsha, nelle Colonie, nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Ranklinge system was a star system in the Shelsha sector of the Colonies, in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07100",
+  "it": "Il sistema Shelkonwa era un sistema stellare del settore Shelsha, nelle Colonie, nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Shelkonwa system was a star system in the Shelsha sector of the Colonies, in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07101",
+  "it": "Il sistema Teardrop era un sistema stellare del settore Shelsha, nelle Colonie e nella Slice, situato nel quadrante M-9 della Griglia Galattica Standard.",
+  "en": "The Teardrop system was a star system in the Shelsha sector, in the Colonies and the Slice, located in grid square M-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07102",
+  "it": "Il sistema Guagenia era un sistema stellare del settore Guagenian, nell'Orlo Interno e nella regione detta Interior, situato nel quadrante J-14 della Griglia Galattica Standard. Conteneva il pianeta Guagenia, che nel 34 ABY compariva su una mappa galattica inclusa nella Traveler's Guide to Batuu, opera dello storico Eloc Throno.",
+  "en": "The Guagenia system was a star system in the Guagenian sector, in the Inner Rim and the region known as the Interior, located in grid square J-14 of the Standard Galactic Grid. It contained the planet Guagenia, which in 34 ABY was depicted on a galactic map included in the Traveler's Guide to Batuu, written by the historian Eloc Throno."
+ },
+ {
+  "id": "l07103",
+  "it": "Il sistema Brink Station era un sistema stellare dello Spazio Selvaggio, situato nel quadrante O-3 della Griglia Galattica Standard.",
+  "en": "The Brink Station system was a star system in Wild Space, located in grid square O-3 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07104",
+  "it": "La Bubble of the Lost era un sistema stellare situato nello Spazio Selvaggio.",
+  "en": "The Bubble of the Lost was a star system located in Wild Space."
+ },
+ {
+  "id": "l07105",
+  "it": "Il sistema Gorsh era un sistema stellare dello Spazio Selvaggio, situato nel quadrante O-3 della Griglia Galattica Standard.",
+  "en": "The Gorsh system was a star system in Wild Space, located in grid square O-3 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07106",
+  "it": "Il sistema Nagoa era un sistema stellare dello Spazio Selvaggio.",
+  "en": "The Nagoa system was a star system in Wild Space."
+ },
+ {
+  "id": "l07107",
+  "it": "Il sistema Ramook era un sistema stellare dello Spazio Selvaggio, situato nel quadrante O-3 della Griglia Galattica Standard.",
+  "en": "The Ramook system was a star system in Wild Space, located in grid square O-3 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07108",
+  "it": "Il sistema Yntrann era un sistema stellare dello Spazio Selvaggio che conteneva il corpo celeste terrestre Yntrann.",
+  "en": "The Yntrann system was a star system in Wild Space that contained the terrestrial celestial body Yntrann."
+ },
+ {
+  "id": "l07109",
+  "it": "Il sistema New Raithal era un sistema stellare del settore Annecy della Regione di Espansione, nel quadrante P-9 della Griglia Galattica Standard.",
+  "en": "The New Raithal system was a star system in the Annecy sector of the Expansion Region, in grid square P-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07110",
+  "it": "Il sistema Biskar si trovava nell'Orlo Interno, nel quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Biskar system was located in the Inner Rim, in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07111",
+  "it": "Il sistema Dhen-Moh conteneva l'oggetto astronomico terrestre Dhen-Moh, dove durante il suo regno l'Impero Galattico ordinò dei genocidi; nel corso del massacro il Signore dei Sith Darth Vader uccise moltissime persone con la sua spada laser.",
+  "en": "The Dhen-Moh system contained the terrestrial astronomical object Dhen-Moh, where the Galactic Empire ordered genocides during its reign; during the atrocity the Sith Lord Darth Vader killed masses with his lightsaber."
+ },
+ {
+  "id": "l07112",
+  "it": "Dhen-Moh era un oggetto astronomico terrestre del sistema omonimo, nell'Orlo Interno, alle coordinate K-14 della Griglia Galattica Standard. Durante il suo regno l'Impero Galattico vi ordinò dei genocidi, ai quali prese parte il Signore dei Sith Darth Vader, che uccise moltissime persone con la sua spada laser.\n\nNel 3 ABY la governatrice imperiale disertrice Everi Chalis citò quei massacri a Hazram Namir, primo sergente della 61ª Fanteria Mobile dell'Alleanza Ribelle, come esempio della fama di Vader. Nel 4 ABY la pilota Yrica Quell, passata alla Nuova Repubblica, confrontò i genocidi di Dhen-Moh con l'Operazione Cinder voluta dall'Imperatore: la differenza era quella fra spietatezza e crudeltà. Nel suo libro del 35 ABY The Rise and Fall of the Galactic Empire lo storico Beaumont Kin osservò che Vader con la sua spada laser su Dhen-Moh era stato efficace quanto lo sterminio dei Geonosiani con le armi chimiche, intorno al 9 BBY.",
+  "en": "Dhen-Moh was a terrestrial astronomical object in the system of the same name, in the Inner Rim, at coordinates K-14 of the Standard Galactic Grid. During its reign the Galactic Empire ordered genocides there, in which the Sith Lord Darth Vader took part, killing masses with his lightsaber.\n\nIn 3 ABY the defecting Imperial Governor Everi Chalis mentioned those massacres to Hazram Namir, a First Sergeant in the Rebel Alliance's 61st Mobile Infantry, as an example of Vader's reputation. In 4 ABY the pilot Yrica Quell, who had defected to the New Republic, compared the Dhen-Moh genocides with Operation: Cinder, ordered by the Emperor: the difference was that between ruthlessness and cruelty. In his 35 ABY book The Rise and Fall of the Galactic Empire, the historian Beaumont Kin commented that Vader with his lightsaber on Dhen-Moh had been as effective as the extermination of the Geonosians with chemical weapons around 9 BBY."
+ },
+ {
+  "id": "l07113",
+  "it": "Il sistema Dulin era un sistema stellare dell'Orlo Interno, nel quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Dulin system was a star system of the Inner Rim, in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07114",
+  "it": "Il sistema Fnessal era un sistema stellare nell'Orlo Interno, nel quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Fnessal system was a star system in the Inner Rim, in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07115",
+  "it": "Il sistema Ithica era un sistema stellare dell'Orlo Interno, situato nel quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Ithica system was a star system of the Inner Rim, located in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07116",
+  "it": "Il sistema Kyrouac era un sistema stellare dell'Orlo Interno, nel quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Kyrouac system was a star system of the Inner Rim, in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07117",
+  "it": "Il sistema Ord Pentala era un sistema stellare situato nell'Orlo Interno, al quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Ord Pentala system was a star system located in the Inner Rim, in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07118",
+  "it": "Il sistema Pa Tho era un sistema stellare dell'Orlo Interno che conteneva l'oggetto astronomico omonimo.",
+  "en": "The Pa Tho system was a star system of the Inner Rim that contained the astronomical object of the same name."
+ },
+ {
+  "id": "l07119",
+  "it": "Il sistema Praidaw era un sistema stellare dell'Orlo Interno che conteneva il pianeta Praidaw.",
+  "en": "The Praidaw system was a star system of the Inner Rim that contained the planet Praidaw."
+ },
+ {
+  "id": "l07120",
+  "it": "Il sistema Slession era un sistema stellare situato nell'Orlo Interno, al quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Slession system was a star system located in the Inner Rim, in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07121",
+  "it": "Station Zeta, detta anche semplicemente Zeta, era una stazione spaziale di sosta dell'Orlo Interno, non legata ad alcun sistema stellare e situata nel quadrante K-14 della Griglia Galattica Standard. Ai tempi della Repubblica Galattica fu scelta come terreno neutrale per i negoziati, assistiti dall'Ordine Jedi, tra le specie Plinovian e Solodoe sul destino del pianeta Plin Minor, che i Solodoe volevano terraformare. Dopo sei mesi di trattative senza esito, il diplomatico Jedi Arath Tarrex, indebitato con il casinò Chance Encounters al livello venti, rubò il sigillo di mythra dell'ambasciatore solodoe Ketas; accusato del furto da Ketas, l'ambasciatore Plinovian, un essere gassoso, si autocombuse provocando un'esplosione a bordo. Il Maestro Dooku, il Cavaliere Rael Averross e il Padawan Qui-Gon Jinn smascherarono Tarrex e recuperarono il sigillo, ma i negoziati erano ormai compromessi.",
+  "en": "Station Zeta, also known simply as Zeta, was a space waystation in the Inner Rim, not tied to any star system and located in grid square K-14 of the Standard Galactic Grid. In the time of the Galactic Republic it was chosen as neutral ground for the negotiations, assisted by the Jedi Order, between the Plinovian and Solodoe species over the fate of the planet Plin Minor, which the Solodoe wished to terraform. After six months of talks without a resolution, the Jedi diplomat Arath Tarrex, indebted to the Chance Encounters casino on level twenty, stole the mythra seal of the Solodoe ambassador Ketas; accused of the theft by Ketas, the Plinovian ambassador, a gaseous being, self-combusted, causing an explosion aboard. Master Dooku, Knight Rael Averross and the Padawan Qui-Gon Jinn revealed Tarrex as the culprit and recovered the seal, but the negotiations had already been ruined."
+ },
+ {
+  "id": "l07122",
+  "it": "Summit on Station Zeta: vertice tra Plinovian e Solodoe su Plin Minor, ai tempi della Repubblica Galattica",
+  "en": "Summit on Station Zeta: summit between the Plinovians and the Solodoe over Plin Minor, in the time of the Galactic Republic"
+ },
+ {
+  "id": "l07123",
+  "it": "Il sistema Thelpi era un sistema stellare nell'Orlo Interno, nel quadrante K-14 della Griglia Galattica Standard. Era il luogo d'origine della lucertola thelpiana.",
+  "en": "The Thelpi system was a star system in the Inner Rim, in grid square K-14 of the Standard Galactic Grid. It was the origin point of the thelpian lizard."
+ },
+ {
+  "id": "l07124",
+  "it": "Il sistema Trevura era un sistema stellare dell'Orlo Interno, situato nel quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Trevura system was a star system of the Inner Rim, located in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07125",
+  "it": "Il sistema Tujiamoor era un sistema stellare dell'Orlo Interno, nel quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Tujiamoor system was a star system of the Inner Rim, in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07126",
+  "it": "Il sistema Xerthia era un sistema stellare situato nell'Orlo Interno, al quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Xerthia system was a star system located in the Inner Rim, in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07127",
+  "it": "Il sistema Yn era un sistema stellare dell'Orlo Interno, situato nel quadrante K-14 della Griglia Galattica Standard.",
+  "en": "The Yn system was a star system of the Inner Rim, located in grid square K-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07128",
+  "it": "Il sistema Krugan era un sistema stellare dell'Orlo Interno, situato nel quadrante K-15 della Griglia Galattica Standard. Conteneva l'oggetto astronomico Krugan.",
+  "en": "The Krugan system was a star system of the Inner Rim, located in grid square K-15 of the Standard Galactic Grid. It contained the astronomical object Krugan."
+ },
+ {
+  "id": "l07129",
+  "it": "Krugan era un oggetto astronomico terrestre gelido che godeva di un clima temperato solo per pochi mesi all'anno. Durante l'Alta Repubblica vi risiedevano alcuni Jedi; in visita da loro, Vernestra Rwoh scoprì una postura di meditazione in levitazione che le permetteva di evitare il contatto con i pavimenti freddi.",
+  "en": "Krugan was a frozen terrestrial astronomical object that only experienced temperate weather for a few months each year. During the High Republic era a number of Jedi resided there; while visiting them, Vernestra Rwoh discovered a posture of floating meditation that allowed her to avoid contact with the cold floors."
+ },
+ {
+  "id": "l07130",
+  "it": "Il sistema Bavana era un sistema stellare del settore Sertar, nell'Orlo Esterno, che conteneva Bavana, un pianeta terrestre con atmosfera respirabile dotato di uno spazioporto. Il traditore Graygon Eckt vi si nascose per sfuggire al Conte Dooku.",
+  "en": "The Bavana system was a star system in the Sertar sector of the Outer Rim that contained Bavana, a terrestrial planet with a breathable atmosphere and a spaceport. The traitor Graygon Eckt hid there from Count Dooku."
+ },
+ {
+  "id": "l07131",
+  "it": "Il sistema Draflago era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Draflago system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07132",
+  "it": "Il sistema Drayberia era un sistema stellare del settore Sertar, nell'Orlo Esterno, patria delle creature note come falchi drayberiani (Drayberian hawk).",
+  "en": "The Drayberia system was a star system in the Sertar sector of the Outer Rim, home to the creatures known as Drayberian hawks."
+ },
+ {
+  "id": "l07133",
+  "it": "Il sistema Elom era un sistema stellare del settore Sertar, nell'Orlo Esterno, che conteneva il pianeta Elom, mondo natale dell'enigmatica specie senziente degli Elom. Questi vivevano in grotte ghiacciate, erano bassi e tozzi e ricoperti da una folta pelliccia oleosa; avevano due zanne davanti alla bocca e piccoli occhi neri ai lati del volto largo.",
+  "en": "The Elom system was a star system in the Sertar sector of the Outer Rim that contained the planet Elom, homeworld of the enigmatic sentient Elom species. They lived in icy caves, were short and stocky and covered in thick, oily fur; they had two tusks in front of their mouths and small black eyes on the sides of their broad faces."
+ },
+ {
+  "id": "l07134",
+  "it": "Elom era un pianeta freddo e arido con grotte ghiacciate, mondo natale degli Elom e degli Elomin.\n\nDescrizione\nAbituati all'oscurità, gli Elom avevano una vista eccezionale ma non sopportavano la luce naturale o intensa, e raramente si allontanavano dalle loro caverne. Durante la Guerra Civile Galattica la maggior parte di loro simpatizzava per l'Alleanza Ribelle, e uno di essi, Tanus Spijek, divenne una spia dei ribelli.",
+  "en": "Elom was a cold, arid planet with icy caves, homeworld of the Elom and the Elomin.\n\nDescription\nAccustomed to darkness, the Elom had exceptional eyesight but could not bear natural or bright light, and rarely ventured far from their caves. During the Galactic Civil War most of them sympathized with the Rebel Alliance, and one of them, Tanus Spijek, became a rebel spy."
+ },
+ {
+  "id": "l07135",
+  "it": "Il sistema Ermi era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Ermi system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07136",
+  "it": "Il sistema Florrum era un sistema stellare del settore Sertar, nell'Orlo Esterno, nel quadrante R-5 della Griglia Galattica Standard. Comprendeva il pianeta Florrum, con una luna, che durante le Guerre dei Cloni ospitò la banda di pirati di Hondo Ohnaka; vi vivevano Bith, Jawa, Nikto e Weequay.",
+  "en": "The Florrum system was a star system in the Sertar sector of the Outer Rim, in grid square R-5 of the Standard Galactic Grid. It contained the planet Florrum, with one moon; during the Clone Wars the planet hosted Hondo Ohnaka's gang of pirates, and Bith, Jawas, Nikto and Weequay lived there."
+ },
+ {
+  "id": "l07137",
+  "it": "Il sistema Kazarak era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante S-5 della Griglia Galattica Standard.",
+  "en": "The Kazarak system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square S-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07138",
+  "it": "Il sistema Lamus era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Lamus system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07139",
+  "it": "Nightside era una grande stazione mineraria per l'estrazione del ghiaccio situata nel sistema Therezar, nel settore Sertar dell'Orlo Esterno, gestita da Zargo Anaximander nell'era della Nuova Repubblica. Si trovava in orbita geostazionaria all'interno degli anelli di Therezar, che intersecava; il corpo principale era formato da due cubi identici uniti da una vasta struttura scheletrica in cui il materiale catturato dagli anelli veniva estratto e scomposto nei suoi elementi di base, mentre una ragnatela di cavi, percorsa da cabine, la collegava alle sottostazioni circostanti. Funzionava come una città-stato autonoma, con un grande complesso urbano che offriva ai lavoratori alloggi, negozi e ristoranti.\n\nStoria\nNel 21 ABY la stazione subì un'incursione dei Droid Crush Pirates di Bestoon, inviati da Ochi di Bestoon a catturare lo Strand-Cast Dathan e la sua famiglia; i droidi pirati preferirono però saccheggiare la stazione e furono infine distrutti dai droidi di sicurezza di Anaximander.",
+  "en": "Nightside was a large ice mining station located in the Therezar system, in the Sertar sector of the Outer Rim, operated by Zargo Anaximander during the New Republic era. It was positioned in geostationary orbit within the rings of Therezar, which it intersected; its main body was composed of two identical cubes connected by a large skeletal structure where the material captured from the rings was mined and reduced into its base elements, while a spider's web of cables, with cable cars running along them, connected it to the surrounding substations. It operated as its own city-state, with a large city-like complex that offered its workers housing, shops and restaurants.\n\nHistory\nIn 21 ABY the station was raided by the Droid Crush Pirates of Bestoon, sent by Ochi of Bestoon to capture the Strand-Cast Dathan and his family; the pirate droids, however, preferred to raid the station and were finally destroyed by Anaximander's security droids."
+ },
+ {
+  "id": "l07140",
+  "it": "Il sistema Qalydon era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Qalydon system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07141",
+  "it": "Il sistema Sembla era un sistema stellare della zona di Mahrusha, nel settore Sertar dell'Orlo Esterno, che conteneva il pianeta Sembla, un tempo chiamato Utavurk. Mondo natale dei Vurk, la specie del Maestro Jedi Coleman Trebor, era un pianeta di mari poco profondi e isole vulcaniche, mantenuto attivo sul piano mareale e tettonico dalle sue quattro lune. Lontano da ogni grande rotta commerciale, era visitato di rado; l'Impero Galattico vi stabilì comunque una base di ricerca e costrinse i Vurk a lavorare come manodopera a basso costo nelle miniere a cielo aperto.",
+  "en": "The Sembla system was a star system in Mahrusha, in the Sertar sector of the Outer Rim, that contained the planet Sembla, formerly known as Utavurk. The homeworld of the Vurk, the species of Jedi Master Coleman Trebor, it was a planet of shallow seas and volcanic islands, kept tidally and tectonically active by its four moons. Far from any major trade route, it was rarely traveled to; the Galactic Empire nonetheless established a research base there and pressed the Vurk into cheap labor in strip-mining operations."
+ },
+ {
+  "id": "l07142",
+  "it": "Già Utavurk, patria dei Vurk come Coleman Trebor; le sue quattro lune lo mantenevano attivo tettonicamente.",
+  "en": "Formerly Utavurk, homeworld of the Vurk such as Coleman Trebor; its four moons kept it tectonically active."
+ },
+ {
+  "id": "l07143",
+  "it": "Il sistema Sondarr era un sistema stellare del settore Sertar, nell'Orlo Esterno, che ospitava il pianeta omonimo Sondarr.",
+  "en": "The Sondarr system was a star system in the Sertar sector of the Outer Rim that was home to the planet of the same name, Sondarr."
+ },
+ {
+  "id": "l07144",
+  "it": "Il sistema Syngia era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Syngia system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07145",
+  "it": "Il sistema Tervissis era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Tervissis system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07146",
+  "it": "Il sistema Vanqor era un sistema stellare del settore Sertar, nell'Orlo Esterno, nel quadrante R-5 della Griglia Galattica Standard. Comprendeva il pianeta Vanqor, mondo natale dei gundark, e almeno un altro corpo celeste.",
+  "en": "The Vanqor system was a star system in the Sertar sector of the Outer Rim, in grid square R-5 of the Standard Galactic Grid. It contained the planet Vanqor, homeworld of the gundarks, and at least one other celestial body."
+ },
+ {
+  "id": "l07147",
+  "it": "Il sistema Therezar era un sistema stellare del settore Sertar, nell'Orlo Esterno, con un unico sole e attraversato dagli Tunnel di Shaltin, che conteneva il gigante gassoso Therezar. All'interno del sistema di anelli del pianeta, in orbita fissa, si trovava la stazione Nightside.",
+  "en": "The Therezar system was a star system in the Sertar sector of the Outer Rim, with a single sun and crossed by the Shaltin Tunnels, that contained the gas giant Therezar. Within the planet's ring system, in a fixed orbit, was the station Nightside."
+ },
+ {
+  "id": "l07148",
+  "it": "Gigante gassoso con la stazione Nightside in orbita fissa fra i suoi anelli.",
+  "en": "A gas giant with the station Nightside in a fixed orbit among its rings."
+ },
+ {
+  "id": "l07149",
+  "it": "Il sistema Arorua era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Arorua system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07150",
+  "it": "Il sistema Brachi era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Brachi system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07151",
+  "it": "Il sistema Curreck era un sistema stellare del settore Sertar, nell'Orlo Esterno.",
+  "en": "The Curreck system was a star system in the Sertar sector of the Outer Rim."
+ },
+ {
+  "id": "l07152",
+  "it": "Il sistema Kejim era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Kejim system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07153",
+  "it": "Il sistema Ord Dalet era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+  "en": "The Ord Dalet system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square R-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07154",
+  "it": "Il sistema Tandgor era un sistema stellare situato nel settore Sertar, nell'Orlo Esterno.",
+  "en": "The Tandgor system was a star system located in the Sertar sector of the Outer Rim."
+ },
+ {
+  "id": "l07155",
+  "it": "Il sistema Ord Torrenze era un sistema stellare del settore Sertar, nell'Orlo Esterno e nei New Territories, situato nel quadrante S-5 della Griglia Galattica Standard.",
+  "en": "The Ord Torrenze system was a star system in the Sertar sector of the Outer Rim and the New Territories, located in grid square S-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07156",
+  "it": "Il sistema Cryon era un sistema stellare del settore Meram, nell'Orlo Esterno e nei New Territories, che conteneva il corpo celeste Cryon.",
+  "en": "The Cryon system was a star system in the Meram sector of the Outer Rim and the New Territories that contained the celestial body Cryon."
+ },
+ {
+  "id": "l07157",
+  "it": "Il sistema Daranc era un sistema stellare del settore Meram, nell'Orlo Esterno e nei New Territories.",
+  "en": "The Daranc system was a star system in the Meram sector of the Outer Rim and the New Territories."
+ },
+ {
+  "id": "l07158",
+  "it": "Il sistema Demesel era un sistema stellare del settore Meram, nell'Orlo Esterno, che conteneva il pianeta Demesel. Durante le Guerre dei Cloni tra la Repubblica Galattica e la Confederazione dei Sistemi Indipendenti il mondo era rappresentato nel Senato Galattico dal senatore Ghoghos, che conservò il seggio anche nel successivo Senato Imperiale. Poiché durante il conflitto la popolazione di Demesel soffriva e moriva, Ghoghos aderì alla Delegation of 2,000 guidata dalla senatrice Mon Mothma; tuttavia, quando Mothma cercò il suo appoggio in merito all'Imperial Rebirth Act, egli si dichiarò contrario a limitare i poteri dell'Imperatore Sheev Palpatine, sostenendo che questi aveva salvato il suo popolo dalla distruzione ponendo fine alla guerra.\n\nAll'epoca della battaglia di Jakku, Demesel era uno dei numerosi mondi ancora minacciati da un residuo imperiale, da un sindacato criminale o da qualche banda.",
+  "en": "The Demesel system was a star system in the Meram sector of the Outer Rim that contained the planet Demesel. During the Clone Wars between the Galactic Republic and the Confederacy of Independent Systems, the world was represented in the Galactic Senate by Senator Ghoghos, who kept his seat in the later Imperial Senate as well. Since the people of Demesel were suffering and dying during the conflict, Ghoghos joined the Delegation of 2,000 led by Senator Mon Mothma; however, when Mothma sought his support for the Imperial Rebirth Act, he declared himself against limiting the power of Emperor Sheev Palpatine, saying that he had saved his people from destruction by ending the war.\n\nAround the time of the Battle of Jakku, Demesel was one of many worlds still under threat from an Imperial remnant, a criminal syndicate or some gang."
+ },
+ {
+  "id": "l07159",
+  "it": "Il sistema Gaalt era un sistema stellare del settore Meram, nell'Orlo Esterno.",
+  "en": "The Gaalt system was a star system in the Meram sector of the Outer Rim."
+ },
+ {
+  "id": "l07160",
+  "it": "Il sistema Kauron era un sistema stellare del settore Meram, nell'Orlo Esterno e nei New Territories, situato nel quadrante O-4 della Griglia Galattica Standard.",
+  "en": "The Kauron system was a star system in the Meram sector of the Outer Rim and the New Territories, located in grid square O-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07161",
+  "it": "Il sistema Langhesa era un sistema stellare del settore Meram, nell'Orlo Esterno e nei New Territories, situato nel quadrante P-4 della Griglia Galattica Standard.",
+  "en": "The Langhesa system was a star system in the Meram sector of the Outer Rim and the New Territories, located in grid square P-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07162",
+  "it": "Il sistema Lusaanda era un sistema stellare del settore Meram, nei New Territories dell'Orlo Esterno, che conteneva il corpo celeste Lusaanda.",
+  "en": "The Lusaanda system was a star system in the Meram sector, in the New Territories of the Outer Rim, that contained the celestial body Lusaanda."
+ },
+ {
+  "id": "l07163",
+  "it": "Il sistema Misnor era un sistema stellare del settore Meram, nell'Orlo Esterno e nei New Territories, situato nel quadrante O-4 della Griglia Galattica Standard.",
+  "en": "The Misnor system was a star system in the Meram sector of the Outer Rim and the New Territories, located in grid square O-4 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07164",
+  "it": "Il sistema Regalia era un sistema stellare situato nel settore Meram, nell'Orlo Esterno.",
+  "en": "The Regalia system was a star system located in the Meram sector of the Outer Rim."
+ },
+ {
+  "id": "l07165",
+  "it": "Il sistema Simento-Threk era un sistema stellare del settore Meram, nei New Territories dell'Orlo Esterno, che conteneva l'omonimo corpo celeste.",
+  "en": "The Simento-Threk system was a star system in the Meram sector, in the New Territories of the Outer Rim, that contained the celestial body of the same name."
+ },
+ {
+  "id": "l07166",
+  "it": "Il sistema Thalassia era un sistema stellare del settore Meram, nell'Orlo Esterno.",
+  "en": "The Thalassia system was a star system in the Meram sector of the Outer Rim."
+ },
+ {
+  "id": "l07167",
+  "it": "Il sistema Tholian era un sistema stellare del settore Meram, nell'Orlo Esterno.",
+  "en": "The Tholian system was a star system in the Meram sector of the Outer Rim."
+ },
+ {
+  "id": "l07168",
+  "it": "Il sistema Valfin era un sistema stellare del settore Meram, nell'Orlo Esterno, che conteneva l'oggetto astronomico Valfin. Durante l'era della Nuova Repubblica vi sorgeva un avamposto penitenziario del New Republic Correctional Corps, dove come guardie carcerarie erano impiegati droidi sentinella N5.",
+  "en": "The Valfin system was a star system in the Meram sector of the Outer Rim that contained the astronomical object Valfin. During the New Republic era it hosted a penitentiary outpost of the New Republic Correctional Corps, where N5 sentry droids were deployed as prison guards."
+ },
+ {
+  "id": "l07169",
+  "it": "Nuova Repubblica — Corpo penitenziario della Nuova Repubblica",
+  "en": "New Republic — New Republic Correctional Corps"
+ },
+ {
+  "id": "l07170",
+  "it": "Ospitava un penitenziario della Nuova Repubblica sorvegliato da droidi N5.",
+  "en": "It hosted a New Republic penitentiary guarded by N5 droids."
+ },
+ {
+  "id": "l07171",
+  "it": "Il sistema Zorb era un sistema stellare del settore Meram, nell'Orlo Esterno, che conteneva il pianeta Zorb.",
+  "en": "The Zorb system was a star system in the Meram sector of the Outer Rim that contained the planet Zorb."
+ },
+ {
+  "id": "l07172",
+  "it": "Il sistema Hylanth era un sistema stellare del settore Meram, nell'Orlo Esterno, che conteneva la luna Hylanth. Si trattava di una luna di tipo terrestre ricoperta di foreste e dotato di un'atmosfera respirabile, dalla cui superficie si potevano scorgere due corpi celesti; vi si trovava il bunker di Krail.",
+  "en": "The Hylanth system was a star system in the Meram sector of the Outer Rim that contained the moon Hylanth. It was a terrestrial moon covered in forests and with a breathable atmosphere, from whose surface two celestial bodies could be seen; Krail's bunker was located there."
+ },
+ {
+  "id": "l07173",
+  "it": "Pianeta del sistema Hylanth attorno al quale orbitava la luna Hylanth. Non catalogato.",
+  "en": "A planet in the Hylanth system around which the moon Hylanth orbited. Uncatalogued."
+ },
+ {
+  "id": "l07174",
+  "it": "Hylanth era una luna del sistema omonimo, nel settore Meram dell'Orlo Esterno; dalla sua superficie si vedevano due oggetti astronomici.",
+  "en": "Hylanth was a moon in the system of the same name, in the Meram sector of the Outer Rim; two astronomical objects could be seen from its surface."
+ },
+ {
+  "id": "l07175",
+  "it": "Il Guavian Drift, noto anche come Guavian Death Space o semplicemente Guavian space, era una regione di spazio del settore Meram, nell'Orlo Esterno, controllata dalla Guavian Death Gang e delimitata su un lato da un campo di asteroidi. Durante la guerra tra il Primo Ordine e la Resistenza la stazione di rifornimento Colossus la attraversò passando per il campo di asteroidi per non farsi notare, ma ebbe comunque uno scontro con le forze guaviane.",
+  "en": "The Guavian Drift, also known as Guavian Death Space or simply Guavian space, was a region of space in the Meram sector of the Outer Rim, controlled by the Guavian Death Gang and bounded on one edge by an asteroid field. During the war between the First Order and the Resistance, the Colossus refueling station passed through it by way of the asteroid field in an attempt to remain unnoticed, but still fought a skirmish with Guavian forces."
+ },
+ {
+  "id": "l07176",
+  "it": "Regione delimitata su un lato da un campo di asteroidi. Estensione della regione e lato del campo stimati.",
+  "en": "A region bounded on one side by an asteroid field. Estimated extent of the region and side of the field."
+ },
+ {
+  "id": "l07177",
+  "it": "Il sistema Asher era un sistema stellare del settore Sprizen, nell'Orlo Esterno.",
+  "en": "The Asher system was a star system in the Sprizen sector of the Outer Rim."
+ },
+ {
+  "id": "l07178",
+  "it": "Il sistema Esooma era un sistema stellare del settore Sprizen, nell'Orlo Esterno, che conteneva il pianeta Esooma, mondo natale della specie senziente degli Esoomian, considerati tra i migliori mercenari della galassia.",
+  "en": "The Esooma system was a star system in the Sprizen sector of the Outer Rim that contained the planet Esooma, homeworld of the sentient Esoomian species, considered among the best mercenaries in the galaxy."
+ },
+ {
+  "id": "l07179",
+  "it": "Il sistema Jargridia era un sistema stellare situato nel settore Sprizen, nell'Orlo Esterno.",
+  "en": "The Jargridia system was a star system located in the Sprizen sector of the Outer Rim."
+ },
+ {
+  "id": "l07180",
+  "it": "Il sistema New Agamar era un sistema stellare del settore Sprizen, nell'Orlo Esterno e nei New Territories, situato nel quadrante N-5 della Griglia Galattica Standard.",
+  "en": "The New Agamar system was a star system in the Sprizen sector of the Outer Rim and the New Territories, located in grid square N-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07181",
+  "it": "Il sistema Portminia era un sistema stellare del settore Sprizen, nell'Orlo Esterno.",
+  "en": "The Portminia system was a star system in the Sprizen sector of the Outer Rim."
+ },
+ {
+  "id": "l07182",
+  "it": "Il sistema Priole Danna era un sistema stellare del settore Sprizen, nell'Orlo Esterno.",
+  "en": "The Priole Danna system was a star system in the Sprizen sector of the Outer Rim."
+ },
+ {
+  "id": "l07183",
+  "it": "Il sistema Ramoa era un sistema stellare del settore Sprizen, nell'Orlo Esterno e nei New Territories, situato nel quadrante N-5 della Griglia Galattica Standard.",
+  "en": "The Ramoa system was a star system in the Sprizen sector of the Outer Rim and the New Territories, located in grid square N-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07184",
+  "it": "Il sistema Refnu era un sistema stellare del settore Sprizen, nell'Orlo Esterno, attraversato dalla Rotta Commerciale Veragi, con una sola stella e il pianeta Refnu, abitato dai Nefrian e dotato di uno spazioporto. Essendo meno lontano dal sistema Atterra rispetto a D'Qar, Refnu fu il punto di partenza della campagna di Atterra.",
+  "en": "The Refnu system was a star system in the Sprizen sector of the Outer Rim, crossed by the Veragi Trade Route, with a single star and the planet Refnu, inhabited by the Nefrians and equipped with a spaceport. Being not as far from the Atterra system as D'Qar, Refnu was the departure point for the Atterra campaign."
+ },
+ {
+  "id": "l07185",
+  "it": "Punto di partenza della campagna di Atterra, più vicino a quel sistema di D'Qar.",
+  "en": "Departure point for the Atterra campaign, closer to that system than D'Qar."
+ },
+ {
+  "id": "l07186",
+  "it": "Il sistema Salin era un sistema stellare del settore Sprizen, nell'Orlo Esterno e nei New Territories, situato nel quadrante N-5 della Griglia Galattica Standard.",
+  "en": "The Salin system was a star system in the Sprizen sector of the Outer Rim and the New Territories, located in grid square N-5 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07187",
+  "it": "Il sistema Sprizen era un sistema stellare del settore Sprizen, nell'Orlo Esterno.",
+  "en": "The Sprizen system was a star system in the Sprizen sector of the Outer Rim."
+ },
+ {
+  "id": "l07188",
+  "it": "Il sistema Thaylia era un sistema stellare del settore Sprizen, nell'Orlo Esterno.",
+  "en": "The Thaylia system was a star system in the Sprizen sector of the Outer Rim."
+ },
+ {
+  "id": "l07189",
+  "it": "Il sistema Al'doleem, nel settore Hune dell'Orlo Intermedio, conteneva la luna Al'doleem, detta anche luna fluviale di Al'doleem, dove il droide Arex trascorse molti anni insieme a numerosi Jedi. Nelle prime fasi della Grande Purga Jedi vi visse in isolamento il Maestro Jedi Kirak Infil'a.",
+  "en": "The Al'doleem system, in the Hune sector of the Mid Rim, contained the moon Al'doleem, also known as the River Moon of Al'doleem, where the droid Arex spent many years with many Jedi. During the early stages of the Great Jedi Purge, Jedi Master Kirak Infil'a lived there in seclusion."
+ },
+ {
+  "id": "l07190",
+  "it": "Diga della città di Am'balaar, Officina di Jogg e Mareena, Monte Pasvaal — Monastero Jedi di Al'doleem",
+  "en": "Am'balaar city dam, Jogg and Mareena's garage, Mount Pasvaal — Al'doleem Jedi monastery"
+ },
+ {
+  "id": "l07191",
+  "it": "Pianeta del sistema Al'doleem attorno al quale orbitava la luna Al'doleem. Non catalogato.",
+  "en": "A planet in the Al'doleem system around which the moon Al'doleem orbited. Uncatalogued."
+ },
+ {
+  "id": "l07192",
+  "it": "Luna dei fiumi dove il droide Arex passò molti anni con dei Jedi; all'inizio della Grande Purga vi si ritirò il Maestro Kirak Infil'a.",
+  "en": "A river moon where the droid Arex spent many years with Jedi; at the beginning of the Purge, Master Kirak Infil'a withdrew there."
+ },
+ {
+  "id": "l07193",
+  "it": "Il sistema D'faria era un sistema stellare del settore Hune, nell'Orlo Intermedio, situato nel quadrante Q-12 della Griglia Galattica Standard.",
+  "en": "The D'faria system was a star system in the Hune sector of the Mid Rim, located in grid square Q-12 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07194",
+  "it": "Il sistema Morado era un sistema stellare del settore Hune dell'Orlo Intermedio, nel quadrante Q-11 della Griglia Galattica Standard.",
+  "en": "The Morado system was a star system in the Hune sector of the Mid Rim, in grid square Q-11 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07195",
+  "it": "Il sistema Parcovey Minor era un sistema stellare del settore Hune dell'Orlo Intermedio, situato nel quadrante Q-12 della Griglia Galattica Standard.",
+  "en": "The Parcovey Minor system was a star system in the Hune sector of the Mid Rim, located in grid square Q-12 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07196",
+  "it": "Il sistema Lorahns, nel settore Sloo dell'Orlo Intermedio, nel quadrante P-14 della Griglia Galattica Standard, condivideva il nome con il vicino pozzo gravitazionale che gli abitanti del pianeta Vandor chiamavano Lorahns Cavity, anch'esso nel settore Sloo.",
+  "en": "The Lorahns system, in the Sloo sector of the Mid Rim, in grid square P-14 of the Standard Galactic Grid, shared its name with the nearby gravity sink that the locals of the planet Vandor called the Lorahns Cavity, also in the Sloo sector."
+ },
+ {
+  "id": "l07197",
+  "it": "Il sistema Muntuur era un sistema stellare del settore Sloo dell'Orlo Intermedio, situato nel quadrante P-14 della Griglia Galattica Standard.",
+  "en": "The Muntuur system was a star system in the Sloo sector of the Mid Rim, located in grid square P-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07198",
+  "it": "Il sistema Sanza era un sistema stellare del settore Sloo dell'Orlo Intermedio, nel quadrante P-14 della Griglia Galattica Standard.",
+  "en": "The Sanza system was a star system in the Sloo sector of the Mid Rim, in grid square P-14 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07199",
+  "it": "La Lesser Sloo Gas Cloud era una nebulosa del settore Sloo dell'Orlo Intermedio, da cui il settore prendeva il nome. Classificata come pericolo per la navigazione di classe 4, rendeva difficili i viaggi nei pressi del pianeta Vandor e fu citata, insieme alla Lorahns Cavity, nel primo rapporto di esplorazione del pianeta redatto da Arhul Corubalni.",
+  "en": "The Lesser Sloo Gas Cloud was a nebula in the Sloo sector of the Mid Rim, after which the sector was named. Classified as a Class-4 navigational hazard, it complicated travel in the vicinity of the planet Vandor and was mentioned, alongside the Lorahns Cavity, in the initial survey log for the planet written by Arhul Corubalni."
+ },
+ {
+  "id": "l07200",
+  "it": "Il Lorahns Cavity, come era chiamato sul pianeta Vandor, era un pozzo gravitazionale del settore Sloo dell'Orlo Intermedio, vicino ai sistemi Lorahns e Vandor. Classificato come pericolo per la navigazione di classe 3, rendeva difficili gli spostamenti nei dintorni di Vandor e fu citato, insieme alla Lesser Sloo Gas Cloud, nel primo rapporto di ricognizione del pianeta redatto da Arhul Corubalni.",
+  "en": "The Lorahns Cavity, as it was known on the planet Vandor, was a gravity sink in the Sloo sector of the Mid Rim, near the Lorahns and Vandor systems. Classified as a Class-3 navigational hazard, it complicated travel in the vicinity of Vandor and was mentioned, alongside the Lesser Sloo Gas Cloud, in the initial survey log for the planet written by Arhul Corubalni."
+ },
+ {
+  "id": "l07201",
+  "it": "Il sistema Abtin era un sistema stellare del settore Danjar, nell'Orlo Esterno, che conteneva il pianeta Abtin, un mondo terrestre collinare con oceani, un'atmosfera respirabile e la località di Pak Harbor. Quando i Nihil estesero il Muro Tempesta, la barriera che circondava la loro Zona di Occlusione, Abtin finì entro i nuovi confini. Kitrep Soh, figlio della cancelliera della Repubblica Galattica Lina Soh, e il suo compagno Jom Lariin visitarono il pianeta e vi appresero della sua annessione da parte dei Nihil.",
+  "en": "The Abtin system was a star system in the Danjar sector of the Outer Rim that contained the planet Abtin, a hilly terrestrial world with oceans, a breathable atmosphere and the location of Pak Harbor. When the Nihil expanded the Stormwall, the barrier that surrounded their Occlusion Zone, Abtin fell within the new borders. Kitrep Soh, son of Galactic Republic chancellor Lina Soh, and his partner Jom Lariin visited the planet and learned there of its annexation by the Nihil."
+ },
+ {
+  "id": "l07202",
+  "it": "Inglobato nella Zona di Occlusione dei Nihil quando questi allargarono lo Stormwall.",
+  "en": "Absorbed into the Nihil Occlusion Zone when they expanded the Stormwall."
+ },
+ {
+  "id": "l07203",
+  "it": "Il sistema Aricho era un sistema stellare del settore Siannach, un sottosettore del settore Danjar nell'Orlo Esterno, che conteneva il pianeta Aricho, un mondo temperato con foreste e oceani. Durante l'Alta Repubblica il pianeta si trovava nella Zona di Occlusione, oltre il Muro Tempesta dei Nihil.\n\nDopo la distruzione dello Starlight Beacon nel 230 BBY il Padawan Jedi Imri Cantaros vi si nascose. Nel 228 BBY i Nihil guidati dalla Quarren Kara Xoo progettarono di stabilirsi su Aricho a causa di una preziosa erba locale, e l'aspirante inventrice Avon Sunvale partì per salvare il suo amico, temendo l'arrivo della generale Nihil Abediah Viess con le creature Nameless, che si nutrivano di individui sensibili alla Forza. In seguito lo Hutt Dahara e la presidente Orenna Sala cercarono di avviarvi la produzione di radice di glaka, ma il pianeta e le sue coltivazioni si rivelarono colpiti dalla piaga e furono evacuati.",
+  "en": "The Aricho system was a star system in the Siannach sector, a subsector of the Danjar sector in the Outer Rim, that contained the planet Aricho, a temperate world with forests and oceans. During the High Republic era the planet was located in the Occlusion Zone, behind the Nihil Stormwall.\n\nAfter the destruction of the Starlight Beacon in 230 BBY, the Jedi Padawan Imri Cantaros hid there. In 228 BBY the Nihil led by the Quarren Kara Xoo planned to set up on Aricho because of a valuable local herb, and the aspiring inventor Avon Sunvale set out to rescue her friend, fearing the arrival of Nihil General Abediah Viess with the Nameless creatures, which fed on Force-sensitive individuals. Later the Hutt Dahara and President Orenna Sala tried to set up glaka root production there, but the planet and its fields turned out to be afflicted with the blight and were evacuated."
+ },
+ {
+  "id": "l07204",
+  "it": "Akrima Benno, Jonas Carper, Kol Gresh, Lowl Gresh, Nynik, Thans",
+  "en": "Akrima Benno, Jonas Carper, Kol Gresh, Lowl Gresh, Nynik, Thans"
+ },
+ {
+  "id": "l07205",
+  "it": "Il sistema Chagaria era un sistema stellare del settore Danjar, nell'Orlo Esterno.",
+  "en": "The Chagaria system was a star system in the Danjar sector of the Outer Rim."
+ },
+ {
+  "id": "l07206",
+  "it": "Il sistema Engebo era un sistema stellare del settore Danjar, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-18 della Griglia Galattica Standard.",
+  "en": "The Engebo system was a star system in the Danjar sector of the Outer Rim and the Western Reaches, located in grid square N-18 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07207",
+  "it": "Il sistema Entooine era un sistema stellare del settore Danjar, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-18 della Griglia Galattica Standard.",
+  "en": "The Entooine system was a star system in the Danjar sector of the Outer Rim and the Western Reaches, located in grid square N-18 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07208",
+  "it": "Il sistema Hurrim era un sistema stellare situato nel settore Danjar, nell'Orlo Esterno.",
+  "en": "The Hurrim system was a star system located in the Danjar sector of the Outer Rim."
+ },
+ {
+  "id": "l07209",
+  "it": "Il sistema Lonjair Prime era un sistema stellare situato nel settore Danjar, nell'Orlo Esterno.",
+  "en": "The Lonjair Prime system was a star system located in the Danjar sector of the Outer Rim."
+ },
+ {
+  "id": "l07210",
+  "it": "Il sistema Polordio era un sistema stellare del settore Danjar, nell'Orlo Esterno.",
+  "en": "The Polordio system was a star system in the Danjar sector of the Outer Rim."
+ },
+ {
+  "id": "l07211",
+  "it": "Il sistema Qexis era un sistema stellare del settore Danjar, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-19 della Griglia Galattica Standard.",
+  "en": "The Qexis system was a star system in the Danjar sector of the Outer Rim and the Western Reaches, located in grid square N-19 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07212",
+  "it": "Il sistema Queyta era un sistema stellare del settore Danjar, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante M-19 della Griglia Galattica Standard.",
+  "en": "The Queyta system was a star system in the Danjar sector of the Outer Rim and the Western Reaches, located in grid square M-19 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07213",
+  "it": "Il sistema Rhamsis Callo era un sistema stellare del settore Danjar, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-19 della Griglia Galattica Standard.",
+  "en": "The Rhamsis Callo system was a star system in the Danjar sector of the Outer Rim and the Western Reaches, located in grid square N-19 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07214",
+  "it": "Il sistema Syboona era un sistema stellare del settore Danjar, nell'Orlo Esterno e nei Western Reaches, che conteneva il pianeta oceanico Syboona, mondo natale della specie omonima.",
+  "en": "The Syboona system was a star system in the Danjar sector of the Outer Rim and the Western Reaches that contained the ocean planet Syboona, homeworld of the species of the same name."
+ },
+ {
+  "id": "l07215",
+  "it": "Il sistema Nimba era un sistema stellare dello Spazio Selvaggio.",
+  "en": "The Nimba system was a star system in Wild Space."
+ },
+ {
+  "id": "l07216",
+  "it": "Il sistema Shinbone era un sistema stellare dello Spazio Selvaggio che conteneva Shinbone, un povero mondo minerario abitato da Umani.",
+  "en": "The Shinbone system was a star system in Wild Space that contained Shinbone, a poor mining world inhabited by humans."
+ },
+ {
+  "id": "l07217",
+  "it": "Il sistema Abyss era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva il pianeta Byss ed era abitato dagli Abyssin.",
+  "en": "The Abyss system was a star system of the Ash Worlds, in the Outer Rim, that contained the planet Byss and was inhabited by the Abyssin."
+ },
+ {
+  "id": "l07218",
+  "it": "Il sistema Chiron era un sistema stellare situato nei Mondi di Cenere, nell'Orlo Esterno.",
+  "en": "The Chiron system was a star system located in the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07219",
+  "it": "Il sistema Cophrigin era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno. Dopo la sconfitta imperiale nella battaglia di Yavin, nello 0 ABY, vi furono inviati droidi sonda viper nell'ambito del Project Swarm, l'operazione con cui l'Impero Galattico cercava la base segreta dell'Alleanza Ribelle.",
+  "en": "The Cophrigin system was a star system of the Ash Worlds, in the Outer Rim. After the Imperial defeat at the Battle of Yavin, in 0 ABY, viper probe droids were deployed there as part of Project Swarm, the operation with which the Galactic Empire sought the hidden base of the Rebel Alliance."
+ },
+ {
+  "id": "l07220",
+  "it": "Il sistema Denash era un sistema stellare del settore Batonn, nei Mondi di Cenere dell'Orlo Esterno, che conteneva il pianeta Denash. Durante l'era imperiale il pianeta era amministrato dal governatore Wistran e ospitava un movimento insurrezionale, i Denash insurgents, che furono sconfitti dall'ammiraglio Kinshara durante l'insurrezione del settore Batonn.",
+  "en": "The Denash system was a star system in the Batonn sector, in the Ash Worlds of the Outer Rim, that contained the planet Denash. During the Imperial era the planet was governed by Governor Wistran and was home to an insurgent movement, the Denash insurgents, who were defeated by Admiral Kinshara during the Batonn sector insurgency."
+ },
+ {
+  "id": "l07221",
+  "it": "Governato da Wistran, ospitava un movimento di insorti sconfitto dall'ammiraglio Kinshara.",
+  "en": "Governed by Wistran, it was home to an insurgent movement defeated by Admiral Kinshara."
+ },
+ {
+  "id": "l07222",
+  "it": "Il sistema Distilon era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva il pianeta Distilon. Tra il 2 BBY e il 3 ABY il pianeta fu teatro di una battaglia tra l'Alleanza Ribelle e l'Impero Galattico, alla quale presero parte i piloti ribelli Wedge Antilles e Derek Klivian, entrambi passati in precedenza dall'Impero alla ribellione.",
+  "en": "The Distilon system was a star system of the Ash Worlds, in the Outer Rim, that contained the planet Distilon. Between 2 BBY and 3 ABY the planet was the site of a battle between the Rebel Alliance and the Galactic Empire, in which the rebel pilots Wedge Antilles and Derek Klivian, both of whom had previously defected from the Empire to the rebellion, took part."
+ },
+ {
+  "id": "l07223",
+  "it": "Teatro di una battaglia fra Alleanza e Impero, con Wedge Antilles e Derek Klivian.",
+  "en": "The site of a battle between the Alliance and the Empire, with Wedge Antilles and Derek Klivian."
+ },
+ {
+  "id": "l07224",
+  "it": "Il sistema Iego si trovava nel settore Ash Worlds, nell'Orlo Esterno e nella Slice, nel quadrante T-7 della Griglia Galattica Standard. Comprendeva il pianeta Iego e le sue mille lune, fra cui Millius Prime, patria dei diathim.",
+  "en": "The Iego system was located in the Ash Worlds sector, in the Outer Rim and the Slice, in grid square T-7 of the Standard Galactic Grid. It contained the planet Iego and its thousand moons, among them Millius Prime, homeworld of the Diathim."
+ },
+ {
+  "id": "l07225",
+  "it": "Il sistema Immeldia era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, da cui proveniva il rum immeldiano.",
+  "en": "The Immeldia system was a star system of the Ash Worlds, in the Outer Rim, the origin point of Immeldian rum."
+ },
+ {
+  "id": "l07226",
+  "it": "Il sistema Kintoni era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva il pianeta Kintoni, retto dall'Impero Galattico attraverso il governatore Sanz.\n\nKintoni competeva con Lothal, guidato dalla governatrice Arihnda Pryce, per ottenere dal Select Committee dell'Alto Comando Imperiale gli appalti per nuove strutture e fabbriche a sostegno delle operazioni navali nell'Orlo Esterno. Sanz ritirò la candidatura di Kintoni dopo essere stato corrotto dal senatore Domus Renking; Pryce denunciò la corruzione all'Imperial Security Bureau, che arrestò entrambi.",
+  "en": "The Kintoni system was a star system of the Ash Worlds, in the Outer Rim, that contained the planet Kintoni, ruled by the Galactic Empire through Governor Sanz.\n\nKintoni competed with Lothal, led by Governor Arihnda Pryce, to be awarded contracts by the Select Committee of the Imperial High Command for new facilities and factories to support naval operations in the Outer Rim. Sanz withdrew Kintoni's candidacy after being bribed by Senator Domus Renking; Pryce reported the bribery to the Imperial Security Bureau, which arrested both."
+ },
+ {
+  "id": "l07227",
+  "it": "Il sistema Mykapo era un sistema stellare del settore Ash Worlds, nella Slice dell'Orlo Esterno, nel quadrante T-7 della Griglia Galattica Standard. Comprendeva il pianeta Mykapo e il suo unico sole; nel sistema operava un gruppo di pirati krawg.",
+  "en": "The Mykapo system was a star system in the Ash Worlds sector, in the Slice of the Outer Rim, in grid square T-7 of the Standard Galactic Grid. It contained the planet Mykapo and its lone sun; a group of Krawg pirates operated in the system."
+ },
+ {
+  "id": "l07228",
+  "it": "Il sistema Sakreen era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva il pianeta Sakreen, un mondo roccioso con atmosfera respirabile. Il pianeta fu il nascondiglio del pirata Rane Mahal, la cui nave vi si era schiantata.",
+  "en": "The Sakreen system was a star system of the Ash Worlds, in the Outer Rim, that contained the planet Sakreen, a rocky world with a breathable atmosphere. The planet was the hiding place of the pirate Rane Mahal, whose starship had crashed there."
+ },
+ {
+  "id": "l07229",
+  "it": "Sakreen era un mondo roccioso con atmosfera respirabile, nascondiglio del pirata Rane Mahal dopo lo schianto della sua nave.",
+  "en": "Sakreen was a rocky world with a breathable atmosphere, the hiding place of the pirate Rane Mahal after the crash of the pirate's starship."
+ },
+ {
+  "id": "l07230",
+  "it": "Il Sereeda Waypoint era un punto di passaggio iperspaziale della Slice, nell'Orlo Esterno. Nel 2 BBY si trovava nel territorio rivendicato dalla Gilda Mineraria, che vi aveva giurisdizione e lo pattugliava regolarmente; gli Spectres, partiti da Atollon, dovettero fermarvisi per ricalcolare le coordinate di navigazione diretti al sistema Yarma.",
+  "en": "The Sereeda Waypoint was a hyperspace waypoint in the Slice, in the Outer Rim. In 2 BBY it was located in territory claimed by the Mining Guild, which had jurisdiction there and routinely patrolled it; the Spectres, traveling from Atollon, had to stop there to recalculate navigation coordinates on their way to the Yarma system."
+ },
+ {
+  "id": "l07231",
+  "it": "Segnale di navigazione: il punto in cui le navi uscivano dall'iperspazio per calcolare un nuovo salto.",
+  "en": "Navigation beacon: the point where ships dropped out of hyperspace to calculate a new jump."
+ },
+ {
+  "id": "l07232",
+  "it": "Il sistema Sran era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva Sran, un pianeta roccioso battuto da tempeste che sollevavano nubi di polvere.\n\nDopo essere sfuggito alla battaglia di Galov, in cui la Repubblica Galattica e l'Ordine Jedi catturarono numerosi predoni Nihil, tra cui la Tempest Runner Lourna Dee, lo Strike dei Nihil Andrik Keller si recò su Sran. In una cantina del pianeta incontrò un Dowutin che in realtà era l'ex Tempest Runner Pan Eyta, in cerca di vendetta contro Dee: saputo che cosa le era accaduto, Eyta uccise Keller e lasciò il pianeta.",
+  "en": "The Sran system was a star system of the Ash Worlds, in the Outer Rim, that contained Sran, a rocky planet prone to storms that kicked up clouds of dust.\n\nAfter escaping the Battle of Galov, in which the Galactic Republic and the Jedi Order captured numerous Nihil marauders, including Tempest Runner Lourna Dee, the Nihil Strike Andrik Keller went to Sran. In a cantina on the planet he encountered a Dowutin who was in fact the former Tempest Runner Pan Eyta, seeking revenge on Dee: having learned what had happened to her, Eyta killed Keller and departed the planet."
+ },
+ {
+  "id": "l07233",
+  "it": "Pianeta roccioso battuto da tempeste di polvere, dove si rifugiò il Nihil Andrik Keller dopo la battaglia di Galov.",
+  "en": "A rocky planet battered by dust storms, where the Nihil Andrik Keller took refuge after the Battle of Galov."
+ },
+ {
+  "id": "l07234",
+  "it": "Il sistema Teralov era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva il pianeta Teralov. Nel 2 BBY alcune navi ribelli dirette su Teralov con dei rifornimenti furono attaccate dalle forze imperiali del capitano Vult Skerris e andarono tutte distrutte, senza riuscire a consegnare il carico.",
+  "en": "The Teralov system was a star system of the Ash Worlds, in the Outer Rim, that contained the planet Teralov. In 2 BBY some rebel ships bound for Teralov with supplies were attacked by the Imperial forces of Captain Vult Skerris and were all destroyed, failing to deliver their cargo."
+ },
+ {
+  "id": "l07235",
+  "it": "Nel 2 BBY la ribellione tentò di portarvi rifornimenti, ma le navi furono distrutte dal capitano imperiale Vult Skerris.",
+  "en": "In 2 BBY the rebellion attempted to take supplies there, but the ships were destroyed by the Imperial Captain Vult Skerris."
+ },
+ {
+  "id": "l07236",
+  "it": "Il sistema Uriek era un sistema stellare dei Mondi di Cenere (Ash Worlds), nell'Orlo Esterno, che conteneva il pianeta Uriek.",
+  "en": "The Uriek system was a star system of the Ash Worlds, in the Outer Rim, that contained the planet Uriek."
+ },
+ {
+  "id": "l07237",
+  "it": "Il sistema Altratonne era un sistema stellare dei Mondi di Cenere (Ash Worlds), nell'Orlo Esterno.",
+  "en": "The Altratonne system was a star system of the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07238",
+  "it": "Il sistema Gligger era un sistema stellare dei Mondi di Cenere (Ash Worlds), nell'Orlo Esterno.",
+  "en": "The Gligger system was a star system of the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07239",
+  "it": "Il sistema Haashimut era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno.",
+  "en": "The Haashimut system was a star system of the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07240",
+  "it": "Il sistema Nummunr era un sistema stellare dei Mondi di Cenere, nella Slice dell'Orlo Esterno, che conteneva il corpo celeste terrestre Nummunr.",
+  "en": "The Nummunr system was a star system of the Ash Worlds, in the Slice of the Outer Rim, that contained the terrestrial celestial body Nummunr."
+ },
+ {
+  "id": "l07241",
+  "it": "Il sistema Perimako Major era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva il pianeta Perimako Major. Tra il 2 BBY e il 3 ABY il pianeta fu teatro di uno scontro tra l'Alleanza Ribelle e l'Impero Galattico, al quale presero parte Wedge Antilles e Derek Klivian, ex cadetti imperiali passati ai Ribelli come piloti di caccia.",
+  "en": "The Perimako Major system was a star system of the Ash Worlds, in the Outer Rim, that contained the planet Perimako Major. Between 2 BBY and 3 ABY the planet was the site of a clash between the Rebel Alliance and the Galactic Empire, in which Wedge Antilles and Derek Klivian took part, former Imperial cadets who had defected to the Rebels as starfighter pilots."
+ },
+ {
+  "id": "l07242",
+  "it": "Il sistema Wyndigal era un sistema stellare del settore Mondi di Cenere, nell'Orlo Esterno e nella Slice, situato nel quadrante S-7 della Griglia Galattica Standard.",
+  "en": "The Wyndigal system was a star system in the Ash Worlds sector, in the Outer Rim and the Slice, located in grid square S-7 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07243",
+  "it": "Il sistema Xuaquarres era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno.",
+  "en": "The Xuaquarres system was a star system of the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07244",
+  "it": "Il sistema Hiorin era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva Hiorin, un corpo celeste terrestre sede della Mareti Base. Dopo essere stata liberata dalla Spark Eternal, tra il 3 e il 4 ABY, l'archeologa rinnegata Chelli Lona Aphra si recò alla base insieme ai suoi cari e agli amici che l'avevano aiutata a liberarsi.",
+  "en": "The Hiorin system was a star system of the Ash Worlds, in the Outer Rim, that contained Hiorin, a terrestrial celestial body that was the site of Mareti Base. After being freed from the Spark Eternal, between 3 and 4 ABY, the rogue archaeologist Chelli Lona Aphra traveled to the base with her loved ones and the friends who had helped free her."
+ },
+ {
+  "id": "l07245",
+  "it": "Sede della base Mareti; la dottoressa Aphra vi andò dopo essersi liberata della Scintilla Eterna.",
+  "en": "Site of Mareti Base; Doctor Aphra went there after freeing herself from the Spark Eternal."
+ },
+ {
+  "id": "l07246",
+  "it": "Il sistema New Alderaan era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva il pianeta New Alderaan. Durante la Guerra Civile Galattica il pianeta fu un mondo rifugio in cui Janray Tessime, tra i sopravvissuti di Alderaan, trascorse un periodo prestando assistenza alla popolazione civile; vi si celebrava la festa del Winter's Heart.",
+  "en": "The New Alderaan system was a star system of the Ash Worlds, in the Outer Rim, that contained the planet New Alderaan. During the Galactic Civil War the planet was a safeworld where Janray Tessime, one of the survivors of Alderaan, spent time tending civilian populations; the festival of Winter's Heart was celebrated there."
+ },
+ {
+  "id": "l07247",
+  "it": "New Alderaan fu un mondo rifugio per i sopravvissuti di Alderaan durante la Guerra Civile Galattica, dove si celebrava il Winter's Heart.",
+  "en": "New Alderaan was a safeworld for the survivors of Alderaan during the Galactic Civil War, where Winter's Heart was celebrated."
+ },
+ {
+  "id": "l07248",
+  "it": "Il sistema Agon era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno.",
+  "en": "The Agon system was a star system of the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07249",
+  "it": "Il sistema Batonn era un sistema stellare del settore Batonn, un subsettore dei Mondi di Cenere nell'Orlo Esterno, che conteneva il pianeta desertico Batonn, ricco di doonium. Il pianeta aveva un continente principale, dove sorgeva Paeragosto City con il palazzo del governatore, e la più piccola Scrim Island, sede di una guarnigione imperiale protetta da uno scudo deflettore e da cannoni.\n\nStoria\nDurante l'era imperiale la Gilda Mineraria sfruttò i giacimenti di doonium e di altri metalli preziosi, che l'Impero Galattico usò per costruire la Marina Imperiale e la Morte Nera. Il governo corrotto del governatore Restos portò alla nascita di un movimento insurrezionale guidato da Nevil Cygni, detto «Nightswan».\n\nIntorno al 2 BBY Nightswan conquistò Scrim Island per tendere una trappola all'ammiraglio chiss Thrawn, che riprese l'isola e assediò gli insorti nel complesso minerario di Creekpath. I tentativi di Thrawn di evitare vittime civili fallirono quando Arihnda Pryce fece detonare gli esplosivi dell'agente Gudry, uccidendo tutti gli insorti e molti civili. L'esplosione pose fine all'insurrezione nel settore e Thrawn fu promosso Grand'Ammiraglio, ricevendo il comando della Settima Flotta.",
+  "en": "The Batonn system was a star system in the Batonn sector, a subsector of the Ash Worlds in the Outer Rim, that contained the desert planet Batonn, rich in doonium. The planet had one main continent, where Paeragosto City stood with the governor's palace, and the smaller Scrim Island, site of an Imperial garrison protected by a deflector shield and cannons.\n\nHistory\nDuring the Imperial era the Mining Guild exploited the deposits of doonium and other precious metals, which the Galactic Empire used to build the Imperial Navy and the Death Star. The corrupt rule of Governor Restos led to the emergence of an insurgent movement led by Nevil Cygni, known as “Nightswan.”\n\nAround 2 BBY Nightswan captured Scrim Island to set a trap for the Chiss Admiral Thrawn, who retook the island and besieged the insurgents in the Creekpath mining complex. Thrawn's attempts to avoid civilian casualties failed when Arihnda Pryce detonated Agent Gudry's explosives, killing all the insurgents and many civilians. The explosion ended the insurgency in the sector and Thrawn was promoted to Grand Admiral, receiving command of the Seventh Fleet."
+ },
+ {
+  "id": "l07250",
+  "it": "Complesso della Creekpath Mining and Refining, Scrim Island, Guarnigione imperiale dell'isola di Scrim",
+  "en": "Creekpath Mining and Refining complex, Scrim Island, Scrim Island Imperial garrison"
+ },
+ {
+  "id": "l07251",
+  "it": "Il sistema Criigo era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che conteneva il corpo celeste Criigo. Qui scoppiò un'insurrezione in un periodo precedente alla battaglia sopra Desevro.",
+  "en": "The Criigo system was a star system of the Ash Worlds, in the Outer Rim, that contained the celestial body Criigo. An insurrection broke out there at some point before the Battle above Desevro."
+ },
+ {
+  "id": "l07252",
+  "it": "Criigo era un oggetto astronomico del sistema omonimo, nei Mondi di Cenere dell'Orlo Esterno, teatro di un'insurrezione avvenuta prima della battaglia sopra Desevro.",
+  "en": "Criigo was an astronomical object in the system of the same name, in the Ash Worlds of the Outer Rim, the site of an insurrection that took place before the Battle above Desevro."
+ },
+ {
+  "id": "l07253",
+  "it": "L'Extrictarium Nebula era una nebulosa situata nei Mondi di Cenere, nell'Orlo Esterno.",
+  "en": "The Extrictarium Nebula was a nebula located in the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07254",
+  "it": "Il sistema Nyny era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno, che ospitava il pianeta Nyny, mondo natale di una specie senziente a tre teste.",
+  "en": "The Nyny system was a star system of the Ash Worlds, in the Outer Rim, that was home to the planet Nyny, homeworld of a three-headed sentient species."
+ },
+ {
+  "id": "l07255",
+  "it": "Il sistema OHS1782-03 era un sistema stellare situato nei Mondi di Cenere, nell'Orlo Esterno.",
+  "en": "The OHS1782-03 system was a star system located in the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07256",
+  "it": "Il sistema OHS2132-04 era un sistema stellare situato nei Mondi di Cenere, nell'Orlo Esterno.",
+  "en": "The OHS2132-04 system was a star system located in the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07257",
+  "it": "Il sistema OHS3842-03 era un sistema stellare dei Mondi di Cenere, nell'Orlo Esterno e nella Slice, situato nel quadrante T-7 della Griglia Galattica Standard.",
+  "en": "The OHS3842-03 system was a star system of the Ash Worlds, in the Outer Rim and the Slice, located in grid square T-7 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07258",
+  "it": "Il sistema OHS4140-02 era un sistema stellare situato nei Mondi di Cenere, nell'Orlo Esterno.",
+  "en": "The OHS4140-02 system was a star system located in the Ash Worlds, in the Outer Rim."
+ },
+ {
+  "id": "l07259",
+  "it": "Il sistema Sammun era un sistema stellare del settore Batonn, nei Mondi di Cenere dell'Orlo Esterno, che conteneva il pianeta Sammun, abitato dai Sammuni e retto dal governatore Estorn. Durante il dominio dell'Impero Galattico la comandante Karyn Faro ricevette l'incarico di condurvi la Ninety-Sixth Task Force per eliminare gli insorti locali.",
+  "en": "The Sammun system was a star system in the Batonn sector, in the Ash Worlds of the Outer Rim, that contained the planet Sammun, inhabited by the Sammuni and governed by Governor Estorn. During the reign of the Galactic Empire, Commander Karyn Faro was tasked with taking the Ninety-Sixth Task Force there to eliminate the local insurgents."
+ },
+ {
+  "id": "l07260",
+  "it": "Governato da Estorn; il comandante Karyn Faro vi portò la Novantaseiesima Task Force contro gli insorti.",
+  "en": "Governed by Estorn; Commander Karyn Faro took the Ninety-Sixth Task Force there against the insurgents."
+ },
+ {
+  "id": "l07261",
+  "it": "Il sistema Ediorung era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella zona detta Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Ediorung system was a star system in the Hapes Cluster, in the Inner Rim and the area known as the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07262",
+  "it": "Il sistema Hapes si trovava nell'Hapes Cluster, un ammasso stellare e settore dell'Orlo Interno e della Slice, nel quadrante O-9 della Griglia Galattica Standard, e comprendeva il corpo celeste Hapes.",
+  "en": "The Hapes system was located in the Hapes Cluster, a star cluster and sector of the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid, and contained the celestial body Hapes."
+ },
+ {
+  "id": "l07263",
+  "it": "Il sistema Harterra era un sistema stellare dell'Hapes Cluster, fra l'Orlo Interno e la Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Harterra system was a star system in the Hapes Cluster, between the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07264",
+  "it": "Il sistema Lemmi era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Lemmi system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07265",
+  "it": "Il sistema Lovola era un sistema stellare dell'Hapes Cluster, fra l'Orlo Interno e la Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Lovola system was a star system in the Hapes Cluster, between the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07266",
+  "it": "Il sistema Maires, nell'Hapes Cluster, fra l'Orlo Interno e la Slice, conteneva Maires, mondo natale della specie dei Mairan.",
+  "en": "The Maires system, in the Hapes Cluster, between the Inner Rim and the Slice, contained Maires, homeworld of the Mairan species."
+ },
+ {
+  "id": "l07267",
+  "it": "Il sistema Millinar era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Millinar system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07268",
+  "it": "Il sistema Modus era un sistema stellare dell'Hapes Cluster, fra l'Orlo Interno e la Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Modus system was a star system in the Hapes Cluster, between the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07269",
+  "it": "Il sistema Orelon era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard. Conteneva l'oggetto astronomico Orelon.",
+  "en": "The Orelon system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid. It contained the astronomical object Orelon."
+ },
+ {
+  "id": "l07270",
+  "it": "Orelon, oggetto astronomico dell'omonimo sistema nell'Hapes Cluster (Orlo Interno e Slice), fu teatro di uno scambio d'armi tra il contrabbandiere Wookiee Chewbacca e Big Quince. Durante l'incontro la guardia del corpo Wookiee di Big Quince consegnò a Chewbacca la Smuggler's Guide della pirata Maz Kanata; mesi dopo Han Solo, scoperta la provenienza del libro, vi annotò il racconto dell'episodio.",
+  "en": "Orelon, an astronomical object in the system of the same name in the Hapes Cluster (Inner Rim and Slice), was the site of a weapons trade between the Wookiee smuggler Chewbacca and Big Quince. During the meeting, Big Quince's Wookiee bodyguard gave Chewbacca the pirate Maz Kanata's Smuggler's Guide; months later Han Solo, having learned where the book came from, recorded an account of the incident in it."
+ },
+ {
+  "id": "l07271",
+  "it": "Il sistema Reboam era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Reboam system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07272",
+  "it": "Il sistema Relephon era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Relephon system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07273",
+  "it": "Il sistema Sennex era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno.",
+  "en": "The Sennex system was a star system in the Hapes Cluster, in the Inner Rim."
+ },
+ {
+  "id": "l07274",
+  "it": "Il sistema Sivoria era un sistema stellare dell'Hapes Cluster, fra l'Orlo Interno e la Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Sivoria system was a star system in the Hapes Cluster, between the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07275",
+  "it": "Il sistema Terephon era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Terephon system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07276",
+  "it": "Il sistema Wodan era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno.",
+  "en": "The Wodan system was a star system in the Hapes Cluster, in the Inner Rim."
+ },
+ {
+  "id": "l07277",
+  "it": "Il sistema Zinchori era un sistema stellare dell'Orlo Interno e della Slice, situato nel quadrante O-9 della Griglia Galattica Standard. Era la patria della specie Zinchorian.",
+  "en": "The Zinchori system was a star system of the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid. It was the home of the Zinchorian species."
+ },
+ {
+  "id": "l07278",
+  "it": "Il sistema Algnadesh era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno.",
+  "en": "The Algnadesh system was a star system in the Hapes Cluster, in the Inner Rim."
+ },
+ {
+  "id": "l07279",
+  "it": "Il sistema Andalia era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella zona detta Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Andalia system was a star system in the Hapes Cluster, in the Inner Rim and the area known as the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07280",
+  "it": "Il sistema Arabanth era un sistema stellare dell'Hapes Cluster, fra l'Orlo Interno e la Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Arabanth system was a star system in the Hapes Cluster, between the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07281",
+  "it": "Il sistema Archais era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Archais system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07282",
+  "it": "Il sistema Baldavia era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Baldavia system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07283",
+  "it": "Il sistema Calfa era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella zona detta Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Calfa system was a star system in the Hapes Cluster, in the Inner Rim and the area known as the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07284",
+  "it": "Il sistema Carlania era un sistema stellare dello Hapes Cluster, nell'Orlo Interno e nella Slice, al quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Carlania system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07285",
+  "it": "Il sistema Charubah era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno, nella parte che rientra nella Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Charubah system was a star system in the Hapes Cluster, in the Inner Rim, in the part that falls within the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07286",
+  "it": "Il sistema Cheruba era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno.",
+  "en": "The Cheruba system was a star system in the Hapes Cluster, in the Inner Rim."
+ },
+ {
+  "id": "l07287",
+  "it": "Il sistema Chosper era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno, nella parte che rientra nella Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Chosper system was a star system in the Hapes Cluster, in the Inner Rim, in the part that falls within the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07288",
+  "it": "Il sistema Daruvvia era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Daruvvia system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07289",
+  "it": "Il sistema Divora era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno.",
+  "en": "The Divora system was a star system in the Hapes Cluster, in the Inner Rim."
+ },
+ {
+  "id": "l07290",
+  "it": "Il sistema Dreena era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Dreena system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07291",
+  "it": "Il sistema Farnica era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Farnica system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07292",
+  "it": "Il sistema Febrini era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella zona detta Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Febrini system was a star system in the Hapes Cluster, in the Inner Rim and the area known as the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07293",
+  "it": "Il sistema Gallinore era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Gallinore system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07294",
+  "it": "Gallinore Reach, Iperrotta Febrini–Gallinore, Iperrotta Gallinore–Talcharaim",
+  "en": "Gallinore Reach, Febrini–Gallinore hyperlane, Gallinore–Talcharaim hyperlane"
+ },
+ {
+  "id": "l07295",
+  "it": "Il sistema Jodaka era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Jodaka system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07296",
+  "it": "Il sistema Jovaria era un sistema stellare dell'Hapes Cluster, fra l'Orlo Interno e la Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Jovaria system was a star system in the Hapes Cluster, between the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07297",
+  "it": "Il sistema Ket era un sistema stellare dell'Hapes Cluster, fra l'Orlo Interno e la Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Ket system was a star system in the Hapes Cluster, between the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07298",
+  "it": "Il sistema k'Farri era un sistema stellare dello Hapes Cluster, nell'Orlo Interno e nella Slice, al quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The k'Farri system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07299",
+  "it": "Il sistema Knot Holes era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno, nella parte che rientra nella Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Knot Holes system was a star system in the Hapes Cluster, in the Inner Rim, in the part that falls within the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07300",
+  "it": "Il sistema Lalmy'ash era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno.",
+  "en": "The Lalmy'ash system was a star system in the Hapes Cluster, in the Inner Rim."
+ },
+ {
+  "id": "l07301",
+  "it": "Il sistema Luuhar era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Luuhar system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07302",
+  "it": "Il sistema Nantuker era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Nantuker system was a star system in the Hapes Cluster, in the Inner Rim, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07303",
+  "it": "Il sistema Novi era un sistema stellare dello Hapes Cluster, nell'Orlo Interno e nella Slice, al quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Novi system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07304",
+  "it": "Il sistema Olanji era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Olanji system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07305",
+  "it": "Il sistema Phelope era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno.",
+  "en": "The Phelope system was a star system in the Hapes Cluster, in the Inner Rim."
+ },
+ {
+  "id": "l07306",
+  "it": "Il sistema Rainboh era un sistema stellare dello Hapes Cluster, nell'Orlo Interno e nella Slice, al quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Rainboh system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07307",
+  "it": "Il sistema Rbollea era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Rbollea system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07308",
+  "it": "Il sistema Rynmar era un sistema stellare dell'Hapes Cluster, nell'Orlo Interno e nella zona detta Slice, situato nel quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Rynmar system was a star system in the Hapes Cluster, in the Inner Rim and the area known as the Slice, located in grid square O-9 of the Standard Galactic Grid."
+ },
+ {
+  "id": "l07309",
+  "it": "Il sistema Sargon era un sistema stellare dello Hapes Cluster, nell'Orlo Interno e nella Slice, al quadrante O-9 della Griglia Galattica Standard.",
+  "en": "The Sargon system was a star system in the Hapes Cluster, in the Inner Rim and the Slice, in grid square O-9 of the Standard Galactic Grid."
  }
 ]

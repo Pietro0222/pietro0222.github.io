@@ -8,3 +8,5 @@
 - «settore Spazio Chiss» / «settore Ammasso Minos» → "in Chiss Space" / "in the Minos Cluster" (forma Wookieepedia, senza "sector").
 - Apertura delle schede: «del settore X, nell'Orlo Esterno» reso sia "in the X sector, in the Outer Rim" sia "in the X sector of the Outer Rim": scegliere una forma e uniformare con uno script. Skangravi: titolo Wookieepedia con trattino corto (Skangravi-Mestun Regional Hyperlane).
 - "% other" → "% Other" nelle righe della popolazione.
+- "the Bothan Space" / "the Hutt Space" / "the Chiss Space" → senza articolo. "Viper probe droid" maiuscolo o minuscolo: una forma sola.
+- "Durante l'Alta Repubblica" reso "During the High Republic" senza "era" (lunghe_15: l07440, l07569, l07610, l07611, l07715, l07852). Testi brevi di rotte Legends con/senza articolo (corte_04 vs lunghe_19).

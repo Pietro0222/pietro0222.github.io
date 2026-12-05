@@ -123,6 +123,27 @@ SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempest
               ('Quando il pianeta Csaplar fu preso di mira', 'Quando la città di Csaplar fu presa di mira'),   # Csaplar è la capitale di Csilla
               ('del settore Ammasso Minos', "dell'Ammasso Minos"), ('del settore Spazio Chiss', 'dello Spazio Chiss'), ('del settore Pacanth Reach', 'del Pacanth Reach'),
               ('rivelarono in una riunione segreta i piani per la battaglia di Endor.', "rivelarono in una riunione segreta che l'Impero stava costruendo una seconda Morte Nera."),   # Zastiga, Wookieepedia
+              ("originario del pianeta.\n\nAbitanti\nL'attività dei ribelli", "originario del pianeta.\n\nStoria\nL'attività dei ribelli"),
+              ('Dalna—Sump', 'Dalna–Sump'),
+              ('Lo scoutmaster Raylond Shay sosteneva di avervi preso un blaster agli insorti.', 'Lo scoutmaster Raylond Shay sosteneva di esservi stato colpito a una gamba da un colpo di blaster degli insorti.'),
+              ('attraversato dagli Tunnel di Shaltin', 'attraversato dai Tunnel di Shaltin'),
+              ("ricoperta di foreste e dotato di un'atmosfera", "ricoperta di foreste e dotata di un'atmosfera"),
+              ('si recarono sulla luna per salvarle.', 'si recarono sulla luna per salvarli.'),
+              ('liberarono le senatrici Padmé Amidala e Yarua', 'liberarono i senatori Padmé Amidala e Yarua'),
+              ('si trovava nel settore Hapes Cluster', "si trovava nell'Hapes Cluster"),
+              ('fazione imperiale scissionista guidata dal capitano Oultovar Misk', 'fazione imperiale scissionista, guidato dal capitano Oultovar Misk'),
+              ('Il sistema Tertiary Usaita, una nana rossa circondata', 'La nana rossa del sistema Tertiary Usaita, circondata'),
+              ('del cacciatore di taglie theelin Latts Razzi', 'della cacciatrice di taglie theelin Latts Razzi'),
+              ("l'archeologo Theelin Loreth", "l'archeologo theelin Loreth"),
+              ('Usaita, circondata quasi solo da polveri e rocce, era segnalato', 'Usaita, circondata quasi solo da polveri e rocce, era segnalata'),
+              ("l'Orlo Interno si sovrappongono", "l'Orlo Interno si sovrappone"),
+              ("l'Orlo Interno incontravano", "l'Orlo Interno incontrava"),
+              ("l'Orlo Interno si sovrapponevano", "l'Orlo Interno si sovrapponeva"),
+              ("trasformato il tempio nell'Palazzo Imperiale", 'trasformato il tempio nel Palazzo Imperiale'),
+              ("stellare dell'Zeemacht Cluster", 'stellare dello Zeemacht Cluster'),
+              ("mondo natale dell'omonima specie.\n\nGli ultimi esemplari erano morti insieme al loro mondo natale.", "mondo natale dell'omonima specie."),
+              ('resa inservibile dalla derivava galattica', 'resa inservibile dalla deriva galattica'),
+              ('la Corsa Commerciale Triellus', 'la Rotta Commerciale Triellus'),
               ('62% Zygerrian, 14% Thalassian', '62% Zygerrian, 21% umani, 14% Thalassian'),   # Kowak, infobox Wookieepedia
               ('il pirata ishi tib Pendewqell vi si rifugiò.', 'il pirata ishi tib Pendewqell pensò di rifugiarvisi.'),   # Wasco, Wookieepedia
               ('colpita nel 232 BBY da un\'Emergenza del Grande Disastro', 'colpita nel 232 BBY da un\'Emersione del Grande Disastro'),

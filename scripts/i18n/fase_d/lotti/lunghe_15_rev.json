@@ -1,0 +1,92 @@
+[
+ {
+  "id": "l07386",
+  "en_proposta": "The Epikonia system was a star system in the Ojoster sector of the Outer Rim that lay on the Hydian Way hyperspace route and contained the planet Epikonia. This terrestrial, forest-covered and tech-focused world served as a communications hub that relayed and boosted signals from its sector to the rest of the galaxy; a facility there produced large numbers of data-discs for droid code updates, shipped by an automated fleet of TR-286 transports.\n\nHistory\nBetween 3 and 4 ABY, the Scourge took the cyborg Lobot there, after he had been infected during a mission to Tatooine, together with Beilert Valance and Magna Tolvan, intending to use the facility to spread its consciousness; the inhabitants of the nearby city were also captured by infected droids and experimented upon. Lando Calrissian, Leia Organa, Chewbacca and Luke Skywalker reached the planet to rescue Lobot and, with the defeat of the Scourge, its influence on the droids, cyborgs and inhabitants ceased.",
+  "motivo": "\"which contained the planet Epikonia\" attaches to the Hydian Way instead of the system (Italian «che conteneva» refers to the system).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07388",
+  "en_proposta": "The Frong system was a star system in the Ojoster sector of the Outer Rim, which contained the planet of the same name, the homeworld of the Frong species. In 19 BBY, during the closing days of the Clone Wars, General Grievous attacked the planet with his battle droids, leaving a fiery inferno in their wake; the Jedi Order then dispatched the Jedi Iskat Akaris, Tualon Yaluna and Sunghi Silpari with a company of clones led by Captain Spider, but they did not find the Separatist general.\n\nHistory\nDuring a rest, the clones received Order 66: they killed Silpari, while Darth Sidious, appearing in a hologram, convinced Akaris to join him; Yaluna, badly wounded, was captured and taken to Coruscant. After the devastation suffered at the hands of the Confederacy of Independent Systems, Frong joined the New Republic thanks to the vote of Senator Rethalow, who thereby secured the government's protection for the Frong people.",
+  "motivo": "\"who\" makes Captain Spider alone the subject; Italian «che però non trovarono» (plural) = the Jedi and the clones. Also: Rethalow's gender is unspecified on Wookieepedia (Category: Individuals of unspecified gender) — no \"his\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07397",
+  "en_proposta": "An Imperial shipyard attacked during the Civil War by the Rebel Rogue and Blade Squadrons.",
+  "motivo": "Shared rule «squadroni X e Y» → \"X and Y Squadrons\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07439",
+  "en_proposta": "The Omwat system was a star system in the Garis sector of the Outer Rim that lay on the Sanrafsix–Cotellier hyperlane and contained Omwat, the home of the Omwati species.",
+  "motivo": "\"which contained Omwat\" attaches to the hyperlane instead of the system; \"home celestial body\" unnatural (Wookieepedia: \"the home of the Omwati species\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07564",
+  "en_proposta": "The Erdo system was a star system in the Kriz sector of the Outer Rim, located along the Lipsec Run; it contained the mining planet Erdo. Several decades before 160 BBY, its once-prosperous mines shut down, beginning the decline of Erdo and of other worlds along the same route, such as Ruathi.",
+  "motivo": "\"which contained the mining planet Erdo\" attaches to the Lipsec Run instead of the system.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07566",
+  "en_proposta": "The Gunthar system was a star system in the Kriz sector of the Outer Rim, crossed by the Lipsec Run; it contained the celestial body Taul.",
+  "motivo": "\"which contained the celestial body Taul\" attaches to the Lipsec Run instead of the system.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07745",
+  "en_proposta": "The Banas system was a star system in the Sanbra sector of the Outer Rim, which contained the planet Banas, the homeworld of a sentient species, most of whose population, however, lived on the other planets of the system. Banas was a rugged, cold and mountainous world with at least one moon; it exported minerals and lay on the frontier of the Galactic Empire's territory.\n\nDuring the Galactic Civil War, Luke Skywalker and Princess Leia Organa traveled there to determine whether the planet was suitable for a new base for the Rebel Alliance, but the Imperial presence convinced Leia that the Rebellion should avoid the system.",
+  "motivo": "\"which exported minerals and lay on the frontier\" attaches to the moon instead of Banas.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07808",
+  "en_proposta": "The Altyr system was a star system in the Morshdine sector of the Outer Rim and the New Territories, which gave its name to the Altyr 5 Light Freighter Race. In 3 ABY, during the Galactic Civil War, the Imperial Navy destroyed a Rebel Alliance capital ship there: Commander Folimar called the clash a reminder of the superiority of the Empire's forces over the Rebels', and the commander's words were quoted by the reporter Dorna Parros in the HoloNet News coverage of the battle.",
+  "motivo": "Folimar's gender is not stated on Wookieepedia (article uses \"the commander\") — no \"his\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07349",
+  "en_proposta": "The Vrogas Vas system was a star system in the Sujimis sector of the Outer Rim, which contained the terrestrial planet Vrogas Vas. From space, the planet appeared as a greenish-brown orb surrounded by a blue nebula; its barren and inhospitable surface was composed of arid flats, gorges and dunes and was crossed by large amounts of gaseous emissions. There was no noteworthy native life, apart from the non-native wasp-worms, which lived in hives underneath rocky outcroppings.\n\nHistory\nBefore the Galactic Civil War, the Jedi Order had built a temple there, home for some time to Jedi Master Phin-Law Wo, who described it in a holocron later found by Luke Skywalker on Nar Shaddaa; by 0 ABY, the temple had fallen into ruin. The Rebel Alliance had established a refueling base there when, in 0 ABY, Darth Vader crash-landed on the planet after a clash with a large Rebel force: he had been lured there by the Mon Calamari cyborg Karbin, his rival within the Galactic Empire, who hoped to eliminate him. In the ensuing battle between Vader, the Rebels and Karbin's Imperial contingent, Karbin was killed and the Rebellion abandoned the planet.",
+  "motivo": "\"in 0 ABY ... was by then\" awkward; source: \"By 0 ABY, the temple was in ruins\" (shared rule: \"By N\" + past perfect).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07379",
+  "en_proposta": "Rina Major was a planet in the system of the same name, in the Stensen sector of the Outer Rim, the homeworld of the Blarina, whose name meant “children of Rin,” among them Ohn Gos and Naka Iit, who finished fifth in a soliloquy competition on the planet.",
+  "motivo": "Source term (Rina Major: \"finished fifth in a soliloquy competition\"); same fact as l07378, which already uses \"soliloquy\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07457",
+  "en_proposta": "The Hyrol Preen Beta system was a star system in the Portmoak sector of the Outer Rim, which contained the planet Hyrol Preen Beta, with a Type I atmosphere.",
+  "motivo": "Double \"which\" clause.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07696",
+  "en_proposta": "The Moon of Staggec was a moon with a breathable atmosphere covered in jungles, grasslands and flowers, with an ancient ruined Jedi temple. In 22 BBY, Obi-Wan Kenobi and Anakin Skywalker freed Senators Padmé Amidala and Yarua there after they had been kidnapped by the Separatists.",
+  "motivo": "\"there, who\" makes the relative clause dangle; attach it to the senators.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07715",
+  "en_proposta": "The Phindar system was a star system in the Demetras sector of the Outer Rim, along the Salin Corridor, home to the planet Phindar, the homeworld of the Phindian species. During the High Republic, the planet's senator was Vaadu; in the Clone Wars, Phindar was attacked by the Confederacy of Independent Systems and later came under the Galactic Empire.\n\nAbout five years after the Clone Wars, a rebel group aboard the hijacked Imperial starship Carrion Spike destroyed the tanker facility in orbit over the planet; the planet was later host to a battle during the Galactic Civil War.",
+  "motivo": "\"which was later host to a battle\" can be read as the (destroyed) facility; Italian refers to the planet.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07731",
+  "en_proposta": "Half of the planet was a cold, scorched desert, so much so that the Jedi hunter Ochi thought it had been blasted by a cosmic catastrophe.",
+  "motivo": "\"thought of\" ≠ «pensò a» here (he believed a catastrophe had struck it); source: \"made Ochi think Malathon IX had been blasted by a cosmic catastrophe\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07769",
+  "en_proposta": "The Rocedila system was a star system in the Auril sector of the Outer Rim, which contained Rocedila, a terrestrial planet with a breathable atmosphere. As a student at the University of Bar'leth, the future archaeologist Chelli Lona Aphra wrote her third-year paper about the planet; much later, during the scourge of the droids, she planned to drop the Acquisitor, the Tagge Corporation flagship, onto Rocedila to destroy the ship along with the threat it carried aboard.",
+  "motivo": "\"destroy it\" reads as destroying Rocedila; Italian «distruggerla» = the ship.",
+  "gravita": "miglioramento"
+ }
+]

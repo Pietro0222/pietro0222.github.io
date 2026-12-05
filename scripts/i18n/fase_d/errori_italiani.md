@@ -26,3 +26,5 @@
 - l06134: Triellus Trade Route «Molavar e Tatooine» nella scheda del gigante gassoso, «tra Roon e Tatooine» nel testo del sistema.
 - Possibili dettagli Legends (non negli articoli canon): l06402 Chiloon Rift (nebulosa con uno dei campi di asteroidi più ricchi), l06605 Maramere (pianeta Maramere, stella Karthakk, specie Mere, 900 milioni di abitanti), l06530 Solay (sistema decuplo con dieci soli), l06473 Kaderin (mari blu), l06467 Lioaoi (pozzo gravitazionale).
 - Dalna—Sump con trattino lungo in l06385, corto altrove.
+- l06896 (Tancon): «avervi preso un blaster agli insorti» → «di avervi preso un colpo di blaster degli insorti» (Wookieepedia: insurgent blaster bolt).
+- l09254 (Corulag): Andor e i convogli di kyber (articolo: Horuz/Patriim); l09197 (Tython): frase di era imperiale sotto «L'era dell'Alta Repubblica»; l09115: id Riesa–Calipsa ma testo «fra Jinda e Calipsa, passando per Riesa».
