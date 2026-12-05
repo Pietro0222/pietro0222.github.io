@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it" data-sistema="atoa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atoa · HOLOMAP, mappa della galassia di Star Wars</title>
+<meta name="description" content="Il sistema Atoa era un sistema stellare del settore Ghost Nebula, nella Regione di Espansione, che conteneva il gelido pianeta ghiacciato Atoa. Durante le…">
+<link rel="canonical" href="https://cambusadelfalcon.it/holomap/atoa/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:title" content="Atoa · HOLOMAP">
+<meta property="og:description" content="Il sistema Atoa era un sistema stellare del settore Ghost Nebula, nella Regione di Espansione, che conteneva il gelido pianeta ghiacciato Atoa. Durante le…">
+<meta property="og:url" content="https://cambusadelfalcon.it/holomap/atoa/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-atoa-atoa-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d;color:#7fa9bd;font:14px/1.6 'IBM Plex Mono',ui-monospace,monospace}.porta{max-width:640px;margin:18vh auto 0;padding:20px;opacity:.55}.porta h1{font:600 20px/1.2 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfe9f4}.porta a{color:#6fd9ff}</style>
+</head>
+<body>
+<article class="porta"><h1>Atoa</h1><p>Atoa si trova nella Regione di Espansione, nel settore Ghost Nebula, nel quadrante P-10 della Griglia Galattica Standard.</p><p>Il sistema Atoa era un sistema stellare del settore Ghost Nebula, nella Regione di Espansione, che conteneva il gelido pianeta ghiacciato Atoa. Durante le Guerre dei Cloni la Confederazione dei Sistemi Indipendenti vi allestì un campo di prigionia, da cui Saw Gerrera liberò l&#x27;ex giornalista Karama, poi unitosi ai Partisans.</p><p><a href="../#atoa">Apri Atoa nella mappa di HOLOMAP</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

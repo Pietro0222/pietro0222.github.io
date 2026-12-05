@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it" data-sistema="kashyyyk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kashyyyk · HOLOMAP, mappa della galassia di Star Wars</title>
+<meta name="description" content="Il sistema Kashyyyk era un sistema stellare del settore Mytaranor, nell&#x27;Orlo Intermedio e nella Slice, con una sola stella dello stesso nome. Comprendeva il…">
+<link rel="canonical" href="https://cambusadelfalcon.it/holomap/kashyyyk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:title" content="Kashyyyk · HOLOMAP">
+<meta property="og:description" content="Il sistema Kashyyyk era un sistema stellare del settore Mytaranor, nell&#x27;Orlo Intermedio e nella Slice, con una sola stella dello stesso nome. Comprendeva il…">
+<meta property="og:url" content="https://cambusadelfalcon.it/holomap/kashyyyk/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-kashyyyk-alaris-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d;color:#7fa9bd;font:14px/1.6 'IBM Plex Mono',ui-monospace,monospace}.porta{max-width:640px;margin:18vh auto 0;padding:20px;opacity:.55}.porta h1{font:600 20px/1.2 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfe9f4}.porta a{color:#6fd9ff}</style>
+</head>
+<body>
+<article class="porta"><h1>Kashyyyk</h1><p>Kashyyyk si trova nell&#x27;Orlo Intermedio, nel settore Mytaranor, nel quadrante P-9 della Griglia Galattica Standard.</p><p>Il sistema Kashyyyk era un sistema stellare del settore Mytaranor, nell&#x27;Orlo Intermedio e nella Slice, con una sola stella dello stesso nome. Comprendeva il pianeta Alaris con la luna Alaris Prime, Kashyyyk, mondo natale dei Wookiee, e Trandosha, patria dei loro rivali Trandoshani, con la luna Wasskah. Durante le Guerre dei Cloni vi si svolsero sia lo scontro su Wasskah sia la battaglia di Kashyyyk.</p><p><a href="../#kashyyyk">Apri Kashyyyk nella mappa di HOLOMAP</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

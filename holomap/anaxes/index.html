@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it" data-sistema="anaxes">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Azure · HOLOMAP, mappa della galassia di Star Wars</title>
+<meta name="description" content="Il sistema Azure si trovava nel settore Azure, sul margine del Nucleo dell&#x27;Orlo Esterno, e nella Slice, nel quadrante R-7 della Griglia Galattica Standard.…">
+<link rel="canonical" href="https://cambusadelfalcon.it/holomap/anaxes/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:title" content="Azure · HOLOMAP">
+<meta property="og:description" content="Il sistema Azure si trovava nel settore Azure, sul margine del Nucleo dell&#x27;Orlo Esterno, e nella Slice, nel quadrante R-7 della Griglia Galattica Standard.…">
+<meta property="og:url" content="https://cambusadelfalcon.it/holomap/anaxes/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-anaxes-anaxes-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d;color:#7fa9bd;font:14px/1.6 'IBM Plex Mono',ui-monospace,monospace}.porta{max-width:640px;margin:18vh auto 0;padding:20px;opacity:.55}.porta h1{font:600 20px/1.2 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfe9f4}.porta a{color:#6fd9ff}</style>
+</head>
+<body>
+<article class="porta"><h1>Azure</h1><p>Azure si trova nell&#x27;Orlo Esterno, nel settore Antemeridian, nel quadrante R-7 della Griglia Galattica Standard.</p><p>Il sistema Azure si trovava nel settore Azure, sul margine del Nucleo dell&#x27;Orlo Esterno, e nella Slice, nel quadrante R-7 della Griglia Galattica Standard. Comprendeva il pianeta Anaxes, cantiere navale fondamentale della Repubblica Galattica, e poi i suoi resti, che dopo il cataclisma che distrusse il pianeta formarono una fascia di asteroidi e almeno due planetoidi, PM-1203 e PM-6986.</p><p>Situato sulla super-rotta della Rotta Commerciale Perlemiana, il sistema aveva una sola stella; la distruzione di Anaxes cambiò il periodo di rotazione dei corpi del sistema. PM-1203 e PM-6986 ospitavano Fort Anaxes, ex base militare della Repubblica, e un&#x27;ex roccaforte dell&#x27;Alleanza Separatista.</p><p><a href="../#anaxes">Apri Azure nella mappa di HOLOMAP</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

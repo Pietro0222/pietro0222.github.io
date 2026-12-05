@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it" data-sistema="fedalle">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fedalle · HOLOMAP, mappa della galassia di Star Wars</title>
+<meta name="description" content="Il sistema Fedalle era un sistema stellare dei Mondi del Nucleo, nel quadrante M-10 della Griglia Galattica Standard. Si trovava lungo la Via Hydiana, che lo…">
+<link rel="canonical" href="https://cambusadelfalcon.it/holomap/fedalle/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:title" content="Fedalle · HOLOMAP">
+<meta property="og:description" content="Il sistema Fedalle era un sistema stellare dei Mondi del Nucleo, nel quadrante M-10 della Griglia Galattica Standard. Si trovava lungo la Via Hydiana, che lo…">
+<meta property="og:url" content="https://cambusadelfalcon.it/holomap/fedalle/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/fedalle-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d;color:#7fa9bd;font:14px/1.6 'IBM Plex Mono',ui-monospace,monospace}.porta{max-width:640px;margin:18vh auto 0;padding:20px;opacity:.55}.porta h1{font:600 20px/1.2 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfe9f4}.porta a{color:#6fd9ff}</style>
+</head>
+<body>
+<article class="porta"><h1>Fedalle</h1><p>Fedalle si trova nei Mondi del Nucleo, nel quadrante M-10 della Griglia Galattica Standard.</p><p>Il sistema Fedalle era un sistema stellare dei Mondi del Nucleo, nel quadrante M-10 della Griglia Galattica Standard. Si trovava lungo la Via Hydiana, che lo collegava ai sistemi Trellen e Skako, ed era il punto di partenza di un&#x27;iperrotta diretta a Kuat. Il pianeta Fedalle ospitava le antiche rovine di Navosh-Hul nelle Warplands, che Soran Keize visitò da bambino come meta turistica.</p><p><a href="../#fedalle">Apri Fedalle nella mappa di HOLOMAP</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

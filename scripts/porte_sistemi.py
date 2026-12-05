@@ -26,9 +26,13 @@ def info_val(info, etichetta):
             if k.lower() == etichetta.lower(): return v
     return None
 
+REG_FLAG = [('deep', 'Nucleo Profondo'), ('core', 'Mondi del Nucleo'), ('col', 'Colonie'), ('inn', 'Orlo Interno'), ('exp', 'Regione di Espansione'),
+            ('mid', 'Orlo Intermedio'), ('outer', 'Orlo Esterno'), ('hutt', 'Spazio Hutt'), ('wild', 'Spazio Selvaggio'), ('unk', 'Regioni Ignote')]
+
 def dove(s, card):
-    reg = info_val(card.get('info'), 'Regione')
-    sett = SETT.get(s.get('sector')) or info_val(card.get('info'), 'Settore')
+    vi = VIEWS[s['id']].get('info')
+    reg = info_val(card.get('info'), 'Regione') or info_val(vi, 'Regione') or next((n for k, n in REG_FLAG if s.get(k) is True), None)
+    sett = info_val(card.get('info'), 'Settore') or info_val(vi, 'Settore') or SETT.get(s.get('sector'))
     p = []
     if reg:
         pr = PREP.get(reg); p.append((pr + reg if pr.endswith("'") else f'{pr} {reg}') if pr else f'nella regione {reg}')
@@ -103,6 +107,17 @@ def main():
         open(os.path.join(d, 'index.html'), 'w').write(porta(PER_ID[sid]))
         open(os.path.join(d, '.porta'), 'w').write('generata da scripts/porte_sistemi.py\n')
     print(f'{len(scelti)} indirizzi scritti su {len(SISTEMI)} sistemi esplorabili')
+    if not sys.argv[1:]: aggiorna_sitemap()
+
+def aggiorna_sitemap():
+    """rigenera nella sitemap il blocco dei sistemi (tra i due commenti), lasciando il resto com'e'"""
+    p = os.path.join(RADICE, 'sitemap.xml'); x = open(p).read()
+    A, B = '  <!-- sistemi di HOLOMAP: inizio (scripts/porte_sistemi.py) -->', '  <!-- sistemi di HOLOMAP: fine -->'
+    blocco = A + '\n' + ''.join(f'  <url><loc>{SITO}/holomap/{s["id"]}/</loc></url>\n' for s in sorted(SISTEMI, key=lambda s: s['id'])) + B
+    if A in x: x = x[:x.index(A)] + blocco + x[x.index(B) + len(B):]
+    else: x = x.replace('</urlset>', blocco + '\n</urlset>')
+    open(p, 'w').write(x)
+    print('sitemap:', x.count('<url>'), 'indirizzi')
 
 if __name__ == '__main__':
     main()

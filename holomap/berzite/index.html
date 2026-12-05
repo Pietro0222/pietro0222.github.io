@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it" data-sistema="berzite">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yost · HOLOMAP, mappa della galassia di Star Wars</title>
+<meta name="description" content="Il sistema Yost, detto anche sistema Berzite, era un sistema stellare dello Spazio Selvaggio, ai margini dell&#x27;Orlo Esterno, nel quale orbitava il pianeta…">
+<link rel="canonical" href="https://cambusadelfalcon.it/holomap/berzite/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:title" content="Yost · HOLOMAP">
+<meta property="og:description" content="Il sistema Yost, detto anche sistema Berzite, era un sistema stellare dello Spazio Selvaggio, ai margini dell&#x27;Orlo Esterno, nel quale orbitava il pianeta…">
+<meta property="og:url" content="https://cambusadelfalcon.it/holomap/berzite/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-berzite-berzite-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d;color:#7fa9bd;font:14px/1.6 'IBM Plex Mono',ui-monospace,monospace}.porta{max-width:640px;margin:18vh auto 0;padding:20px;opacity:.55}.porta h1{font:600 20px/1.2 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfe9f4}.porta a{color:#6fd9ff}</style>
+</head>
+<body>
+<article class="porta"><h1>Yost</h1><p>Yost si trova nell&#x27;Orlo Esterno, nel quadrante U-8 della Griglia Galattica Standard.</p><p>Il sistema Yost, detto anche sistema Berzite, era un sistema stellare dello Spazio Selvaggio, ai margini dell&#x27;Orlo Esterno, nel quale orbitava il pianeta Berzite, dotato a sua volta di una luna. Nel 3 BBY gli Spectres, dopo una lunga ricerca di un mondo sicuro per una nuova base, incrociando mappe stellari della Repubblica e dei Lasat individuarono in una luna di Berzite il luogo adatto.</p><p>Storia</p><p>Il viaggio fu però rimandato perché il loro incrociatore-portaerei imperiale rubato non aveva carburante sufficiente, e i ribelli si recarono a rubarlo alla Horizon Base, una stazione di rifornimento imperiale. Lì il droide astromeccanico Chopper rimase separato dal gruppo e, nascosto su una nave cargo imperiale, ne prese il controllo insieme al droide protocollare AP-5. Venuto a sapere che l&#x27;Impero Galattico aveva teso una trappola nel sistema Yost, AP-5 consigliò ai ribelli di stabilirsi invece sul pianeta Atollon.</p><p><a href="../#berzite">Apri Yost nella mappa di HOLOMAP</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>
