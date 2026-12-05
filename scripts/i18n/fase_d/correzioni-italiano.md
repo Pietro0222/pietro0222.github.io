@@ -24,6 +24,9 @@ Trovati dai traduttori e dai revisori confrontando ogni testo con l'articolo ing
 - Drahgor III: diario «pubblicato non prima del 35 ABY»; E'ronoh: «almeno uno Star Destroyer»; Yarrum: «pianeta».
 - Ossus: i kirruk nativi; Yerbana: «l'autrice Kitrin Braves»; Ueda: un'unica sezione «Storia», assassina «Mae Aniseya».
 - Basath: la luna si chiama Basath (non «Pianeta non catalogato»).
+- Spazio Selvaggio (scheda della regione): Eleodie Maracavanya è non binario e il titolo è «pirate ruler» → «divenne noto come «sovrano pirata dello Spazio Selvaggio»» (non «regina pirata»).
+- Colonie: «la patria della gossam Shu Mai» (gossam è la specie, non il nome).
+- «Outland Regions Security Force» (non «Regional»).
 - Tolta la «Terza battaglia di Geonosis» (non canon, Disney Infinity 3.0).
 - Battaglie: 19 esiti che parlavano dei dati («Il testo non riporta l'esito») → «Esito sconosciuto».
 
