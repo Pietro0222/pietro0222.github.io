@@ -1,7 +1,12 @@
 # Errori nei dati italiani segnalati durante la traduzione (da correggere in scripts/correzioni_dati.py dopo verifica)
 - Basath (sysCards, desc): «Conteneva la luna Pianeta non catalogato.» — nome della luna sbagliato.
-- l00780 (eras, e): «Vittoria della gotra di Fett» — «gotra» parola inesistente (banda? gang?).
 - c07631 / c10722: liste con lo stesso Inquisitore due volte («Eighth Brother, Ottavo Fratello», «Fifth Brother, Quinto Fratello»).
 - Specie ripetute in due forme nella stessa riga («Huwawan, Huwawani»; «Una specie a base di mercurio, Specie a base di mercurio»).
 - l00255/l00256 (eras): esito «Vittoria ribelle» ma la descrizione dice che l'Impero respinse l'attacco.
 - l00231 (eras): Yarua chiamato «senatrice», ma il senatore Yarua è maschio.
+- l03094 (Black Nebula): la descrizione finisce con «la pagina non vi colloca alcun sistema» (nota redazionale rimasta nei dati).
+- l03195 (Lanjer, testo breve): dice che Lourna Dee «e altri Nihil» vi si rifugiarono; testo lungo e Wookieepedia: Lourna Dee e alcuni Jedi ci andarono cercando Muglan Tarantyne.
+- l02921/l02922: Jora Malli «Maestra» in un testo e «Maestro» nell'altro (Wookieepedia: maschio).
+- l03229/l03230: Cepa Bonshu «autore» in un testo e «autrice» nell'altro (verificare).
+- l01464: «avrebbe procurato» ambiguo (meglio «si diceva avesse procurato»).
+- l02709 (Talir): Karstaxon detto «settore… suddivisione del settore Tharin»; altrove «sottosettore Karstaxon».

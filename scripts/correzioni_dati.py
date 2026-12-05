@@ -72,7 +72,8 @@ cammina(eras, esiti)
 
 # 5-7. Singoli errori nelle ere
 SOST_ERE = [
-    ('Vittoria della gotra di Fett:', 'Vittoria della banda di Fett:'),
+    # «gotra» è giusto (Wookieepedia: Fett gotra): annulla una correzione sbagliata del 5/12
+    ('Vittoria della banda di Fett:', 'Vittoria della gotra di Fett:'),
     ('finì nelle mani della senatrice Yarua', 'finì nelle mani del senatore Yarua'),
     # Wookieepedia (Attack on the Kassina Outpost): vittoria imperiale di Pirro, vittoria strategica dell'Alleanza
     ('Vittoria ribelle: i dati imperiali sugli Alpha Droid furono cancellati',
@@ -110,6 +111,18 @@ def doppi(o):
                     if a in riga[1]: riga[1] = riga[1].replace(a, bb); fatte.append('doppione: ' + bb)
 for d in (cards, views):
     cammina(d, doppi)
+
+# 10. Errori di grammatica nelle descrizioni trovati dai revisori
+SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempesta eretta', 'Muro Tempesta eretto'),
+              ('navigatore Talortai Udi Dis', 'navigatore talortai Udi Dis'), ('nel 204ª Ala Caccia', 'nella 204ª Ala Caccia')]
+def testi(o):
+    for k, v in list(o.items()):
+        if isinstance(v, str):
+            for a, bb in SOST_TESTI:
+                if a in v: v = v.replace(a, bb); fatte.append('grammatica: ' + bb)
+            o[k] = v
+for d in (cards, views):
+    cammina(d, testi)
 salva('cards', cards); salva('views', views)
 
 # versioni dei file dati nella pagina

@@ -1,0 +1,194 @@
+[
+ {
+  "id": "c09514",
+  "en_proposta": "Mitth family compound",
+  "motivo": "Wookieepedia (Avidich infobox) names it «Mitth family compound»; cf. «Graf family compound» c07703",
+  "gravita": "errore"
+ },
+ {
+  "id": "c09538",
+  "en_proposta": "Mitth family compound, A senior school",
+  "motivo": "Wookieepedia (Rentor infobox): «Mitth family compound»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c09547",
+  "en_proposta": "Rich in birds, it hosted the Grand Migration every year.",
+  "motivo": "Official name is «Grand Migration» (Shihon article / Wookieepedia title)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c08137",
+  "en_proposta": "Human, Noomis Rigan",
+  "motivo": "Species singular in card rows; Wookieepedia article «Noomis Rigan»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c09581",
+  "en_proposta": "At least 2 — Rilias II's moon",
+  "motivo": "«Luna di X» → Wookieepedia title when it exists: «Rilias II's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c08874",
+  "en_proposta": "Norisyn sun, A small red sun",
+  "motivo": "Wookieepedia title and glossary: «Norisyn sun»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10736",
+  "en_proposta": "Redhurne star",
+  "motivo": "Wookieepedia title / Redhurne system infobox: «Redhurne star»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c07685",
+  "en_proposta": "1: Felne system's sun",
+  "motivo": "Wookieepedia title / Felne infobox: «Felne system's sun»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10462",
+  "en_proposta": "1 (Bastatha system sun)",
+  "motivo": "Bastatha infobox: «Bastatha system sun»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c09035",
+  "en_proposta": "Oceans, Plateaus, Rainforests",
+  "motivo": "Kowak infobox: «Plateaus»; same as «altipiani» → plateaus in c09971",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c07678",
+  "en_proposta": "Forests, Croplands",
+  "motivo": "Gamorr infobox: «Croplands»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c07967",
+  "en_proposta": "Desert wastelands, Forests, Mountains, Plains",
+  "motivo": "Weik infobox: «Desert wastelands»; «Desert plains» adds a meaning («distese» = expanses), and duplicates «Plains» in the same row",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10590",
+  "en_proposta": "Desert wastelands",
+  "motivo": "Skaradosh infobox: «Desert wastelands»; same item as c07967",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10452",
+  "en_proposta": "Searing hot",
+  "motivo": "Imroosia infobox: «Searing hot»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10175",
+  "en_proposta": "Venator-class Star Destroyer wreckage",
+  "motivo": "Zavian Abyss infobox wording: «Venator-class Star Destroyer wreckage»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10101",
+  "en_proposta": "Famous for its weather-orchestras.",
+  "motivo": "Wookieepedia term is hyphenated: «weather-orchestra»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10710",
+  "en_proposta": "Caverns, cities, preserved arboreal areas",
+  "motivo": "Capitalisation must follow the Italian row (lowercase items stay lowercase, as in corte_04: «Swamps, hills, plains, cities, mountains»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c10746",
+  "en_proposta": "Medicine, weaponry",
+  "motivo": "Row capitalisation (Italian «armi» lowercase); «armi» unified as «weaponry» (source Lessa-7 «Weaponry»; Atollon c12895 same)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c10751",
+  "en_proposta": "Forests, swamps",
+  "motivo": "Row capitalisation: «paludi» lowercase → «swamps» (13 occurrences in corte_04)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c10752",
+  "en_proposta": "Fungi, trees",
+  "motivo": "Row capitalisation: «alberi» lowercase → «trees» (as in corte_04)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c10515",
+  "en_proposta": "Insects, subterranean animals",
+  "motivo": "Row capitalisation follows the Italian (lowercase second item)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10593",
+  "en_proposta": "Enki greenhouse, Old Canal, old palace",
+  "motivo": "Row capitalisation: «antico palazzo» is a common noun (Old Canal is a name)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10652",
+  "en_proposta": "Trees, nermaline fruit",
+  "motivo": "Row capitalisation follows the Italian",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10659",
+  "en_proposta": "Grist mollusks, iridium",
+  "motivo": "Row capitalisation follows the Italian",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10715",
+  "en_proposta": "Confederacy of Independent Systems, ruling nests",
+  "motivo": "Row capitalisation follows the Italian",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10730",
+  "en_proposta": "Jedi monument, medical facilities",
+  "motivo": "Row capitalisation follows the Italian",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10739",
+  "en_proposta": "Deserts, jagged rock spires",
+  "motivo": "Row capitalisation follows the Italian",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10764",
+  "en_proposta": "Aqua jewel, corusca gem",
+  "motivo": "Row capitalisation follows the Italian",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10790",
+  "en_proposta": "Ivy, sakoola tree",
+  "motivo": "Row capitalisation follows the Italian",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c08868",
+  "en_proposta": "Mandalorians",
+  "motivo": "Mandalorians are a culture, not a species: the value is used in Affiliazione/Gruppi rows (Ordo infobox affiliation = «Mandalorians»); makes it consistent with c13345 «Mandalorians, Galactic Empire (protectorate)» (Concord Dawn infobox)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c08362",
+  "en_proposta": "A spaceport",
+  "motivo": "Card values start with a capital («A settlement», «A city»…); Italian lowercase start is a data quirk",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c10507",
+  "en_proposta": "A spaceport, A tavern",
+  "motivo": "Same as c08362; row was half-capitalised",
+  "gravita": "miglioramento"
+ }
+]
