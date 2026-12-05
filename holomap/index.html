@@ -5296,12 +5296,12 @@ setTimeout(()=>document.getElementById('loading').classList.add('gone'),400);
    #hoth  sistema con la scheda · #hoth/gcw  con l'era · #coruscant/entra  dentro il sistema · #/cw  solo l'era · #opera/<id timeline>  luoghi di un'opera */
 {const ERE=['hr','cw','gcw','nr'];let last=null;
  const cur=()=>{const id=sysMode||(pinned&&pinned.s&&pinned.s.id)||'';return id||ERA?(id+(ERA?'/'+ERA:'')+(sysMode?'/entra':'')):''};
- const goSys=so=>{const c=new T.Vector3();so.grp.getWorldPosition(c);const off=camera.position.clone().sub(controls.target);off.setLength(Math.min(Math.max(off.length(),34),50));if(off.y<off.length()*.45){off.y=off.length()*.75}
-   flyTo(c.clone(),c.clone().add(off));pinned=so;hot=null;if(so.s.open&&SYS[so.s.id])showCard(so);else showFullCard(so);pend=true};
+ const goSys=(so,fermo)=>{if(!fermo){const c=new T.Vector3();so.grp.getWorldPosition(c);const off=camera.position.clone().sub(controls.target);off.setLength(Math.min(Math.max(off.length(),34),50));if(off.y<off.length()*.45){off.y=off.length()*.75}
+   flyTo(c.clone(),c.clone().add(off))}pinned=so;hot=null;if(so.s.open&&SYS[so.s.id])showCard(so);else showFullCard(so);pend=true};
  const apply=()=>{let h='';try{h=decodeURIComponent(location.hash.replace(/^#/,''))}catch(e){return}if(!h)return;const P=h.split('/').filter(Boolean);
    if(P[0]==='opera'&&P[1]){const w=QI.find(q=>q.t==='work'&&q.id===P[1]);if(w)qGo(w);return}
    const era=P.find(p=>ERE.includes(p)),so=sysObjs.find(o=>o.s.id===P[0]);
-   const run=()=>{if(era&&ERA!==era)window.setEra(era);if(!so)return;if(P.includes('entra')&&SYS[so.s.id])enterSystem(so);else goSys(so)};
+   const run=()=>{if(era&&ERA!==era)window.setEra(era);if(!so)return;if(P.includes('entra')&&SYS[so.s.id])enterSystem(so);else goSys(so,P.includes('ferma'))};  /* #hoth/ferma: scheda aperta senza spostare la vista (indirizzi diretti /holomap/<sistema>/) */
    if(sysMode&&(!so||sysMode!==so.s.id)){exitSystem();setTimeout(run,520)}else if(!(so&&sysMode===so.s.id))run()};
  const write=()=>{const c=cur();if(c===last)return;last=c;try{history.replaceState(history.state,'',c?'#'+c:location.pathname+location.search)}catch(e){}};
  setTimeout(()=>{apply();setTimeout(()=>{last=location.hash.replace(/^#/,'');setInterval(write,700)},2500)},900);

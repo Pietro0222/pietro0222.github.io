@@ -20,7 +20,7 @@
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
 (function(){var id=document.documentElement.dataset.sistema;
- if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id)}catch(e){}
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
   var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
