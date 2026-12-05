@@ -80,6 +80,14 @@ REGEX = [  # Pietro: niente timeline nella versione inglese -> via la voce lilla
          ('/^(Corpi in orbita|Pianeta)$/', '/^(Orbiting bodies|Planet)$/'),
          ('/\\s*\\(?aspetto stimato\\)?\\.?/gi', '/\\s*\\(?estimated appearance\\)?\\.?/gi'),
          ('/non si è acceso/', '/failed to power up/'),
+         ("'luna':kind.toLowerCase()", "'moon':kind.toLowerCase()"),
+         # filtro finale delle righe doppie nella scheda dei sistemi non esplorabili
+         ("sp.filter(q=>!/^(Corpi in orbita|Pianeta|Lune|Asteroidi|Campi di asteroidi|Stazioni|Stazioni spaziali|Stazioni in orbita.*|Altri oggetti|Comete)$/.test(q[0]))",
+          "sp.filter(q=>!/^(Orbiting bodies|Planet|Moons|Asteroids|Asteroid fields|Stations|Space stations|Orbiting stations.*|Other objects|Comets)$/.test(q[0]))"),
+         # riconoscere il corpo che da' il nome al sistema con i nomi italiani (campo nit dei dati inglesi)
+         ("FL.find(([b])=>NRMW(b.name)===NRMW(s.name))", "FL.find(([b])=>NRMW(b.nit||b.name)===NRMW(s.nit||s.name))"),
+         ("FL.filter(([b])=>NRMW(b.name)!==NRMW(s.name))", "FL.filter(([b])=>NRMW(b.nit||b.name)!==NRMW(s.nit||s.name))"),
+         ('/^[^.]{0,60}\\bstimat[aoie]\\.?$/i', '/^[^.]{0,60}\\bestimated\\b[^.]{0,40}\\.?$/i'),
          ('/occupat|membro|Consiglio|affiliat|base |mondo d/i', '/occupied|occupation|member|Council|affiliat|aligned|\\bbase\\b|homeworld|\\bworld\\b/i'),
          ('/^Clic per entrare/', '/^Click to enter/'), ('/^Clic per/', '/^Click to/'),
          # frasi composte nel codice con parti troppo corte per il dizionario (cambiate solo qui, nel punto esatto)
@@ -130,6 +138,17 @@ def main():
     for a, b in REGEX:
         assert s.count(a) >= 1, 'espressione non trovata: ' + a
         s = s.replace(a, b)
+    # elenchi di etichette delle righe delle schede scritti come espressioni regolari (/^(Stelle|Corpi in orbita|...)$/):
+    # ai nomi italiani si aggiungono quelli inglesi della memoria, cosi' le righe dei dati inglesi vengono riconosciute
+    def etichette(m):
+        alts = m.group(1).split('|'); nuove = []
+        for a in alts:
+            for x in ([a[:-4] + 'a', a[:-4] + 'e'] if a.endswith('[ae]') else [a[:-2]] if a.endswith('.*') else [a]):
+                en = T.get(x)
+                if en and en != x: nuove.append(re.escape(en).replace('\\ ', ' ') + ('.*' if a.endswith('.*') else ''))
+        return '/^(' + '|'.join(alts + [n for n in nuove if n not in alts]) + ')$/'
+    s, k = re.subn(r"/\^\(((?:Stelle|Regione|Asteroidi|Stazioni)[^()/]*(?:\[ae\])?[^()/]*)\)\$/", etichette, s)
+    assert k == 4, f'elenchi di etichette trovati: {k} (attesi 4)'
     # versioni dei file dati inglesi
     ver = json.load(open(os.path.join(RADICE, 'holomap', 'data', 'en', 'versioni.json')))
     for n, h in ver.items():

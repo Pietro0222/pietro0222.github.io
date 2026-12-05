@@ -43,10 +43,20 @@ def traduci(o, T, chiave, stat):
             m = stat['mancanti'].setdefault(o, [0, set()]); m[0] += 1; m[1].add(chiave)
         return o
     if isinstance(o, dict):
+        if chiave == 'names':   # nomi dei territori delle ere, con chiavi-codice ('c', 'w'...): sono testo
+            return {k: traduci(v, T, 'name', stat) for k, v in o.items()}
         r = {k: traduci(v, T, k, stat) for k, v in o.items()}
         if isinstance(o.get('u'), str) and o['u'] in TITOLO_DA_SLUG and 'n' in o: r['n'] = TITOLO_DA_SLUG[o['u']]
+        # nome italiano accanto a quello inglese: il codice riconosce il corpo che da' il nome al sistema confrontando
+        # l'inizio dei nomi («Felne» / «Sole del sistema Felne»); in inglese «Felne system's sun» lo ingannerebbe
+        if isinstance(o.get('name'), str) and r.get('name') != o['name']: r['nit'] = o['name']
         return r
-    if isinstance(o, list): return [traduci(v, T, chiave, stat) for v in o]
+    if isinstance(o, list):
+        if chiave == 'p' and o and all(isinstance(v, str) and ' ' in v and len(v) > 30 for v in o):   # paragrafi delle schede delle regioni (regLore)
+            return [traduci(v, T, 'desc', stat) for v in o]
+        if chiave == 'phases' and all(isinstance(v, list) and len(v) == 2 and isinstance(v[1], str) for v in o):   # schede «Prima/Dopo» dei sistemi
+            return [[v[0], traduci(v[1], T, 'name', stat)] for v in o]
+        return [traduci(v, T, chiave, stat) for v in o]
     return o
 
 def senza_timeline(nome, d):

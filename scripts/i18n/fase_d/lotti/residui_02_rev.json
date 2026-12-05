@@ -1,0 +1,38 @@
+[
+ {
+  "id": "q00007",
+  "en_proposta": "For centuries it was the frontier of galactic civilization, settled by colonizers from the Core Worlds and the Colonies, until competition for resources pushed expansion into the Mid Rim and the Outer Rim. During the Clone Wars it held strategic value for the Confederacy: the Malevolence crashed onto the Dead Moon of Antar, and Onderon joined Dooku. Under the Empire, in 18 BBY, Moff Tarkin led the crackdown on Antar 4 known as the Antar Atrocity. On Jakku, where Rey had been abandoned as a child, the First Order massacred the village of Tuanul in 34 ABY while searching for the map to Luke Skywalker.",
+  "motivo": "“known as the Antar Atrocity” was cut off from “the crackdown” by “in 18 BBY”: apposition moved next to its noun.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "q00008",
+  "en_proposta": "The Expansion Region was located between the Inner Rim and the Mid Rim. Among other places, it included the Ghost Nebula sector with the Umbara system, the Cvetaen and Sumitra systems, and the planets Aquaris, Kerkoidia, Thustra, and Sibensko.",
+  "motivo": "“which contained the Umbara system, the Cvetaen and Sumitra systems, and the planets…” reads as if the Ghost Nebula sector contained all the listed places; the Italian «con il sistema Umbara» attaches only Umbara to the sector.",
+  "gravita": "errore"
+ },
+ {
+  "id": "q00009",
+  "en_proposta": "During the High Republic era, Togruta space, around Shili, came into conflict with the expanding Republic, and the Jedi were called to the front; tensions lasted for over a century, until the joint response to the Nihil in 231 BBY opened the possibility of an alliance. During the Clone Wars, due to its location between the Inner Rim and the Mid Rim, the region served as a battleground: the Mud Jumpers of the 224th Division fought on Mimban, and in 20 BBY, on Umbara, the 501st Legion, under the traitor Pong Krell, faced the Umbarans. Under the Empire, in 10 BBY, Diles Anevi served as governor of the region while Moff Bin Essada governed the Circarpous sector from Gyndine. In 28 ABY Sibensko was known as a crime haven and the base of the Amaxine warriors; in 35 ABY Rey and her companions sought Ochi's dagger on Pasaana.",
+  "motivo": "“faced the Umbarans under the traitor Pong Krell” makes Krell the Umbarans' commander; he commanded the 501st (Italian «la 501ª Legione affrontò gli Umbarani sotto il traditore Pong Krell»): phrase moved next to the 501st. Also «Amaxine» → Wookieepedia name “Amaxine warriors”.",
+  "gravita": "errore"
+ },
+ {
+  "id": "q00025",
+  "en_proposta": "After the end of the Clone Wars, the Galactic Empire launched a campaign in the Western Reaches against the last Separatists, a campaign that continued until the fourth year of the Empire's reign and in which Moff Wilhuff Tarkin took part, removed from the controversy over the Antar Atrocity; when he was reassigned to the remote Sentinel Base, a false rumor spread that he had been punished for a failure in an operation in the Western Reaches. Later, Han Solo and Chewbacca searched the region for the Millennium Falcon, which Han had lost.",
+  "motivo": "“the Western Reaches, which continued until the fourth year of its reign” attaches the relative clause (and “its reign”) to the region instead of the campaign: noun repeated, owner of the reign named.",
+  "gravita": "errore"
+ },
+ {
+  "id": "q00028",
+  "en_proposta": "After centuries of wars against Mandalorians, Zygerrians, and Sith, the fall of the Old Republic and the victory over the Sith in 1032 BBY ushered in a thousand years of peace. From around 500 to 100 BBY, during the High Republic era, the Republic reached the zenith of its power, expanding into the Galactic Frontier with the Starlight Beacon program under Chancellor Lina Soh and fighting the Path of the Open Hand and the Nihil; a long period of stagnation followed. With the Invasion of Naboo, the Separatist Crisis, and the Clone Wars against the Confederacy, Chancellor Palpatine amassed emergency powers and in 19 BBY transformed the Republic into the Galactic Empire.",
+  "motivo": "«programma Starlight»: the Galactic Republic article calls it “the Starlight Beacon program” (section heading); use that wording (translator's doubt).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "q00043",
+  "en_proposta": "On the map, the part of the Outer Rim that the New Republic barely controlled. After the Battle of Jakku the Republic did little to govern the region, which became lawless and a haven for Imperial remnants, such as Moff Gideon's, with bases on planets like Nevarro; Tatooine remained a hotbed for crime. Later, the Republic tried to fight organized crime with new financial regulations and patrols along the major shipping lines, but syndicates such as Rinnrivin Di's cartel returned.",
+  "motivo": "“such as” cut off from “the syndicates”: example placed next to its noun.",
+  "gravita": "miglioramento"
+ }
+]

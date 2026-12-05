@@ -17,9 +17,15 @@ def raccogli():
             x['n'] += 1; x['chiavi'].add(str(k))
             if etichetta: x['etichette'].add(etichetta)
             if dove and len(x['dove']) < 3: x['dove'].add(dove)
+        elif isinstance(o, dict) and k == 'names':
+            for kk, v in o.items(): w(v, 'name', None, dove, file)
         elif isinstance(o, dict):
             d = o.get('id') if isinstance(o.get('id'), str) else dove
             for kk, v in o.items(): w(v, kk, None, d, file)
+        elif isinstance(o, list) and k == 'p' and o and all(isinstance(v, str) and ' ' in v and len(v) > 30 for v in o):
+            for v in o: w(v, 'desc', None, dove, file)
+        elif isinstance(o, list) and k == 'phases' and all(isinstance(v, list) and len(v) == 2 and isinstance(v[1], str) for v in o):
+            for v in o: w(v[1], 'name', None, dove, file)
         elif isinstance(o, list):
             if len(o) == 2 and all(isinstance(v, str) for v in o) and k in ('astro', 'fisiche', 'sociali', 'facts', 'f'):
                 w(o[0], k, None, dove, file); w(o[1], k, o[0], dove, file)   # riga [etichetta, valore]
