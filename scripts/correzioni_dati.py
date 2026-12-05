@@ -114,7 +114,15 @@ for d in (cards, views):
 
 # 10. Errori di grammatica nelle descrizioni trovati dai revisori
 SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempesta eretta', 'Muro Tempesta eretto'),
-              ('navigatore Talortai Udi Dis', 'navigatore talortai Udi Dis'), ('nel 204ª Ala Caccia', 'nella 204ª Ala Caccia')]
+              ('navigatore Talortai Udi Dis', 'navigatore talortai Udi Dis'), ('nel 204ª Ala Caccia', 'nella 204ª Ala Caccia'),
+              ('fu inventato la lama di fase', 'fu inventata la lama di fase'), ('del 204ª Ala Caccia', 'della 204ª Ala Caccia'),
+              ('Unione Tecnologica', 'Tecno Unione'),
+              ('esseri che i nativi credevano divini', 'esseri che i nativi credevano spiriti'),   # Ridlay, Wookieepedia: spirits
+              ('vicino alla Nihil Zona di Occlusione', 'vicino alla Zona di Occlusione dei Nihil'),
+              ('il Maestro Jedi Jora Malli andava matto', 'la Maestra Jedi Jora Malli andava matta'),   # Wookieepedia: she/her
+              ('; la pagina non vi colloca alcun sistema.', '.'),   # nota redazionale rimasta nel testo (Black Nebula)
+              ('dove si rifugiarono Lourna Dee e altri Nihil.', 'dove Lourna Dee e alcuni Jedi si recarono in cerca di Muglan Tarantyne.'),  # Lanjer, Wookieepedia
+              ]
 def testi(o):
     for k, v in list(o.items()):
         if isinstance(v, str):

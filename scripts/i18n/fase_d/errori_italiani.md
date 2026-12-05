@@ -10,3 +10,7 @@
 - l03229/l03230: Cepa Bonshu «autore» in un testo e «autrice» nell'altro (verificare).
 - l01464: «avrebbe procurato» ambiguo (meglio «si diceva avesse procurato»).
 - l02709 (Talir): Karstaxon detto «settore… suddivisione del settore Tharin»; altrove «sottosettore Karstaxon».
+- l03711 (Ridlay, testo breve): «esseri che i nativi credevano divini»; testo lungo e Wookieepedia: spiriti.
+- l03100 e righe delle schede: «Carawak Sea» (Wookieepedia: Sea of Carawak) — nome inglese, lasciato.
+- l04119/l04121/l04123/l04125/l04127 (Trymant): cinque «Pianeta del sistema Trymant attorno al quale orbitava la luna X. Non catalogato.» — le lune orbitano tutte Trymant IV (pianeti segnaposto: struttura del sistema, da sistemare in MAPPA).
+- l04175 (Wasco, testo breve): «Pendewqell vi si rifugiò»; testo lungo e Wookieepedia: pensò di fuggirci ma fu ucciso prima.
