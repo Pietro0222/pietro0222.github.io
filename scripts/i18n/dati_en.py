@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Dati inglesi di HOLOMAP: holomap/data/en/*.json, costruiti dai dati italiani (holomap/data/*.json).
+Ogni frase italiana viene sostituita con la sua traduzione dalla memoria di traduzione:
+  - glossario/*_en.json  (nomi, luoghi, tipi, etichette, ere, eventi, opere — Fase C)
+  - memoria/*.json       (testi delle schede e valori brevi — Fase D)
+Le chiavi tecniche (id, colori, immagini, codici) non si toccano mai.
+Uso: python3 scripts/i18n/dati_en.py [--rapporto]   -> scrive i file e dice quante frasi mancano."""
+import json, os, re, sys, glob, hashlib
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+RADICE = os.path.dirname(os.path.dirname(QUI))
+SRC = os.path.join(RADICE, 'holomap', 'data')
+DST = os.path.join(SRC, 'en')
+FILES = ['core', 'cards', 'views', 'eras', 'images']
+# chiavi che contengono solo codici, percorsi, colori o titoli gia' inglesi: mai tradotte
+TECNICHE = {'id', 'sector', 'grid', 'mac', 'sids', 'p', 'atm', 'col', 'look', 'lc', 'm', 'mk', 'nl', 'color', 'reg', 'w', 'u', 'url',
+            'src', 'tier', 'source', 'img', 'o', 'mq', 'c', 'pal', 'planets', 'poi', 'bands', 'orb', 'nebula', 'at', 'sys', 'pairWith',
+            'pairOf', 'corec', 'glow', 'shield', 'cutd', 'coverPos', 'shape', 'stcol', 'stedge', 'midOf', 'hrCol', 'swCol', 'frCol',
+            'phases', 'phase', 'lsids', 'sysOrder', 'cellLabels', 'fonti', 'a', 'bg', 'n_img', 'legendsStops', 'halo', 'core', 'mq'}
+# eventi con lo stesso nome italiano ma articoli Wookieepedia diversi: il titolo inglese segue lo slug (campo u)
+TITOLO_DA_SLUG = {'Battle_at_Castilon': 'Battle at Castilon', 'Liberation_on_Kashyyyk': 'Liberation on Kashyyyk'}
+ITALIANO = re.compile(r"\b(il|lo|la|gli|le|un|una|del|della|dello|dei|delle|degli|di|da|per|con|non|era|erano|fu|nel|nella|sul|sulla|che|e|ed|o|sistema|pianeta|luna|stella|settore|rotta|mondo)\b|[àèéìòù]", re.I)
+
+def memoria():
+    T = {}
+    for f in sorted(glob.glob(os.path.join(QUI, 'glossario', '*_en.json'))) + sorted(glob.glob(os.path.join(QUI, 'memoria', '*.json'))):
+        for x in json.load(open(f)):
+            if x.get('en') is not None and x.get('it') is not None and not x.get('skip'):
+                T.setdefault(x['it'], x['en'])
+    return T
+
+def traduci(o, T, chiave, stat):
+    if isinstance(o, str):
+        if chiave in TECNICHE or not o.strip(): return o
+        if o in T:
+            stat['tradotte'] += 1; return T[o]
+        if ITALIANO.search(o): stat['mancanti'][o] = stat['mancanti'].get(o, 0) + 1
+        return o
+    if isinstance(o, dict):
+        r = {k: traduci(v, T, k, stat) for k, v in o.items()}
+        if isinstance(o.get('u'), str) and o['u'] in TITOLO_DA_SLUG and 'n' in o: r['n'] = TITOLO_DA_SLUG[o['u']]
+        return r
+    if isinstance(o, list): return [traduci(v, T, chiave, stat) for v in o]
+    return o
+
+def main():
+    T = memoria(); stat = {'tradotte': 0, 'mancanti': {}}
+    os.makedirs(DST, exist_ok=True); hashes = {}
+    for f in FILES:
+        d = json.load(open(os.path.join(SRC, f + '.json')))
+        out = d if f == 'images' else traduci(d, T, None, stat)
+        testo = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+        open(os.path.join(DST, f + '.json'), 'w').write(testo)
+        hashes[f] = hashlib.sha1(testo.encode()).hexdigest()[:10]
+    M = stat['mancanti']
+    print(f'memoria: {len(T)} frasi · tradotte nei dati: {stat["tradotte"]} · frasi italiane ancora senza traduzione: {len(M)} distinte ({sum(M.values())} in tutto)')
+    json.dump(hashes, open(os.path.join(DST, 'versioni.json'), 'w'))
+    if '--rapporto' in sys.argv:
+        json.dump(sorted(M.items(), key=lambda x: -x[1]), open(os.path.join(QUI, 'mancanti.json'), 'w'), ensure_ascii=False, indent=0)
+        print('elenco in scripts/i18n/mancanti.json')
+
+if __name__ == '__main__':
+    main()

@@ -556,7 +556,7 @@ html .reg{font-size:calc(7.6px*var(--rk,1)*var(--rs,1)*var(--pk,1))}html .cell{f
   <h3>High Republic <span>382–132 BBY</span></h3>
   <p class="row"><i style="--c:#ffd21f"></i>Galactic Republic: from the Core to the Mid Rim</p>
   <p class="row"><i style="--c:#3fd46a"></i>Hutt Space: autonomous region of the Hutt Clan (same borders as today)</p>
-  <p class="row"><i style="--c:#d6ea5c"></i>Annexed: member worlds and sectors admitted to or aligned with the Republic</p>
+  <p class="row"><i style="--c:#d6ea5c"></i>Joined: member worlds and sectors admitted to or aligned with the Republic</p>
   <p class="row"><i class="pres" style="--c:#ffd21f"></i>Presence: Republic or Jedi outposts, bases, laboratories and temples (circle with emblem)</p>
   <p class="row"><i style="--c:#a6e2ff"></i>Colonized: colonists and settlements</p>
   <p class="row"><i style="--c:#4f9dff"></i>Galactic Frontier: the part of the Outer Rim open to exploration</p>
@@ -602,10 +602,10 @@ html .reg{font-size:calc(7.6px*var(--rk,1)*var(--rs,1)*var(--pk,1))}html .cell{f
   <h3>Nuova Repubblica <span>6–35 ABY</span></h3>
   <p class="row"><i style="--c:#58b4ff"></i>New Republic: from the Core to the Mid Rim (estimated border)</p>
   <p class="row"><i style="--c:#8fc6ee;opacity:.6"></i>Outer Rim: formally New Republic territory, but with little actual presence</p>
-  <p class="row"><i style="--c:#d4213d"></i>First Order in the cold war (29–34 ABY): sectors of the worlds that broke away from the New Republic to join it</p>
+  <p class="row"><i style="--c:#d4213d"></i>First Order during the Cold War (29–34 ABY): sectors of the worlds that broke away from the New Republic to join it</p>
   <p class="row"><i style="--c:#3fd46a"></i>Spazio Hutt</p>
   <p class="row"><b class="rb" style="--rc:#58b4ff"></b>New Republic worlds (until 33 ABY)</p>
-  <p class="row"><b class="rb" style="--rc:#ff4d5e"></b>First Order worlds: cold war worlds before Hosnian Prime, then all known worlds</p>
+  <p class="row"><b class="rb" style="--rc:#ff4d5e"></b>First Order worlds: Cold War worlds before Hosnian Prime, then all known worlds</p>
   <p class="row"><b class="bs" aria-hidden="true"><svg viewBox="0 0 14 14"><polygon points="7,1 12.2,4 12.2,10 7,13 1.8,10 1.8,4" fill="none" stroke="#ffa53a" stroke-width="1.5"/><path d="M7 4.6 9 7 7 9.4 5 7Z" fill="#ffa53a"/></svg></b>Resistance bases (34–35 ABY)</p>
   <p class="sub">Phase</p>
   <div class="oz nrph"></div>
@@ -3396,7 +3396,7 @@ let GCPH=1;const gcPh=[];let gcSet=null;const GCB={},GCR={};
 }}
 const GCW={e:["Imperial victory",'#e3e9f2'],r:['Rebel victory','#ffa53a'],x:['Victories for both sides','#ffd84a'],'':['Uncertain outcome','#7d8796'],o:['Clash with other factions','#7d8796']};
 const gcY=y=>y<0?`${-y} BBY`:`${y} ABY`;
-const gcCard=s=>{const L=GCB[s.id];if(!L||!L.length)return '';return `<ul class="cwb" aria-label="Battles of the Imperial Era">${L.map(b=>{const w=GCW[b.w]||GCW[''];return `<li><i style="--c:${w[1]}"></i><div>${esc(b.n)} <span>(${gcY(b.y)})</span><br><span>${w[0]}</span></div></li>`}).join('')}</ul>`};
+const gcCard=s=>{const L=GCB[s.id];if(!L||!L.length)return '';return `<ul class="cwb" aria-label="Battles of the Imperial era">${L.map(b=>{const w=GCW[b.w]||GCW[''];return `<li><i style="--c:${w[1]}"></i><div>${esc(b.n)} <span>(${gcY(b.y)})</span><br><span>${w[0]}</span></div></li>`}).join('')}</ul>`};
 // giro 1475 (Pietro: «procedi con l'era nuova repubblica e i confini del primo ordine»): territori stimati per fase (Nuova Repubblica,
 // Orlo Esterno poco controllato, resti imperiali e Primo Ordine nelle Regioni Ignote, conquista del 34–35 ABY), battaglie canon come
 // rombi per esito, anelli a terra sui mondi canon della Nuova Repubblica, del Primo Ordine e della Resistenza secondo la fase
@@ -4804,7 +4804,7 @@ function lgFold(){if(innerWidth<=1100)document.querySelectorAll('.era-lg.open').
    Poi l'era, la descrizione (il primo paragrafo in evidenza), i dati in tre gruppi senza doppioni (Nello spazio, Ambiente, Abitanti: niente
    regione/settore/quadrante ripetuti, niente «Non catalogate», specie unite, corpi una volta sola e senza descrizioni), le Apparizioni e in fondo
    «Posizione stimata». Il passaggio del cursore mostra la versione breve (posizione, prima frase, rotte); il clic quella completa. */
-const REGN=s=>s.hutt?'Spazio Hutt':s.wild?'Wild Space':s.unk?'Unknown Regions':s.outer?'Outer Rim Territories':s.mid?'Mid Rim':s.core?'Core Worlds':s.col?'Colonies':s.inn?'Inner Rim':s.exp?'Expansion Region':'';
+const REGN=s=>s.hutt?'Spazio Hutt':s.wild?'Wild Space':s.unk?'Unknown Regions':s.outer?'Outer Rim':s.mid?'Mid Rim':s.core?'Core Worlds':s.col?'Colonies':s.inn?'Inner Rim':s.exp?'Expansion Region':'';
 function sysRoutes(o,s){/* giro 1323: scali delle sole fonti Legends e rotte terziarie Legends segnati */const h=hubAt(s.x,s.y),lg=h&&h.lroutes?[...h.lroutes]:[],rs=[...new Set(o.routes||[])].map(n=>{const r=DATA.routes.find(q=>q.name===n);return esc(n)+(r&&r.lsids&&r.lsids.includes(s.id)?' (Legends stop)':'')}).concat(lg.map(n=>esc(n)+' (Legends route)'));return rs}
 const G_SPACE=/^(Stelle|Corpi in orbita|Lune|Pianeta|Stazioni|Stazioni spaziali|Stazioni in orbita.*|Asteroidi|Campi di asteroidi|Altri oggetti|Nebulos[ae]|Comete|Sistema|Durata dell’anno|Dove|Posizione)$/;
 const G_SKIP=/^(Regione|Settore|Sottosettore|Griglia galattica|Macroregione|Rotte)$/;

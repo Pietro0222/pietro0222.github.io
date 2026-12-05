@@ -1,0 +1,3817 @@
+[
+ {
+  "it": "Orlo Esterno",
+  "n": 3149,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Voxx Cluster"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Arbra"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Intermedio",
+  "n": 1249,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Wynkahthu"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Variax"
+   }
+  ]
+ },
+ {
+  "it": "Regione di Espansione",
+  "n": 581,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Kullgroon"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Ordo Tera"
+   }
+  ]
+ },
+ {
+  "it": "Mondi del Nucleo",
+  "n": 535,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Alderaan"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Kitel Phard"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Interno",
+  "n": 524,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Kudo"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Kudo III"
+   }
+  ]
+ },
+ {
+  "it": "Regioni Ignote",
+  "n": 441,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Macroregione",
+    "in": null
+   },
+   {
+    "etichetta": "Macroregione",
+    "in": "Dhandu"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Selvaggio",
+  "n": 243,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Kamino"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Bakura"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Interno, The Slice",
+  "n": 141,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Japrael"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Onderon"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Hutt",
+  "n": 113,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Y'Toub"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Ylesia"
+   }
+  ]
+ },
+ {
+  "it": "Nucleo Profondo",
+  "n": 74,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Empress Teta"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Ronika"
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana",
+  "n": 61,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Duro"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Hosnian"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana",
+  "n": 61,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Skako"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Bellassa"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends)",
+  "n": 56,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Mondi del Nucleo, The Interior",
+  "n": 52,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Alderaan"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Campo di asteroidi di Alderaan"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus",
+  "n": 46,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Jabiim"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Eadu"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana",
+  "n": 44,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Chandrila"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Corulag"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Intermedio, The Slice",
+  "n": 44,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Coyerti"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Luna di Ordo"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Museo della battaglia di Bothawui"
+   }
+  ]
+ },
+ {
+  "it": "Mondi di Cenere",
+  "n": 38,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   },
+   {
+    "etichetta": "Settore",
+    "in": "Voxx Cluster"
+   },
+   {
+    "etichetta": "Settore",
+    "in": "Ammasso Voxx"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana",
+  "n": 34,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Bar'leth"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Dutar"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Intermedio, New Territories",
+  "n": 31,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Wynkahthu"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Uba"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Uba IV"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana (scalo Legends)",
+  "n": 29,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Esseles"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Chiss",
+  "n": 29,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   },
+   {
+    "etichetta": "Settore",
+    "in": "Csilla"
+   }
+  ]
+ },
+ {
+  "it": "Mondi Sith",
+  "n": 28,
+  "contesto": [
+   {
+    "etichetta": "Sottosettore",
+    "in": null
+   },
+   {
+    "etichetta": "Sottosettore",
+    "in": "Moraband"
+   },
+   {
+    "etichetta": "Sottosettore",
+    "in": "Ashas Ree"
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Salin",
+  "n": 27,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Belderone"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Karolia"
+   }
+  ]
+ },
+ {
+  "it": "Ammasso Minos",
+  "n": 25,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   },
+   {
+    "tipo": "coreSectors"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana (scalo Legends)",
+  "n": 24,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Nubus"
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana (scalo Legends)",
+  "n": 23,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Rimma",
+  "n": 23,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Ghorman"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Thyferra"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Veragi",
+  "n": 23,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Atterra"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Atterra Alpha"
+   }
+  ]
+ },
+ {
+  "it": "Non catalogato",
+  "n": 22,
+  "contesto": [
+   {
+    "tipo": "sectors"
+   },
+   {
+    "tipo": "coreSectors"
+   }
+  ]
+ },
+ {
+  "it": "Regione di Espansione, The Slice",
+  "n": 21,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Kullgroon"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Ordo Tera Spaceport"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Minemoon"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Esterno, New Territories",
+  "n": 21,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Hays Major"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Hays Minor"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Ktath'atn"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Lipsec",
+  "n": 20,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Shuraden"
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant",
+  "n": 20,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Anthan"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Anthan Prime"
+   }
+  ]
+ },
+ {
+  "it": "Rotta dei Cinque Veli",
+  "n": 18,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta della Spezia di Llanic",
+  "n": 17,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Socorro"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Neftali"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Interno, The Interior",
+  "n": 17,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Grast"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Luna di Grast"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus (scalo Legends)",
+  "n": 17,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Namadii (scalo Legends)",
+  "n": 17,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri",
+  "n": 16,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Prindaar"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Antar"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Esterno, Western Reaches",
+  "n": 15,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Banchii"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Hon-Tallos"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Burnin Konn"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Rimma (scalo Legends)",
+  "n": 14,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Nucleo Profondo, The Interior",
+  "n": 14,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Atale"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Station Null"
+   }
+  ]
+ },
+ {
+  "it": "Ammasso Tragan",
+  "n": 14,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   },
+   {
+    "tipo": "coreSectors"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant (scalo Legends)",
+  "n": 13,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Diramazione di Koda",
+  "n": 13,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Lotho Minor"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Rex Strata"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Intermedio, Western Reaches",
+  "n": 13,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Variax"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Tiferep Major"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Haruun Kal"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Intermedio, Trailing Sectors",
+  "n": 12,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Ohma-D'un"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Onoam"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Veruna"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Esterno, The Slice",
+  "n": 12,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Ammasso Voxx"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Hetzal Prime"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Fruited Moon"
+   }
+  ]
+ },
+ {
+  "it": "Nebulosa Hook",
+  "n": 11,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   },
+   {
+    "etichetta": "Settore",
+    "in": "Celsor"
+   },
+   {
+    "tipo": "coreSectors"
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Salin (scalo Legends)",
+  "n": 11,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Namadii",
+  "n": 11,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Jalor"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Glee Anselm"
+   }
+  ]
+ },
+ {
+  "it": "Regione di Espansione, The Interior",
+  "n": 11,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Dorin"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Kiros"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Shili"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Commenor",
+  "n": 10,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Alderaan"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Campo di asteroidi di Alderaan"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Interno, Trailing Sectors",
+  "n": 9,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Risso"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Pianeta non catalogato"
+   }
+  ]
+ },
+ {
+  "it": "Regione di Espansione, Trailing Sectors",
+  "n": 9,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Cymoon 1"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Cymoon"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Stazione spaziale Megalox"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Intermedio, Regioni Ignote",
+  "n": 9,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Valashar"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Galmerah"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Glee Anselm"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Hutt, The Slice",
+  "n": 9,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Nal Hutta"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Nar Shaddaa"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Ylesia"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Mercantile di Manda",
+  "n": 8,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Scarif"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Rishi"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Giju",
+  "n": 8,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Kitel Phard"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Atrisia"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Trellen",
+  "n": 8,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Gatalenta"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Birren"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Mercantile di Manda (scalo Legends)",
+  "n": 7,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Collegamenti del Moddell",
+  "n": 7,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Grande Rotta Gran",
+  "n": 7,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Trianii",
+  "n": 7,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Orlo Intermedio, The Interior",
+  "n": 7,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Praxat Sil"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Luna di Drazkel"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Xev's hideout"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Esterno, Trailing Sectors",
+  "n": 7,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Arbra"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Lowik"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Daivak"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Quellor (scalo Legends)",
+  "n": 6,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Traccia di Bakura",
+  "n": 6,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Bakura"
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Kaaga",
+  "n": 6,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Grande Rotta Gran (scalo Legends)",
+  "n": 6,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Caloria",
+  "n": 6,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Calipsa",
+  "n": 6,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Listehol",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Listehol (scalo Legends)",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Veragi (scalo Legends)",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Hollastin",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Leozi",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Lipsec (scalo Legends)",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Umbara"
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Nebulosa Torch",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   },
+   {
+    "tipo": "coreSectors"
+   }
+  ]
+ },
+ {
+  "it": "Rotta commerciale dell'Orlo Esterno",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Lothal"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Garel"
+   }
+  ]
+ },
+ {
+  "it": "Nuon e Safyd",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   },
+   {
+    "tipo": "coreSectors"
+   }
+  ]
+ },
+ {
+  "it": "Diramazione di Ilosian",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Boz Pity"
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Quellor",
+  "n": 5,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Cato Neimoidia"
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta delle Tre Ella",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Metellos (scalo Legends)",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Commenor (scalo Legends)",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Commerciale Ison",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Bespin"
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Cranan-Excarga",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta dei Cinque Veli (scalo Legends)",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Randon (scalo Legends)",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Bothan",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Sisar",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Interno, New Territories",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Orchis"
+   }
+  ]
+ },
+ {
+  "it": "Durkteel Loop, Grande Ramo di Kashyyyk, Via della Notte, Rotta di Randon, Nightroad",
+  "n": 4,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Kashyyyk"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Alaris"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Trandosha"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Metellos",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Nexus",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta della Spezia di Llanic (scalo Legends)",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant (tratto Legends)",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Commerciale Ison, Spina Commerciale Corelliana",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Hoth"
+   }
+  ]
+ },
+ {
+  "it": "Corridoio iperspaziale di Pijal",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Pijal"
+   }
+  ]
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk (scalo Legends)",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Virujansi"
+   }
+  ]
+ },
+ {
+  "it": "Rotta dei Cinque Veli, Rotta della Spezia di Llanic",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Nixus"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri (scalo Legends)",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Byss, Carbonite Run, Koros Trunk Line",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Empress Teta"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Atale"
+   }
+  ]
+ },
+ {
+  "it": "Enarc Run, Vecchia Rotta della Federazione dei Mercanti",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Naboo"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Behpour"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Randon",
+  "n": 3,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Bracca"
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Celanon Spur, Rotta di Braxant",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Agamar"
+   }
+  ]
+ },
+ {
+  "it": "Corridoio del Vento di Morte",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Condotta del Santuario, Traccia di Bakura, Via di Ovise, Trindello-Endor Route",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Endor"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Giju (scalo Legends)",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Houche (tratto Legends)",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Houche",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Condotta del Santuario",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Houche, Collegamenti del Moddell",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via di Ovise",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus, The Crystal Passage",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Geonosis"
+   }
+  ]
+ },
+ {
+  "it": "Mumble's Turnaround, Rotta Commerciale Triellus, The Crystal Passage (scalo Legends), Old Corellian Run",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Tatoo"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Cranan-Excarga (tratto Legends)",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Shag Pabol",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Teth"
+   }
+  ]
+ },
+ {
+  "it": "Iperrotta Gerrenthum–Eriadu, Iperrotta Karfeddion–Eriadu, Rotta Commerciale Rimma, Rotta di Lipsec, Via Hydiana",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Eriadu"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Byss, Rotta Nexus",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Desevran Trace",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Desevro"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Celanon Spur",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Celanon"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Spurs of Celanon",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Serenno"
+   }
+  ]
+ },
+ {
+  "it": "Iperrotta Lo'Uran–Lythos",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Listehol, Tunnel di Shaltin",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Zygerria"
+   }
+  ]
+ },
+ {
+  "it": "Corridoio del Vento di Morte, Mumble's Turnaround, Rotta Corelliana, Old Corellian Run",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Ryloth"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Trellen (scalo Legends)",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Trition Trade Route",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Commerciale Ison, Incisor Sidestep, Spina Commerciale Corelliana",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Anoat"
+   }
+  ]
+ },
+ {
+  "it": "Mondi del Nucleo, New Territories",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Va di Gult",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Settore",
+    "in": null
+   },
+   {
+    "tipo": "coreSectors"
+   }
+  ]
+ },
+ {
+  "it": "Condotta del Santuario, Incisor Sidestep, Rotta Commerciale Rimma",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Sullust"
+   }
+  ]
+ },
+ {
+  "it": "Freccia di Myto, Rotta Commerciale Veragi",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Dantooine"
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends)",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Freccia di Myto (scalo Legends)",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Pabol Sleheyron, Rotta di Kessel, Sanity Skip",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Kessel"
+   }
+  ]
+ },
+ {
+  "it": "Pabol Sleheyron, Rotta Commerciale Triellus, Rotta di Kessel",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Oba Diah"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Byss",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   },
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Spina Commerciale Corelliana",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Corellian"
+   },
+   {
+    "etichetta": "Rotte",
+    "in": "Corellia"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, iperrotta Fedalle–Kuat",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Fedalle"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Shwuy Exchange",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Uviuy Exen"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Rotta Commerciale Nanth'ri",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Exodeen"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Via Hydiana",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Denon"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Enarc Run",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Pax"
+   }
+  ]
+ },
+ {
+  "it": "Regione di Espansione, Regioni Ignote",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Dhandu 3"
+   },
+   {
+    "etichetta": "Regione",
+    "in": "Dhandu"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Biox Detour",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Malastare"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Randon, Lesser Lantillian Route",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Uyter"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Rotta Commerciale Triellus",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Centares"
+   }
+  ]
+ },
+ {
+  "it": "Cerean Reach, Grande Rotta Gran, Rotta Commerciale Spar",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Cerea"
+   }
+  ]
+ },
+ {
+  "it": "Biox Detour, Grande Rotta Gran",
+  "n": 2,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Takodana"
+   }
+  ]
+ },
+ {
+  "it": "Harrin–Milagro hyperlane, Rotta Commerciale Rimma",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Diramazione di Koda, Incrocio di Lutrillian, Cerean Reach, Iperrotta Lutrillia–Darlyn Boda, The Loop",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Overic Griplink, Rotta Commerciale Perlemiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Rotta Mercantile di Manda",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio del Vento di Morte, Mumble's Turnaround, Rotta Commerciale Triellus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Iperrotta Lianna–Jaminere, Rotta Commerciale Perlemiana, Tunnel di Shaltin",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Salin, Via Hydiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Lipsec, Nothoiin Route",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Collegamento Shuldene–Mijos–Gerrenthum, Incrocio di Lutrillian, The Loop",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Lesser Lantillian Route, Diramazione di Ilosian",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Diramazione di Ilosian (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Veragi (scalo Legends), Iperrotta Plesstil–Veragi",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Spar (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Spar, Rotta di Houche, Collegamenti del Moddell",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Houche, Via di Ovise",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Burke's Trailing, Iperrotta Batuu–Ponemah, Rotta Commerciale Spar",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via di Ovise, Collegamenti del Moddell, Trindello-Endor Route",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Collegamenti del Moddell, Iperrotta Vex–Firrerre",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Darkknell–New Cov hyperlane, Via Hydiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Rycar's Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Enarc Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Rotta Commerciale Trellen",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana (scalo Legends), Old Corellian Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Darkknell–New Cov hyperlane",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Rotta di Hollastin, Sy-Y",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Hollastin, Iperrotta Unagin–Riileb",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Salin, Rotta Commerciale Triellus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Rotta Corelliana, Vaschean Way",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus (scalo Legends), Najiba Loop",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Cranan-Excarga (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Cranan-Excarga, The Crystal Passage (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus (scalo Legends), Trans Gulf Route",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Cranan-Excarga (tratto Legends), Old Corellian Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Iperrotta Oseon–Junkfort Station, Lesser Lantillian Route, Rotta Commerciale Triellus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Salin, Rotta di Sisar, Ac'fren Spur",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Sisar (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Harrin–Milagro hyperlane",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Giblim Route, Minntooine Spur, Iperrotta Minntooine–Eridicon, Iperrotta Minntooine–Poseidenna, Rotta Commerciale Perlemiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Shwuy Exchange, Corridoio Namadii",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Rotta di Leozi, Iperrotta Tumus–Javis",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Iperrotta Obelia–Neona",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Calipsa, Iperrotta Riesa–Calipsa, Iperrotta Shifa–Calipsa, Iperrotta Calipsa–Aleron",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta delle Tre Ella, Iperrotta Doris–Dorella",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Rotta di Calipsa",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Iperrotta Nyssa–Lastelle",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Iperrotta Shella–Procopia, Iperrotta Procopia–Lynx",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Shapani Bypass",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Rotta delle Tre Ella, Iperrotta Tavya–Jappe",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Iperrotta Tumus–Blyte, Iperrotta Tumus–Javis",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Herglic Alley",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Shipwrights' Trace",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana (scalo Legends), Desevran Trace",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant, Iperrotta Garqi–Borosk",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant, Via Hydiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Harrin–Milagro hyperlane, Via Hydiana, Harrin Trade Corridor",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant, Relgim Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant (scalo Legends), Relgim Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant (scalo Legends), Iperrotta Cezith–Venestria",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Vaathkree Trade Corridor, Mandalorian Road",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Junction-Tierell Loop",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Junction-Tierell Loop",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana (scalo Legends), Greater Cronese Arc",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Xala–Cermau hyperlane, Traccia di Bakura",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Ootmian Pabol, Pabol Sleheyron, Rotta di Randon, Trax Tube",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Iperrotta Lutrillia–Darlyn Boda",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Collegamento Shuldene–Mijos–Gerrenthum, Iperrotta Gerrenthum–Eriadu, Spina Commerciale Corelliana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Corridoio Commerciale Ison",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Iperrotta Burnin Konn–Ione",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Lipsec, Spina Commerciale Corelliana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Commerciale Ison (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Salin, Celanon Spur",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant, Iperrotta Bescane–Dubrillion",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant, Freccia di Myto, Iperrotta Dolis–Jaemus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Entralla Route, Rotta di Braxant",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Corsin Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Gamor Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Harrin–Milagro hyperlane",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Lesser Lantillian Route, Corridoio Salin",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Veragi, Iperrotta Anx Minor–Gravlex Med",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin, Via Hydiana, Solenbaran Merchant Route, Tingel Route",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends), Lucaya Cross",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends), Solenbaran Merchant Route, Trianii Shunt, Etti Route Major, Tunnel di Shaltin (tratto Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Trianii Shunt, Iperrotta Lo'Uran–Lythos",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Authority Guardian Corridor",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Authority Guardian Corridor, Iperrotta Lo'Uran–Lythos",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Intra-Sector Spur",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin (tratto Legends), Iperrotta Perin–Brosi, Brosi–Ekibo hyperlane",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Authority Guardian Corridor, Tunnel di Shaltin (tratto Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Tunnel di Shaltin (tratto Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends), Tertiary Solenbaran",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends), Authority Arc",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Via Hydiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Veragi, Iperrotta Bescane–Dubrillion",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana (scalo Legends), Tion Trade Route",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Iperrotta Sharlissia–Triton, Rotta Commerciale Rimma",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Braxant, Rotta Commerciale Veragi",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Karfeddion–Kriselist hyperlane",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Corridoio Salin",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Shipwrights' Trace",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Pabol Sleheyron, Rotta Commerciale Triellus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Rotta della Spezia di Llanic",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Bothan, Iperrotta Lannik–Leritor",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Vaathkree Trade Corridor",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Iperrotta Dalna—Sump, Rotta di Lipsec",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta dei Cinque Veli, Rotta Commerciale Triellus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Rotta di Listehol",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri, Trax Tube",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Salin, Rotta Commerciale Veragi",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Mandalorian Road",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "rotta iperspaziale Metellos-Ilum, Rotta Commerciale Metellos (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Namadii, Iperrotta Rago–Keitum",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Kaaga (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Pabol Sleheyron, Rotta di Sisar",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Gamor Run, Rotta di Hollastin, Rotta di Kaaga",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Hollastin, Pando Spur",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Sisar, Ac'fren Spur",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Diramazione di Ilosian, Pabol Sleheyron",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Hollastin (scalo Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Nebulosa di Kijimi",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Nebulosa",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Giju, Herglic Alley, Rotta Commerciale Rimma",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri, Rotta di Quellor",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Caloria, Corsia di Navigazione Procopiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Rotta Commerciale Rimma",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Grande Rotta Gran",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri, Ootmian Pabol",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Shipwrights' Trace, Rotta Corelliana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Darkknell–New Cov hyperlane, Enarc Run, Rotta Commerciale Triellus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Iperrotta Bothawui–Daalang, Gamor Run, Trax Tube, Rotta di Bothan",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Un'iperrotta, Rotta Commerciale Perlemiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Rotta di Randon",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta mercantile di Manda, Iperrotta Manda–Mon Gazza, Rotta Mercantile di Manda",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta mercantile di Manda, Rotta Mercantile di Manda",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk, Lesser Lantillian Route",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Commenor, Via Hydiana, Rotta Commerciale Perlemiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Brentaal"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana, Rotta Commerciale Perlemiana",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Brentaal IV"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Rotta Commerciale Metellos, Corridoio Namadii, Rotta Nexus, Rotta Commerciale Perlemiana, Koros Trunk Line",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Coruscant"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Koros Trunk Line, Rotta Commerciale Metellos, Corridoio Namadii, Rotta Nexus, Rotta Commerciale Perlemiana, Stassia Alley",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Coruscant"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (tra Brentaal e Fedalle)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Skako Minor"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Rotta Nexus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Abregado"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Deviazione Shapani, Rotta Nexus",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Abregado-rae"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Commenor, Rotta di Quellor, Rotta Commerciale Trellen, Iperrotta Fedalle–Kuat",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Commenor"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Commenor, Rotta di Quellor, Rotta Commerciale Trellen",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Commenor"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Deviazione Shapani",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Thyferra"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Hapan Spine",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Taanab"
+   }
+  ]
+ },
+ {
+  "it": "Via Hydiana (nelle vicinanze)",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Dinwa Prime"
+   }
+  ]
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk, Rotta Commerciale Trellen, Lesser Lantillian Route",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Zeltros"
+   }
+  ]
+ },
+ {
+  "it": "Corridoio Namadii, Celanon Spur",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Dorin"
+   }
+  ]
+ },
+ {
+  "it": "Luna di Ordo",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Sistema",
+    "in": "Luna di Ordo"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Bothan, Iperrotta Bothawui–Druckenwell, Rotta di Kaaga, Rotta Mercantile di Manda",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Bothawui"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Iperrotta Bothawui–Druckenwell",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Druckenwell"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Corelliana, Rotta della Spezia di Llanic, Iperrotta Manda–Mon Gazza, Old Corellian Run",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Mon Gazza"
+   }
+  ]
+ },
+ {
+  "it": "Corellian Run, Rotta della Spezia di Llanic, Manda–Mon Gazza hyperlane",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Rotte",
+    "in": "Mon Gazza"
+   }
+  ]
+ },
+ {
+  "it": "Ilum / Base Starkiller",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Sistema",
+    "in": "Ilum"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Selvaggio, Regioni Ignote",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Regione",
+    "in": "Bakura"
+   }
+  ]
+ },
+ {
+  "it": "Abisso di Koboh",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Nebulosa",
+    "in": "Tanalorr"
+   }
+  ]
+ },
+ {
+  "it": "Del Zennis",
+  "n": 1,
+  "contesto": [
+   {
+    "etichetta": "Sistema",
+    "in": "Campo di relitti di Del Zennis"
+   }
+  ]
+ },
+ {
+  "it": "Incrocio di Lutrillian",
+  "n": 1,
+  "contesto": [
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta Commerciale Spar",
+  "n": 1,
+  "contesto": [
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Freccia di Myto",
+  "n": 1,
+  "contesto": [
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Rotta di Kessel",
+  "n": 1,
+  "contesto": [
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Tunnel di Shaltin (tratto Legends)",
+  "n": 1,
+  "contesto": [
+   {
+    "tipo": "rotta iperspaziale"
+   }
+  ]
+ },
+ {
+  "it": "Colonie",
+  "n": 1,
+  "contesto": [
+   {
+    "tipo": "regione"
+   }
+  ]
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "file": "nomi_en.json",
+  "it": "Orlo Interno",
+  "en_attuale": "Inner Rim",
+  "en_proposta": "Inner Rim Territories",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Orlo Intermedio",
+  "en_attuale": "Mid Rim",
+  "en_proposta": "Mid Rim Territories",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Intermedio",
+  "en_attuale": "Mid Rim",
+  "en_proposta": "Mid Rim Territories",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Interno",
+  "en_attuale": "Inner Rim",
+  "en_proposta": "Inner Rim Territories",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Interno, The Slice",
+  "en_attuale": "Inner Rim, The Slice",
+  "en_proposta": "Inner Rim Territories, The Slice",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Intermedio, The Slice",
+  "en_attuale": "Mid Rim, The Slice",
+  "en_proposta": "Mid Rim Territories, The Slice",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Intermedio, New Territories",
+  "en_attuale": "Mid Rim, New Territories",
+  "en_proposta": "Mid Rim Territories, New Territories",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Interno, The Interior",
+  "en_attuale": "Inner Rim, The Interior",
+  "en_proposta": "Inner Rim Territories, The Interior",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Intermedio, Western Reaches",
+  "en_attuale": "Mid Rim, Western Reaches",
+  "en_proposta": "Mid Rim Territories, Western Reaches",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Intermedio, Trailing Sectors",
+  "en_attuale": "Mid Rim, Trailing Sectors",
+  "en_proposta": "Mid Rim Territories, Trailing Sectors",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Interno, Trailing Sectors",
+  "en_attuale": "Inner Rim, Trailing Sectors",
+  "en_proposta": "Inner Rim Territories, Trailing Sectors",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Intermedio, Regioni Ignote",
+  "en_attuale": "Mid Rim, Unknown Regions",
+  "en_proposta": "Mid Rim Territories, Unknown Regions",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Intermedio, The Interior",
+  "en_attuale": "Mid Rim, The Interior",
+  "en_proposta": "Mid Rim Territories, The Interior",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "luoghi_en.json",
+  "it": "Orlo Interno, New Territories",
+  "en_attuale": "Inner Rim, New Territories",
+  "en_proposta": "Inner Rim Territories, New Territories",
+  "motivo": "Coerenza: 'Orlo Esterno' è tradotto con il titolo Wookieepedia 'Outer Rim Territories' (anche in ui_en.json), mentre Orlo Intermedio/Interno usano la forma breve. I titoli Wookieepedia sono 'Mid Rim Territories' e 'Inner Rim Territories' ('Mid Rim'/'Inner Rim' sono redirect; il campo fonte cita già i titoli lunghi). Allineare anche ui_en.json ('Orlo Intermedio', 'Orlo Interno'); in alternativa usare ovunque la forma breve (Outer Rim / Mid Rim / Inner Rim), ma in modo uniforme.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Sole del sistema Empress Teta",
+  "en_attuale": "Sun of the Empress Teta system",
+  "en_proposta": "Empress Teta system's star",
+  "motivo": "Esiste l'articolo Wookieepedia 'Empress Teta system's star': il nome ufficiale prevale sullo schema descrittivo (come 'Bunka system's star', 'Felne system's sun').",
+  "gravita": "errore"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Sole del sistema Farj",
+  "en_attuale": "Sun of the Farj system",
+  "en_proposta": "Farj system's sun",
+  "motivo": "Nome descrittivo senza articolo Wookieepedia: uniformare allo schema già usato per i titoli ufficiali ('Felne system's sun', 'Jakku's sun', 'Alderaan's sun').",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Sole del sistema Nefitifi",
+  "en_attuale": "Sun of the Nefitifi system",
+  "en_proposta": "Nefitifi system's sun",
+  "motivo": "Nome descrittivo senza articolo Wookieepedia: uniformare allo schema già usato per i titoli ufficiali ('Felne system's sun', 'Jakku's sun', 'Alderaan's sun').",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Sole di Christophsis",
+  "en_attuale": "Sun of Christophsis",
+  "en_proposta": "Christophsis's sun",
+  "motivo": "Nome descrittivo senza articolo Wookieepedia: uniformare allo schema già usato per i titoli ufficiali ('Felne system's sun', 'Jakku's sun', 'Alderaan's sun').",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Sole di Mina-Rau",
+  "en_attuale": "Sun of Mina-Rau",
+  "en_proposta": "Mina-Rau's sun",
+  "motivo": "Nome descrittivo senza articolo Wookieepedia: uniformare allo schema già usato per i titoli ufficiali ('Felne system's sun', 'Jakku's sun', 'Alderaan's sun').",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Cometa del sistema Rystan",
+  "en_attuale": "Comet of the Rystan system",
+  "en_proposta": "Rystan system comet",
+  "motivo": "Nome descrittivo: uniformare allo schema 'X system + oggetto' usato altrove ('Echerta system space station', 'Sullust system planetoids', 'Prandril system asteroid field').",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Luna di Taw Provode",
+  "en_attuale": "Taw Provode's moon",
+  "en_proposta": "Taw Provode's solitary moon",
+  "motivo": "Titolo Wookieepedia esatto: 'Taw Provode's solitary moon' ('Taw Provode's moon' è solo un redirect); la nota della voce lo riconosce già.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Stazione Five Points",
+  "en_attuale": "Five Points",
+  "en_proposta": "Five Points station",
+  "motivo": "Collisione: in HOLOMAP esiste anche il sistema 'Five Points' (core.json, id five-points), che in inglese resta 'Five Points'; la stazione diventerebbe indistinguibile. Wookieepedia chiama la stazione 'Five Points' (sistema: 'Five Points system'); aggiungere 'station' come in 'Kebro station'.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "nomi_en.json",
+  "it": "Piattaforma agricola non catalogata",
+  "en_attuale": "Unidentified farming platform",
+  "en_proposta": "Uncatalogued farming platform",
+  "motivo": "Schema: tutte le voci 'non catalogato/a' → 'Uncatalogued …' (anche in ui_en.json); 'Unidentified …' su Wookieepedia è un segnaposto descrittivo, non un nome proprio, e qui l'italiano dice 'non catalogata' (cfr. 'Planetoide non identificato' → 'Unidentified planetoid', corretto).",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "opere_en.json",
+  "it": "Rogue One – A Star Wars Story",
+  "en_attuale": "Rogue One: A Star Wars Story (novel)",
+  "en_proposta": "Rogue One: A Star Wars Story (novelization)",
+  "motivo": "Coerenza del qualificatore con 'The Force Awakens (novelization)'; anche il titolo Wookieepedia citato in fonte usa '(novelization)'.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "opere_en.json",
+  "it": "Vader – Visioni Oscure",
+  "en_attuale": "Vader: Dark Visions",
+  "en_proposta": "Vader – Dark Visions",
+  "motivo": "Titolo ufficiale Marvel 'Star Wars: Vader – Dark Visions' (fonte Wookieepedia: 'Star Wars: Vader - Dark Visions'); trattino come nelle altre miniserie ('Han Solo – Imperial Cadet', 'Lando – Double or Nothing').",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "opere_en.json",
+  "it": "Obi-Wan – Il Fine di un Jedi",
+  "en_attuale": "Obi-Wan: A Jedi's Purpose",
+  "en_proposta": "Obi-Wan – A Jedi's Purpose",
+  "motivo": "Titolo ufficiale 'Star Wars: Obi-Wan — A Jedi's Purpose' (fonte Wookieepedia): il separatore è un trattino, non i due punti; coerente con le altre miniserie Marvel.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "opere_en.json",
+  "it": "Storie dall'Iperspazio – Qui-Gon Jinn",
+  "en_attuale": "Hyperspace Stories: Qui-Gon",
+  "en_proposta": "Hyperspace Stories – Qui-Gon",
+  "motivo": "Uniformare le graphic novel Dark Horse 'Hyperspace Stories': l'editore usa il trattino per tutte ('STAR WARS: HYPERSPACE STORIES--QUI-GON TPB', '--GRIEVOUS', '--Tides of Terror'), e le voci 'Tides of Terror' e 'Codebreaker' qui usano già ' – '.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "opere_en.json",
+  "it": "Star Wars: Storie dall'Iperspazio – Grievous",
+  "en_attuale": "Hyperspace Stories: Grievous",
+  "en_proposta": "Hyperspace Stories – Grievous",
+  "motivo": "Come sopra: titolo Dark Horse 'STAR WARS: HYPERSPACE STORIES--GRIEVOUS TPB'; uniforma a 'Hyperspace Stories – Tides of Terror' / '– Codebreaker'.",
+  "gravita": "miglioramento"
+ }
+]

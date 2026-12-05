@@ -1,0 +1,2221 @@
+[
+ {
+  "it": "Orlo Esterno",
+  "en": "Outer Rim",
+  "certezza": "alta",
+  "fonte": "Outer Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Intermedio",
+  "en": "Mid Rim",
+  "certezza": "alta",
+  "fonte": "Mid Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Regione di Espansione",
+  "en": "Expansion Region",
+  "certezza": "alta",
+  "fonte": "Expansion Region",
+  "nota": ""
+ },
+ {
+  "it": "Mondi del Nucleo",
+  "en": "Core Worlds",
+  "certezza": "alta",
+  "fonte": "Core Worlds",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Interno",
+  "en": "Inner Rim",
+  "certezza": "alta",
+  "fonte": "Inner Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Regioni Ignote",
+  "en": "Unknown Regions",
+  "certezza": "alta",
+  "fonte": "Unknown Regions",
+  "nota": ""
+ },
+ {
+  "it": "Spazio Selvaggio",
+  "en": "Wild Space",
+  "certezza": "alta",
+  "fonte": "Wild Space",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Interno, The Slice",
+  "en": "Inner Rim, The Slice",
+  "certezza": "alta",
+  "fonte": "Inner Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Spazio Hutt",
+  "en": "Hutt Space",
+  "certezza": "alta",
+  "fonte": "Hutt Space",
+  "nota": ""
+ },
+ {
+  "it": "Nucleo Profondo",
+  "en": "Deep Core",
+  "certezza": "alta",
+  "fonte": "Deep Core",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana",
+  "en": "Corellian Trade Spine",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana",
+  "en": "Hydian Way",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (scalo Legends)",
+  "en": "Hydian Way (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Mondi del Nucleo, The Interior",
+  "en": "Core Worlds, The Interior",
+  "certezza": "alta",
+  "fonte": "Core Worlds",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus",
+  "en": "Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana",
+  "en": "Perlemian Trade Route",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Intermedio, The Slice",
+  "en": "Mid Rim, The Slice",
+  "certezza": "alta",
+  "fonte": "Mid Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Mondi di Cenere",
+  "en": "Ash Worlds",
+  "certezza": "alta",
+  "fonte": "Ash Worlds",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana",
+  "en": "Corellian Run",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Intermedio, New Territories",
+  "en": "Mid Rim, New Territories",
+  "certezza": "alta",
+  "fonte": "Mid Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana (scalo Legends)",
+  "en": "Perlemian Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Spazio Chiss",
+  "en": "Chiss Space",
+  "certezza": "alta",
+  "fonte": "Chiss Space",
+  "nota": ""
+ },
+ {
+  "it": "Mondi Sith",
+  "en": "Sith Worlds",
+  "certezza": "alta",
+  "fonte": "Sith Worlds",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Salin",
+  "en": "Salin Corridor",
+  "certezza": "alta",
+  "fonte": "Salin Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso Minos",
+  "en": "Minos Cluster",
+  "certezza": "alta",
+  "fonte": "Minos Cluster",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana (scalo Legends)",
+  "en": "Corellian Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana (scalo Legends)",
+  "en": "Corellian Trade Spine (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Rimma",
+  "en": "Rimma Trade Route",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Veragi",
+  "en": "Veragi Trade Route",
+  "certezza": "alta",
+  "fonte": "Veragi Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Non catalogato",
+  "en": "Uncatalogued",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "unnamed sector"
+ },
+ {
+  "it": "Regione di Espansione, The Slice",
+  "en": "Expansion Region, The Slice",
+  "certezza": "alta",
+  "fonte": "Expansion Region",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Esterno, New Territories",
+  "en": "Outer Rim, New Territories",
+  "certezza": "alta",
+  "fonte": "Outer Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Lipsec",
+  "en": "Lipsec Run",
+  "certezza": "alta",
+  "fonte": "Lipsec Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant",
+  "en": "Braxant Run",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta dei Cinque Veli",
+  "en": "Five Veils Route",
+  "certezza": "alta",
+  "fonte": "Five Veils Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta della Spezia di Llanic",
+  "en": "Llanic Spice Run",
+  "certezza": "alta",
+  "fonte": "Llanic Spice Run",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Interno, The Interior",
+  "en": "Inner Rim, The Interior",
+  "certezza": "alta",
+  "fonte": "Inner Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus (scalo Legends)",
+  "en": "Triellus Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Namadii (scalo Legends)",
+  "en": "Namadii Corridor (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Namadii Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri",
+  "en": "Nanth'ri Trade Route",
+  "certezza": "alta",
+  "fonte": "Nanth'ri Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Esterno, Western Reaches",
+  "en": "Outer Rim, Western Reaches",
+  "certezza": "alta",
+  "fonte": "Outer Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Rimma (scalo Legends)",
+  "en": "Rimma Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Nucleo Profondo, The Interior",
+  "en": "Deep Core, The Interior",
+  "certezza": "alta",
+  "fonte": "Deep Core",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso Tragan",
+  "en": "Tragan Cluster",
+  "certezza": "alta",
+  "fonte": "Tragan Cluster",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant (scalo Legends)",
+  "en": "Braxant Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Diramazione di Koda",
+  "en": "Koda Spur",
+  "certezza": "alta",
+  "fonte": "Koda Spur",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Intermedio, Western Reaches",
+  "en": "Mid Rim, Western Reaches",
+  "certezza": "alta",
+  "fonte": "Mid Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Intermedio, Trailing Sectors",
+  "en": "Mid Rim, Trailing Sectors",
+  "certezza": "alta",
+  "fonte": "Mid Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Esterno, The Slice",
+  "en": "Outer Rim, The Slice",
+  "certezza": "alta",
+  "fonte": "Outer Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa Hook",
+  "en": "Hook Nebula",
+  "certezza": "alta",
+  "fonte": "Hook Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Salin (scalo Legends)",
+  "en": "Salin Corridor (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Salin Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Namadii",
+  "en": "Namadii Corridor",
+  "certezza": "alta",
+  "fonte": "Namadii Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Regione di Espansione, The Interior",
+  "en": "Expansion Region, The Interior",
+  "certezza": "alta",
+  "fonte": "Expansion Region",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Commenor",
+  "en": "Commenor Run",
+  "certezza": "alta",
+  "fonte": "Commenor Run",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Interno, Trailing Sectors",
+  "en": "Inner Rim, Trailing Sectors",
+  "certezza": "alta",
+  "fonte": "Inner Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Regione di Espansione, Trailing Sectors",
+  "en": "Expansion Region, Trailing Sectors",
+  "certezza": "alta",
+  "fonte": "Expansion Region",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Intermedio, Regioni Ignote",
+  "en": "Mid Rim, Unknown Regions",
+  "certezza": "alta",
+  "fonte": "Mid Rim Territories; Unknown Regions",
+  "nota": ""
+ },
+ {
+  "it": "Spazio Hutt, The Slice",
+  "en": "Hutt Space, The Slice",
+  "certezza": "alta",
+  "fonte": "Hutt Space",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Mercantile di Manda",
+  "en": "Manda Merchant Route",
+  "certezza": "alta",
+  "fonte": "Manda Merchant Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Giju",
+  "en": "Giju Run",
+  "certezza": "alta",
+  "fonte": "Giju Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Trellen",
+  "en": "Trellen Trade Route",
+  "certezza": "alta",
+  "fonte": "Trellen Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Mercantile di Manda (scalo Legends)",
+  "en": "Manda Merchant Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Manda Merchant Route",
+  "nota": ""
+ },
+ {
+  "it": "Collegamenti del Moddell",
+  "en": "Moddell Links",
+  "certezza": "media",
+  "fonte": "Moddell sector",
+  "nota": "no Wookieepedia article: HOLOMAP grouping of the links in the Moddell sector (Vex, Trindello, Kuna systems); descriptive translation"
+ },
+ {
+  "it": "Grande Rotta Gran",
+  "en": "Great Gran Run",
+  "certezza": "alta",
+  "fonte": "Great Gran Run",
+  "nota": ""
+ },
+ {
+  "it": "Spazio Trianii",
+  "en": "Trianii Space",
+  "certezza": "alta",
+  "fonte": "Trianii Space",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Intermedio, The Interior",
+  "en": "Mid Rim, The Interior",
+  "certezza": "alta",
+  "fonte": "Mid Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Esterno, Trailing Sectors",
+  "en": "Outer Rim, Trailing Sectors",
+  "certezza": "alta",
+  "fonte": "Outer Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Quellor (scalo Legends)",
+  "en": "Quellor Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Quellor Run",
+  "nota": ""
+ },
+ {
+  "it": "Traccia di Bakura",
+  "en": "Bakura Trace",
+  "certezza": "alta",
+  "fonte": "Bakura Trace",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Kaaga",
+  "en": "Kaaga Run",
+  "certezza": "alta",
+  "fonte": "Kaaga Run",
+  "nota": ""
+ },
+ {
+  "it": "Grande Rotta Gran (scalo Legends)",
+  "en": "Great Gran Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Great Gran Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Caloria",
+  "en": "Caloria Run",
+  "certezza": "alta",
+  "fonte": "Caloria Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Calipsa",
+  "en": "Calipsa Run",
+  "certezza": "alta",
+  "fonte": "Calipsa Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Listehol",
+  "en": "Listehol Run",
+  "certezza": "alta",
+  "fonte": "Listehol Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Listehol (scalo Legends)",
+  "en": "Listehol Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Listehol Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Veragi (scalo Legends)",
+  "en": "Veragi Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Veragi Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Hollastin",
+  "en": "Hollastin Run",
+  "certezza": "alta",
+  "fonte": "Hollastin Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Leozi",
+  "en": "Leozi Route",
+  "certezza": "alta",
+  "fonte": "Leozi Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Lipsec (scalo Legends)",
+  "en": "Lipsec Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Lipsec Run",
+  "nota": ""
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk",
+  "en": "Great Kashyyyk Branch",
+  "certezza": "alta",
+  "fonte": "Great Kashyyyk Branch",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa Torch",
+  "en": "Torch Nebula",
+  "certezza": "alta",
+  "fonte": "Torch Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Rotta commerciale dell'Orlo Esterno",
+  "en": "Outer Rim trade route",
+  "certezza": "alta",
+  "fonte": "Outer Rim trade route",
+  "nota": "Garel–Lothal route (Rebels); lowercase as on Wookieepedia"
+ },
+ {
+  "it": "Nuon e Safyd",
+  "en": "Nuon e Safyd",
+  "certezza": "alta",
+  "fonte": "Nuon e Safyd sector",
+  "nota": "official name keeps \"e\""
+ },
+ {
+  "it": "Diramazione di Ilosian",
+  "en": "Ilosian Spur",
+  "certezza": "alta",
+  "fonte": "Ilosian Spur",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Quellor",
+  "en": "Quellor Run",
+  "certezza": "alta",
+  "fonte": "Quellor Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta delle Tre Ella",
+  "en": "Three Ellas Run",
+  "certezza": "alta",
+  "fonte": "Three Ellas Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Metellos (scalo Legends)",
+  "en": "Metellos Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Metellos Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Commenor (scalo Legends)",
+  "en": "Commenor Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Commenor Run",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Commerciale Ison",
+  "en": "Ison Trade Corridor",
+  "certezza": "alta",
+  "fonte": "Ison Trade Corridor",
+  "nota": "also known as Ison Corridor"
+ },
+ {
+  "it": "Rotta Cranan-Excarga",
+  "en": "Cranan-Excarga Route",
+  "certezza": "alta",
+  "fonte": "Cranan-Excarga Route",
+  "nota": ""
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana",
+  "en": "Procopian Shipping Lane",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane",
+  "nota": ""
+ },
+ {
+  "it": "Rotta dei Cinque Veli (scalo Legends)",
+  "en": "Five Veils Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Five Veils Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Randon (scalo Legends)",
+  "en": "Randon Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Randon Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Bothan",
+  "en": "Bothan Run",
+  "certezza": "alta",
+  "fonte": "Bothan Run",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin",
+  "en": "Shaltin Tunnels",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Sisar",
+  "en": "Sisar Run",
+  "certezza": "alta",
+  "fonte": "Sisar Run",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Interno, New Territories",
+  "en": "Inner Rim, New Territories",
+  "certezza": "alta",
+  "fonte": "Inner Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Durkteel Loop, Grande Ramo di Kashyyyk, Via della Notte, Rotta di Randon, Nightroad",
+  "en": "Durkteel Loop, Great Kashyyyk Branch, Nightroad, Randon Run, Nightroad",
+  "certezza": "alta",
+  "fonte": "Great Kashyyyk Branch; Nightroad; Randon Run",
+  "nota": "canon Kashyyyk route; where listed next to Legends \"Nightroad\" the English list repeats the name"
+ },
+ {
+  "it": "Rotta Commerciale Metellos",
+  "en": "Metellos Trade Route",
+  "certezza": "alta",
+  "fonte": "Metellos Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Nexus",
+  "en": "Nexus Route",
+  "certezza": "alta",
+  "fonte": "Nexus Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta della Spezia di Llanic (scalo Legends)",
+  "en": "Llanic Spice Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Llanic Spice Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant (tratto Legends)",
+  "en": "Braxant Run (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Commerciale Ison, Spina Commerciale Corelliana",
+  "en": "Ison Trade Corridor, Corellian Trade Spine",
+  "certezza": "alta",
+  "fonte": "Ison Trade Corridor; Corellian Trade Spine",
+  "nota": "also known as Ison Corridor"
+ },
+ {
+  "it": "Corridoio iperspaziale di Pijal",
+  "en": "Pijal Hyperspace Corridor",
+  "certezza": "alta",
+  "fonte": "Pijal Hyperspace Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk (scalo Legends)",
+  "en": "Great Kashyyyk Branch (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Great Kashyyyk Branch",
+  "nota": ""
+ },
+ {
+  "it": "Rotta dei Cinque Veli, Rotta della Spezia di Llanic",
+  "en": "Five Veils Route, Llanic Spice Run",
+  "certezza": "alta",
+  "fonte": "Five Veils Route; Llanic Spice Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri (scalo Legends)",
+  "en": "Nanth'ri Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Nanth'ri Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Byss, Carbonite Run, Koros Trunk Line",
+  "en": "Byss Run, Carbonite Run, Koros Trunk Line",
+  "certezza": "alta",
+  "fonte": "Byss Run",
+  "nota": ""
+ },
+ {
+  "it": "Enarc Run, Vecchia Rotta della Federazione dei Mercanti",
+  "en": "Enarc Run, Old Trade Federation Route",
+  "certezza": "alta",
+  "fonte": "Old Trade Federation Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Randon",
+  "en": "Randon Run",
+  "certezza": "alta",
+  "fonte": "Randon Run",
+  "nota": ""
+ },
+ {
+  "it": "Celanon Spur, Rotta di Braxant",
+  "en": "Celanon Spur, Braxant Run",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio del Vento di Morte",
+  "en": "Death Wind Corridor",
+  "certezza": "alta",
+  "fonte": "Death Wind Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Condotta del Santuario, Traccia di Bakura, Via di Ovise, Trindello-Endor Route",
+  "en": "Sanctuary Pipeline, Bakura Trace, Ovise Reach, Trindello-Endor Route",
+  "certezza": "alta",
+  "fonte": "Sanctuary Pipeline; Bakura Trace; Ovise Reach",
+  "nota": "hyperlane Endor–Zorbia–Trindello in the Moddell sector"
+ },
+ {
+  "it": "Rotta di Giju (scalo Legends)",
+  "en": "Giju Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Giju Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Houche (tratto Legends)",
+  "en": "Houche Run (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Houche Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Houche",
+  "en": "Houche Run",
+  "certezza": "alta",
+  "fonte": "Houche Run",
+  "nota": ""
+ },
+ {
+  "it": "Condotta del Santuario",
+  "en": "Sanctuary Pipeline",
+  "certezza": "alta",
+  "fonte": "Sanctuary Pipeline",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Houche, Collegamenti del Moddell",
+  "en": "Houche Run, Moddell Links",
+  "certezza": "media",
+  "fonte": "Houche Run; Moddell sector",
+  "nota": "no Wookieepedia article: HOLOMAP grouping of the links in the Moddell sector (Vex, Trindello, Kuna systems); descriptive translation"
+ },
+ {
+  "it": "Via di Ovise",
+  "en": "Ovise Reach",
+  "certezza": "alta",
+  "fonte": "Ovise Reach",
+  "nota": "hyperlane Endor–Zorbia–Trindello in the Moddell sector"
+ },
+ {
+  "it": "Rotta Commerciale Triellus, The Crystal Passage",
+  "en": "Triellus Trade Route, The Crystal Passage",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Mumble's Turnaround, Rotta Commerciale Triellus, The Crystal Passage (scalo Legends), Old Corellian Run",
+  "en": "Mumble's Turnaround, Triellus Trade Route, The Crystal Passage (Legends stop), Old Corellian Run",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Cranan-Excarga (tratto Legends)",
+  "en": "Cranan-Excarga Route (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Cranan-Excarga Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Shag Pabol",
+  "en": "Triellus Trade Route, Shag Pabol",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Iperrotta Gerrenthum–Eriadu, Iperrotta Karfeddion–Eriadu, Rotta Commerciale Rimma, Rotta di Lipsec, Via Hydiana",
+  "en": "Gerrenthum–Eriadu hyperlane, Karfeddion–Eriadu hyperlane, Rimma Trade Route, Lipsec Run, Hydian Way",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route; Lipsec Run; Hydian Way",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Byss, Rotta Nexus",
+  "en": "Byss Run, Nexus Route",
+  "certezza": "alta",
+  "fonte": "Byss Run; Nexus Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Desevran Trace",
+  "en": "Perlemian Trade Route, Desevran Trace",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Celanon Spur",
+  "en": "Hydian Way, Celanon Spur",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Spurs of Celanon",
+  "en": "Hydian Way (Legends stop), Spurs of Celanon",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Iperrotta Lo'Uran–Lythos",
+  "en": "Lo'Uran–Lythos hyperlane",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Listehol, Tunnel di Shaltin",
+  "en": "Listehol Run, Shaltin Tunnels",
+  "certezza": "alta",
+  "fonte": "Listehol Run; Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio del Vento di Morte, Mumble's Turnaround, Rotta Corelliana, Old Corellian Run",
+  "en": "Death Wind Corridor, Mumble's Turnaround, Corellian Run, Old Corellian Run",
+  "certezza": "alta",
+  "fonte": "Death Wind Corridor; Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Trellen (scalo Legends)",
+  "en": "Trellen Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Trellen Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Trition Trade Route",
+  "en": "Rimma Trade Route, Trition Trade Route",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Commerciale Ison, Incisor Sidestep, Spina Commerciale Corelliana",
+  "en": "Ison Trade Corridor, Incisor Sidestep, Corellian Trade Spine",
+  "certezza": "alta",
+  "fonte": "Ison Trade Corridor; Corellian Trade Spine",
+  "nota": "also known as Ison Corridor"
+ },
+ {
+  "it": "Mondi del Nucleo, New Territories",
+  "en": "Core Worlds, New Territories",
+  "certezza": "alta",
+  "fonte": "Core Worlds",
+  "nota": ""
+ },
+ {
+  "it": "Va di Gult",
+  "en": "Va di Gult",
+  "certezza": "alta",
+  "fonte": "Va di Gult sector",
+  "nota": "official name"
+ },
+ {
+  "it": "Condotta del Santuario, Incisor Sidestep, Rotta Commerciale Rimma",
+  "en": "Sanctuary Pipeline, Incisor Sidestep, Rimma Trade Route",
+  "certezza": "alta",
+  "fonte": "Sanctuary Pipeline; Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Freccia di Myto, Rotta Commerciale Veragi",
+  "en": "Myto's Arrow, Veragi Trade Route",
+  "certezza": "alta",
+  "fonte": "Myto's Arrow; Veragi Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends)",
+  "en": "Shaltin Tunnels (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Freccia di Myto (scalo Legends)",
+  "en": "Myto's Arrow (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Myto's Arrow",
+  "nota": ""
+ },
+ {
+  "it": "Pabol Sleheyron, Rotta di Kessel, Sanity Skip",
+  "en": "Pabol Sleheyron, Kessel Run, Sanity Skip",
+  "certezza": "alta",
+  "fonte": "Kessel Run",
+  "nota": ""
+ },
+ {
+  "it": "Pabol Sleheyron, Rotta Commerciale Triellus, Rotta di Kessel",
+  "en": "Pabol Sleheyron, Triellus Trade Route, Kessel Run",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route; Kessel Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Byss",
+  "en": "Byss Run",
+  "certezza": "alta",
+  "fonte": "Byss Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana, Spina Commerciale Corelliana",
+  "en": "Corellian Run, Corellian Trade Spine",
+  "certezza": "alta",
+  "fonte": "Corellian Run; Corellian Trade Spine",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, iperrotta Fedalle–Kuat",
+  "en": "Hydian Way, Fedalle–Kuat hyperlane",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Via Hydiana, Shwuy Exchange",
+  "en": "Hydian Way, Shwuy Exchange",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Rotta Commerciale Nanth'ri",
+  "en": "Hydian Way, Nanth'ri Trade Route",
+  "certezza": "alta",
+  "fonte": "Hydian Way; Nanth'ri Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana, Via Hydiana",
+  "en": "Corellian Run, Hydian Way",
+  "certezza": "alta",
+  "fonte": "Corellian Run; Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Enarc Run",
+  "en": "Hydian Way, Enarc Run",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Regione di Espansione, Regioni Ignote",
+  "en": "Expansion Region, Unknown Regions",
+  "certezza": "alta",
+  "fonte": "Expansion Region; Unknown Regions",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Biox Detour",
+  "en": "Hydian Way, Biox Detour",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Randon, Lesser Lantillian Route",
+  "en": "Randon Run, Lesser Lantillian Route",
+  "certezza": "alta",
+  "fonte": "Randon Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Rotta Commerciale Triellus",
+  "en": "Perlemian Trade Route, Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route; Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Cerean Reach, Grande Rotta Gran, Rotta Commerciale Spar",
+  "en": "Cerean Reach, Great Gran Run, Spar Trade Route",
+  "certezza": "alta",
+  "fonte": "Great Gran Run; Spar Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Biox Detour, Grande Rotta Gran",
+  "en": "Biox Detour, Great Gran Run",
+  "certezza": "alta",
+  "fonte": "Great Gran Run",
+  "nota": ""
+ },
+ {
+  "it": "Harrin–Milagro hyperlane, Rotta Commerciale Rimma",
+  "en": "Harrin–Milagro hyperlane, Rimma Trade Route",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Diramazione di Koda, Incrocio di Lutrillian, Cerean Reach, Iperrotta Lutrillia–Darlyn Boda, The Loop",
+  "en": "Koda Spur, Lutrillian Cross, Cerean Reach, Lutrillia–Darlyn Boda hyperlane, The Loop",
+  "certezza": "alta",
+  "fonte": "Koda Spur; Lutrillian Cross",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Overic Griplink, Rotta Commerciale Perlemiana",
+  "en": "Overic Griplink, Perlemian Trade Route",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Rotta Mercantile di Manda",
+  "en": "Triellus Trade Route, Manda Merchant Route",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route; Manda Merchant Route",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio del Vento di Morte, Mumble's Turnaround, Rotta Commerciale Triellus",
+  "en": "Death Wind Corridor, Mumble's Turnaround, Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Death Wind Corridor; Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Iperrotta Lianna–Jaminere, Rotta Commerciale Perlemiana, Tunnel di Shaltin",
+  "en": "Lianna–Jaminere hyperlane, Perlemian Trade Route, Shaltin Tunnels",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route; Shaltin Tunnels",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corridoio Salin, Via Hydiana",
+  "en": "Salin Corridor, Hydian Way",
+  "certezza": "alta",
+  "fonte": "Salin Corridor; Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Lipsec, Nothoiin Route",
+  "en": "Lipsec Run, Nothoiin Route",
+  "certezza": "alta",
+  "fonte": "Lipsec Run",
+  "nota": ""
+ },
+ {
+  "it": "Collegamento Shuldene–Mijos–Gerrenthum, Incrocio di Lutrillian, The Loop",
+  "en": "Shuldene–Mijos–Gerrenthum hyperlane, Lutrillian Cross, The Loop",
+  "certezza": "media",
+  "fonte": "Lutrillian Cross",
+  "nota": "unnamed link, Wookieepedia style for unnamed hyperlanes"
+ },
+ {
+  "it": "Lesser Lantillian Route, Diramazione di Ilosian",
+  "en": "Lesser Lantillian Route, Ilosian Spur",
+  "certezza": "alta",
+  "fonte": "Ilosian Spur",
+  "nota": ""
+ },
+ {
+  "it": "Diramazione di Ilosian (scalo Legends)",
+  "en": "Ilosian Spur (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Ilosian Spur",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Veragi (scalo Legends), Iperrotta Plesstil–Veragi",
+  "en": "Veragi Trade Route (Legends stop), Plesstil–Veragi hyperlane",
+  "certezza": "alta",
+  "fonte": "Veragi Trade Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta Commerciale Spar (scalo Legends)",
+  "en": "Spar Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Spar Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Spar, Rotta di Houche, Collegamenti del Moddell",
+  "en": "Spar Trade Route, Houche Run, Moddell Links",
+  "certezza": "media",
+  "fonte": "Spar Trade Route; Houche Run; Moddell sector",
+  "nota": "no Wookieepedia article: HOLOMAP grouping of the links in the Moddell sector (Vex, Trindello, Kuna systems); descriptive translation"
+ },
+ {
+  "it": "Rotta di Houche, Via di Ovise",
+  "en": "Houche Run, Ovise Reach",
+  "certezza": "alta",
+  "fonte": "Houche Run; Ovise Reach",
+  "nota": "hyperlane Endor–Zorbia–Trindello in the Moddell sector"
+ },
+ {
+  "it": "Burke's Trailing, Iperrotta Batuu–Ponemah, Rotta Commerciale Spar",
+  "en": "Burke's Trailing, Batuu–Ponemah hyperlane, Spar Trade Route",
+  "certezza": "alta",
+  "fonte": "Spar Trade Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Via di Ovise, Collegamenti del Moddell, Trindello-Endor Route",
+  "en": "Ovise Reach, Moddell Links, Trindello-Endor Route",
+  "certezza": "media",
+  "fonte": "Ovise Reach; Moddell sector",
+  "nota": "hyperlane Endor–Zorbia–Trindello in the Moddell sector; no Wookieepedia article: HOLOMAP grouping of the links in the Moddell sector (Vex, Trindello, Kuna systems); descriptive translation"
+ },
+ {
+  "it": "Collegamenti del Moddell, Iperrotta Vex–Firrerre",
+  "en": "Moddell Links, Vex–Firrerre hyperlane",
+  "certezza": "media",
+  "fonte": "Moddell sector",
+  "nota": "no Wookieepedia article: HOLOMAP grouping of the links in the Moddell sector (Vex, Trindello, Kuna systems); descriptive translation; unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Darkknell–New Cov hyperlane, Via Hydiana",
+  "en": "Darkknell–New Cov hyperlane, Hydian Way",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Rycar's Run",
+  "en": "Perlemian Trade Route, Rycar's Run",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Enarc Run",
+  "en": "Rimma Trade Route, Enarc Run",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Rotta Commerciale Trellen",
+  "en": "Hydian Way, Trellen Trade Route",
+  "certezza": "alta",
+  "fonte": "Hydian Way; Trellen Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana (scalo Legends), Old Corellian Run",
+  "en": "Corellian Run (Legends stop), Old Corellian Run",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana, Darkknell–New Cov hyperlane",
+  "en": "Corellian Run, Darkknell–New Cov hyperlane",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Rotta di Hollastin, Sy-Y",
+  "en": "Triellus Trade Route, Hollastin Run, Sy-Y",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route; Hollastin Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Hollastin, Iperrotta Unagin–Riileb",
+  "en": "Hollastin Run, Unagin–Riileb hyperlane",
+  "certezza": "alta",
+  "fonte": "Hollastin Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corridoio Salin, Rotta Commerciale Triellus",
+  "en": "Salin Corridor, Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Salin Corridor; Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Rotta Corelliana, Vaschean Way",
+  "en": "Triellus Trade Route, Corellian Run, Vaschean Way",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route; Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus (scalo Legends), Najiba Loop",
+  "en": "Triellus Trade Route (Legends stop), Najiba Loop",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Cranan-Excarga (scalo Legends)",
+  "en": "Cranan-Excarga Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Cranan-Excarga Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Cranan-Excarga, The Crystal Passage (scalo Legends)",
+  "en": "Cranan-Excarga Route, The Crystal Passage (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Cranan-Excarga Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus (scalo Legends), Trans Gulf Route",
+  "en": "Triellus Trade Route (Legends stop), Trans Gulf Route",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Cranan-Excarga (tratto Legends), Old Corellian Run",
+  "en": "Cranan-Excarga Route (Legends segment), Old Corellian Run",
+  "certezza": "alta",
+  "fonte": "Cranan-Excarga Route",
+  "nota": ""
+ },
+ {
+  "it": "Iperrotta Oseon–Junkfort Station, Lesser Lantillian Route, Rotta Commerciale Triellus",
+  "en": "Oseon–Junkfort Station hyperlane, Lesser Lantillian Route, Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corridoio Salin, Rotta di Sisar, Ac'fren Spur",
+  "en": "Salin Corridor, Sisar Run, Ac'fren Spur",
+  "certezza": "alta",
+  "fonte": "Salin Corridor; Sisar Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Sisar (scalo Legends)",
+  "en": "Sisar Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Sisar Run",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Harrin–Milagro hyperlane",
+  "en": "Corellian Trade Spine, Harrin–Milagro hyperlane",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine",
+  "nota": ""
+ },
+ {
+  "it": "Giblim Route, Minntooine Spur, Iperrotta Minntooine–Eridicon, Iperrotta Minntooine–Poseidenna, Rotta Commerciale Perlemiana",
+  "en": "Giblim Route, Minntooine Spur, Minntooine–Eridicon hyperlane, Minntooine–Poseidenna hyperlane, Perlemian Trade Route",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Shwuy Exchange, Corridoio Namadii",
+  "en": "Shwuy Exchange, Namadii Corridor",
+  "certezza": "alta",
+  "fonte": "Namadii Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Rotta di Leozi, Iperrotta Tumus–Javis",
+  "en": "Procopian Shipping Lane, Leozi Route, Tumus–Javis hyperlane",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane; Leozi Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Iperrotta Obelia–Neona",
+  "en": "Procopian Shipping Lane, Obelia–Neona hyperlane",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Calipsa, Iperrotta Riesa–Calipsa, Iperrotta Shifa–Calipsa, Iperrotta Calipsa–Aleron",
+  "en": "Calipsa Run, Riesa–Calipsa hyperlane, Shifa–Calipsa hyperlane, Calipsa–Aleron hyperlane",
+  "certezza": "alta",
+  "fonte": "Calipsa Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta delle Tre Ella, Iperrotta Doris–Dorella",
+  "en": "Three Ellas Run, Doris–Dorella hyperlane",
+  "certezza": "alta",
+  "fonte": "Three Ellas Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Rotta di Calipsa",
+  "en": "Procopian Shipping Lane, Calipsa Run",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane; Calipsa Run",
+  "nota": ""
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Iperrotta Nyssa–Lastelle",
+  "en": "Procopian Shipping Lane, Nyssa–Lastelle hyperlane",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Iperrotta Shella–Procopia, Iperrotta Procopia–Lynx",
+  "en": "Procopian Shipping Lane, Shella–Procopia hyperlane, Procopia–Lynx hyperlane",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Shapani Bypass",
+  "en": "Procopian Shipping Lane, Shapani Bypass",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane",
+  "nota": ""
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Rotta delle Tre Ella, Iperrotta Tavya–Jappe",
+  "en": "Procopian Shipping Lane, Three Ellas Run, Tavya–Jappe hyperlane",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane; Three Ellas Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana, Iperrotta Tumus–Blyte, Iperrotta Tumus–Javis",
+  "en": "Procopian Shipping Lane, Tumus–Blyte hyperlane, Tumus–Javis hyperlane",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta Corelliana, Herglic Alley",
+  "en": "Corellian Run, Herglic Alley",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Shipwrights' Trace",
+  "en": "Corellian Trade Spine, Shipwrights' Trace",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana (scalo Legends), Desevran Trace",
+  "en": "Perlemian Trade Route (Legends stop), Desevran Trace",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant, Iperrotta Garqi–Borosk",
+  "en": "Braxant Run, Garqi–Borosk hyperlane",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Braxant, Via Hydiana",
+  "en": "Braxant Run, Hydian Way",
+  "certezza": "alta",
+  "fonte": "Braxant Run; Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Harrin–Milagro hyperlane, Via Hydiana, Harrin Trade Corridor",
+  "en": "Harrin–Milagro hyperlane, Hydian Way, Harrin Trade Corridor",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant, Relgim Run",
+  "en": "Braxant Run, Relgim Run",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant (scalo Legends), Relgim Run",
+  "en": "Braxant Run (Legends stop), Relgim Run",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant (scalo Legends), Iperrotta Cezith–Venestria",
+  "en": "Braxant Run (Legends stop), Cezith–Venestria hyperlane",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Via Hydiana, Vaathkree Trade Corridor, Mandalorian Road",
+  "en": "Hydian Way, Vaathkree Trade Corridor, Mandalorian Road",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Junction-Tierell Loop",
+  "en": "Hydian Way, Junction-Tierell Loop",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Junction-Tierell Loop",
+  "en": "Hydian Way (Legends stop), Junction-Tierell Loop",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana (scalo Legends), Greater Cronese Arc",
+  "en": "Perlemian Trade Route (Legends stop), Greater Cronese Arc",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Xala–Cermau hyperlane, Traccia di Bakura",
+  "en": "Xala–Cermau hyperlane, Bakura Trace",
+  "certezza": "alta",
+  "fonte": "Bakura Trace",
+  "nota": ""
+ },
+ {
+  "it": "Ootmian Pabol, Pabol Sleheyron, Rotta di Randon, Trax Tube",
+  "en": "Ootmian Pabol, Pabol Sleheyron, Randon Run, Trax Tube",
+  "certezza": "alta",
+  "fonte": "Randon Run",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Iperrotta Lutrillia–Darlyn Boda",
+  "en": "Corellian Trade Spine, Lutrillia–Darlyn Boda hyperlane",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Collegamento Shuldene–Mijos–Gerrenthum, Iperrotta Gerrenthum–Eriadu, Spina Commerciale Corelliana",
+  "en": "Shuldene–Mijos–Gerrenthum hyperlane, Gerrenthum–Eriadu hyperlane, Corellian Trade Spine",
+  "certezza": "media",
+  "fonte": "Corellian Trade Spine",
+  "nota": "unnamed link, Wookieepedia style for unnamed hyperlanes; unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Corridoio Commerciale Ison",
+  "en": "Corellian Trade Spine, Ison Trade Corridor",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine; Ison Trade Corridor",
+  "nota": "also known as Ison Corridor"
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Iperrotta Burnin Konn–Ione",
+  "en": "Corellian Trade Spine, Burnin Konn–Ione hyperlane",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Lipsec, Spina Commerciale Corelliana",
+  "en": "Lipsec Run, Corellian Trade Spine",
+  "certezza": "alta",
+  "fonte": "Lipsec Run; Corellian Trade Spine",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Commerciale Ison (scalo Legends)",
+  "en": "Ison Trade Corridor (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Ison Trade Corridor",
+  "nota": "also known as Ison Corridor"
+ },
+ {
+  "it": "Corridoio Salin, Celanon Spur",
+  "en": "Salin Corridor, Celanon Spur",
+  "certezza": "alta",
+  "fonte": "Salin Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant, Iperrotta Bescane–Dubrillion",
+  "en": "Braxant Run, Bescane–Dubrillion hyperlane",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Braxant, Freccia di Myto, Iperrotta Dolis–Jaemus",
+  "en": "Braxant Run, Myto's Arrow, Dolis–Jaemus hyperlane",
+  "certezza": "alta",
+  "fonte": "Braxant Run; Myto's Arrow",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Entralla Route, Rotta di Braxant",
+  "en": "Entralla Route, Braxant Run",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Corsin Run",
+  "en": "Hydian Way (Legends stop), Corsin Run",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana, Gamor Run",
+  "en": "Corellian Run, Gamor Run",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana, Harrin–Milagro hyperlane",
+  "en": "Corellian Run, Harrin–Milagro hyperlane",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Lesser Lantillian Route, Corridoio Salin",
+  "en": "Lesser Lantillian Route, Salin Corridor",
+  "certezza": "alta",
+  "fonte": "Salin Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Veragi, Iperrotta Anx Minor–Gravlex Med",
+  "en": "Veragi Trade Route, Anx Minor–Gravlex Med hyperlane",
+  "certezza": "alta",
+  "fonte": "Veragi Trade Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Tunnel di Shaltin, Via Hydiana, Solenbaran Merchant Route, Tingel Route",
+  "en": "Shaltin Tunnels, Hydian Way, Solenbaran Merchant Route, Tingel Route",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels; Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends), Lucaya Cross",
+  "en": "Shaltin Tunnels (Legends stop), Lucaya Cross",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends), Solenbaran Merchant Route, Trianii Shunt, Etti Route Major, Tunnel di Shaltin (tratto Legends)",
+  "en": "Shaltin Tunnels (Legends stop), Solenbaran Merchant Route, Trianii Shunt, Etti Route Major, Shaltin Tunnels (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Trianii Shunt, Iperrotta Lo'Uran–Lythos",
+  "en": "Hydian Way (Legends stop), Trianii Shunt, Lo'Uran–Lythos hyperlane",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Authority Guardian Corridor",
+  "en": "Hydian Way (Legends stop), Authority Guardian Corridor",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Authority Guardian Corridor, Iperrotta Lo'Uran–Lythos",
+  "en": "Authority Guardian Corridor, Lo'Uran–Lythos hyperlane",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Intra-Sector Spur",
+  "en": "Hydian Way (Legends stop), Intra-Sector Spur",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin (tratto Legends), Iperrotta Perin–Brosi, Brosi–Ekibo hyperlane",
+  "en": "Shaltin Tunnels (Legends segment), Perin–Brosi hyperlane, Brosi–Ekibo hyperlane",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Authority Guardian Corridor, Tunnel di Shaltin (tratto Legends)",
+  "en": "Authority Guardian Corridor, Shaltin Tunnels (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Tunnel di Shaltin (tratto Legends)",
+  "en": "Hydian Way (Legends stop), Shaltin Tunnels (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Hydian Way; Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends), Tertiary Solenbaran",
+  "en": "Shaltin Tunnels (Legends stop), Tertiary Solenbaran",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin (scalo Legends), Authority Arc",
+  "en": "Shaltin Tunnels (Legends stop), Authority Arc",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Via Hydiana",
+  "en": "Corellian Trade Spine, Hydian Way",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine; Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Veragi, Iperrotta Bescane–Dubrillion",
+  "en": "Veragi Trade Route, Bescane–Dubrillion hyperlane",
+  "certezza": "alta",
+  "fonte": "Veragi Trade Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana (scalo Legends), Tion Trade Route",
+  "en": "Perlemian Trade Route (Legends stop), Tion Trade Route",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Iperrotta Sharlissia–Triton, Rotta Commerciale Rimma",
+  "en": "Sharlissia–Triton hyperlane, Rimma Trade Route",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Braxant, Rotta Commerciale Veragi",
+  "en": "Braxant Run, Veragi Trade Route",
+  "certezza": "alta",
+  "fonte": "Braxant Run; Veragi Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Karfeddion–Kriselist hyperlane",
+  "en": "Corellian Trade Spine, Karfeddion–Kriselist hyperlane",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Corridoio Salin",
+  "en": "Perlemian Trade Route, Salin Corridor",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route; Salin Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Shipwrights' Trace",
+  "en": "Hydian Way, Shipwrights' Trace",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Pabol Sleheyron, Rotta Commerciale Triellus",
+  "en": "Pabol Sleheyron, Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus, Rotta della Spezia di Llanic",
+  "en": "Triellus Trade Route, Llanic Spice Run",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route; Llanic Spice Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Bothan, Iperrotta Lannik–Leritor",
+  "en": "Bothan Run, Lannik–Leritor hyperlane",
+  "certezza": "alta",
+  "fonte": "Bothan Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Vaathkree Trade Corridor",
+  "en": "Perlemian Trade Route, Vaathkree Trade Corridor",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Iperrotta Dalna—Sump, Rotta di Lipsec",
+  "en": "Dalna–Sump hyperlane, Lipsec Run",
+  "certezza": "alta",
+  "fonte": "Lipsec Run",
+  "nota": "unnamed hyperlane, Wookieepedia style; em dash normalised to en dash"
+ },
+ {
+  "it": "Rotta dei Cinque Veli, Rotta Commerciale Triellus",
+  "en": "Five Veils Route, Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Five Veils Route; Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Rotta di Listehol",
+  "en": "Hydian Way, Listehol Run",
+  "certezza": "alta",
+  "fonte": "Hydian Way; Listehol Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri, Trax Tube",
+  "en": "Nanth'ri Trade Route, Trax Tube",
+  "certezza": "alta",
+  "fonte": "Nanth'ri Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Salin, Rotta Commerciale Veragi",
+  "en": "Salin Corridor, Veragi Trade Route",
+  "certezza": "alta",
+  "fonte": "Salin Corridor; Veragi Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (scalo Legends), Mandalorian Road",
+  "en": "Hydian Way (Legends stop), Mandalorian Road",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "rotta iperspaziale Metellos-Ilum, Rotta Commerciale Metellos (scalo Legends)",
+  "en": "Metellos-Ilum hyperspace route, Metellos Trade Route (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Metellos-Ilum hyperspace route; Metellos Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Namadii, Iperrotta Rago–Keitum",
+  "en": "Namadii Corridor, Rago–Keitum hyperlane",
+  "certezza": "alta",
+  "fonte": "Namadii Corridor",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Kaaga (scalo Legends)",
+  "en": "Kaaga Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Kaaga Run",
+  "nota": ""
+ },
+ {
+  "it": "Pabol Sleheyron, Rotta di Sisar",
+  "en": "Pabol Sleheyron, Sisar Run",
+  "certezza": "alta",
+  "fonte": "Sisar Run",
+  "nota": ""
+ },
+ {
+  "it": "Gamor Run, Rotta di Hollastin, Rotta di Kaaga",
+  "en": "Gamor Run, Hollastin Run, Kaaga Run",
+  "certezza": "alta",
+  "fonte": "Hollastin Run; Kaaga Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Hollastin, Pando Spur",
+  "en": "Hollastin Run, Pando Spur",
+  "certezza": "alta",
+  "fonte": "Hollastin Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Sisar, Ac'fren Spur",
+  "en": "Sisar Run, Ac'fren Spur",
+  "certezza": "alta",
+  "fonte": "Sisar Run",
+  "nota": ""
+ },
+ {
+  "it": "Diramazione di Ilosian, Pabol Sleheyron",
+  "en": "Ilosian Spur, Pabol Sleheyron",
+  "certezza": "alta",
+  "fonte": "Ilosian Spur",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Hollastin (scalo Legends)",
+  "en": "Hollastin Run (Legends stop)",
+  "certezza": "alta",
+  "fonte": "Hollastin Run",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa di Kijimi",
+  "en": "Kijimi Nebula",
+  "certezza": "alta",
+  "fonte": "Kijimi Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Giju, Herglic Alley, Rotta Commerciale Rimma",
+  "en": "Giju Run, Herglic Alley, Rimma Trade Route",
+  "certezza": "alta",
+  "fonte": "Giju Run; Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri, Rotta di Quellor",
+  "en": "Nanth'ri Trade Route, Quellor Run",
+  "certezza": "alta",
+  "fonte": "Nanth'ri Trade Route; Quellor Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Caloria, Corsia di Navigazione Procopiana",
+  "en": "Caloria Run, Procopian Shipping Lane",
+  "certezza": "alta",
+  "fonte": "Caloria Run; Procopian Shipping Lane",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Rotta Commerciale Rimma",
+  "en": "Corellian Trade Spine, Rimma Trade Route",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine; Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana, Grande Rotta Gran",
+  "en": "Corellian Trade Spine, Great Gran Run",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine; Great Gran Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri, Ootmian Pabol",
+  "en": "Nanth'ri Trade Route, Ootmian Pabol",
+  "certezza": "alta",
+  "fonte": "Nanth'ri Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Shipwrights' Trace, Rotta Corelliana",
+  "en": "Shipwrights' Trace, Corellian Run",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Darkknell–New Cov hyperlane, Enarc Run, Rotta Commerciale Triellus",
+  "en": "Darkknell–New Cov hyperlane, Enarc Run, Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Iperrotta Bothawui–Daalang, Gamor Run, Trax Tube, Rotta di Bothan",
+  "en": "Bothawui–Daalang hyperlane, Gamor Run, Trax Tube, Bothan Run",
+  "certezza": "alta",
+  "fonte": "Bothan Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Un'iperrotta, Rotta Commerciale Perlemiana",
+  "en": "A hyperlane, Perlemian Trade Route",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": "unnamed hyperlane"
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Rotta di Randon",
+  "en": "Perlemian Trade Route, Randon Run",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route; Randon Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta mercantile di Manda, Iperrotta Manda–Mon Gazza, Rotta Mercantile di Manda",
+  "en": "Manda Merchant Route, Manda–Mon Gazza hyperlane, Manda Merchant Route",
+  "certezza": "alta",
+  "fonte": "Manda Merchant Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta mercantile di Manda, Rotta Mercantile di Manda",
+  "en": "Manda Merchant Route, Manda Merchant Route",
+  "certezza": "alta",
+  "fonte": "Manda Merchant Route",
+  "nota": ""
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk, Lesser Lantillian Route",
+  "en": "Great Kashyyyk Branch, Lesser Lantillian Route",
+  "certezza": "alta",
+  "fonte": "Great Kashyyyk Branch",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Commenor, Via Hydiana, Rotta Commerciale Perlemiana",
+  "en": "Commenor Run, Hydian Way, Perlemian Trade Route",
+  "certezza": "alta",
+  "fonte": "Commenor Run; Hydian Way; Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana, Rotta Commerciale Perlemiana",
+  "en": "Hydian Way, Perlemian Trade Route",
+  "certezza": "alta",
+  "fonte": "Hydian Way; Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana, Rotta Commerciale Metellos, Corridoio Namadii, Rotta Nexus, Rotta Commerciale Perlemiana, Koros Trunk Line",
+  "en": "Corellian Run, Metellos Trade Route, Namadii Corridor, Nexus Route, Perlemian Trade Route, Koros Trunk Line",
+  "certezza": "alta",
+  "fonte": "Corellian Run; Metellos Trade Route; Namadii Corridor; Nexus Route; Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana, Koros Trunk Line, Rotta Commerciale Metellos, Corridoio Namadii, Rotta Nexus, Rotta Commerciale Perlemiana, Stassia Alley",
+  "en": "Corellian Run, Koros Trunk Line, Metellos Trade Route, Namadii Corridor, Nexus Route, Perlemian Trade Route, Stassia Alley",
+  "certezza": "alta",
+  "fonte": "Corellian Run; Metellos Trade Route; Namadii Corridor; Nexus Route; Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (tra Brentaal e Fedalle)",
+  "en": "Hydian Way (between Brentaal and Fedalle)",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Rotta Nexus",
+  "en": "Rimma Trade Route, Nexus Route",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route; Nexus Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Deviazione Shapani, Rotta Nexus",
+  "en": "Rimma Trade Route, Shapani Bypass, Nexus Route",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route; Shapani Bypass; Nexus Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Commenor, Rotta di Quellor, Rotta Commerciale Trellen, Iperrotta Fedalle–Kuat",
+  "en": "Commenor Run, Quellor Run, Trellen Trade Route, Fedalle–Kuat hyperlane",
+  "certezza": "alta",
+  "fonte": "Commenor Run; Quellor Run; Trellen Trade Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta di Commenor, Rotta di Quellor, Rotta Commerciale Trellen",
+  "en": "Commenor Run, Quellor Run, Trellen Trade Route",
+  "certezza": "alta",
+  "fonte": "Commenor Run; Quellor Run; Trellen Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Rimma, Deviazione Shapani",
+  "en": "Rimma Trade Route, Shapani Bypass",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route; Shapani Bypass",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana, Hapan Spine",
+  "en": "Perlemian Trade Route, Hapan Spine",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana (nelle vicinanze)",
+  "en": "Hydian Way (nearby)",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk, Rotta Commerciale Trellen, Lesser Lantillian Route",
+  "en": "Great Kashyyyk Branch, Trellen Trade Route, Lesser Lantillian Route",
+  "certezza": "alta",
+  "fonte": "Great Kashyyyk Branch; Trellen Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Namadii, Celanon Spur",
+  "en": "Namadii Corridor, Celanon Spur",
+  "certezza": "alta",
+  "fonte": "Namadii Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Ordo",
+  "en": "Ordo Moon",
+  "certezza": "alta",
+  "fonte": "Ordo Moon",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Bothan, Iperrotta Bothawui–Druckenwell, Rotta di Kaaga, Rotta Mercantile di Manda",
+  "en": "Bothan Run, Bothawui–Druckenwell hyperlane, Kaaga Run, Manda Merchant Route",
+  "certezza": "alta",
+  "fonte": "Bothan Run; Kaaga Run; Manda Merchant Route",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta Corelliana, Iperrotta Bothawui–Druckenwell",
+  "en": "Corellian Run, Bothawui–Druckenwell hyperlane",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Rotta Corelliana, Rotta della Spezia di Llanic, Iperrotta Manda–Mon Gazza, Old Corellian Run",
+  "en": "Corellian Run, Llanic Spice Run, Manda–Mon Gazza hyperlane, Old Corellian Run",
+  "certezza": "alta",
+  "fonte": "Corellian Run; Llanic Spice Run",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Corellian Run, Rotta della Spezia di Llanic, Manda–Mon Gazza hyperlane",
+  "en": "Corellian Run, Llanic Spice Run, Manda–Mon Gazza hyperlane",
+  "certezza": "alta",
+  "fonte": "Llanic Spice Run",
+  "nota": ""
+ },
+ {
+  "it": "Ilum / Base Starkiller",
+  "en": "Ilum / Starkiller Base",
+  "certezza": "alta",
+  "fonte": "Starkiller Base",
+  "nota": ""
+ },
+ {
+  "it": "Spazio Selvaggio, Regioni Ignote",
+  "en": "Wild Space, Unknown Regions",
+  "certezza": "alta",
+  "fonte": "Wild Space; Unknown Regions",
+  "nota": ""
+ },
+ {
+  "it": "Abisso di Koboh",
+  "en": "Koboh Abyss",
+  "certezza": "alta",
+  "fonte": "Koboh Abyss",
+  "nota": ""
+ },
+ {
+  "it": "Del Zennis",
+  "en": "Del Zennis",
+  "certezza": "alta",
+  "fonte": "Del Zennis system",
+  "nota": "official name"
+ },
+ {
+  "it": "Incrocio di Lutrillian",
+  "en": "Lutrillian Cross",
+  "certezza": "alta",
+  "fonte": "Lutrillian Cross",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Spar",
+  "en": "Spar Trade Route",
+  "certezza": "alta",
+  "fonte": "Spar Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Freccia di Myto",
+  "en": "Myto's Arrow",
+  "certezza": "alta",
+  "fonte": "Myto's Arrow",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Kessel",
+  "en": "Kessel Run",
+  "certezza": "alta",
+  "fonte": "Kessel Run",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin (tratto Legends)",
+  "en": "Shaltin Tunnels (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Colonie",
+  "en": "Colonies",
+  "certezza": "alta",
+  "fonte": "Colonies",
+  "nota": ""
+ }
+]

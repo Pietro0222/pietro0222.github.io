@@ -709,7 +709,7 @@
  {
   "id": 102,
   "it": "Battaglie dell'era imperiale",
-  "en": "Battles of the Imperial Era",
+  "en": "Battles of the Imperial era",
   "skip": false,
   "nota": "aria-label"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": 191,
   "it": "Mondi del Primo Ordine: prima di Hosnian Prime quelli della guerra fredda, poi tutti quelli noti",
-  "en": "First Order worlds: cold war worlds before Hosnian Prime, then all known worlds",
+  "en": "First Order worlds: Cold War worlds before Hosnian Prime, then all known worlds",
   "skip": false,
   "nota": " | revisore: 'the cold war ones' / 'all known ones' is clumsy UI English."
  },
@@ -1479,7 +1479,7 @@
  {
   "id": 212,
   "it": "Orlo Esterno",
-  "en": "Outer Rim Territories",
+  "en": "Outer Rim",
   "skip": false,
   "nota": "region name in card location line"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": 222,
   "it": "Primo Ordine nella guerra fredda (29–34 ABY): i settori dei mondi che si staccarono dalla Nuova Repubblica per unirsi a lui",
-  "en": "First Order in the cold war (29–34 ABY): sectors of the worlds that broke away from the New Republic to join it",
+  "en": "First Order during the Cold War (29–34 ABY): sectors of the worlds that broke away from the New Republic to join it",
   "skip": false,
   "nota": ""
  },
@@ -2739,7 +2739,7 @@
  {
   "id": 392,
   "it": "Annesso: mondi e settori membri, ammessi o allineati alla Repubblica",
-  "en": "Annexed: member worlds and sectors admitted to or aligned with the Republic",
+  "en": "Joined: member worlds and sectors admitted to or aligned with the Republic",
   "skip": false,
   "nota": "aggiunta dopo la revisione"
  },

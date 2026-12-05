@@ -1,0 +1,3712 @@
+[
+ {
+  "it": "Battaglia di Kashyyyk",
+  "en": "Battle of Kashyyyk",
+  "certezza": "alta",
+  "fonte": "Battle of Kashyyyk",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Felucia",
+  "en": "Battle of Felucia",
+  "certezza": "alta",
+  "fonte": "Battle of Felucia (Outer Rim Sieges)",
+  "nota": "Disambiguator '(Outer Rim Sieges)' dropped."
+ },
+ {
+  "it": "Battaglia di Malastare",
+  "en": "Battle of Malastare",
+  "certezza": "alta",
+  "fonte": "Battle of Malastare",
+  "nota": "Two Wookieepedia articles share this name (Clone Wars; Galactic Civil War, 'Battle of Malastare (Galactic Civil War)'); same English name for both."
+ },
+ {
+  "it": "Battaglia di Utapau",
+  "en": "Battle of Utapau",
+  "certezza": "alta",
+  "fonte": "Battle of Utapau",
+  "nota": ""
+ },
+ {
+  "it": "Quarta battaglia di Mygeeto",
+  "en": "Fourth Battle of Mygeeto",
+  "certezza": "alta",
+  "fonte": "Fourth Battle of Mygeeto",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Kaller",
+  "en": "Battle of Kaller",
+  "certezza": "alta",
+  "fonte": "Battle of Kaller",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Castilon",
+  "en": "Battle of Castilon",
+  "certezza": "media",
+  "fonte": "Battle of Castilon",
+  "nota": "Two articles: 'Battle of Castilon' (34 ABY) and 'Battle at Castilon' (4 ABY); used 'Battle of Castilon' to match 'Battaglia di'."
+ },
+ {
+  "it": "Liberazione di Kashyyyk",
+  "en": "Liberation of Kashyyyk",
+  "certezza": "media",
+  "fonte": "Liberation of Kashyyyk",
+  "nota": "Two articles: 'Liberation of Kashyyyk' (GCW, New Republic) and 'Liberation on Kashyyyk' (Cal Kestis mission); used the former."
+ },
+ {
+  "it": "Battaglia contro i Benathy",
+  "en": "Battle against the Benathy",
+  "certezza": "alta",
+  "fonte": "Battle against the Benathy",
+  "nota": "Two articles (Imperial era; First Order 'Battle against the Benathy (First Order)'); same English name for both."
+ },
+ {
+  "it": "Guerra fra Eiram ed E'ronoh",
+  "en": "Eiram and E'ronoh War",
+  "certezza": "alta",
+  "fonte": "Eiram and E'ronoh War",
+  "nota": ""
+ },
+ {
+  "it": "Distruzione dello Starlight Beacon",
+  "en": "Destruction of Starlight Beacon",
+  "certezza": "alta",
+  "fonte": "Destruction of Starlight Beacon",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Jedha",
+  "en": "Battle of Jedha",
+  "certezza": "alta",
+  "fonte": "Battle of Jedha",
+  "nota": ""
+ },
+ {
+  "it": "Notte del Dolore",
+  "en": "Night of Sorrow",
+  "certezza": "alta",
+  "fonte": "Night of Sorrow",
+  "nota": ""
+ },
+ {
+  "it": "Grande Disastro Iperspaziale",
+  "en": "Great Hyperspace Disaster",
+  "certezza": "alta",
+  "fonte": "Great Hyperspace Disaster",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Kur",
+  "en": "Battle of Kur",
+  "certezza": "alta",
+  "fonte": "Battle of Kur",
+  "nota": ""
+ },
+ {
+  "it": "Atrocità di Valo",
+  "en": "Valo Atrocity",
+  "certezza": "alta",
+  "fonte": "Valo Atrocity",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Eriadu",
+  "en": "Battle of Eriadu",
+  "certezza": "alta",
+  "fonte": "Battle of Eriadu",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla raffineria di Storm Basin",
+  "en": "Attack on the Storm Basin refinery",
+  "certezza": "alta",
+  "fonte": "Attack on the Storm Basin refinery",
+  "nota": ""
+ },
+ {
+  "it": "Attacchi a Kachirho",
+  "en": "Attacks on Kachirho",
+  "certezza": "alta",
+  "fonte": "Attacks on Kachirho",
+  "nota": ""
+ },
+ {
+  "it": "Incursione nel laboratorio di Nuvo Vindi",
+  "en": "Raid on Nuvo Vindi's laboratory",
+  "certezza": "alta",
+  "fonte": "Raid on Nuvo Vindi's laboratory",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Naboo",
+  "en": "Skirmish on Naboo",
+  "certezza": "alta",
+  "fonte": "Skirmish on Naboo",
+  "nota": ""
+ },
+ {
+  "it": "Incursione al palazzo di Ziro",
+  "en": "Raid on Ziro's Palace",
+  "certezza": "alta",
+  "fonte": "Raid on Ziro's Palace",
+  "nota": ""
+ },
+ {
+  "it": "Attentato alla rete elettrica centrale di Coruscant",
+  "en": "Bombing of Coruscant's central power distribution grid",
+  "certezza": "alta",
+  "fonte": "Bombing of Coruscant's central power distribution grid",
+  "nota": ""
+ },
+ {
+  "it": "Attentato al Tempio Jedi",
+  "en": "Bombing at the Jedi Temple",
+  "certezza": "alta",
+  "fonte": "Bombing at the Jedi Temple",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Coruscant",
+  "en": "Battle of Coruscant",
+  "certezza": "alta",
+  "fonte": "Battle of Coruscant",
+  "nota": ""
+ },
+ {
+  "it": "Attacco ad Aargonar",
+  "en": "Attack on Aargonar",
+  "certezza": "alta",
+  "fonte": "Attack on Aargonar",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Akiva",
+  "en": "Battle of Akiva",
+  "certezza": "alta",
+  "fonte": "Battle of Akiva",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Agamar",
+  "en": "Battle of Agamar",
+  "certezza": "alta",
+  "fonte": "Battle of Agamar (Clone Wars)",
+  "nota": "Disambiguator '(Clone Wars)' dropped."
+ },
+ {
+  "it": "Battaglia della stazione Arkax",
+  "en": "Battle on Arkax Station",
+  "certezza": "alta",
+  "fonte": "Battle on Arkax Station",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia del ponte di Abrion",
+  "en": "Battle of Abrion Bridge",
+  "certezza": "alta",
+  "fonte": "Battle of Abrion Bridge",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Alamass",
+  "en": "Battle of Alamass",
+  "certezza": "alta",
+  "fonte": "Battle of Alamass",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Antine",
+  "en": "Battle of Antine",
+  "certezza": "alta",
+  "fonte": "Battle of Antine",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Amaltanna",
+  "en": "Battle of Amaltanna",
+  "certezza": "alta",
+  "fonte": "Battle of Amaltanna",
+  "nota": ""
+ },
+ {
+  "it": "Attacco ad Atraken",
+  "en": "Attack on Atraken",
+  "certezza": "alta",
+  "fonte": "Attack on Atraken",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata su Orinda",
+  "en": "Ambush on Orinda",
+  "certezza": "alta",
+  "fonte": "Ambush on Orinda",
+  "nota": ""
+ },
+ {
+  "it": "Conquista di Cato Neimoidia",
+  "en": "Conquest of Cato Neimoidia",
+  "certezza": "alta",
+  "fonte": "Conquest of Cato Neimoidia",
+  "nota": ""
+ },
+ {
+  "it": "Difesa di Cato Neimoidia",
+  "en": "Defense of Cato Neimoidia",
+  "certezza": "alta",
+  "fonte": "Defense of Cato Neimoidia",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Cato Neimoidia",
+  "en": "Assault on Cato Neimoidia",
+  "certezza": "alta",
+  "fonte": "Assault on Cato Neimoidia",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Cato Neimoidia",
+  "en": "Battle of Cato Neimoidia",
+  "certezza": "alta",
+  "fonte": "Battle of Cato Neimoidia",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Devaron",
+  "en": "Battle of Devaron",
+  "certezza": "alta",
+  "fonte": "Battle of Devaron",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Christophsis",
+  "en": "Battle of Christophsis",
+  "certezza": "alta",
+  "fonte": "Battle of Christophsis",
+  "nota": ""
+ },
+ {
+  "it": "Seconda battaglia di Christophsis",
+  "en": "Second battle of Christophsis",
+  "certezza": "alta",
+  "fonte": "Second battle of Christophsis",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a bordo della Coronet",
+  "en": "Skirmish aboard the Coronet",
+  "certezza": "alta",
+  "fonte": "Skirmish aboard the Coronet",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Mimban",
+  "en": "Battle of Mimban",
+  "certezza": "alta",
+  "fonte": "Battle of Mimban",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia della Nebulosa Crombach",
+  "en": "Battle of Crombach Nebula",
+  "certezza": "alta",
+  "fonte": "Battle of Crombach Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Caliban",
+  "en": "Battle on Caliban",
+  "certezza": "alta",
+  "fonte": "Battle on Caliban",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Bracca",
+  "en": "Strike on Bracca",
+  "certezza": "alta",
+  "fonte": "Strike on Bracca",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Celes IV",
+  "en": "Battle of Celes IV",
+  "certezza": "alta",
+  "fonte": "Battle of Celes IV",
+  "nota": ""
+ },
+ {
+  "it": "Difesa di Dantooine",
+  "en": "Defense of Dantooine",
+  "certezza": "alta",
+  "fonte": "Defense of Dantooine",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Falleen",
+  "en": "Battle of Falleen",
+  "certezza": "alta",
+  "fonte": "Battle of Falleen",
+  "nota": ""
+ },
+ {
+  "it": "Invasione di Florrum",
+  "en": "Invasion of Florrum",
+  "certezza": "alta",
+  "fonte": "Invasion of Florrum",
+  "nota": ""
+ },
+ {
+  "it": "Scontro presso Dorin",
+  "en": "Engagement near Dorin",
+  "certezza": "alta",
+  "fonte": "Engagement near Dorin",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Saleucami",
+  "en": "Battle of Saleucami",
+  "certezza": "alta",
+  "fonte": "Battle of Saleucami",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Saleucami",
+  "en": "Siege of Saleucami",
+  "certezza": "alta",
+  "fonte": "Siege of Saleucami",
+  "nota": ""
+ },
+ {
+  "it": "Prima battaglia di Felucia",
+  "en": "First Battle of Felucia",
+  "certezza": "alta",
+  "fonte": "First Battle of Felucia",
+  "nota": ""
+ },
+ {
+  "it": "Distruzione della stazione medica di Felucia",
+  "en": "Destruction of the Felucia medical station",
+  "certezza": "alta",
+  "fonte": "Destruction of the Felucia medical station",
+  "nota": ""
+ },
+ {
+  "it": "Seconda battaglia di Felucia",
+  "en": "Second Battle of Felucia",
+  "certezza": "alta",
+  "fonte": "Second Battle of Felucia",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Devalok",
+  "en": "Siege of Devalok",
+  "certezza": "alta",
+  "fonte": "Siege of Devalok",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata su Ilum",
+  "en": "Ambush at Ilum",
+  "certezza": "alta",
+  "fonte": "Ambush at Ilum",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Kamino",
+  "en": "Battle of Kamino",
+  "certezza": "alta",
+  "fonte": "Battle of Kamino",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Kamino (Kit Fisto)",
+  "en": "Battle of Kamino (Kit Fisto)",
+  "certezza": "alta",
+  "fonte": "Battle of Kamino (Kit Fisto)",
+  "nota": "Parenthesis kept: distinguishes from 'Battle of Kamino'; Italian also has it."
+ },
+ {
+  "it": "Prima battaglia di Geonosis",
+  "en": "First Battle of Geonosis",
+  "certezza": "alta",
+  "fonte": "First Battle of Geonosis",
+  "nota": ""
+ },
+ {
+  "it": "Seconda battaglia di Geonosis",
+  "en": "Second Battle of Geonosis",
+  "certezza": "alta",
+  "fonte": "Second Battle of Geonosis",
+  "nota": ""
+ },
+ {
+  "it": "Terza battaglia di Geonosis",
+  "en": "Third Battle of Geonosis",
+  "certezza": "alta",
+  "fonte": "Third Battle of Geonosis",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta su Geonosis",
+  "en": "Uprising on Geonosis",
+  "certezza": "alta",
+  "fonte": "Uprising on Geonosis",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Kadavo",
+  "en": "Battle of Kadavo",
+  "certezza": "alta",
+  "fonte": "Battle of Kadavo",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Haruun Kal",
+  "en": "Battle of Haruun Kal",
+  "certezza": "alta",
+  "fonte": "Battle of Haruun Kal",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Kardoa",
+  "en": "Skirmish on Kardoa",
+  "certezza": "alta",
+  "fonte": "Skirmish on Kardoa",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Grange",
+  "en": "Siege of Grange",
+  "certezza": "alta",
+  "fonte": "Siege of Grange",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Hypori",
+  "en": "Battle of Hypori",
+  "certezza": "alta",
+  "fonte": "Battle of Hypori",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Horain",
+  "en": "Battle of Horain",
+  "certezza": "alta",
+  "fonte": "Battle of Horain",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Hisseen",
+  "en": "Siege of Hisseen",
+  "certezza": "alta",
+  "fonte": "Siege of Hisseen",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Hebekrr Minor",
+  "en": "Siege on Hebekrr Minor",
+  "certezza": "alta",
+  "fonte": "Siege on Hebekrr Minor",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di Humbarine",
+  "en": "Bombardment of Humbarine",
+  "certezza": "alta",
+  "fonte": "Bombardment of Humbarine",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Hanna City",
+  "en": "Attack on Hanna City",
+  "certezza": "alta",
+  "fonte": "Attack on Hanna City",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Sullust",
+  "en": "Battle of Sullust",
+  "certezza": "alta",
+  "fonte": "Battle of Sullust",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Mon Cala",
+  "en": "Battle of Mon Cala",
+  "certezza": "alta",
+  "fonte": "Battle of Mon Cala",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Metalorn",
+  "en": "Battle on Metalorn",
+  "certezza": "alta",
+  "fonte": "Battle on Metalorn",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Kiros",
+  "en": "Battle on Kiros",
+  "certezza": "alta",
+  "fonte": "Battle on Kiros",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Murkhana",
+  "en": "Battle of Murkhana",
+  "certezza": "alta",
+  "fonte": "Battle of Murkhana",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di Murkhana",
+  "en": "Bombing of Murkhana",
+  "certezza": "alta",
+  "fonte": "Bombing of Murkhana",
+  "nota": ""
+ },
+ {
+  "it": "Difesa di Murkhana City",
+  "en": "Defense of Murkhana City",
+  "certezza": "alta",
+  "fonte": "Defense of Murkhana City",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Lola Sayu",
+  "en": "Battle of Lola Sayu",
+  "certezza": "alta",
+  "fonte": "Battle of Lola Sayu",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Khorm",
+  "en": "Battle of Khorm",
+  "certezza": "alta",
+  "fonte": "Battle of Khorm",
+  "nota": ""
+ },
+ {
+  "it": "Difesa di Maridun",
+  "en": "Defense of Maridun",
+  "certezza": "alta",
+  "fonte": "Defense of Maridun",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Mrinzebon",
+  "en": "Battle on Mrinzebon",
+  "certezza": "alta",
+  "fonte": "Battle on Mrinzebon",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Muunilinst",
+  "en": "Battle of Muunilinst",
+  "certezza": "alta",
+  "fonte": "Battle of Muunilinst",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Langston",
+  "en": "Attack on Langston",
+  "certezza": "alta",
+  "fonte": "Attack on Langston",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Vizsla Keep 09",
+  "en": "Assault on Vizsla Keep 09",
+  "certezza": "alta",
+  "fonte": "Assault on Vizsla Keep 09",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Orto Plutonia",
+  "en": "Skirmish on Orto Plutonia",
+  "certezza": "alta",
+  "fonte": "Skirmish on Orto Plutonia",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al settore S-29",
+  "en": "Attack on sector S-29",
+  "certezza": "alta",
+  "fonte": "Attack on sector S-29",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Onderon",
+  "en": "Siege at Onderon",
+  "certezza": "alta",
+  "fonte": "Siege at Onderon",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Nal Kapok",
+  "en": "Battle of Nal Kapok",
+  "certezza": "alta",
+  "fonte": "Battle of Nal Kapok",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Oktaro",
+  "en": "Skirmish on Oktaro",
+  "certezza": "alta",
+  "fonte": "Skirmish on Oktaro",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Parein II 4",
+  "en": "Battle of Parein II 4",
+  "certezza": "alta",
+  "fonte": "Battle of Parein II 4",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Olkrastrus IV",
+  "en": "Battle on Olkrastrus IV",
+  "certezza": "alta",
+  "fonte": "Battle on Olkrastrus IV",
+  "nota": ""
+ },
+ {
+  "it": "Incursione su Noomis Riga",
+  "en": "Incursion on Noomis Riga",
+  "certezza": "alta",
+  "fonte": "Incursion on Noomis Riga",
+  "nota": ""
+ },
+ {
+  "it": "Invasione di Ryloth",
+  "en": "Invasion of Ryloth",
+  "certezza": "alta",
+  "fonte": "Invasion of Ryloth",
+  "nota": ""
+ },
+ {
+  "it": "Caduta del blocco di Ryloth",
+  "en": "Fall of the Ryloth blockade",
+  "certezza": "alta",
+  "fonte": "Fall of the Ryloth blockade",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Nabat",
+  "en": "Attack on Nabat",
+  "certezza": "alta",
+  "fonte": "Attack on Nabat",
+  "nota": ""
+ },
+ {
+  "it": "Conquista del deserto di Jixuan",
+  "en": "Capture of the Jixuan desert",
+  "certezza": "alta",
+  "fonte": "Capture of the Jixuan desert",
+  "nota": ""
+ },
+ {
+  "it": "Scontro alle porte di Lessu",
+  "en": "Skirmish outside Lessu City",
+  "certezza": "alta",
+  "fonte": "Skirmish outside Lessu City",
+  "nota": ""
+ },
+ {
+  "it": "Campagna di bombardamenti incendiari su Ryloth",
+  "en": "Firebombing campaign on Ryloth",
+  "certezza": "alta",
+  "fonte": "Firebombing campaign on Ryloth",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Lessu",
+  "en": "Battle of Lessu",
+  "certezza": "alta",
+  "fonte": "Battle of Lessu",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Quell",
+  "en": "Battle of Quell",
+  "certezza": "alta",
+  "fonte": "Battle of Quell",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Ringo Vinda",
+  "en": "Battle of Ringo Vinda",
+  "certezza": "alta",
+  "fonte": "Battle of Ringo Vinda",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Sedratis",
+  "en": "Battle of Sedratis",
+  "certezza": "alta",
+  "fonte": "Battle of Sedratis",
+  "nota": ""
+ },
+ {
+  "it": "Difesa della stazione Rishi",
+  "en": "Defense of Rishi Station",
+  "certezza": "alta",
+  "fonte": "Defense of Rishi Station",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Rishi",
+  "en": "Battle of Rishi",
+  "certezza": "alta",
+  "fonte": "Battle of Rishi (Clone Wars)",
+  "nota": "Disambiguator '(Clone Wars)' dropped."
+ },
+ {
+  "it": "Battaglia di Patitite Pattuna",
+  "en": "Battle of Patitite Pattuna",
+  "certezza": "alta",
+  "fonte": "Battle of Patitite Pattuna",
+  "nota": ""
+ },
+ {
+  "it": "Invasione di Scipio",
+  "en": "Invasion of Scipio",
+  "certezza": "alta",
+  "fonte": "Invasion of Scipio",
+  "nota": ""
+ },
+ {
+  "it": "Incursione sulla stazione Skytop",
+  "en": "Raid on Skytop Station",
+  "certezza": "alta",
+  "fonte": "Raid on Skytop Station",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Ruusan",
+  "en": "Battle in the Ruusan system",
+  "certezza": "alta",
+  "fonte": "Battle in the Ruusan system",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Umbara",
+  "en": "Battle of Umbara",
+  "certezza": "alta",
+  "fonte": "Battle of Umbara",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Teth",
+  "en": "Battle of Teth",
+  "certezza": "alta",
+  "fonte": "Battle of Teth",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla Sentinel Flare",
+  "en": "Attack on the Sentinel Flare",
+  "certezza": "alta",
+  "fonte": "Attack on the Sentinel Flare",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Serolonis",
+  "en": "Battle of Serolonis",
+  "certezza": "alta",
+  "fonte": "Battle of Serolonis",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Vanqor",
+  "en": "Skirmish at Vanqor",
+  "certezza": "alta",
+  "fonte": "Skirmish at Vanqor",
+  "nota": ""
+ },
+ {
+  "it": "Distruzione della base d'ascolto di Vanqor",
+  "en": "Destruction of the Vanqor listening station",
+  "certezza": "alta",
+  "fonte": "Destruction of the Vanqor listening station",
+  "nota": ""
+ },
+ {
+  "it": "Battaglie di Xorrn",
+  "en": "Battle of Xorrn (Clone Wars)",
+  "certezza": "media",
+  "fonte": "Battle of Xorrn (Clone Wars)",
+  "nota": "Italian is plural ('Battaglie'); parenthesis kept to distinguish from 'Battle of Xorrn' (GCW)."
+ },
+ {
+  "it": "Bombardamento di Xorrn",
+  "en": "Bombardment of Xorrn",
+  "certezza": "alta",
+  "fonte": "Bombardment of Xorrn",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Wrea",
+  "en": "Siege on Wrea",
+  "certezza": "alta",
+  "fonte": "Siege on Wrea",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Abregado",
+  "en": "Battle of Abregado",
+  "certezza": "alta",
+  "fonte": "Battle of Abregado",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia della Nebulosa Kaliida",
+  "en": "Battle of the Kaliida Nebula",
+  "certezza": "alta",
+  "fonte": "Battle of the Kaliida Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia presso la Nebulosa Kaliida",
+  "en": "Battle near the Kaliida Nebula",
+  "certezza": "alta",
+  "fonte": "Battle near the Kaliida Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia del sistema Phu",
+  "en": "Battle of the Phu system",
+  "certezza": "alta",
+  "fonte": "Battle of the Phu system",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata sulla luna di Staggec",
+  "en": "Ambush on the moon of Staggec",
+  "certezza": "alta",
+  "fonte": "Ambush on the moon of Staggec",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata su Bursant",
+  "en": "Ambush on Bursant",
+  "certezza": "alta",
+  "fonte": "Ambush on Bursant",
+  "nota": ""
+ },
+ {
+  "it": "Terza battaglia di Mygeeto",
+  "en": "Third Battle of Mygeeto",
+  "certezza": "alta",
+  "fonte": "Third Battle of Mygeeto",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Boz Pity",
+  "en": "Siege of Boz Pity",
+  "certezza": "alta",
+  "fonte": "Siege of Boz Pity",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Anaxes",
+  "en": "Battle of Anaxes",
+  "certezza": "alta",
+  "fonte": "Battle of Anaxes",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Lokori",
+  "en": "Battle on Lokori",
+  "certezza": "alta",
+  "fonte": "Battle on Lokori",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Yerbana",
+  "en": "Battle of Yerbana",
+  "certezza": "alta",
+  "fonte": "Battle of Yerbana",
+  "nota": ""
+ },
+ {
+  "it": "Attacchi a Serenno",
+  "en": "Attacks on Serenno",
+  "certezza": "alta",
+  "fonte": "Attacks on Serenno",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Bothawui",
+  "en": "Battle of Bothawui",
+  "certezza": "alta",
+  "fonte": "Battle of Bothawui",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata alla Vulture's Claw",
+  "en": "Ambush on the Vulture's Claw",
+  "certezza": "alta",
+  "fonte": "Ambush on the Vulture's Claw",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Arantara",
+  "en": "Battle of Arantara",
+  "certezza": "alta",
+  "fonte": "Battle of Arantara",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Rugosa",
+  "en": "Battle of Rugosa",
+  "certezza": "alta",
+  "fonte": "Battle of Rugosa",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a un deposito d'armi separatista",
+  "en": "Assault on a Separatist weapons depot",
+  "certezza": "alta",
+  "fonte": "Assault on a Separatist weapons depot",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a bordo dell'Halcyon",
+  "en": "Skirmish on the Halcyon",
+  "certezza": "alta",
+  "fonte": "Skirmish on the Halcyon",
+  "nota": ""
+ },
+ {
+  "it": "Attacco all'avamposto Kassina",
+  "en": "Attack on the Kassina Outpost",
+  "certezza": "alta",
+  "fonte": "Attack on the Kassina Outpost",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia del Revelator",
+  "en": "Battle of the Revelator",
+  "certezza": "alta",
+  "fonte": "Battle of the Revelator",
+  "nota": ""
+ },
+ {
+  "it": "Ribellione su Akiva",
+  "en": "Rebellion on Akiva",
+  "certezza": "alta",
+  "fonte": "Rebellion on Akiva",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Arkanis",
+  "en": "Siege of Arkanis",
+  "certezza": "alta",
+  "fonte": "Siege of Arkanis",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Allst Prime",
+  "en": "Battle of Allst Prime",
+  "certezza": "alta",
+  "fonte": "Battle of Allst Prime",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a bordo della prigione Accresker",
+  "en": "Skirmish aboard Accresker Jail",
+  "certezza": "alta",
+  "fonte": "Skirmish aboard Accresker Jail",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Argai Minor",
+  "en": "Skirmish on Argai Minor",
+  "certezza": "alta",
+  "fonte": "Skirmish on Argai Minor",
+  "nota": ""
+ },
+ {
+  "it": "Ribellione di Andelm IV",
+  "en": "Rebellion on Andelm IV",
+  "certezza": "alta",
+  "fonte": "Rebellion on Andelm IV",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Altyr",
+  "en": "Battle in the Altyr system",
+  "certezza": "alta",
+  "fonte": "Battle in the Altyr system",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Cloud City",
+  "en": "Liberation of Cloud City",
+  "certezza": "alta",
+  "fonte": "Liberation of Cloud City",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Cawa City",
+  "en": "Battle of Cawa City",
+  "certezza": "alta",
+  "fonte": "Battle of Cawa City",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel cimitero di navi della Nebulosa Ringali",
+  "en": "Battle in the Ringali Nebula junkyard",
+  "certezza": "alta",
+  "fonte": "Battle in the Ringali Nebula junkyard",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Chandrila",
+  "en": "Attack on Chandrila",
+  "certezza": "alta",
+  "fonte": "Attack on Chandrila",
+  "nota": ""
+ },
+ {
+  "it": "Attacco degli Accoliti dell'Oltre a Chandrila",
+  "en": "Attack on Chandrila (Acolytes of the Beyond)",
+  "certezza": "alta",
+  "fonte": "Attack on Chandrila (Acolytes of the Beyond)",
+  "nota": "Parenthesis kept: distinguishes from 'Attack on Chandrila'."
+ },
+ {
+  "it": "Battaglia di Blacktar Cyst",
+  "en": "Battle of Blacktar Cyst",
+  "certezza": "alta",
+  "fonte": "Battle of Blacktar Cyst",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia a Central City",
+  "en": "Battle in Central City",
+  "certezza": "alta",
+  "fonte": "Battle in Central City",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla stazione Calderos",
+  "en": "Attack on Calderos",
+  "certezza": "alta",
+  "fonte": "Attack on Calderos",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nei cieli di Cianap",
+  "en": "Battle above Cianap",
+  "certezza": "alta",
+  "fonte": "Battle above Cianap",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia contro l'esercito di droidi di Jul",
+  "en": "Battle against Jul's droid army",
+  "certezza": "alta",
+  "fonte": "Battle against Jul's droid army",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di Kantiema",
+  "en": "Bombing of Kantiema",
+  "certezza": "alta",
+  "fonte": "Bombing of Kantiema",
+  "nota": ""
+ },
+ {
+  "it": "Incursione nel settore Bormea",
+  "en": "Incursion in the Bormea sector",
+  "certezza": "alta",
+  "fonte": "Incursion in the Bormea sector",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Cymoon",
+  "en": "Assault on Cymoon",
+  "certezza": "alta",
+  "fonte": "Assault on Cymoon",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Scarif",
+  "en": "Battle of Scarif",
+  "certezza": "alta",
+  "fonte": "Battle of Scarif",
+  "nota": ""
+ },
+ {
+  "it": "Battaglie navali sopra Desevro",
+  "en": "Fleet battles over Desevro",
+  "certezza": "alta",
+  "fonte": "Fleet battles over Desevro",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia sopra Desevro",
+  "en": "Battle above Desevro",
+  "certezza": "alta",
+  "fonte": "Battle above Desevro",
+  "nota": ""
+ },
+ {
+  "it": "Operazione Knightfall",
+  "en": "Operation: Knightfall",
+  "certezza": "alta",
+  "fonte": "Operation: Knightfall",
+  "nota": ""
+ },
+ {
+  "it": "Sparatoria alla taverna di BG-RT",
+  "en": "Shootout at BG-RT's Tavern and Spirits",
+  "certezza": "alta",
+  "fonte": "Shootout at BG-RT's Tavern and Spirits",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Coruscant",
+  "en": "Assault on Coruscant",
+  "certezza": "alta",
+  "fonte": "Assault on Coruscant",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al Distretto Verity di Coruscant",
+  "en": "Attack on Coruscant's Verity District",
+  "certezza": "alta",
+  "fonte": "Attack on Coruscant's Verity District",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Distilon",
+  "en": "Battle of Distilon",
+  "certezza": "alta",
+  "fonte": "Battle of Distilon",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nel sistema Daalang",
+  "en": "Skirmish in the Daalang system",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Daalang system",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata a un convoglio ribelle presso Derra",
+  "en": "Ambush of a rebel convoy at Derra",
+  "certezza": "alta",
+  "fonte": "Ambush of a rebel convoy at Derra",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Endor",
+  "en": "Battle of Endor",
+  "certezza": "alta",
+  "fonte": "Battle of Endor",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a un avamposto imperiale",
+  "en": "Assault on an Imperial outpost",
+  "certezza": "alta",
+  "fonte": "Assault on an Imperial outpost",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Jyn Erso",
+  "en": "Liberation of Erso",
+  "certezza": "alta",
+  "fonte": "Liberation of Erso",
+  "nota": "Wookieepedia title is 'Liberation of Erso' (Italian names Jyn Erso)."
+ },
+ {
+  "it": "Bombardamento di Durkteel",
+  "en": "Bombardment of Durkteel",
+  "certezza": "alta",
+  "fonte": "Bombardment of Durkteel",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Fondor",
+  "en": "Attack on Fondor",
+  "certezza": "alta",
+  "fonte": "Attack on Fondor",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia dei cantieri navali di Fondor",
+  "en": "Battle of Fondor Shipyards",
+  "certezza": "alta",
+  "fonte": "Battle of Fondor Shipyards",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Fostar Haven",
+  "en": "Battle at Fostar Haven",
+  "certezza": "alta",
+  "fonte": "Battle at Fostar Haven",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Esseles",
+  "en": "Strike on Esseles",
+  "certezza": "alta",
+  "fonte": "Strike on Esseles",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Elessia",
+  "en": "Battle at Elessia",
+  "certezza": "alta",
+  "fonte": "Battle at Elessia",
+  "nota": ""
+ },
+ {
+  "it": "Attacco all'Executor",
+  "en": "Attack on the Executor",
+  "certezza": "alta",
+  "fonte": "Attack on the Executor",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Folor",
+  "en": "Siege of Folor",
+  "certezza": "alta",
+  "fonte": "Siege of Folor",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Commenor",
+  "en": "Attack on Commenor",
+  "certezza": "alta",
+  "fonte": "Attack on Commenor",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nello spazioporto di Garel City",
+  "en": "Skirmish in the Garel City Spaceport",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Garel City Spaceport",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Garel",
+  "en": "Battle of Garel",
+  "certezza": "alta",
+  "fonte": "Battle of Garel",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Garel",
+  "en": "Assault on Garel",
+  "certezza": "alta",
+  "fonte": "Assault on Garel",
+  "nota": ""
+ },
+ {
+  "it": "Scontro sulla Ghost Moon",
+  "en": "Skirmish on the Ghost Moon",
+  "certezza": "alta",
+  "fonte": "Skirmish on the Ghost Moon",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata a Govneh Ridge",
+  "en": "Ambush at Govneh Ridge",
+  "certezza": "alta",
+  "fonte": "Ambush at Govneh Ridge",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla Hellion's Dare",
+  "en": "Attack on the Hellion's Dare",
+  "certezza": "alta",
+  "fonte": "Attack on the Hellion's Dare",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Grumwall",
+  "en": "Battle of Grumwall",
+  "certezza": "alta",
+  "fonte": "Battle of Grumwall",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Gorse",
+  "en": "Strike at Gorse",
+  "certezza": "alta",
+  "fonte": "Strike at Gorse",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Galitan",
+  "en": "Battle of Galitan",
+  "certezza": "alta",
+  "fonte": "Battle of Galitan",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Hoth",
+  "en": "Battle of Hoth",
+  "certezza": "alta",
+  "fonte": "Battle of Hoth",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento della base di rifornimento di Imdaar",
+  "en": "Bombing of the Imdaar supply base",
+  "certezza": "alta",
+  "fonte": "Bombing of the Imdaar supply base",
+  "nota": ""
+ },
+ {
+  "it": "Scontro tra caccia nel sistema Hudalla",
+  "en": "Dogfight in the Hudalla system",
+  "certezza": "alta",
+  "fonte": "Dogfight in the Hudalla system",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla luna di Hyborea",
+  "en": "Attack on the Hyborean Moon",
+  "certezza": "alta",
+  "fonte": "Attack on the Hyborean Moon",
+  "nota": ""
+ },
+ {
+  "it": "Incursione alla base imperiale di Viggen",
+  "en": "Raid on Viggen's Imperial base",
+  "certezza": "alta",
+  "fonte": "Raid on Viggen's Imperial base",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Imvur",
+  "en": "Skirmish on Imvur",
+  "certezza": "alta",
+  "fonte": "Skirmish on Imvur",
+  "nota": ""
+ },
+ {
+  "it": "Incursione di Ja-bess",
+  "en": "Ja-bess Incursion",
+  "certezza": "alta",
+  "fonte": "Ja-bess Incursion",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Hradreek",
+  "en": "Skirmish on Hradreek",
+  "certezza": "alta",
+  "fonte": "Skirmish on Hradreek",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Hubin",
+  "en": "Skirmish on Hubin",
+  "certezza": "alta",
+  "fonte": "Skirmish on Hubin",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un deposito imperiale di veicoli sequestrati",
+  "en": "Attack on an Imperial Impound Yard",
+  "certezza": "alta",
+  "fonte": "Attack on an Imperial Impound Yard",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla fattoria degli Starros",
+  "en": "Attack on the Starros family homestead",
+  "certezza": "alta",
+  "fonte": "Attack on the Starros family homestead",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Hosnian",
+  "en": "Battle in the Hosnian system",
+  "certezza": "alta",
+  "fonte": "Battle in the Hosnian system",
+  "nota": ""
+ },
+ {
+  "it": "Invasione di Ison",
+  "en": "Invasion of Ison",
+  "certezza": "alta",
+  "fonte": "Invasion of Ison",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Jakku",
+  "en": "Battle of Jakku",
+  "certezza": "alta",
+  "fonte": "Battle of Jakku",
+  "nota": ""
+ },
+ {
+  "it": "Attentato ai cantieri di Kuat",
+  "en": "Bombing at the Kuat shipyards",
+  "certezza": "alta",
+  "fonte": "Bombing at the Kuat shipyards",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento dei cantieri di Kuat",
+  "en": "Bombing of the Kuat shipyards",
+  "certezza": "alta",
+  "fonte": "Bombing of the Kuat shipyards",
+  "nota": ""
+ },
+ {
+  "it": "Difesa di Kuat",
+  "en": "Defense of Kuat",
+  "certezza": "alta",
+  "fonte": "Defense of Kuat",
+  "nota": ""
+ },
+ {
+  "it": "Pacificazione di Kashyyyk",
+  "en": "Pacification of Kashyyyk",
+  "certezza": "alta",
+  "fonte": "Pacification of Kashyyyk",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un avamposto imperiale su Kashyyyk",
+  "en": "Attack on an Imperial outpost",
+  "certezza": "media",
+  "fonte": "Attack on an Imperial outpost (Choyyssyk)",
+  "nota": "Wookieepedia: 'Attack on an Imperial outpost (Choyyssyk)'; Italian adds 'on Kashyyyk', disambiguator dropped (no collision)."
+ },
+ {
+  "it": "Attentato nella Città Santa",
+  "en": "Bombing in the Holy City",
+  "certezza": "alta",
+  "fonte": "Bombing in the Holy City",
+  "nota": ""
+ },
+ {
+  "it": "Incursione sull'Archivio",
+  "en": "Raid on the Archive",
+  "certezza": "alta",
+  "fonte": "Raid on the Archive",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Jedha City",
+  "en": "Battle of Jedha City",
+  "certezza": "alta",
+  "fonte": "Battle of Jedha City",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Jedha",
+  "en": "Battle on Jedha",
+  "certezza": "alta",
+  "fonte": "Battle on Jedha",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia per Jedha",
+  "en": "Battle for Jedha",
+  "certezza": "alta",
+  "fonte": "Battle for Jedha",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Jiruus",
+  "en": "Skirmish at Jiruus",
+  "certezza": "alta",
+  "fonte": "Skirmish at Jiruus",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nel sistema Jendorn",
+  "en": "Skirmish in the Jendorn system",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Jendorn system",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nei cieli di Llanic",
+  "en": "Skirmish over Llanic",
+  "certezza": "alta",
+  "fonte": "Skirmish over Llanic",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia presso Malastare",
+  "en": "Battle near Malastare",
+  "certezza": "alta",
+  "fonte": "Battle near Malastare",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Dac City",
+  "en": "Battle of Dac City",
+  "certezza": "alta",
+  "fonte": "Battle of Dac City",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla base volante di Bergon",
+  "en": "Attack on Bergon's sky-base",
+  "certezza": "alta",
+  "fonte": "Attack on Bergon's sky-base",
+  "nota": ""
+ },
+ {
+  "it": "Difesa delle regioni polari meridionali",
+  "en": "Defense of the southern polar regions",
+  "certezza": "alta",
+  "fonte": "Defense of the southern polar regions",
+  "nota": ""
+ },
+ {
+  "it": "Ammutinamento su Mon Cala",
+  "en": "Mutiny on Mon Cala",
+  "certezza": "alta",
+  "fonte": "Mutiny on Mon Cala",
+  "nota": ""
+ },
+ {
+  "it": "Devastazione di Mon Cala",
+  "en": "Scouring of Mon Cala",
+  "certezza": "alta",
+  "fonte": "Scouring of Mon Cala",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Mako-Ta",
+  "en": "Battle of Mako-Ta",
+  "certezza": "alta",
+  "fonte": "Battle of Mako-Ta",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di Mek'tradi",
+  "en": "Bombardment of Mek'tradi",
+  "certezza": "alta",
+  "fonte": "Bombardment of Mek'tradi",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Mordal",
+  "en": "Battle on Mordal",
+  "certezza": "alta",
+  "fonte": "Battle on Mordal",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Mon Gazza",
+  "en": "Attack on Mon Gazza",
+  "certezza": "alta",
+  "fonte": "Attack on Mon Gazza",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Ord Biniir",
+  "en": "Assault on Ord Biniir",
+  "certezza": "alta",
+  "fonte": "Assault on Ord Biniir",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Nevarro",
+  "en": "Battle on Nevarro",
+  "certezza": "alta",
+  "fonte": "Battle on Nevarro",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Parozha VII",
+  "en": "Attack on Parozha VII",
+  "certezza": "alta",
+  "fonte": "Attack on Parozha VII",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Onderon",
+  "en": "Strike at Onderon",
+  "certezza": "alta",
+  "fonte": "Strike at Onderon",
+  "nota": ""
+ },
+ {
+  "it": "Attacco ai cantieri di Nadiri",
+  "en": "Attack at Nadiri Dockyards",
+  "certezza": "alta",
+  "fonte": "Attack at Nadiri Dockyards",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Perimako Major",
+  "en": "Battle of Perimako Major",
+  "certezza": "alta",
+  "fonte": "Battle of Perimako Major",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Portocari",
+  "en": "Battle of Portocari",
+  "certezza": "alta",
+  "fonte": "Battle of Portocari",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Rekkana",
+  "en": "Liberation of Rekkana",
+  "certezza": "alta",
+  "fonte": "Liberation of Rekkana",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Remitik",
+  "en": "Battle in the Remitik system",
+  "certezza": "alta",
+  "fonte": "Battle in the Remitik system",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di Polis Massa",
+  "en": "Bombardment on Polis Massa",
+  "certezza": "alta",
+  "fonte": "Bombardment on Polis Massa",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Polis Massa",
+  "en": "Battle on Polis Massa",
+  "certezza": "alta",
+  "fonte": "Battle on Polis Massa",
+  "nota": ""
+ },
+ {
+  "it": "Scontro presso Polaar",
+  "en": "Skirmish near Polaar",
+  "certezza": "alta",
+  "fonte": "Skirmish near Polaar",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Ponolapo",
+  "en": "Battle of Ponolapo",
+  "certezza": "alta",
+  "fonte": "Battle of Ponolapo",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Seelos",
+  "en": "Assault on Seelos",
+  "certezza": "alta",
+  "fonte": "Assault on Seelos",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Sevarcos",
+  "en": "Battle on Sevarcos",
+  "certezza": "alta",
+  "fonte": "Battle on Sevarcos",
+  "nota": ""
+ },
+ {
+  "it": "Attacco all'impianto di lavorazione dei minerali di Inyusu Tor",
+  "en": "Attack on the Inyusu Tor mineral processing facility",
+  "certezza": "alta",
+  "fonte": "Attack on the Inyusu Tor mineral processing facility",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Inyusu Tor",
+  "en": "Siege of Inyusu Tor",
+  "certezza": "alta",
+  "fonte": "Siege of Inyusu Tor",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Sullust",
+  "en": "Liberation of Sullust",
+  "certezza": "alta",
+  "fonte": "Liberation of Sullust",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Shard",
+  "en": "Battle on Shard",
+  "certezza": "alta",
+  "fonte": "Battle on Shard",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nel Tempio di Eedit",
+  "en": "Skirmish in the Temple of Eedit",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Temple of Eedit",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un avamposto della Nuova Repubblica",
+  "en": "Attack on a New Republic outpost",
+  "certezza": "alta",
+  "fonte": "Attack on a New Republic outpost",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Tureen VII",
+  "en": "Siege on Tureen VII",
+  "certezza": "alta",
+  "fonte": "Siege on Tureen VII",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia della Torre",
+  "en": "Battle of the Tower",
+  "certezza": "alta",
+  "fonte": "Battle of the Tower",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata su Taanab",
+  "en": "Ambush on Taanab",
+  "certezza": "alta",
+  "fonte": "Ambush on Taanab",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Taanab",
+  "en": "Battle of Taanab",
+  "certezza": "alta",
+  "fonte": "Battle of Taanab",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Thrad",
+  "en": "Skirmish on Thrad",
+  "certezza": "alta",
+  "fonte": "Skirmish on Thrad",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Takodana",
+  "en": "Skirmish on Takodana",
+  "certezza": "alta",
+  "fonte": "Skirmish on Takodana",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Trenchenovu",
+  "en": "Battle at Trenchenovu",
+  "certezza": "alta",
+  "fonte": "Battle at Trenchenovu",
+  "nota": ""
+ },
+ {
+  "it": "Distruzione dei cantieri navali di Taris",
+  "en": "Destruction of the Taris shipyards",
+  "certezza": "alta",
+  "fonte": "Destruction of the Taris shipyards",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata su Taris",
+  "en": "Ambush on Taris",
+  "certezza": "alta",
+  "fonte": "Ambush on Taris",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia sopra Trydara",
+  "en": "Battle over Trydara",
+  "certezza": "alta",
+  "fonte": "Battle over Trydara",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Yavin Prime",
+  "en": "Battle of Yavin Prime",
+  "certezza": "alta",
+  "fonte": "Battle of Yavin Prime",
+  "nota": ""
+ },
+ {
+  "it": "Difesa del Victorum",
+  "en": "Defense of the Victorum",
+  "certezza": "alta",
+  "fonte": "Defense of the Victorum",
+  "nota": ""
+ },
+ {
+  "it": "Incursione al Wretch of Tayron",
+  "en": "Raid at the Wretch of Tayron",
+  "certezza": "alta",
+  "fonte": "Raid at the Wretch of Tayron",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Vrogas Vas",
+  "en": "Battle of Vrogas Vas",
+  "certezza": "alta",
+  "fonte": "Battle of Vrogas Vas",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Var-Shaa",
+  "en": "Battle of Var-Shaa",
+  "certezza": "alta",
+  "fonte": "Battle of Var-Shaa",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Xorrn",
+  "en": "Battle of Xorrn",
+  "certezza": "alta",
+  "fonte": "Battle of Xorrn",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata nell'Abisso Zavian",
+  "en": "Ambush at the Zavian Abyss",
+  "certezza": "alta",
+  "fonte": "Ambush at the Zavian Abyss",
+  "nota": ""
+ },
+ {
+  "it": "Attacco del Giorno dell'Unità",
+  "en": "Unity Day attack",
+  "certezza": "alta",
+  "fonte": "Unity Day attack",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di Verzan",
+  "en": "Bombardment of Verzan",
+  "certezza": "alta",
+  "fonte": "Bombardment of Verzan",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Cerberon",
+  "en": "Attack on Cerberon",
+  "certezza": "alta",
+  "fonte": "Attack on Cerberon",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia sopra Catadra",
+  "en": "Battle above Catadra",
+  "certezza": "alta",
+  "fonte": "Battle above Catadra",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Troithe",
+  "en": "Battle of Troithe",
+  "certezza": "alta",
+  "fonte": "Battle of Troithe",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Pandem Nai",
+  "en": "Battle of Pandem Nai",
+  "certezza": "alta",
+  "fonte": "Battle of Pandem Nai",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Chadawa",
+  "en": "Attack on Chadawa",
+  "certezza": "alta",
+  "fonte": "Attack on Chadawa",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Red Yars",
+  "en": "Battle in the Red Yars system",
+  "certezza": "alta",
+  "fonte": "Battle in the Red Yars system",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nel sistema Ciaox Verith",
+  "en": "Skirmish in the Ciaox Verith system",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Ciaox Verith system",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nel sistema G'Tep'Noi",
+  "en": "Skirmish in the G'Tep'Noi system",
+  "certezza": "alta",
+  "fonte": "Skirmish in the G'Tep'Noi system",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Ghonoath",
+  "en": "Battle in the Ghonoath system",
+  "certezza": "alta",
+  "fonte": "Battle in the Ghonoath system",
+  "nota": ""
+ },
+ {
+  "it": "Scontro presso Rentaxius VIII",
+  "en": "Skirmish at Rentaxius VIII",
+  "certezza": "alta",
+  "fonte": "Skirmish at Rentaxius VIII",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Anoat (Blocco di Ferro)",
+  "en": "Battle of Anoat (Iron Blockade)",
+  "certezza": "alta",
+  "fonte": "Battle of Anoat (Iron Blockade)",
+  "nota": "Parenthesis kept, as in the Italian name."
+ },
+ {
+  "it": "Attacco a Haidoral Prime",
+  "en": "Attack on Haidoral Prime",
+  "certezza": "alta",
+  "fonte": "Attack on Haidoral Prime",
+  "nota": ""
+ },
+ {
+  "it": "Incursione a Lessu",
+  "en": "Raid in Lessu",
+  "certezza": "alta",
+  "fonte": "Raid in Lessu",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Phorsa Gedd",
+  "en": "Battle on Phorsa Gedd",
+  "certezza": "alta",
+  "fonte": "Battle on Phorsa Gedd",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Chonsetta",
+  "en": "Battle in the Chonsetta system",
+  "certezza": "alta",
+  "fonte": "Battle in the Chonsetta system",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a un mercantile pesante imperiale",
+  "en": "Raid on an Imperial heavy freighter",
+  "certezza": "alta",
+  "fonte": "Raid on an Imperial heavy freighter",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nei cieli di Mykapo",
+  "en": "Skirmish over Mykapo",
+  "certezza": "alta",
+  "fonte": "Skirmish over Mykapo",
+  "nota": ""
+ },
+ {
+  "it": "Insurrezione su Lothal",
+  "en": "Insurgency on Lothal",
+  "certezza": "alta",
+  "fonte": "Insurgency on Lothal",
+  "nota": ""
+ },
+ {
+  "it": "Tentato attentato a Westhills",
+  "en": "Westhills bombing attempt",
+  "certezza": "alta",
+  "fonte": "Westhills bombing attempt",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nelle Westhills",
+  "en": "Westhills skirmish",
+  "certezza": "alta",
+  "fonte": "Westhills skirmish",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un campo d'aviazione di Lothal",
+  "en": "Attack on a Lothal airfield",
+  "certezza": "alta",
+  "fonte": "Attack on a Lothal airfield",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nei cieli di Lothal",
+  "en": "Skirmish over Lothal",
+  "certezza": "alta",
+  "fonte": "Skirmish over Lothal",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un convoglio imperiale",
+  "en": "Attack on an Imperial convoy",
+  "certezza": "alta",
+  "fonte": "Attack on an Imperial convoy",
+  "nota": ""
+ },
+ {
+  "it": "Attacco ai trasporti truppe imperiali",
+  "en": "Attack on Imperial Troop Transports",
+  "certezza": "alta",
+  "fonte": "Attack on Imperial Troop Transports",
+  "nota": ""
+ },
+ {
+  "it": "Attentato alla parata del Giorno dell'Impero",
+  "en": "Bombing at the Empire Day parade",
+  "certezza": "alta",
+  "fonte": "Bombing at the Empire Day parade",
+  "nota": ""
+ },
+ {
+  "it": "Assalto al Sindacato Grigio",
+  "en": "Assault on the Gray Syndicate",
+  "certezza": "alta",
+  "fonte": "Assault on the Gray Syndicate",
+  "nota": ""
+ },
+ {
+  "it": "Incursione presso Jalath",
+  "en": "Raid near Jalath",
+  "certezza": "alta",
+  "fonte": "Raid near Jalath",
+  "nota": ""
+ },
+ {
+  "it": "Incursione alla torre di comunicazione",
+  "en": "Raid on the communications tower",
+  "certezza": "alta",
+  "fonte": "Raid on the communications tower",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a Tarkintown",
+  "en": "Skirmish in Tarkintown",
+  "certezza": "alta",
+  "fonte": "Skirmish in Tarkintown",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta in una prigione imperiale",
+  "en": "Revolt in an Imperial prison",
+  "certezza": "alta",
+  "fonte": "Revolt in an Imperial prison",
+  "nota": ""
+ },
+ {
+  "it": "Incursione contro una presunta cellula ribelle",
+  "en": "Raid on a suspected rebel cell",
+  "certezza": "alta",
+  "fonte": "Raid on a suspected rebel cell",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Lothal",
+  "en": "Attack on Lothal",
+  "certezza": "alta",
+  "fonte": "Attack on Lothal",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Lothal",
+  "en": "Liberation of Lothal",
+  "certezza": "alta",
+  "fonte": "Liberation of Lothal",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Atollon",
+  "en": "Battle of Atollon",
+  "certezza": "alta",
+  "fonte": "Battle of Atollon",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Enrivi",
+  "en": "Battle in the Enrivi system",
+  "certezza": "alta",
+  "fonte": "Battle in the Enrivi system",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Bamayar",
+  "en": "Battle of Bamayar",
+  "certezza": "alta",
+  "fonte": "Battle of Bamayar",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un posto di ricognizione imperiale",
+  "en": "Attack on an Imperial scout post",
+  "certezza": "alta",
+  "fonte": "Attack on an Imperial scout post",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un forte imperiale",
+  "en": "Attack on an Imperial fort",
+  "certezza": "alta",
+  "fonte": "Attack on an Imperial fort",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla Distilleria",
+  "en": "Attack on the Distillery",
+  "certezza": "alta",
+  "fonte": "Attack on the Distillery",
+  "nota": ""
+ },
+ {
+  "it": "Distruzione della guarnigione imperiale di Coyerti",
+  "en": "Destruction of the Coyerti Imperial garrison",
+  "certezza": "alta",
+  "fonte": "Destruction of the Coyerti Imperial garrison",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Fort Sunfire",
+  "en": "Attack on Fort Sunfire",
+  "certezza": "alta",
+  "fonte": "Attack on Fort Sunfire",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Ord Tiddell",
+  "en": "Battle of Ord Tiddell",
+  "certezza": "alta",
+  "fonte": "Battle of Ord Tiddell",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Naator",
+  "en": "Battle of Naator",
+  "certezza": "alta",
+  "fonte": "Battle of Naator",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Mardona III",
+  "en": "Attack on Mardona III",
+  "certezza": "alta",
+  "fonte": "Attack on Mardona III",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Nakadia",
+  "en": "Attack on Nakadia",
+  "certezza": "alta",
+  "fonte": "Attack on Nakadia",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Obumubo",
+  "en": "Attack on Obumubo",
+  "certezza": "alta",
+  "fonte": "Attack on Obumubo",
+  "nota": ""
+ },
+ {
+  "it": "Attacco ai cantieri di Najan-Rovi",
+  "en": "Attack on the dockyards of Najan-Rovi",
+  "certezza": "alta",
+  "fonte": "Attack on the dockyards of Najan-Rovi",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alle miniere asteroidali della fascia di Kuliquo",
+  "en": "Attack on the Kuliquo belt asteroid mines",
+  "certezza": "alta",
+  "fonte": "Attack on the Kuliquo belt asteroid mines",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Xagobah",
+  "en": "Battle of Xagobah",
+  "certezza": "alta",
+  "fonte": "Battle of Xagobah",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Vir Aphshire",
+  "en": "Battle on Vir Aphshire",
+  "certezza": "alta",
+  "fonte": "Battle on Vir Aphshire",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Ab Dalis",
+  "en": "Battle of Ab Dalis",
+  "certezza": "alta",
+  "fonte": "Battle of Ab Dalis",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata presso Felucia",
+  "en": "Ambush near Felucia",
+  "certezza": "alta",
+  "fonte": "Ambush near Felucia",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Panisia",
+  "en": "Battle of Panisia",
+  "certezza": "alta",
+  "fonte": "Battle of Panisia",
+  "nota": ""
+ },
+ {
+  "it": "Assalto alla villa di Commodex Tahn",
+  "en": "Assault on Commodex Tahn's villa",
+  "certezza": "alta",
+  "fonte": "Assault on Commodex Tahn's villa",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia alla tomba di Padmé",
+  "en": "Battle at Padmé's tomb",
+  "certezza": "alta",
+  "fonte": "Battle at Padmé's tomb",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Theed",
+  "en": "Battle of Theed",
+  "certezza": "alta",
+  "fonte": "Battle of Theed",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Vardos",
+  "en": "Skirmish on Vardos",
+  "certezza": "alta",
+  "fonte": "Skirmish on Vardos",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla fattoria di Saponza",
+  "en": "Attack on Saponza's homestead",
+  "certezza": "alta",
+  "fonte": "Attack on Saponza's homestead",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un accampamento dei Predoni Tusken",
+  "en": "Attack on a Tusken Raider camp",
+  "certezza": "alta",
+  "fonte": "Attack on a Tusken Raider camp",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a sorpresa alla fattoria di Saponza",
+  "en": "Sneak attack on Saponza's homestead",
+  "certezza": "alta",
+  "fonte": "Sneak attack on Saponza's homestead",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia per Tatooine",
+  "en": "Battle for Tatooine",
+  "certezza": "alta",
+  "fonte": "Battle for Tatooine",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento della stazione d'ascolto imperiale",
+  "en": "Bombing of the Imperial Listening Station",
+  "certezza": "alta",
+  "fonte": "Bombing of the Imperial Listening Station",
+  "nota": ""
+ },
+ {
+  "it": "Attacco all'impianto imperiale di lavorazione delle leghe",
+  "en": "Attack on Imperial Alloy Processing Facility",
+  "certezza": "alta",
+  "fonte": "Attack on Imperial Alloy Processing Facility",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un secondo impianto imperiale di lavorazione delle leghe",
+  "en": "Attack on a second Imperial Alloy Processing Facility",
+  "certezza": "alta",
+  "fonte": "Attack on a second Imperial Alloy Processing Facility",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al cantiere navette dell'Impero",
+  "en": "Attack on the Empire Shuttle Yard",
+  "certezza": "alta",
+  "fonte": "Attack on the Empire Shuttle Yard",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un avamposto d'ascolto imperiale (Fort Sunfire)",
+  "en": "Attack on an Imperial Listening Post (Fort Sunfire)",
+  "certezza": "alta",
+  "fonte": "Attack on an Imperial Listening Post (Fort Sunfire)",
+  "nota": "Parenthesis kept, as in the Italian name."
+ },
+ {
+  "it": "Attacco al quartier generale della cellula ribelle di Tatooine (68ª Legione)",
+  "en": "Attack on the Tatooine rebel cell's headquarters (68th Legion)",
+  "certezza": "alta",
+  "fonte": "Attack on the Tatooine rebel cell's headquarters (68th Legion)",
+  "nota": "Parenthesis kept, as in the Italian name."
+ },
+ {
+  "it": "Attacco alla guarnigione imperiale di Tatooine",
+  "en": "Attack on the Imperial Garrison",
+  "certezza": "alta",
+  "fonte": "Attack on the Imperial Garrison",
+  "nota": "Wookieepedia title omits 'Tatooine' (Italian adds it)."
+ },
+ {
+  "it": "Attacco a Fort Ironhand",
+  "en": "Attack on Fort Ironhand",
+  "certezza": "alta",
+  "fonte": "Attack on Fort Ironhand",
+  "nota": ""
+ },
+ {
+  "it": "Operazioni contro i mercenari di Tatooine",
+  "en": "Operations against Tatooine mercenaries",
+  "certezza": "alta",
+  "fonte": "Operations against Tatooine mercenaries",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nel Mare di Dune",
+  "en": "Skirmish in the Dune Sea",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Dune Sea",
+  "nota": ""
+ },
+ {
+  "it": "Incursione su un treno a repulsione dei Pyke",
+  "en": "Raid on a Pyke repulsortrain",
+  "certezza": "alta",
+  "fonte": "Raid on a Pyke repulsortrain",
+  "nota": ""
+ },
+ {
+  "it": "Attacco ad Abednedo",
+  "en": "Attack on Abednedo",
+  "certezza": "alta",
+  "fonte": "Attack on Abednedo",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Candovant",
+  "en": "Attack on Candovant",
+  "certezza": "alta",
+  "fonte": "Attack on Candovant",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata su Burnin Konn",
+  "en": "Ambush on Burnin Konn",
+  "certezza": "alta",
+  "fonte": "Ambush on Burnin Konn",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Dybbron III",
+  "en": "Attack on Dybbron III",
+  "certezza": "alta",
+  "fonte": "Attack on Dybbron III",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Kortatka",
+  "en": "Attack on Kortatka",
+  "certezza": "alta",
+  "fonte": "Attack on Kortatka",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla Diamond Tor",
+  "en": "Attack on the Diamond Tor",
+  "certezza": "alta",
+  "fonte": "Attack on the Diamond Tor",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Arbiflux",
+  "en": "Skirmish on Arbiflux",
+  "certezza": "alta",
+  "fonte": "Skirmish on Arbiflux",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Halbara",
+  "en": "Battle of Halbara",
+  "certezza": "alta",
+  "fonte": "Battle of Halbara",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Gelgelar",
+  "en": "Battle in the Gelgelar system",
+  "certezza": "alta",
+  "fonte": "Battle in the Gelgelar system",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Nocto",
+  "en": "Battle of Nocto",
+  "certezza": "alta",
+  "fonte": "Battle of Nocto",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Beltire",
+  "en": "Beltire Liberation",
+  "certezza": "alta",
+  "fonte": "Beltire Liberation",
+  "nota": ""
+ },
+ {
+  "it": "Duello aereo sopra Concord Dawn",
+  "en": "Dogfight over Concord Dawn",
+  "certezza": "alta",
+  "fonte": "Dogfight over Concord Dawn",
+  "nota": ""
+ },
+ {
+  "it": "Rivoluzione di Coronet City",
+  "en": "Coronet City revolution",
+  "certezza": "alta",
+  "fonte": "Coronet City revolution",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia per Botajef",
+  "en": "Battle for Botajef",
+  "certezza": "alta",
+  "fonte": "Battle for Botajef",
+  "nota": ""
+ },
+ {
+  "it": "Incursione su Beauchen",
+  "en": "Raid on Beauchen",
+  "certezza": "alta",
+  "fonte": "Raid on Beauchen",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Bakura",
+  "en": "Battle on Bakura",
+  "certezza": "alta",
+  "fonte": "Battle on Bakura",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Cartao",
+  "en": "Battle of Cartao",
+  "certezza": "alta",
+  "fonte": "Battle of Cartao",
+  "nota": ""
+ },
+ {
+  "it": "Attacco nel sistema Cilpar",
+  "en": "Attack in the Cilpar system",
+  "certezza": "alta",
+  "fonte": "Attack in the Cilpar system",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Comantira",
+  "en": "Battle of Comantira",
+  "certezza": "alta",
+  "fonte": "Battle of Comantira",
+  "nota": ""
+ },
+ {
+  "it": "Scontro al molo merci",
+  "en": "Cargo Dock Clash",
+  "certezza": "alta",
+  "fonte": "Cargo Dock Clash",
+  "nota": ""
+ },
+ {
+  "it": "Scontro alla stazione Arveesh",
+  "en": "Skirmish at Arveesh Station",
+  "certezza": "alta",
+  "fonte": "Skirmish at Arveesh Station",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a Bakerstown",
+  "en": "Skirmish at Bakerstown",
+  "certezza": "alta",
+  "fonte": "Skirmish at Bakerstown",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di Bosph",
+  "en": "Bombardment of Bosph",
+  "certezza": "alta",
+  "fonte": "Bombardment of Bosph",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nel tumulo Korakanni",
+  "en": "Skirmish in the Korakanni Mound",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Korakanni Mound",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Ferrok Pax",
+  "en": "Battle of Ferrok Pax",
+  "certezza": "alta",
+  "fonte": "Battle of Ferrok Pax",
+  "nota": ""
+ },
+ {
+  "it": "Ultima resistenza dei Jedi sopravvissuti",
+  "en": "Jedi survivors' last stand",
+  "certezza": "alta",
+  "fonte": "Jedi survivors' last stand",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Dathomir",
+  "en": "Skirmish on Dathomir",
+  "certezza": "alta",
+  "fonte": "Skirmish on Dathomir",
+  "nota": ""
+ },
+ {
+  "it": "Sabotaggio su Foerost",
+  "en": "Demolitions job on Foerost",
+  "certezza": "alta",
+  "fonte": "Demolitions job on Foerost",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a un insediamento imperiale",
+  "en": "Attack on an Imperial settlement",
+  "certezza": "alta",
+  "fonte": "Attack on an Imperial settlement",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al complesso imperiale",
+  "en": "Attack on the Imperial compound",
+  "certezza": "alta",
+  "fonte": "Attack on the Imperial compound",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Fedalle",
+  "en": "Battle on Fedalle",
+  "certezza": "alta",
+  "fonte": "Battle on Fedalle",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Hynestia",
+  "en": "Skirmish on Hynestia",
+  "certezza": "alta",
+  "fonte": "Skirmish on Hynestia",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia contro la rivolta dei droidi",
+  "en": "Battle with the droid uprising",
+  "certezza": "alta",
+  "fonte": "Battle with the droid uprising",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Exegol",
+  "en": "Assault on Exegol",
+  "certezza": "alta",
+  "fonte": "Assault on Exegol",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Lasan",
+  "en": "Siege of Lasan",
+  "certezza": "alta",
+  "fonte": "Siege of Lasan",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nello snodo Nixus 218",
+  "en": "Skirmish in Nixus Hub 218",
+  "certezza": "alta",
+  "fonte": "Skirmish in Nixus Hub 218",
+  "nota": ""
+ },
+ {
+  "it": "Primo scontro nella Cintura dei Resti di Mesulan",
+  "en": "First skirmish in the Mesulan Remnants Belt",
+  "certezza": "alta",
+  "fonte": "First skirmish in the Mesulan Remnants Belt",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Ontotho",
+  "en": "Skirmish on Ontotho",
+  "certezza": "alta",
+  "fonte": "Skirmish on Ontotho",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Kamino",
+  "en": "Attack on Kamino",
+  "certezza": "alta",
+  "fonte": "Attack on Kamino",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al sindacato Mourner's Wail",
+  "en": "Attack on the Mourner's Wail Syndicate",
+  "certezza": "alta",
+  "fonte": "Attack on the Mourner's Wail Syndicate",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alle basi Nikardun",
+  "en": "Attack on the Nikardun bases",
+  "certezza": "alta",
+  "fonte": "Attack on the Nikardun bases",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di una scuola di combattimento di Nar Kanji",
+  "en": "Bombing of a Nar Kanji fight school",
+  "certezza": "alta",
+  "fonte": "Bombing of a Nar Kanji fight school",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Lowik",
+  "en": "Skirmish on Lowik",
+  "certezza": "alta",
+  "fonte": "Skirmish on Lowik",
+  "nota": ""
+ },
+ {
+  "it": "Primo attacco al Branco Son-tuul",
+  "en": "First attack on the Son-tuul Pride",
+  "certezza": "alta",
+  "fonte": "First attack on the Son-tuul Pride",
+  "nota": ""
+ },
+ {
+  "it": "Secondo attacco al Branco Son-tuul",
+  "en": "Second attack on the Son-tuul Pride",
+  "certezza": "alta",
+  "fonte": "Second attack on the Son-tuul Pride",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a bordo del Sorca Retreat",
+  "en": "Skirmish aboard the Sorca Retreat",
+  "certezza": "alta",
+  "fonte": "Skirmish aboard the Sorca Retreat",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nella Nebulosa del Recluso",
+  "en": "Skirmish in the Recluse's Nebula",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Recluse's Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Pothor",
+  "en": "Battle of Pothor",
+  "certezza": "alta",
+  "fonte": "Battle of Pothor",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata su Ferrix",
+  "en": "Ambush on Ferrix",
+  "certezza": "alta",
+  "fonte": "Ambush on Ferrix",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla nave trasporto prigionieri",
+  "en": "Attack on the prisoner transport ship",
+  "certezza": "alta",
+  "fonte": "Attack on the prisoner transport ship",
+  "nota": ""
+ },
+ {
+  "it": "Scontro sulla luna di Rishi",
+  "en": "Skirmish on the Rishi Moon",
+  "certezza": "alta",
+  "fonte": "Skirmish on the Rishi Moon",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Wayland",
+  "en": "Skirmish on Wayland",
+  "certezza": "alta",
+  "fonte": "Skirmish on Wayland",
+  "nota": ""
+ },
+ {
+  "it": "Incursione su Pabu",
+  "en": "Raid on Pabu",
+  "certezza": "alta",
+  "fonte": "Raid on Pabu",
+  "nota": ""
+ },
+ {
+  "it": "Attacco incendiario al terminal navale imperiale",
+  "en": "Firebombing at the Imperial Naval Terminal",
+  "certezza": "alta",
+  "fonte": "Firebombing at the Imperial Naval Terminal",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla stazione di Galidraan",
+  "en": "Attack on Galidraan Station",
+  "certezza": "alta",
+  "fonte": "Attack on Galidraan Station",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia presso il Golfo di Tatooine",
+  "en": "Battle near the Gulf of Tatooine",
+  "certezza": "alta",
+  "fonte": "Battle near the Gulf of Tatooine",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Lucazec",
+  "en": "Attack on Lucazec",
+  "certezza": "alta",
+  "fonte": "Attack on Lucazec",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Phindar",
+  "en": "Battle in the Phindar system",
+  "certezza": "alta",
+  "fonte": "Battle in the Phindar system",
+  "nota": ""
+ },
+ {
+  "it": "Scontro di Nouane",
+  "en": "Nouane engagement",
+  "certezza": "alta",
+  "fonte": "Nouane engagement",
+  "nota": ""
+ },
+ {
+  "it": "Incursione su Gargon",
+  "en": "Raid on Gargon",
+  "certezza": "alta",
+  "fonte": "Raid on Gargon",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Dooma 4",
+  "en": "Assault on Dooma 4",
+  "certezza": "alta",
+  "fonte": "Assault on Dooma 4",
+  "nota": ""
+ },
+ {
+  "it": "Incursione in un magazzino Incom",
+  "en": "Raid on an Incom warehouse",
+  "certezza": "alta",
+  "fonte": "Raid on an Incom warehouse",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia del monastero dell'Ordine B'omarr",
+  "en": "Battle on the B'omarr Order Monastery",
+  "certezza": "alta",
+  "fonte": "Battle on the B'omarr Order Monastery",
+  "nota": ""
+ },
+ {
+  "it": "Assedio di Yinchorr",
+  "en": "Siege at Yinchorr",
+  "certezza": "alta",
+  "fonte": "Siege at Yinchorr",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Eyo-Dajuritz",
+  "en": "Attack on Eyo-Dajuritz",
+  "certezza": "alta",
+  "fonte": "Attack on Eyo-Dajuritz",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata alla squadra di Baker",
+  "en": "Ambush on Baker's squad",
+  "certezza": "alta",
+  "fonte": "Ambush on Baker's squad",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia sopra Umbara",
+  "en": "Battle over Umbara",
+  "certezza": "alta",
+  "fonte": "Battle over Umbara",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta di Raada",
+  "en": "Raada Uprising",
+  "certezza": "alta",
+  "fonte": "Raada Uprising",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Mantooine",
+  "en": "Battle on Mantooine",
+  "certezza": "alta",
+  "fonte": "Battle on Mantooine",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nei cieli di Segra Milo",
+  "en": "Skirmish above Segra Milo",
+  "certezza": "alta",
+  "fonte": "Skirmish above Segra Milo",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Mina-Rau",
+  "en": "Skirmish on Mina-Rau",
+  "certezza": "alta",
+  "fonte": "Skirmish on Mina-Rau",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata su Dantooine",
+  "en": "Ambush on Dantooine",
+  "certezza": "alta",
+  "fonte": "Ambush on Dantooine",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al laboratorio di smash del Sole Nero",
+  "en": "Attack on the Black Sun smash-processing lab",
+  "certezza": "alta",
+  "fonte": "Attack on the Black Sun smash-processing lab",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Vyndal",
+  "en": "Skirmish on Vyndal",
+  "certezza": "alta",
+  "fonte": "Skirmish on Vyndal",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a bordo dell'Albedo Brave",
+  "en": "Skirmish aboard the Albedo Brave",
+  "certezza": "alta",
+  "fonte": "Skirmish aboard the Albedo Brave",
+  "nota": ""
+ },
+ {
+  "it": "Conquista di Regis Kor",
+  "en": "Conquest of Regis Kor",
+  "certezza": "alta",
+  "fonte": "Conquest of Regis Kor",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nell'Anello di Kafrene",
+  "en": "Skirmish in the Ring of Kafrene",
+  "certezza": "alta",
+  "fonte": "Skirmish in the Ring of Kafrene",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Mustafar",
+  "en": "Skirmish on Mustafar",
+  "certezza": "alta",
+  "fonte": "Skirmish on Mustafar",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia della Fortezza Vader",
+  "en": "Battle of Fortress Vader",
+  "certezza": "alta",
+  "fonte": "Battle of Fortress Vader",
+  "nota": ""
+ },
+ {
+  "it": "Incursione nella Fortezza Vader",
+  "en": "Raid on Fortress Vader",
+  "certezza": "alta",
+  "fonte": "Raid on Fortress Vader",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla Fortezza Vader",
+  "en": "Attack on Fortress Vader",
+  "certezza": "alta",
+  "fonte": "Attack on Fortress Vader",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Mustafar",
+  "en": "Battle on Mustafar",
+  "certezza": "alta",
+  "fonte": "Battle on Mustafar",
+  "nota": ""
+ },
+ {
+  "it": "Attacco del Flagello alla Fortezza Vader",
+  "en": "Scourge attack on Fortress Vader",
+  "certezza": "alta",
+  "fonte": "Scourge attack on Fortress Vader",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Darth Vader",
+  "en": "Attack on Vader",
+  "certezza": "alta",
+  "fonte": "Attack on Vader",
+  "nota": "Wookieepedia title is 'Attack on Vader'."
+ },
+ {
+  "it": "Scontro su Zeffo",
+  "en": "Skirmish on Zeffo",
+  "certezza": "alta",
+  "fonte": "Skirmish on Zeffo",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Mapuzo",
+  "en": "Battle on Mapuzo",
+  "certezza": "alta",
+  "fonte": "Battle on Mapuzo",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Jabiim",
+  "en": "Attack on Jabiim",
+  "certezza": "alta",
+  "fonte": "Attack on Jabiim",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Krownest",
+  "en": "Skirmish on Krownest",
+  "certezza": "alta",
+  "fonte": "Skirmish on Krownest",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Sammun",
+  "en": "Battle of Sammun",
+  "certezza": "alta",
+  "fonte": "Battle of Sammun",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Denash",
+  "en": "Battle of Denash",
+  "certezza": "alta",
+  "fonte": "Battle of Denash",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia dell'isola di Scrim",
+  "en": "Battle of Scrim Island",
+  "certezza": "alta",
+  "fonte": "Battle of Scrim Island",
+  "nota": ""
+ },
+ {
+  "it": "Assedio del complesso minerario Creekpath",
+  "en": "Siege of the Creekpath Mining and Refining complex",
+  "certezza": "alta",
+  "fonte": "Siege of the Creekpath Mining and Refining complex",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia a Lansend Ventisei",
+  "en": "Battle at Lansend Twenty-Six",
+  "certezza": "alta",
+  "fonte": "Battle at Lansend Twenty-Six",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Mimban",
+  "en": "Battle on Mimban",
+  "certezza": "alta",
+  "fonte": "Battle on Mimban",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Mokivj",
+  "en": "Battle of Mokivj",
+  "certezza": "alta",
+  "fonte": "Battle of Mokivj",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento su Chorgad",
+  "en": "Bombing on Chorgad",
+  "certezza": "alta",
+  "fonte": "Bombing on Chorgad",
+  "nota": ""
+ },
+ {
+  "it": "Scontro sopra Nettehi",
+  "en": "Skirmish above Nettehi",
+  "certezza": "alta",
+  "fonte": "Skirmish above Nettehi",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Chorin City",
+  "en": "Liberation of Chorin City",
+  "certezza": "alta",
+  "fonte": "Liberation of Chorin City",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento su Caviness IV",
+  "en": "Bombing on Caviness IV",
+  "certezza": "alta",
+  "fonte": "Bombing on Caviness IV",
+  "nota": ""
+ },
+ {
+  "it": "Imboscata a Depatar",
+  "en": "Ambush at Depatar",
+  "certezza": "alta",
+  "fonte": "Ambush at Depatar",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Phelzepham",
+  "en": "Attack on Phelzepham",
+  "certezza": "alta",
+  "fonte": "Attack on Phelzepham",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia all'Osservatorio di Koboh",
+  "en": "Battle at the Koboh Observatory",
+  "certezza": "alta",
+  "fonte": "Battle at the Koboh Observatory",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Epikonia",
+  "en": "Battle on Epikonia",
+  "certezza": "alta",
+  "fonte": "Battle on Epikonia",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia presso una cittadella mineraria",
+  "en": "Battle at a delving citadel",
+  "certezza": "alta",
+  "fonte": "Battle at a delving citadel",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla residenza ancestrale di Shu-Torun",
+  "en": "Attack on the ancestral retreat",
+  "certezza": "alta",
+  "fonte": "Attack on the ancestral retreat",
+  "nota": "Wookieepedia title omits 'Shu-Torun' (Italian adds it)."
+ },
+ {
+  "it": "Battaglia alla cittadella di Rubix",
+  "en": "Battle at Rubix's citadel",
+  "certezza": "alta",
+  "fonte": "Battle at Rubix's citadel",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al quartier generale secondario di Alba Cremisi",
+  "en": "Attack on the Crimson Dawn Sub-Headquarters",
+  "certezza": "alta",
+  "fonte": "Attack on the Crimson Dawn Sub-Headquarters",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Calior",
+  "en": "Skirmish on Calior",
+  "certezza": "alta",
+  "fonte": "Skirmish on Calior",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Oro Sankeria",
+  "en": "Skirmish on Oro Sankeria",
+  "certezza": "alta",
+  "fonte": "Skirmish on Oro Sankeria",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla colonia scientifica",
+  "en": "Attack on the science colony",
+  "certezza": "alta",
+  "fonte": "Attack on the science colony",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia alla stazione Amaxine",
+  "en": "Battle at Amaxine Station",
+  "certezza": "alta",
+  "fonte": "Battle at Amaxine Station",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Pressy's Tumble",
+  "en": "Strike at Pressy's Tumble",
+  "certezza": "alta",
+  "fonte": "Strike at Pressy's Tumble",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Batuu",
+  "en": "Battle of Batuu",
+  "certezza": "alta",
+  "fonte": "Battle of Batuu",
+  "nota": ""
+ },
+ {
+  "it": "Scontro alla fattoria di Kat Saka",
+  "en": "Skirmish at Kat Saka's farm",
+  "certezza": "alta",
+  "fonte": "Skirmish at Kat Saka's farm",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nello spazio guaviano",
+  "en": "Skirmish in Guavian Death Space",
+  "certezza": "alta",
+  "fonte": "Skirmish in Guavian Death Space",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia dell'isola di Ansett",
+  "en": "Battle of Ansett Island",
+  "certezza": "alta",
+  "fonte": "Battle of Ansett Island",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al Colossus",
+  "en": "Attack on the Colossus",
+  "certezza": "alta",
+  "fonte": "Attack on the Colossus",
+  "nota": ""
+ },
+ {
+  "it": "Incursione sul Colossus",
+  "en": "Raid on the Colossus",
+  "certezza": "alta",
+  "fonte": "Raid on the Colossus",
+  "nota": ""
+ },
+ {
+  "it": "Ammutinamento sul Colossus",
+  "en": "Mutiny on the Colossus",
+  "certezza": "alta",
+  "fonte": "Mutiny on the Colossus",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Barabesh",
+  "en": "Battle of Barabesh",
+  "certezza": "alta",
+  "fonte": "Battle of Barabesh",
+  "nota": ""
+ },
+ {
+  "it": "Attacco ad Aeos Prime",
+  "en": "Attack on Aeos Prime",
+  "certezza": "alta",
+  "fonte": "Attack on Aeos Prime",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Aeos Prime",
+  "en": "Battle of Aeos Prime",
+  "certezza": "alta",
+  "fonte": "Battle of Aeos Prime",
+  "nota": ""
+ },
+ {
+  "it": "Repressione del sistema Aeos",
+  "en": "Suppression of the Aeos system",
+  "certezza": "alta",
+  "fonte": "Suppression of the Aeos system",
+  "nota": ""
+ },
+ {
+  "it": "Scontro presso la stazione Ankot",
+  "en": "Skirmish at Ankot Station",
+  "certezza": "alta",
+  "fonte": "Skirmish at Ankot Station",
+  "nota": ""
+ },
+ {
+  "it": "Attacco alla Tribù",
+  "en": "Attack on the Tribe",
+  "certezza": "alta",
+  "fonte": "Attack on the Tribe",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Nevarro",
+  "en": "Clash on Nevarro",
+  "certezza": "alta",
+  "fonte": "Clash on Nevarro",
+  "nota": ""
+ },
+ {
+  "it": "Secondo scontro su Nevarro",
+  "en": "Second skirmish on Nevarro",
+  "certezza": "alta",
+  "fonte": "Second skirmish on Nevarro",
+  "nota": ""
+ },
+ {
+  "it": "Combattimento spaziale nel sistema di Nevarro",
+  "en": "Dogfight in the Nevarro system",
+  "certezza": "alta",
+  "fonte": "Dogfight in the Nevarro system",
+  "nota": ""
+ },
+ {
+  "it": "Assedio pirata di Nevarro",
+  "en": "Pirate siege on Nevarro",
+  "certezza": "alta",
+  "fonte": "Pirate siege on Nevarro",
+  "nota": ""
+ },
+ {
+  "it": "Attacco ai Kintan Striders",
+  "en": "Attack on the Kintan Striders",
+  "certezza": "alta",
+  "fonte": "Attack on the Kintan Striders",
+  "nota": ""
+ },
+ {
+  "it": "Attacco al palazzo di Jabba",
+  "en": "Attack on Jabba's Palace",
+  "certezza": "alta",
+  "fonte": "Attack on Jabba's Palace (Boba Fett)",
+  "nota": "Disambiguator '(Boba Fett)' dropped."
+ },
+ {
+  "it": "Imboscata fuori dal Santuario",
+  "en": "Ambush outside of the Sanctuary",
+  "certezza": "alta",
+  "fonte": "Ambush outside of the Sanctuary",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Mos Espa",
+  "en": "Battle of Mos Espa",
+  "certezza": "alta",
+  "fonte": "Battle of Mos Espa",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Mandalore",
+  "en": "Liberation of Mandalore",
+  "certezza": "alta",
+  "fonte": "Liberation of Mandalore",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a Calodan",
+  "en": "Skirmish in Calodan",
+  "certezza": "alta",
+  "fonte": "Skirmish in Calodan",
+  "nota": ""
+ },
+ {
+  "it": "Liberazione di Calodan",
+  "en": "Liberation of Calodan",
+  "certezza": "alta",
+  "fonte": "Liberation of Calodan",
+  "nota": ""
+ },
+ {
+  "it": "Assalto a Naboo",
+  "en": "Assault on Naboo",
+  "certezza": "alta",
+  "fonte": "Assault on Naboo (First Order)",
+  "nota": "Disambiguator '(First Order)' dropped."
+ },
+ {
+  "it": "Rivolta su Naboo",
+  "en": "Uprising on Naboo",
+  "certezza": "alta",
+  "fonte": "Uprising on Naboo (First Order)",
+  "nota": "Disambiguator '(First Order)' dropped."
+ },
+ {
+  "it": "Conquista di Corellia",
+  "en": "Conquest of Corellia",
+  "certezza": "alta",
+  "fonte": "Conquest of Corellia",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta su Corellia",
+  "en": "Uprising on Corellia",
+  "certezza": "alta",
+  "fonte": "Uprising on Corellia",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Nal Hutta",
+  "en": "Battle of Nal Hutta",
+  "certezza": "alta",
+  "fonte": "Battle of Nal Hutta (Din Djarin)",
+  "nota": "Disambiguator '(Din Djarin)' dropped."
+ },
+ {
+  "it": "Rivolta su Coruscant",
+  "en": "Uprising on Coruscant",
+  "certezza": "alta",
+  "fonte": "Uprising on Coruscant",
+  "nota": ""
+ },
+ {
+  "it": "Prima battaglia di Hetzal Prime",
+  "en": "First Battle of Hetzal Prime",
+  "certezza": "alta",
+  "fonte": "First Battle of Hetzal Prime",
+  "nota": ""
+ },
+ {
+  "it": "Seconda battaglia di Hetzal Prime",
+  "en": "Second Battle of Hetzal Prime",
+  "certezza": "alta",
+  "fonte": "Second Battle of Hetzal Prime",
+  "nota": ""
+ },
+ {
+  "it": "Attacco allo Steadfast",
+  "en": "Attack on the Steadfast",
+  "certezza": "alta",
+  "fonte": "Attack on the Steadfast",
+  "nota": ""
+ },
+ {
+  "it": "Bombardamento di Didyma V",
+  "en": "Bombardment of Didyma V",
+  "certezza": "alta",
+  "fonte": "Bombardment of Didyma V",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Tuanul",
+  "en": "Attack on Tuanul",
+  "certezza": "alta",
+  "fonte": "Attack on Tuanul",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta su Jakku",
+  "en": "Uprising on Jakku",
+  "certezza": "alta",
+  "fonte": "Uprising on Jakku",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia della Base Starkiller",
+  "en": "Battle of Starkiller Base",
+  "certezza": "alta",
+  "fonte": "Battle of Starkiller Base",
+  "nota": ""
+ },
+ {
+  "it": "Attentato del tovagliolo",
+  "en": "Napkin Bombing",
+  "certezza": "alta",
+  "fonte": "Napkin Bombing",
+  "nota": ""
+ },
+ {
+  "it": "Scontro presso OR-Kappa-2722",
+  "en": "Skirmish in OR-Kappa-2722",
+  "certezza": "alta",
+  "fonte": "Skirmish in OR-Kappa-2722",
+  "nota": ""
+ },
+ {
+  "it": "Scontro di Suraz",
+  "en": "Suraz engagement",
+  "certezza": "alta",
+  "fonte": "Suraz engagement",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Pheryon",
+  "en": "Skirmish on Pheryon",
+  "certezza": "alta",
+  "fonte": "Skirmish on Pheryon",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia nel sistema Fjor",
+  "en": "Battle in the Fjor system",
+  "certezza": "alta",
+  "fonte": "Battle in the Fjor system",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Kestro City",
+  "en": "Battle of Kestro City",
+  "certezza": "alta",
+  "fonte": "Battle of Kestro City",
+  "nota": ""
+ },
+ {
+  "it": "Scontro a bordo della Retribution",
+  "en": "Skirmish on the Retribution",
+  "certezza": "alta",
+  "fonte": "Skirmish on the Retribution",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Mamkoda",
+  "en": "Battle of Mamkoda",
+  "certezza": "alta",
+  "fonte": "Battle of Mamkoda",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Sheh Soahi",
+  "en": "Battle of Sheh Soahi",
+  "certezza": "alta",
+  "fonte": "Battle of Sheh Soahi",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Tehar",
+  "en": "Attack on Tehar",
+  "certezza": "alta",
+  "fonte": "Attack on Tehar",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Sorgan",
+  "en": "Skirmish on Sorgan",
+  "certezza": "alta",
+  "fonte": "Skirmish on Sorgan",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Yungbrii",
+  "en": "Skirmish on Yungbrii",
+  "certezza": "alta",
+  "fonte": "Skirmish on Yungbrii",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Takodana",
+  "en": "Battle of Takodana",
+  "certezza": "alta",
+  "fonte": "Battle of Takodana",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di D'Qar",
+  "en": "Battle of D'Qar",
+  "certezza": "alta",
+  "fonte": "Battle of D'Qar",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nei cieli di D'Qar",
+  "en": "Skirmish over D'Qar",
+  "certezza": "alta",
+  "fonte": "Skirmish over D'Qar",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Crait",
+  "en": "Battle of Crait",
+  "certezza": "alta",
+  "fonte": "Battle of Crait",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Oetchi",
+  "en": "Battle of Oetchi",
+  "certezza": "alta",
+  "fonte": "Battle of Oetchi",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia su Pastoria",
+  "en": "Battle on Pastoria",
+  "certezza": "alta",
+  "fonte": "Battle on Pastoria",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Ikkrukk",
+  "en": "Battle of Ikkrukk",
+  "certezza": "alta",
+  "fonte": "Battle of Ikkrukk",
+  "nota": ""
+ },
+ {
+  "it": "Scontro nel Giorno della Vita",
+  "en": "Skirmish on Life Day",
+  "certezza": "alta",
+  "fonte": "Skirmish on Life Day",
+  "nota": ""
+ },
+ {
+  "it": "Attacco a Ryloth",
+  "en": "Attack on Ryloth",
+  "certezza": "alta",
+  "fonte": "Attack on Ryloth",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Exegol",
+  "en": "Battle of Exegol",
+  "certezza": "alta",
+  "fonte": "Battle of Exegol",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia per la Base Horizon",
+  "en": "Battle for Horizon Base",
+  "certezza": "alta",
+  "fonte": "Battle for Horizon Base",
+  "nota": ""
+ },
+ {
+  "it": "Battaglia di Tython",
+  "en": "Battle of Tython",
+  "certezza": "alta",
+  "fonte": "Battle of Tython (9 ABY)",
+  "nota": "Disambiguator '(9 ABY)' dropped."
+ },
+ {
+  "it": "Scontro su Taw Provode",
+  "en": "Skirmish on Taw Provode",
+  "certezza": "alta",
+  "fonte": "Skirmish on Taw Provode",
+  "nota": ""
+ },
+ {
+  "it": "Incursione su Nightside",
+  "en": "Raid on Nightside",
+  "certezza": "alta",
+  "fonte": "Raid on Nightside",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Polaar",
+  "en": "Skirmish on Polaar",
+  "certezza": "alta",
+  "fonte": "Skirmish on Polaar",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Torrenoteer Minor",
+  "en": "Skirmish on Torrenoteer Minor",
+  "certezza": "alta",
+  "fonte": "Skirmish on Torrenoteer Minor",
+  "nota": ""
+ },
+ {
+  "it": "Invasione di At Attin",
+  "en": "Invasion of At Attin",
+  "certezza": "alta",
+  "fonte": "Invasion of At Attin",
+  "nota": ""
+ },
+ {
+  "it": "Incursione contro i rifornimenti della Nuova Repubblica",
+  "en": "Raid on New Republic supplies",
+  "certezza": "alta",
+  "fonte": "Raid on New Republic supplies",
+  "nota": ""
+ },
+ {
+  "it": "Scontro su Guat'a",
+  "en": "Skirmish on Guat'a",
+  "certezza": "alta",
+  "fonte": "Skirmish on Guat'a",
+  "nota": ""
+ },
+ {
+  "it": "Secondo scontro nella Cintura dei Resti di Mesulan",
+  "en": "Second skirmish in the Mesulan Remnants Belt",
+  "certezza": "alta",
+  "fonte": "Second skirmish in the Mesulan Remnants Belt",
+  "nota": ""
+ },
+ {
+  "it": "Combattimento tra caccia nel sistema Denab",
+  "en": "Dogfight in the Denab system",
+  "certezza": "alta",
+  "fonte": "Dogfight in the Denab system",
+  "nota": ""
+ },
+ {
+  "it": "Campagna di Atterra",
+  "en": "Atterra campaign",
+  "certezza": "alta",
+  "fonte": "Atterra campaign",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta su Endor",
+  "en": "Uprising on Endor",
+  "certezza": "alta",
+  "fonte": "Uprising on Endor",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta su Cloud City",
+  "en": "Uprising on Cloud City",
+  "certezza": "alta",
+  "fonte": "Uprising on Cloud City",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta su Lothal",
+  "en": "Uprising on Lothal",
+  "certezza": "alta",
+  "fonte": "Uprising on Lothal",
+  "nota": ""
+ },
+ {
+  "it": "Incursione su Vandor",
+  "en": "Raid on Vandor",
+  "certezza": "alta",
+  "fonte": "Raid on Vandor",
+  "nota": ""
+ },
+ {
+  "it": "Rivolta su Thyferra",
+  "en": "Uprising on Thyferra",
+  "certezza": "alta",
+  "fonte": "Uprising on Thyferra",
+  "nota": ""
+ }
+]

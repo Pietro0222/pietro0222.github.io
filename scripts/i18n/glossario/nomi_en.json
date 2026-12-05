@@ -1,0 +1,2354 @@
+[
+ {
+  "it": "Stella non catalogata",
+  "en": "Uncatalogued star",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Luna non catalogata",
+  "en": "Uncatalogued moon",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta non catalogato",
+  "en": "Uncatalogued planet",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Non catalogato",
+  "en": "Uncatalogued",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "unnamed sector"
+ },
+ {
+  "it": "Luna non catalogata 1",
+  "en": "Uncatalogued moon 1",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta minore non catalogato ricco di carbonite",
+  "en": "Uncatalogued carbonite-rich minor planet",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Luna non catalogata 2",
+  "en": "Uncatalogued moon 2",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Lune non catalogate",
+  "en": "Uncatalogued moons",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta non catalogato 1",
+  "en": "Uncatalogued planet 1",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta non catalogato 2",
+  "en": "Uncatalogued planet 2",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Ordo",
+  "en": "Ordo Moon",
+  "certezza": "alta",
+  "fonte": "Ordo Moon",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa di Kijimi",
+  "en": "Kijimi Nebula",
+  "certezza": "alta",
+  "fonte": "Kijimi Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa di Lira San",
+  "en": "Lira San nebula",
+  "certezza": "media",
+  "fonte": "Lira San",
+  "nota": "no Wookieepedia article; the nebula hiding Lira San is unnamed, descriptive translation"
+ },
+ {
+  "it": "Abisso di Koboh",
+  "en": "Koboh Abyss",
+  "certezza": "alta",
+  "fonte": "Koboh Abyss",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta non catalogato 3",
+  "en": "Uncatalogued planet 3",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Stazione spaziale del Dragon Void",
+  "en": "Dragon Void space station",
+  "certezza": "alta",
+  "fonte": "Dragon Void space station",
+  "nota": ""
+ },
+ {
+  "it": "Zenn-La",
+  "en": "Zenn-La",
+  "certezza": "alta",
+  "fonte": "Zenn-La",
+  "nota": "proper name"
+ },
+ {
+  "it": "Del Zennis",
+  "en": "Del Zennis",
+  "certezza": "alta",
+  "fonte": "Del Zennis system",
+  "nota": "official name"
+ },
+ {
+  "it": "Cmaoli Di",
+  "en": "Cmaoli Di",
+  "certezza": "alta",
+  "fonte": "Cmaoli Di",
+  "nota": "proper name"
+ },
+ {
+  "it": "Rotta di Balmorra",
+  "en": "Balmorra Run",
+  "certezza": "alta",
+  "fonte": "Balmorra Run",
+  "nota": ""
+ },
+ {
+  "it": "Ilum / Base Starkiller",
+  "en": "Ilum / Starkiller Base",
+  "certezza": "alta",
+  "fonte": "Starkiller Base",
+  "nota": ""
+ },
+ {
+  "it": "Regioni Ignote",
+  "en": "Unknown Regions",
+  "certezza": "alta",
+  "fonte": "Unknown Regions",
+  "nota": ""
+ },
+ {
+  "it": "Cinture di asteroidi di Socorro",
+  "en": "Socorro asteroid belts",
+  "certezza": "alta",
+  "fonte": "Socorro asteroid belts",
+  "nota": ""
+ },
+ {
+  "it": "Cintura di Atterra",
+  "en": "Atterra Belt",
+  "certezza": "alta",
+  "fonte": "Atterra Belt",
+  "nota": ""
+ },
+ {
+  "it": "Atterra Primo",
+  "en": "Atterra Primo",
+  "certezza": "alta",
+  "fonte": "Atterra Primo",
+  "nota": "proper name"
+ },
+ {
+  "it": "Campo di detriti di Sissubo",
+  "en": "Sissubo's debris field",
+  "certezza": "alta",
+  "fonte": "Sissubo's debris field",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Galitan",
+  "en": "Galitan asteroid field",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Sole di Hosnian",
+  "en": "Hosnian's sun",
+  "certezza": "alta",
+  "fonte": "Hosnian's sun",
+  "nota": ""
+ },
+ {
+  "it": "Campo di relitti di Abregado",
+  "en": "Abregado debris field",
+  "certezza": "alta",
+  "fonte": "Abregado debris field",
+  "nota": ""
+ },
+ {
+  "it": "Maelstrom di Akkadese",
+  "en": "Akkadese Maelstrom",
+  "certezza": "alta",
+  "fonte": "Akkadese Maelstrom",
+  "nota": ""
+ },
+ {
+  "it": "Nella",
+  "en": "Nella",
+  "certezza": "alta",
+  "fonte": "Nella system/Legends",
+  "nota": "proper name"
+ },
+ {
+  "it": "Delle",
+  "en": "Delle",
+  "certezza": "alta",
+  "fonte": "Delle (disambiguation)",
+  "nota": "proper name"
+ },
+ {
+  "it": "Stelle di neutroni della Black Nebula",
+  "en": "Black Nebula neutron stars",
+  "certezza": "alta",
+  "fonte": "Black Nebula",
+  "nota": "descriptive"
+ },
+ {
+  "it": "De'nel",
+  "en": "De'nel",
+  "certezza": "alta",
+  "fonte": "De'nel system",
+  "nota": "proper name"
+ },
+ {
+  "it": "Di'tai'ni",
+  "en": "Di'tai'ni",
+  "certezza": "alta",
+  "fonte": "Di'tai'ni",
+  "nota": "proper name"
+ },
+ {
+  "it": "Maro Della",
+  "en": "Maro Della",
+  "certezza": "alta",
+  "fonte": "Maro Della",
+  "nota": "proper name"
+ },
+ {
+  "it": "Nebulosa Typhonic",
+  "en": "Typhonic Nebula",
+  "certezza": "alta",
+  "fonte": "Typhonic Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Da-Vlunn",
+  "en": "Da-Vlunn",
+  "certezza": "alta",
+  "fonte": "Da-Vlunn system",
+  "nota": "proper name"
+ },
+ {
+  "it": "Tas-La",
+  "en": "Tas-La",
+  "certezza": "alta",
+  "fonte": "Tas-La",
+  "nota": "proper name"
+ },
+ {
+  "it": "Lo'Uran",
+  "en": "Lo'Uran",
+  "certezza": "alta",
+  "fonte": "Lo'Uran",
+  "nota": "proper name"
+ },
+ {
+  "it": "Sistema dell'Ammasso Voxx",
+  "en": "Voxx Cluster system",
+  "certezza": "alta",
+  "fonte": "Voxx Cluster system",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Faos",
+  "en": "Faos Station",
+  "certezza": "alta",
+  "fonte": "Faos Station",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa Vorpal",
+  "en": "Vorpal Nebula",
+  "certezza": "alta",
+  "fonte": "Vorpal Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa Kaliida",
+  "en": "Kaliida Nebula",
+  "certezza": "alta",
+  "fonte": "Kaliida Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa Archeon",
+  "en": "Archeon Nebula",
+  "certezza": "alta",
+  "fonte": "Archeon Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Di'wor",
+  "en": "Di'wor",
+  "certezza": "alta",
+  "fonte": "Di'wor",
+  "nota": "proper name"
+ },
+ {
+  "it": "Stazione Killun",
+  "en": "Killun Station",
+  "certezza": "alta",
+  "fonte": "Killun Station",
+  "nota": ""
+ },
+ {
+  "it": "Mondo di Kyryll",
+  "en": "Kyryll's World",
+  "certezza": "alta",
+  "fonte": "Kyryll's World",
+  "nota": ""
+ },
+ {
+  "it": "Zona Miki",
+  "en": "Zona Miki",
+  "certezza": "alta",
+  "fonte": "Zona Miki system",
+  "nota": "proper name"
+ },
+ {
+  "it": "Base Horizon",
+  "en": "Horizon Base",
+  "certezza": "alta",
+  "fonte": "Horizon Base",
+  "nota": ""
+ },
+ {
+  "it": "Oko E",
+  "en": "Oko E",
+  "certezza": "alta",
+  "fonte": "Oko E",
+  "nota": "proper name"
+ },
+ {
+  "it": "Nebulosa Rata",
+  "en": "Rata Nebula",
+  "certezza": "alta",
+  "fonte": "Rata Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Braccio",
+  "en": "Braccio",
+  "certezza": "alta",
+  "fonte": "Braccio system",
+  "nota": "proper name"
+ },
+ {
+  "it": "Ammasso Ssi-ruuvi",
+  "en": "Ssi-ruuvi Cluster",
+  "certezza": "alta",
+  "fonte": "Ssi-ruuvi Cluster",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa non catalogata",
+  "en": "Uncatalogued nebula",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Namadii",
+  "en": "Namadii Corridor",
+  "certezza": "alta",
+  "fonte": "Namadii Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Grande Ramo di Kashyyyk",
+  "en": "Great Kashyyyk Branch",
+  "certezza": "alta",
+  "fonte": "Great Kashyyyk Branch",
+  "nota": ""
+ },
+ {
+  "it": "Grande Rotta Gran",
+  "en": "Great Gran Run",
+  "certezza": "alta",
+  "fonte": "Great Gran Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Metellos",
+  "en": "Metellos Trade Route",
+  "certezza": "alta",
+  "fonte": "Metellos Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Nanth'ri",
+  "en": "Nanth'ri Trade Route",
+  "certezza": "alta",
+  "fonte": "Nanth'ri Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Trellen",
+  "en": "Trellen Trade Route",
+  "certezza": "alta",
+  "fonte": "Trellen Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Byss",
+  "en": "Byss Run",
+  "certezza": "alta",
+  "fonte": "Byss Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Commenor",
+  "en": "Commenor Run",
+  "certezza": "alta",
+  "fonte": "Commenor Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Giju",
+  "en": "Giju Run",
+  "certezza": "alta",
+  "fonte": "Giju Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Quellor",
+  "en": "Quellor Run",
+  "certezza": "alta",
+  "fonte": "Quellor Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Randon",
+  "en": "Randon Run",
+  "certezza": "alta",
+  "fonte": "Randon Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Nexus",
+  "en": "Nexus Route",
+  "certezza": "alta",
+  "fonte": "Nexus Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Perlemiana",
+  "en": "Perlemian Trade Route",
+  "certezza": "alta",
+  "fonte": "Perlemian Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Corelliana",
+  "en": "Corellian Run",
+  "certezza": "alta",
+  "fonte": "Corellian Run",
+  "nota": ""
+ },
+ {
+  "it": "Spina Commerciale Corelliana",
+  "en": "Corellian Trade Spine",
+  "certezza": "alta",
+  "fonte": "Corellian Trade Spine",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Rimma",
+  "en": "Rimma Trade Route",
+  "certezza": "alta",
+  "fonte": "Rimma Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Via Hydiana",
+  "en": "Hydian Way",
+  "certezza": "alta",
+  "fonte": "Hydian Way",
+  "nota": ""
+ },
+ {
+  "it": "Condotta del Santuario",
+  "en": "Sanctuary Pipeline",
+  "certezza": "alta",
+  "fonte": "Sanctuary Pipeline",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio Commerciale Ison",
+  "en": "Ison Trade Corridor",
+  "certezza": "alta",
+  "fonte": "Ison Trade Corridor",
+  "nota": "also known as Ison Corridor"
+ },
+ {
+  "it": "Corridoio Salin",
+  "en": "Salin Corridor",
+  "certezza": "alta",
+  "fonte": "Salin Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Diramazione di Ilosian",
+  "en": "Ilosian Spur",
+  "certezza": "alta",
+  "fonte": "Ilosian Spur",
+  "nota": ""
+ },
+ {
+  "it": "Diramazione di Koda",
+  "en": "Koda Spur",
+  "certezza": "alta",
+  "fonte": "Koda Spur",
+  "nota": ""
+ },
+ {
+  "it": "Incrocio di Lutrillian",
+  "en": "Lutrillian Cross",
+  "certezza": "alta",
+  "fonte": "Lutrillian Cross",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Spar",
+  "en": "Spar Trade Route",
+  "certezza": "alta",
+  "fonte": "Spar Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Commerciale Triellus",
+  "en": "Triellus Trade Route",
+  "certezza": "alta",
+  "fonte": "Triellus Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta dei Cinque Veli",
+  "en": "Five Veils Route",
+  "certezza": "alta",
+  "fonte": "Five Veils Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta della Spezia di Llanic",
+  "en": "Llanic Spice Run",
+  "certezza": "alta",
+  "fonte": "Llanic Spice Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Bothan",
+  "en": "Bothan Run",
+  "certezza": "alta",
+  "fonte": "Bothan Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Hollastin",
+  "en": "Hollastin Run",
+  "certezza": "alta",
+  "fonte": "Hollastin Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Houche",
+  "en": "Houche Run",
+  "certezza": "alta",
+  "fonte": "Houche Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Kaaga",
+  "en": "Kaaga Run",
+  "certezza": "alta",
+  "fonte": "Kaaga Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Sisar",
+  "en": "Sisar Run",
+  "certezza": "alta",
+  "fonte": "Sisar Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Mercantile di Manda",
+  "en": "Manda Merchant Route",
+  "certezza": "alta",
+  "fonte": "Manda Merchant Route",
+  "nota": ""
+ },
+ {
+  "it": "Via di Ovise",
+  "en": "Ovise Reach",
+  "certezza": "alta",
+  "fonte": "Ovise Reach",
+  "nota": "hyperlane Endor–Zorbia–Trindello in the Moddell sector"
+ },
+ {
+  "it": "Corridoio del Vento di Morte",
+  "en": "Death Wind Corridor",
+  "certezza": "alta",
+  "fonte": "Death Wind Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Freccia di Myto",
+  "en": "Myto's Arrow",
+  "certezza": "alta",
+  "fonte": "Myto's Arrow",
+  "nota": ""
+ },
+ {
+  "it": "Rotta commerciale dell'Orlo Esterno",
+  "en": "Outer Rim trade route",
+  "certezza": "alta",
+  "fonte": "Outer Rim trade route",
+  "nota": "Garel–Lothal route (Rebels); lowercase as on Wookieepedia"
+ },
+ {
+  "it": "Rotta Commerciale Veragi",
+  "en": "Veragi Trade Route",
+  "certezza": "alta",
+  "fonte": "Veragi Trade Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Cranan-Excarga",
+  "en": "Cranan-Excarga Route",
+  "certezza": "alta",
+  "fonte": "Cranan-Excarga Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant",
+  "en": "Braxant Run",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Kessel",
+  "en": "Kessel Run",
+  "certezza": "alta",
+  "fonte": "Kessel Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Lipsec",
+  "en": "Lipsec Run",
+  "certezza": "alta",
+  "fonte": "Lipsec Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Listehol",
+  "en": "Listehol Run",
+  "certezza": "alta",
+  "fonte": "Listehol Run",
+  "nota": ""
+ },
+ {
+  "it": "Traccia di Bakura",
+  "en": "Bakura Trace",
+  "certezza": "alta",
+  "fonte": "Bakura Trace",
+  "nota": ""
+ },
+ {
+  "it": "Tunnel di Shaltin",
+  "en": "Shaltin Tunnels",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Collegamenti del Moddell",
+  "en": "Moddell Links",
+  "certezza": "media",
+  "fonte": "Moddell sector",
+  "nota": "no Wookieepedia article: HOLOMAP grouping of the links in the Moddell sector (Vex, Trindello, Kuna systems); descriptive translation"
+ },
+ {
+  "it": "Iperrotta Lo'Uran–Lythos",
+  "en": "Lo'Uran–Lythos hyperlane",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "unnamed hyperlane, Wookieepedia style"
+ },
+ {
+  "it": "Tunnel di Shaltin (tratto Legends)",
+  "en": "Shaltin Tunnels (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Shaltin Tunnels",
+  "nota": ""
+ },
+ {
+  "it": "Rotta Cranan-Excarga (tratto Legends)",
+  "en": "Cranan-Excarga Route (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Cranan-Excarga Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Houche (tratto Legends)",
+  "en": "Houche Run (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Houche Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Caloria",
+  "en": "Caloria Run",
+  "certezza": "alta",
+  "fonte": "Caloria Run",
+  "nota": ""
+ },
+ {
+  "it": "Corsia di Navigazione Procopiana",
+  "en": "Procopian Shipping Lane",
+  "certezza": "alta",
+  "fonte": "Procopian Shipping Lane",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Leozi",
+  "en": "Leozi Route",
+  "certezza": "alta",
+  "fonte": "Leozi Route",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Calipsa",
+  "en": "Calipsa Run",
+  "certezza": "alta",
+  "fonte": "Calipsa Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta delle Tre Ella",
+  "en": "Three Ellas Run",
+  "certezza": "alta",
+  "fonte": "Three Ellas Run",
+  "nota": ""
+ },
+ {
+  "it": "Rotta di Braxant (tratto Legends)",
+  "en": "Braxant Run (Legends segment)",
+  "certezza": "alta",
+  "fonte": "Braxant Run",
+  "nota": ""
+ },
+ {
+  "it": "Mondi Sith",
+  "en": "Sith Worlds",
+  "certezza": "alta",
+  "fonte": "Sith Worlds",
+  "nota": ""
+ },
+ {
+  "it": "Nuon e Safyd",
+  "en": "Nuon e Safyd",
+  "certezza": "alta",
+  "fonte": "Nuon e Safyd sector",
+  "nota": "official name keeps \"e\""
+ },
+ {
+  "it": "Va di Gult",
+  "en": "Va di Gult",
+  "certezza": "alta",
+  "fonte": "Va di Gult sector",
+  "nota": "official name"
+ },
+ {
+  "it": "Mondi di Cenere",
+  "en": "Ash Worlds",
+  "certezza": "alta",
+  "fonte": "Ash Worlds",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso Minos",
+  "en": "Minos Cluster",
+  "certezza": "alta",
+  "fonte": "Minos Cluster",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso Tragan",
+  "en": "Tragan Cluster",
+  "certezza": "alta",
+  "fonte": "Tragan Cluster",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa Hook",
+  "en": "Hook Nebula",
+  "certezza": "alta",
+  "fonte": "Hook Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa Torch",
+  "en": "Torch Nebula",
+  "certezza": "alta",
+  "fonte": "Torch Nebula",
+  "nota": ""
+ },
+ {
+  "it": "Corridoio iperspaziale di Pijal",
+  "en": "Pijal Hyperspace Corridor",
+  "certezza": "alta",
+  "fonte": "Pijal Hyperspace Corridor",
+  "nota": ""
+ },
+ {
+  "it": "Nucleo Profondo",
+  "en": "Deep Core",
+  "certezza": "alta",
+  "fonte": "Deep Core",
+  "nota": ""
+ },
+ {
+  "it": "Mondi del Nucleo",
+  "en": "Core Worlds",
+  "certezza": "alta",
+  "fonte": "Core Worlds",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Interno",
+  "en": "Inner Rim",
+  "certezza": "alta",
+  "fonte": "Inner Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Regione di Espansione",
+  "en": "Expansion Region",
+  "certezza": "alta",
+  "fonte": "Expansion Region",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Intermedio",
+  "en": "Mid Rim",
+  "certezza": "alta",
+  "fonte": "Mid Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Spazio Hutt",
+  "en": "Hutt Space",
+  "certezza": "alta",
+  "fonte": "Hutt Space",
+  "nota": ""
+ },
+ {
+  "it": "Orlo Esterno",
+  "en": "Outer Rim",
+  "certezza": "alta",
+  "fonte": "Outer Rim Territories",
+  "nota": ""
+ },
+ {
+  "it": "Spazio Selvaggio",
+  "en": "Wild Space",
+  "certezza": "alta",
+  "fonte": "Wild Space",
+  "nota": ""
+ },
+ {
+  "it": "Cintura di Kuliquo",
+  "en": "Kuliquo belt",
+  "certezza": "alta",
+  "fonte": "Kuliquo belt",
+  "nota": ""
+ },
+ {
+  "it": "Sole del sistema Felne",
+  "en": "Felne system's sun",
+  "certezza": "alta",
+  "fonte": "Felne system's sun",
+  "nota": ""
+ },
+ {
+  "it": "Corpo non catalogato",
+  "en": "Uncatalogued body",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Sole del sistema Bunka",
+  "en": "Bunka system's star",
+  "certezza": "alta",
+  "fonte": "Bunka system's star",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Boxer Point",
+  "en": "Boxer Point Station",
+  "certezza": "alta",
+  "fonte": "Boxer Point Station",
+  "nota": ""
+ },
+ {
+  "it": "Stella di Rystan",
+  "en": "Rystan's star",
+  "certezza": "alta",
+  "fonte": "Rystan's star",
+  "nota": ""
+ },
+ {
+  "it": "Cometa del sistema Rystan",
+  "en": "Rystan system comet",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Campo di asteroidi di Belgaroth",
+  "en": "Belgaroth asteroid field",
+  "certezza": "alta",
+  "fonte": "Belgaroth asteroid field",
+  "nota": ""
+ },
+ {
+  "it": "Cintura di asteroidi di Saberhing",
+  "en": "Saberhing asteroid belt",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Cintura di Aniras",
+  "en": "Aniras belt",
+  "certezza": "alta",
+  "fonte": "Aniras belt",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Roche",
+  "en": "Roche asteroid field",
+  "certezza": "alta",
+  "fonte": "Roche asteroid field",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Arveesh",
+  "en": "Arveesh Station",
+  "certezza": "alta",
+  "fonte": "Arveesh Station",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Ooloponi",
+  "en": "Moon of Ooloponi",
+  "certezza": "alta",
+  "fonte": "Moon of Ooloponi",
+  "nota": ""
+ },
+ {
+  "it": "Cittadella di Rur",
+  "en": "Citadel of Rur",
+  "certezza": "alta",
+  "fonte": "Citadel of Rur",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Metagos",
+  "en": "Metagos's sun",
+  "certezza": "alta",
+  "fonte": "Metagos's sun",
+  "nota": ""
+ },
+ {
+  "it": "Sole del sistema Farj",
+  "en": "Farj system's sun",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Luna di Markez",
+  "en": "Markez Moon",
+  "certezza": "alta",
+  "fonte": "Markez Moon",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Tassio",
+  "en": "Tassio Moon",
+  "certezza": "alta",
+  "fonte": "Tassio Moon",
+  "nota": ""
+ },
+ {
+  "it": "Sole maggiore del sistema Hetzal",
+  "en": "Hetzal system's largest star",
+  "certezza": "alta",
+  "fonte": "Hetzal system's largest star",
+  "nota": ""
+ },
+ {
+  "it": "Luna Gialla",
+  "en": "Yellow Moon",
+  "certezza": "alta",
+  "fonte": "Yellow Moon",
+  "nota": ""
+ },
+ {
+  "it": "Anello Verde di Nenyezh",
+  "en": "Green Ring of Nenyezh",
+  "certezza": "alta",
+  "fonte": "Green Ring of Nenyezh",
+  "nota": ""
+ },
+ {
+  "it": "Cometa di Aldo Spachian",
+  "en": "Aldo Spachian comet",
+  "certezza": "alta",
+  "fonte": "Aldo Spachian comet",
+  "nota": ""
+ },
+ {
+  "it": "Nona luna di Tilth",
+  "en": "Ninth moon of Tilth",
+  "certezza": "alta",
+  "fonte": "Ninth moon of Tilth",
+  "nota": ""
+ },
+ {
+  "it": "Stazione spaziale Scardia",
+  "en": "Space Station Scardia",
+  "certezza": "alta",
+  "fonte": "Space Station Scardia",
+  "nota": ""
+ },
+ {
+  "it": "Nana rossa di Salient",
+  "en": "Salient's red dwarf",
+  "certezza": "alta",
+  "fonte": "Salient's red dwarf",
+  "nota": ""
+ },
+ {
+  "it": "Luna Epiphany",
+  "en": "Epiphany moon",
+  "certezza": "alta",
+  "fonte": "Epiphany moon",
+  "nota": "moon of the planet Epiphany"
+ },
+ {
+  "it": "Stazione sentinella del Salient",
+  "en": "Salient sentry station",
+  "certezza": "alta",
+  "fonte": "Salient sentry station",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Banchii",
+  "en": "Banchii's sun",
+  "certezza": "alta",
+  "fonte": "Banchii's sun",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di asteroidi di Rycep",
+  "en": "Rycep asteroid belt",
+  "certezza": "alta",
+  "fonte": "Rycep asteroid belt",
+  "nota": ""
+ },
+ {
+  "it": "Lune di Ai'ken Prime",
+  "en": "Moons of Ai'ken Prime",
+  "certezza": "alta",
+  "fonte": "Moons of Ai'ken Prime",
+  "nota": ""
+ },
+ {
+  "it": "Cintura di Rhanipur",
+  "en": "Rhanipur Belt",
+  "certezza": "alta",
+  "fonte": "Rhanipur Belt",
+  "nota": ""
+ },
+ {
+  "it": "Anelli di Alios",
+  "en": "Rings of Alios",
+  "certezza": "alta",
+  "fonte": "Rings of Alios",
+  "nota": ""
+ },
+ {
+  "it": "Stazione di rifornimento imperiale 5346",
+  "en": "Imperial refueling station 5346",
+  "certezza": "media",
+  "fonte": "Truwel system",
+  "nota": "no Wookieepedia article found; descriptive translation"
+ },
+ {
+  "it": "Zona di contenimento della cintura di Kankalo",
+  "en": "Kankalo Belt Containment Zone",
+  "certezza": "alta",
+  "fonte": "Kankalo Belt Containment Zone",
+  "nota": ""
+ },
+ {
+  "it": "Campo minato di Gobreton",
+  "en": "Gobreton minefield",
+  "certezza": "alta",
+  "fonte": "Gobreton minefield",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Norisyn",
+  "en": "Norisyn sun",
+  "certezza": "alta",
+  "fonte": "Norisyn sun",
+  "nota": ""
+ },
+ {
+  "it": "Sole del sistema Norisyn",
+  "en": "Norisyn sun",
+  "certezza": "alta",
+  "fonte": "Norisyn sun",
+  "nota": "same object as \"Sole di Norisyn\""
+ },
+ {
+  "it": "Sole di Quintil",
+  "en": "Quintil's sun",
+  "certezza": "alta",
+  "fonte": "Quintil's sun",
+  "nota": ""
+ },
+ {
+  "it": "Cintura di Shosho",
+  "en": "Shosho Belt",
+  "certezza": "alta",
+  "fonte": "Shosho Belt",
+  "nota": ""
+ },
+ {
+  "it": "Secondo sole del sistema Trymant",
+  "en": "Trymant system's second sun",
+  "certezza": "alta",
+  "fonte": "Trymant system's second sun",
+  "nota": ""
+ },
+ {
+  "it": "Stazione di sicurezza orbitale di Gerrenthum",
+  "en": "Gerrenthum's orbital security station",
+  "certezza": "alta",
+  "fonte": "Gerrenthum's orbital security station",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta natale di Kanina Nico",
+  "en": "Kanina Nico's homeworld",
+  "certezza": "alta",
+  "fonte": "Kanina Nico's homeworld",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Saraf Cobar",
+  "en": "Saraf Cobar Station",
+  "certezza": "alta",
+  "fonte": "Saraf Cobar Station",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Warrin",
+  "en": "Warrin Station",
+  "certezza": "alta",
+  "fonte": "Warrin Station",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Taw Provode",
+  "en": "Taw Provode's sun",
+  "certezza": "alta",
+  "fonte": "Taw Provode's sun",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Taw Provode",
+  "en": "Taw Provode's solitary moon",
+  "certezza": "alta",
+  "fonte": "Taw Provode's solitary moon",
+  "nota": "Wookieepedia article: \"Taw Provode's solitary moon\""
+ },
+ {
+  "it": "Stazione Neskar",
+  "en": "Neskar Station",
+  "certezza": "alta",
+  "fonte": "Neskar Station",
+  "nota": ""
+ },
+ {
+  "it": "Cintura di Geister",
+  "en": "Geister belt",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Stazione spaziale Trenchant",
+  "en": "Space Station Trenchant",
+  "certezza": "alta",
+  "fonte": "Space Station Trenchant",
+  "nota": ""
+ },
+ {
+  "it": "Cantieri imperiali di Rothana",
+  "en": "Imperial shipyards of Rothana",
+  "certezza": "media",
+  "fonte": "Rothana",
+  "nota": "no canon article; Legends has \"Rothana shipyards\"; descriptive translation"
+ },
+ {
+  "it": "Cateratta di Lune",
+  "en": "Cataract of Moons",
+  "certezza": "alta",
+  "fonte": "Cataract of Moons",
+  "nota": ""
+ },
+ {
+  "it": "Terza luna di Torrenoteer Minor",
+  "en": "Torrenoteer Minor's third moon",
+  "certezza": "alta",
+  "fonte": "Torrenoteer Minor's third moon",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Golus",
+  "en": "Golus Station",
+  "certezza": "alta",
+  "fonte": "Golus Station",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Rhigar",
+  "en": "Rhigar's sun",
+  "certezza": "alta",
+  "fonte": "Rhigar's sun",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta natale degli Squamatani",
+  "en": "Squamatan homeworld",
+  "certezza": "alta",
+  "fonte": "Squamatan homeworld",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Arli",
+  "en": "Arli's moon",
+  "certezza": "alta",
+  "fonte": "Arli's moon",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Prandril",
+  "en": "Prandril system asteroid field",
+  "certezza": "alta",
+  "fonte": "Prandril system asteroid field",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Avedot",
+  "en": "Moon of Avedot",
+  "certezza": "alta",
+  "fonte": "Moon of Avedot",
+  "nota": ""
+ },
+ {
+  "it": "Cantiere del settore Ferra",
+  "en": "Ferra Sector Shipyard",
+  "certezza": "alta",
+  "fonte": "Ferra Sector Shipyard",
+  "nota": ""
+ },
+ {
+  "it": "Cantieri orbitali di Chardaan",
+  "en": "Chardaan Orbital Yards",
+  "certezza": "alta",
+  "fonte": "Chardaan Orbital Yards",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Aubadas",
+  "en": "Aubadas's star",
+  "certezza": "alta",
+  "fonte": "Aubadas's star",
+  "nota": ""
+ },
+ {
+  "it": "Sole del sistema Nefitifi",
+  "en": "Nefitifi system's sun",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Stazione Five Points",
+  "en": "Five Points station",
+  "certezza": "alta",
+  "fonte": "Five Points",
+  "nota": "the station itself is named \"Five Points\" on Wookieepedia"
+ },
+ {
+  "it": "Cintura dei Resti di Mesulan",
+  "en": "Mesulan Remnants Belt",
+  "certezza": "alta",
+  "fonte": "Mesulan Remnants Belt",
+  "nota": ""
+ },
+ {
+  "it": "Stazione spaziale del sistema Echerta",
+  "en": "Echerta system space station",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Ammasso di comete di Kiara",
+  "en": "Kiara's Comet Cluster",
+  "certezza": "alta",
+  "fonte": "Kiara's Comet Cluster",
+  "nota": ""
+ },
+ {
+  "it": "Cantieri di Taris",
+  "en": "Taris shipyards",
+  "certezza": "alta",
+  "fonte": "Taris shipyards",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Azzameen",
+  "en": "Azzameen Station",
+  "certezza": "alta",
+  "fonte": "Azzameen Station",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Staggec",
+  "en": "Moon of Staggec",
+  "certezza": "alta",
+  "fonte": "Moon of Staggec",
+  "nota": ""
+ },
+ {
+  "it": "Stazione di rifornimento di Rakata Prime",
+  "en": "Rakata Prime refueling station",
+  "certezza": "alta",
+  "fonte": "Rakata Prime refueling station",
+  "nota": ""
+ },
+ {
+  "it": "Terza luna di Antine",
+  "en": "Third moon of Antine",
+  "certezza": "alta",
+  "fonte": "Third moon of Antine",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Kebro",
+  "en": "Kebro station",
+  "certezza": "alta",
+  "fonte": "Kebro station",
+  "nota": ""
+ },
+ {
+  "it": "Stazione casinò di Relatta",
+  "en": "Relatta casino station",
+  "certezza": "media",
+  "fonte": "Relatta system",
+  "nota": "no Wookieepedia article found; descriptive translation"
+ },
+ {
+  "it": "Polveri e rocce di Tertiary Usaita",
+  "en": "Dust and rocks of Tertiary Usaita",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Radiofaro di navigazione della Repubblica",
+  "en": "Republic navigation beacon",
+  "certezza": "alta",
+  "fonte": "Tertiary Usaita system",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Stazione navale Validusia",
+  "en": "Naval Station Validusia",
+  "certezza": "alta",
+  "fonte": "Naval Station Validusia",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di asteroidi non catalogata",
+  "en": "Uncatalogued asteroid belt",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Stazione di difesa del sistema Nuvar",
+  "en": "Nuvar system defense station",
+  "certezza": "alta",
+  "fonte": "Nuvar system defense station",
+  "nota": ""
+ },
+ {
+  "it": "Luna mercato",
+  "en": "Market moon",
+  "certezza": "alta",
+  "fonte": "Market moon",
+  "nota": ""
+ },
+ {
+  "it": "Stella di Redhurne",
+  "en": "Redhurne star",
+  "certezza": "alta",
+  "fonte": "Redhurne star",
+  "nota": ""
+ },
+ {
+  "it": "Sole del sistema Empress Teta",
+  "en": "Empress Teta system's star",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "caller's mandated pattern; Wookieepedia title is \"Empress Teta system's star\""
+ },
+ {
+  "it": "Sole del sistema Tython",
+  "en": "Tython sun",
+  "certezza": "alta",
+  "fonte": "Tython sun",
+  "nota": ""
+ },
+ {
+  "it": "Luna non catalogata di Tython",
+  "en": "Uncatalogued moon of Tython",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Stella di Sha Qarot",
+  "en": "Sha Qarot's star",
+  "certezza": "alta",
+  "fonte": "Sha Qarot's star",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Cosia",
+  "en": "Cosia's star",
+  "certezza": "alta",
+  "fonte": "Cosia's star",
+  "nota": ""
+ },
+ {
+  "it": "Singolarità di Cerberon",
+  "en": "Cerberon singularity",
+  "certezza": "alta",
+  "fonte": "Cerberon singularity",
+  "nota": ""
+ },
+ {
+  "it": "Campo di detriti di Cerberon",
+  "en": "Cerberon debris field",
+  "certezza": "alta",
+  "fonte": "Cerberon debris field",
+  "nota": ""
+ },
+ {
+  "it": "Planetoide non identificato",
+  "en": "Unidentified planetoid",
+  "certezza": "alta",
+  "fonte": "Unidentified planetoid (Cerberon system)",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Alderaan",
+  "en": "Alderaan's sun",
+  "certezza": "alta",
+  "fonte": "Alderaan's sun",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Alderaan",
+  "en": "Alderaan asteroid field",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Sole di Chandrila",
+  "en": "Chandrila's sun",
+  "certezza": "alta",
+  "fonte": "Chandrila's sun",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Chandrila",
+  "en": "Chandrila's moon",
+  "certezza": "alta",
+  "fonte": "Chandrila's moon",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta non catalogato 4",
+  "en": "Uncatalogued planet 4",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta non catalogato 5",
+  "en": "Uncatalogued planet 5",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di asteroidi",
+  "en": "Asteroid belt",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Piattaforme di difesa Golan",
+  "en": "Golan space defense platforms",
+  "certezza": "alta",
+  "fonte": "Golan space defense platform",
+  "nota": ""
+ },
+ {
+  "it": "Archivio di Palpatine",
+  "en": "Palpatine Archive",
+  "certezza": "alta",
+  "fonte": "Palpatine Archive",
+  "nota": ""
+ },
+ {
+  "it": "Posto di controllo Delta-Three",
+  "en": "Security checkpoint Delta-Three",
+  "certezza": "alta",
+  "fonte": "Security checkpoint Delta-Three",
+  "nota": ""
+ },
+ {
+  "it": "Piattaforma agricola non catalogata",
+  "en": "Uncatalogued farming platform",
+  "certezza": "alta",
+  "fonte": "Unidentified farming platform",
+  "nota": "Wookieepedia title used (\"Uncatalogued farming platform\" if strict pattern preferred)"
+ },
+ {
+  "it": "Campo di asteroidi di Hosnian",
+  "en": "Hosnian asteroid field",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Campo di asteroidi di Jinata",
+  "en": "Jinata asteroid field",
+  "certezza": "alta",
+  "fonte": "Jinata asteroid field",
+  "nota": ""
+ },
+ {
+  "it": "Lune di Dutar",
+  "en": "Moons of Dutar",
+  "certezza": "alta",
+  "fonte": "Moons of Dutar",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Neimoidia",
+  "en": "Moon of Neimoidia",
+  "certezza": "alta",
+  "fonte": "Neimoidia",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Sole di Ghorman",
+  "en": "Ghorman sun",
+  "certezza": "alta",
+  "fonte": "Ghorman sun",
+  "nota": ""
+ },
+ {
+  "it": "Cantieri navali di Fondor",
+  "en": "Fondor Shipyards",
+  "certezza": "alta",
+  "fonte": "Fondor Shipyards",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Balmorra",
+  "en": "Balmorra's moon",
+  "certezza": "alta",
+  "fonte": "Balmorra's moon",
+  "nota": ""
+ },
+ {
+  "it": "Luna d'Argento di Acomber",
+  "en": "Silver Moon of Acomber",
+  "certezza": "alta",
+  "fonte": "Silver Moon of Acomber",
+  "nota": ""
+ },
+ {
+  "it": "Seconda luna non catalogata",
+  "en": "Second uncatalogued moon",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Altra luna non catalogata",
+  "en": "Another uncatalogued moon",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Stazioni orbitali non catalogate",
+  "en": "Uncatalogued orbital stations",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Jakku",
+  "en": "Jakku's sun",
+  "certezza": "alta",
+  "fonte": "Jakku's sun",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Grast",
+  "en": "Moon of Grast",
+  "certezza": "alta",
+  "fonte": "Moon of Grast",
+  "nota": ""
+ },
+ {
+  "it": "Stazione spaziale Quarzite",
+  "en": "Quarzite space station",
+  "certezza": "alta",
+  "fonte": "Quarzite space station",
+  "nota": ""
+ },
+ {
+  "it": "Luna delle sorgenti termali di Risso",
+  "en": "Risso hot springs moon",
+  "certezza": "alta",
+  "fonte": "Risso hot springs moon",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Pijal",
+  "en": "Pijal's sun",
+  "certezza": "alta",
+  "fonte": "Pijal's sun",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Pijal",
+  "en": "Pijal's moon",
+  "certezza": "alta",
+  "fonte": "Pijal's moon",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Neral",
+  "en": "Neral's moon",
+  "certezza": "alta",
+  "fonte": "Neral's moon",
+  "nota": ""
+ },
+ {
+  "it": "Oggetto astronomico blu",
+  "en": "Blue astronomical object",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Seconda luna di Thrinittik",
+  "en": "Second Moon of Thrinittik",
+  "certezza": "alta",
+  "fonte": "Second Moon of Thrinittik",
+  "nota": ""
+ },
+ {
+  "it": "Quinta luna di Thrinittik",
+  "en": "Fifth Moon of Thrinittik",
+  "certezza": "alta",
+  "fonte": "Fifth Moon of Thrinittik",
+  "nota": ""
+ },
+ {
+  "it": "Anello di detriti di Cymoon 1",
+  "en": "Cymoon 1 debris ring",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Stazione spaziale Megalox",
+  "en": "Megalox space station",
+  "certezza": "alta",
+  "fonte": "Megalox space station",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Kyzring",
+  "en": "Moon of Kyzring",
+  "certezza": "alta",
+  "fonte": "Moon of Kyzring",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso di asteroidi del sistema Pasaana",
+  "en": "Pasaana system asteroid cluster",
+  "certezza": "alta",
+  "fonte": "Pasaana system asteroid cluster",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Jarbanov",
+  "en": "Jarbanov's moon",
+  "certezza": "alta",
+  "fonte": "Jarbanov's moon",
+  "nota": ""
+ },
+ {
+  "it": "Anelli di rottami di Jarbanov",
+  "en": "Jarbanov scrap rings",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Fascia di asteroidi di Kafrene",
+  "en": "Kafrene asteroid belt",
+  "certezza": "alta",
+  "fonte": "Kafrene asteroid belt",
+  "nota": ""
+ },
+ {
+  "it": "Museo della battaglia di Bothawui",
+  "en": "Museum of the Battle over Bothawui",
+  "certezza": "alta",
+  "fonte": "Museum of the Battle over Bothawui",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Eroudac",
+  "en": "Eroudac's moon",
+  "certezza": "alta",
+  "fonte": "Eroudac's moon",
+  "nota": ""
+ },
+ {
+  "it": "Officine orbitali della Koensayr",
+  "en": "Koensayr orbital works",
+  "certezza": "media",
+  "fonte": "Koensayr Manufacturing",
+  "nota": "no Wookieepedia article for the orbital facility; descriptive translation"
+ },
+ {
+  "it": "Stazione spaziale di Ringo Vinda",
+  "en": "Ringo Vinda space station",
+  "certezza": "alta",
+  "fonte": "Ringo Vinda space station",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Kwenn",
+  "en": "Kwenn's sun",
+  "certezza": "alta",
+  "fonte": "Kwenn's sun",
+  "nota": ""
+ },
+ {
+  "it": "Stazione spaziale di Kwenn",
+  "en": "Kwenn Space Station",
+  "certezza": "alta",
+  "fonte": "Kwenn Space Station",
+  "nota": ""
+ },
+ {
+  "it": "Struttura di costruzione e revisione",
+  "en": "Construction and overhaul facility",
+  "certezza": "alta",
+  "fonte": "Construction and overhaul facility",
+  "nota": ""
+ },
+ {
+  "it": "Nube di detriti",
+  "en": "Debris cloud",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Luna di Drazkel",
+  "en": "Moon of Drazkel",
+  "certezza": "alta",
+  "fonte": "Moon of Drazkel",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Ithor",
+  "en": "Ithorian sun",
+  "certezza": "alta",
+  "fonte": "Ithorian sun",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Castilon",
+  "en": "Castilon asteroid field",
+  "certezza": "alta",
+  "fonte": "Castilon asteroid field",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Takodana",
+  "en": "Takodana's sun",
+  "certezza": "alta",
+  "fonte": "Takodana's sun",
+  "nota": ""
+ },
+ {
+  "it": "Relitti orbitali di Ruusan",
+  "en": "Ruusan orbital wrecks",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Luna di Forrn",
+  "en": "Forrn's moon",
+  "certezza": "alta",
+  "fonte": "Forrn's moon",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso Voxx",
+  "en": "Voxx Cluster",
+  "certezza": "alta",
+  "fonte": "Voxx Cluster",
+  "nota": ""
+ },
+ {
+  "it": "Stazione di monitoraggio del sistema Hetzal",
+  "en": "Hetzal system monitoring station",
+  "certezza": "alta",
+  "fonte": "Hetzal system monitoring station",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di asteroidi di Atterra",
+  "en": "Atterra asteroid belt",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Luna di Berzite",
+  "en": "Berzite's moon",
+  "certezza": "alta",
+  "fonte": "Berzite's moon",
+  "nota": ""
+ },
+ {
+  "it": "Fasce di asteroidi di Socorro",
+  "en": "Socorro asteroid belts",
+  "certezza": "alta",
+  "fonte": "Socorro asteroid belts",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Ahch-To",
+  "en": "Moon of Ahch-To",
+  "certezza": "alta",
+  "fonte": "Moon of Ahch-To",
+  "nota": ""
+ },
+ {
+  "it": "Seconda luna di Varl",
+  "en": "Second moon of Varl",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive (cf. Third moon of Varl)"
+ },
+ {
+  "it": "Terza luna di Varl",
+  "en": "Third moon of Varl",
+  "certezza": "alta",
+  "fonte": "Third moon of Varl",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di asteroidi di Hoth",
+  "en": "Hoth asteroid field",
+  "certezza": "alta",
+  "fonte": "Hoth asteroid field",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di asteroidi di Geonosis",
+  "en": "Geonosis asteroid belt",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Luna boscosa di Endor",
+  "en": "Forest moon of Endor",
+  "certezza": "alta",
+  "fonte": "Endor",
+  "nota": ""
+ },
+ {
+  "it": "Campo di detriti della seconda Morte Nera",
+  "en": "Second Death Star debris field",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Terza luna di Ryloth",
+  "en": "Ryloth's third moon",
+  "certezza": "alta",
+  "fonte": "Ryloth's third moon",
+  "nota": ""
+ },
+ {
+  "it": "Campi di asteroidi di Nevarro",
+  "en": "Nevarro asteroid fields",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Cantiere orbitale di Scarif",
+  "en": "Scarif orbital shipyard",
+  "certezza": "alta",
+  "fonte": "Scarif orbital shipyard",
+  "nota": ""
+ },
+ {
+  "it": "Luna di Sullust",
+  "en": "Sullust's moon",
+  "certezza": "alta",
+  "fonte": "Sullust's moon",
+  "nota": ""
+ },
+ {
+  "it": "Planetoidi del sistema Sullust",
+  "en": "Sullust system planetoids",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Cantieri di Sullust",
+  "en": "Sullust shipyards",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Sole di Christophsis",
+  "en": "Christophsis's sun",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Fascia di cristalli di Aldhani",
+  "en": "Aldhani crystal belt",
+  "certezza": "alta",
+  "fonte": "Aldhani crystal belt",
+  "nota": ""
+ },
+ {
+  "it": "Luna radiosa di Malachor",
+  "en": "Malachor's radiant moon",
+  "certezza": "alta",
+  "fonte": "Malachor's radiant moon",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di asteroidi di Anaxes",
+  "en": "Anaxes asteroid belt",
+  "certezza": "alta",
+  "fonte": "Anaxes asteroid belt",
+  "nota": ""
+ },
+ {
+  "it": "Piccola luna di Tenoo",
+  "en": "Tenoo's small moon",
+  "certezza": "alta",
+  "fonte": "Tenoo's small moon",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Tenoo",
+  "en": "Tenoo asteroid field",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Sole di Cantonica",
+  "en": "Cantonica's sun",
+  "certezza": "alta",
+  "fonte": "Cantonica's sun",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa del cielo di Cantonica",
+  "en": "Cantonica sky nebula",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Luna di Oba Diah",
+  "en": "Oba Diah moon",
+  "certezza": "alta",
+  "fonte": "Oba Diah moon",
+  "nota": ""
+ },
+ {
+  "it": "Barriera di At Attin",
+  "en": "Barrier of At Attin",
+  "certezza": "alta",
+  "fonte": "Barrier",
+  "nota": "Wookieepedia article \"Barrier\", also \"Barrier of At Attin\""
+ },
+ {
+  "it": "Luna di Rishi",
+  "en": "Rishi Moon",
+  "certezza": "alta",
+  "fonte": "Rishi Moon",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di detriti di Lola Sayu",
+  "en": "Lola Sayu debris belt",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Cintura dei Relitti",
+  "en": "Wreck Belt",
+  "certezza": "alta",
+  "fonte": "Wreck Belt",
+  "nota": ""
+ },
+ {
+  "it": "Terza luna di Concord Dawn",
+  "en": "Third moon of Concord Dawn",
+  "certezza": "alta",
+  "fonte": "Third moon of Concord Dawn",
+  "nota": ""
+ },
+ {
+  "it": "Detriti di Concord Dawn",
+  "en": "Concord Dawn debris",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Occhio di Sion",
+  "en": "Eye of Sion",
+  "certezza": "alta",
+  "fonte": "Eye of Sion",
+  "nota": ""
+ },
+ {
+  "it": "Sole di Mina-Rau",
+  "en": "Mina-Rau's sun",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Stella di Anoat",
+  "en": "Anoat's star",
+  "certezza": "alta",
+  "fonte": "Anoat's star",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Polis Massa",
+  "en": "Polis Massa Asteroid Field",
+  "certezza": "alta",
+  "fonte": "Polis Massa Asteroid Field",
+  "nota": ""
+ },
+ {
+  "it": "Luna Frantumata",
+  "en": "Shattered Moon",
+  "certezza": "alta",
+  "fonte": "Shattered Moon",
+  "nota": ""
+ },
+ {
+  "it": "Frammenti della Luna Frantumata",
+  "en": "Fragments of the Shattered Moon",
+  "certezza": "alta",
+  "fonte": "Shattered Moon",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Luna abitata di Eriadu",
+  "en": "Eriadu's inhabited moon",
+  "certezza": "alta",
+  "fonte": "Eriadu's inhabited moon",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso di asteroidi di Nova Garon",
+  "en": "Nova Garon asteroid cluster",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Stazione satellitare II-0810",
+  "en": "II-0810 Satellite Station",
+  "certezza": "alta",
+  "fonte": "II-0810 Satellite Station",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Kinro",
+  "en": "Kinro asteroid field",
+  "certezza": "alta",
+  "fonte": "Kinro",
+  "nota": "Kinro is the shattered comet in the Akiva system; descriptive"
+ },
+ {
+  "it": "Stazione Achra",
+  "en": "Achra Station",
+  "certezza": "alta",
+  "fonte": "Achra Station",
+  "nota": ""
+ },
+ {
+  "it": "Luna boscosa di Ossus",
+  "en": "Ossus's forest moon",
+  "certezza": "alta",
+  "fonte": "Ossus's forest moon",
+  "nota": ""
+ },
+ {
+  "it": "Anello di asteroidi di Carlac",
+  "en": "Carlac asteroid ring",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Stazione Adelphi",
+  "en": "Adelphi Station",
+  "certezza": "media",
+  "fonte": "Adelphi",
+  "nota": "no Wookieepedia station of this name; the New Republic outpost on Adelphi is \"Adelphi Base\""
+ },
+ {
+  "it": "Lune di Iego",
+  "en": "Moons of Iego",
+  "certezza": "alta",
+  "fonte": "Moons of Iego",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi di Rogue Antar",
+  "en": "Rogue Antar asteroid field",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Stazione Black Stall",
+  "en": "Black Stall Station",
+  "certezza": "alta",
+  "fonte": "Black Stall Station",
+  "nota": ""
+ },
+ {
+  "it": "Monolito di Mortis",
+  "en": "Mortis monolith",
+  "certezza": "alta",
+  "fonte": "Mortis monolith",
+  "nota": ""
+ },
+ {
+  "it": "Cimitero di navi",
+  "en": "Ship graveyard",
+  "certezza": "alta",
+  "fonte": "Ship graveyard (Toshaal)",
+  "nota": ""
+ },
+ {
+  "it": "Alveare degli slygel",
+  "en": "Slygel Hive",
+  "certezza": "alta",
+  "fonte": "Slygel Hive",
+  "nota": ""
+ },
+ {
+  "it": "Stazione medica di Ord Cestus",
+  "en": "Ord Cestus medical station",
+  "certezza": "alta",
+  "fonte": "Ord Cestus medical station",
+  "nota": ""
+ },
+ {
+  "it": "Stazione orbitale di Ueda",
+  "en": "Ueda orbital station",
+  "certezza": "alta",
+  "fonte": "Ueda orbital station",
+  "nota": ""
+ },
+ {
+  "it": "Stazione di trasferimento di Cybloc",
+  "en": "Cybloc Transfer Station",
+  "certezza": "alta",
+  "fonte": "Cybloc Transfer Station",
+  "nota": ""
+ },
+ {
+  "it": "Stazione spaziale di Suria",
+  "en": "Suria space station",
+  "certezza": "alta",
+  "fonte": "Suria space station",
+  "nota": ""
+ },
+ {
+  "it": "Stazione Reklam",
+  "en": "Reklam Station",
+  "certezza": "alta",
+  "fonte": "Reklam Station",
+  "nota": ""
+ },
+ {
+  "it": "Campo di relitti di Del Zennis",
+  "en": "Del Zennis wreckage field",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Luna di Vespaara",
+  "en": "Vespaara's moon",
+  "certezza": "alta",
+  "fonte": "Vespaara's moon",
+  "nota": ""
+ },
+ {
+  "it": "Campo di detriti di Desevro",
+  "en": "Desevro debris field",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "descriptive"
+ },
+ {
+  "it": "Frammenti dei corpi celesti di Dassal",
+  "en": "Fragments of the celestial bodies of Dassal",
+  "certezza": "alta",
+  "fonte": "Dassal system's sun",
+  "nota": "descriptive"
+ },
+ {
+  "it": "E’ronoh",
+  "en": "E'ronoh",
+  "certezza": "alta",
+  "fonte": "E'ronoh",
+  "nota": "typographic apostrophe normalised"
+ },
+ {
+  "it": "Alta Repubblica",
+  "en": "High Republic",
+  "certezza": "alta",
+  "fonte": "High Republic Era",
+  "nota": "era name"
+ },
+ {
+  "it": "Guerre dei Cloni",
+  "en": "Clone Wars",
+  "certezza": "alta",
+  "fonte": "Clone Wars",
+  "nota": "era name"
+ },
+ {
+  "it": "Era imperiale",
+  "en": "Imperial Era",
+  "certezza": "alta",
+  "fonte": "",
+  "nota": "era name"
+ },
+ {
+  "it": "Nuova Repubblica",
+  "en": "New Republic",
+  "certezza": "alta",
+  "fonte": "New Republic",
+  "nota": "era name"
+ }
+]

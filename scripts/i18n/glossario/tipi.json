@@ -1,0 +1,863 @@
+[
+ {
+  "it": "Sistema",
+  "n": 6543,
+  "contesto": [
+   {
+    "in": "Empress Teta"
+   },
+   {
+    "in": "Keeara Major"
+   },
+   {
+    "in": "Kuar"
+   }
+  ]
+ },
+ {
+  "it": "Pianeta",
+  "n": 1261,
+  "contesto": [
+   {
+    "in": "Cos Secundu"
+   },
+   {
+    "in": "Retta"
+   },
+   {
+    "in": "Hadros"
+   }
+  ]
+ },
+ {
+  "it": "Oggetto astronomico",
+  "n": 487,
+  "contesto": [
+   {
+    "in": "Eclipse"
+   },
+   {
+    "in": "Comra"
+   },
+   {
+    "in": "Yan Korelda"
+   }
+  ]
+ },
+ {
+  "it": "Luna",
+  "n": 442,
+  "contesto": [
+   {
+    "in": "Y'ness"
+   },
+   {
+    "in": "HS-197"
+   },
+   {
+    "in": "Qemia 7"
+   }
+  ]
+ },
+ {
+  "it": "Nebulosa",
+  "n": 239,
+  "contesto": [
+   {
+    "in": "Ringali Nebula"
+   },
+   {
+    "in": "Raider's Point"
+   },
+   {
+    "in": "Crash's Drift"
+   }
+  ]
+ },
+ {
+  "it": "legends",
+  "n": 212,
+  "contesto": [
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "secondaria",
+  "n": 104,
+  "contesto": [
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Stazione spaziale",
+  "n": 102,
+  "contesto": [
+   {
+    "in": "Stazione spaziale del Dragon Void"
+   },
+   {
+    "in": "Tri-Barr Station"
+   },
+   {
+    "in": "Arkax Station"
+   }
+  ]
+ },
+ {
+  "it": "Ammasso stellare",
+  "n": 78,
+  "contesto": [
+   {
+    "in": "Starswarm Cluster"
+   },
+   {
+    "in": "Zenox Cluster"
+   },
+   {
+    "in": "Novoil Cluster"
+   }
+  ]
+ },
+ {
+  "it": "Gigante gassoso",
+  "n": 66,
+  "contesto": [
+   {
+    "in": "Janx II"
+   },
+   {
+    "in": "Olgothon"
+   },
+   {
+    "in": "Pianeta non catalogato"
+   }
+  ]
+ },
+ {
+  "it": "Località",
+  "n": 58,
+  "contesto": [
+   {
+    "in": "Kirna"
+   },
+   {
+    "in": "Konos"
+   },
+   {
+    "in": "Tcoleet III"
+   }
+  ]
+ },
+ {
+  "it": "Campo di asteroidi",
+  "n": 37,
+  "contesto": [
+   {
+    "in": "Pilot's End"
+   },
+   {
+    "in": "Campo di asteroidi di Belgaroth"
+   },
+   {
+    "in": "Cinture di asteroidi di Socorro"
+   }
+  ]
+ },
+ {
+  "it": "Stazione",
+  "n": 35,
+  "contesto": [
+   {
+    "in": "Stazione Boxer Point"
+   },
+   {
+    "in": "Forvand"
+   },
+   {
+    "in": "Wrath"
+   }
+  ]
+ },
+ {
+  "it": "Stella",
+  "n": 23,
+  "contesto": [
+   {
+    "in": "Sole del sistema Felne"
+   },
+   {
+    "in": "Sole del sistema Bunka"
+   },
+   {
+    "in": "Stella di Rystan"
+   }
+  ]
+ },
+ {
+  "it": "Località non precisata",
+  "n": 20,
+  "contesto": [
+   {
+    "in": "Warrin Station"
+   },
+   {
+    "in": "Soul's Lament"
+   },
+   {
+    "in": "Chasidron Shoals"
+   }
+  ]
+ },
+ {
+  "it": "Asteroide",
+  "n": 14,
+  "contesto": [
+   {
+    "in": "Cintura di Kuliquo"
+   },
+   {
+    "in": "The Marais"
+   },
+   {
+    "in": "Z-LOQ"
+   }
+  ]
+ },
+ {
+  "it": "Zona",
+  "n": 12,
+  "contesto": [
+   {
+    "in": "Keller's Void"
+   },
+   {
+    "in": "Shaddow Pass"
+   },
+   {
+    "in": "Nebula Core"
+   }
+  ]
+ },
+ {
+  "it": "Buco nero",
+  "n": 11,
+  "contesto": [
+   {
+    "in": "Khadaji Singularity"
+   },
+   {
+    "in": "Black Hole of Nakat"
+   },
+   {
+    "in": "Nakrikal Singularity"
+   }
+  ]
+ },
+ {
+  "it": "Luogo d'interesse",
+  "n": 10,
+  "contesto": [
+   {
+    "in": "The Black Delve"
+   },
+   {
+    "in": "Pyrlix Miasma"
+   },
+   {
+    "in": "Open Sea"
+   }
+  ]
+ },
+ {
+  "it": "Pulsar",
+  "n": 10,
+  "contesto": [
+   {
+    "in": "Oolex Pulsar"
+   },
+   {
+    "in": "Bedlam Pulsar"
+   },
+   {
+    "in": "The Godsheart"
+   }
+  ]
+ },
+ {
+  "it": "Fascia",
+  "n": 10,
+  "contesto": [
+   {
+    "in": "Cintura di asteroidi di Saberhing"
+   },
+   {
+    "in": "Sileria"
+   },
+   {
+    "in": "Cintura di Aniras"
+   }
+  ]
+ },
+ {
+  "it": "Planetoide",
+  "n": 9,
+  "contesto": [
+   {
+    "in": "Sídi"
+   },
+   {
+    "in": "Garn"
+   },
+   {
+    "in": "Grizal"
+   }
+  ]
+ },
+ {
+  "it": "Corpo celeste",
+  "n": 9,
+  "contesto": [
+   {
+    "in": "Adikaria"
+   },
+   {
+    "in": "Gerrard V"
+   },
+   {
+    "in": "Champat"
+   }
+  ]
+ },
+ {
+  "it": "Campo di relitti",
+  "n": 8,
+  "contesto": [
+   {
+    "in": "Campo di detriti di Sissubo"
+   },
+   {
+    "in": "Campo di relitti di Abregado"
+   },
+   {
+    "in": "Relitti orbitali di Ruusan"
+   }
+  ]
+ },
+ {
+  "it": "Regione",
+  "n": 7,
+  "contesto": [
+   {
+    "in": "Chrenthoan Abyss"
+   },
+   {
+    "in": "Gulf of Tatooine"
+   },
+   {
+    "in": "Radama Void"
+   }
+  ]
+ },
+ {
+  "it": "Cantiere orbitale",
+  "n": 7,
+  "contesto": [
+   {
+    "in": "Cantieri navali di Fondor"
+   },
+   {
+    "in": "Imperial Navy Deepdock Facility Two"
+   },
+   {
+    "in": "Cantiere orbitale CC-24"
+   }
+  ]
+ },
+ {
+  "it": "Pianeta minore",
+  "n": 6,
+  "contesto": [
+   {
+    "in": "Pianeta minore non catalogato ricco di carbonite"
+   }
+  ]
+ },
+ {
+  "it": "principale",
+  "n": 5,
+  "contesto": [
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Oggetto astronomico non precisato",
+  "n": 4,
+  "contesto": [
+   {
+    "in": "The Pangarees"
+   },
+   {
+    "in": "Void of Aogros"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spazioporto asteroidale",
+  "n": 4,
+  "contesto": [
+   {
+    "in": "Spazioporto Borgo"
+   },
+   {
+    "in": "Hesperys Station"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Cantiere",
+  "n": 4,
+  "contesto": [
+   {
+    "in": "Cantieri imperiali di Rothana"
+   },
+   {
+    "in": "Cantiere del settore Ferra"
+   },
+   {
+    "in": "Cantieri orbitali di Chardaan"
+   }
+  ]
+ },
+ {
+  "it": "Campo di detriti",
+  "n": 4,
+  "contesto": [
+   {
+    "in": "Fascia di detriti di Lola Sayu"
+   },
+   {
+    "in": "Detriti di Concord Dawn"
+   },
+   {
+    "in": "Frammenti della Luna Frantumata"
+   }
+  ]
+ },
+ {
+  "it": "Luogo nello spazio",
+  "n": 4,
+  "contesto": [
+   {
+    "in": "Cimitero di navi"
+   },
+   {
+    "in": "Alveare degli slygel"
+   },
+   {
+    "in": "The Crucible"
+   }
+  ]
+ },
+ {
+  "it": "Ammasso di buchi neri",
+  "n": 3,
+  "contesto": [
+   {
+    "in": "Maw Cluster"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Stelle di neutroni",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Stelle di neutroni della Black Nebula"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Località con navi dismesse",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Zero Drift"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Pozzo gravitazionale",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Lorahns Cavity"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Resto di supernova",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "M'dweshuu Nova"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Punto di passaggio iperspaziale",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Sereeda"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Fenomeno stellare",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "The Noopiths"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Cintura di asteroidi",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Caltrop Belt"
+   },
+   {
+    "in": "Smuggler's Run"
+   }
+  ]
+ },
+ {
+  "it": "Nana nera",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "The Ring"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Spazioporto clandestino",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Tanquilla Beach"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Sistema binario di buchi neri",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Hero Twins"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Formazione dello spazio profondo",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Pits of Plooma"
+   },
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Cometa",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Cometa del sistema Rystan"
+   },
+   {
+    "in": "Cometa di Aldo Spachian"
+   }
+  ]
+ },
+ {
+  "it": "Fascia asteroidale",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Fascia di asteroidi"
+   },
+   {
+    "in": "Velser's Ring"
+   }
+  ]
+ },
+ {
+  "it": "Stazione ad anello",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Kuat Drive Yards"
+   },
+   {
+    "in": "Stazione spaziale di Ringo Vinda"
+   }
+  ]
+ },
+ {
+  "it": "Stazione da battaglia",
+  "n": 2,
+  "contesto": [
+   {
+    "in": "Morte Nera"
+   },
+   {
+    "in": "Seconda Morte Nera"
+   }
+  ]
+ },
+ {
+  "it": "Gruppo di pianeti",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "The Marais"
+   }
+  ]
+ },
+ {
+  "it": "Anello",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Anello Verde di Nenyezh"
+   }
+  ]
+ },
+ {
+  "it": "Anelli",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Anelli di Alios"
+   }
+  ]
+ },
+ {
+  "it": "Campo minato",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Campo minato di Gobreton"
+   }
+  ]
+ },
+ {
+  "it": "Singolarità",
+  "n": 1,
+  "contesto": [
+   {
+    "in": null
+   }
+  ]
+ },
+ {
+  "it": "Ammasso di comete",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Ammasso di comete di Kiara"
+   }
+  ]
+ },
+ {
+  "it": "Piattaforme di difesa",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Piattaforme di difesa Golan"
+   }
+  ]
+ },
+ {
+  "it": "Posto di controllo",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Posto di controllo Delta-Three"
+   }
+  ]
+ },
+ {
+  "it": "Gruppo di lune",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Lune di Dutar"
+   }
+  ]
+ },
+ {
+  "it": "Stazioni spaziali",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Stazioni orbitali non catalogate"
+   }
+  ]
+ },
+ {
+  "it": "Anello di detriti",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Anello di detriti di Cymoon 1"
+   }
+  ]
+ },
+ {
+  "it": "Anelli di rottami",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Anelli di rottami di Jarbanov"
+   }
+  ]
+ },
+ {
+  "it": "Stazione spaziale (atmosferica)",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Skystrike Academy"
+   }
+  ]
+ },
+ {
+  "it": "Planetoidi",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Planetoidi del sistema Sullust"
+   }
+  ]
+ },
+ {
+  "it": "Ammasso",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Maelstrom di Akkadese"
+   }
+  ]
+ },
+ {
+  "it": "Fascia di cristalli",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Fascia di cristalli di Aldhani"
+   }
+  ]
+ },
+ {
+  "it": "Fascia di asteroidi",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Fascia di asteroidi di Anaxes"
+   }
+  ]
+ },
+ {
+  "it": "Barriera",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Barriera di At Attin"
+   }
+  ]
+ },
+ {
+  "it": "Monolito",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Monolito di Mortis"
+   }
+  ]
+ },
+ {
+  "it": "Impianto di recupero",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Stazione Reklam"
+   }
+  ]
+ },
+ {
+  "it": "Stazione spaziale (deposito di carburante)",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Colossus"
+   }
+  ]
+ },
+ {
+  "it": "Campo di frammenti",
+  "n": 1,
+  "contesto": [
+   {
+    "in": "Frammenti dei corpi celesti di Dassal"
+   }
+  ]
+ }
+]

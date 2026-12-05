@@ -1,0 +1,866 @@
+[
+ {
+  "it": "Impero Galattico",
+  "n": 6324,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: Repubblica",
+  "n": 3328,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Nuova Repubblica",
+  "n": 3326,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "Orlo Esterno: Nuova Repubblica poco presente",
+  "n": 2772,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: spazio separatista; 19 BBY: Repubblica",
+  "n": 744,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: spazio separatista",
+  "n": 672,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Frontiera Galattica",
+  "n": 359,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: settore conteso; 19 BBY: Repubblica",
+  "n": 339,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Zona di Occlusione dei Nihil dal 229–228 BBY",
+  "n": 154,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Zona di Occlusione dei Nihil dal 230 BBY",
+  "n": 151,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Primo Ordine nella guerra fredda, 29–34 ABY; prima del 29 ABY Orlo Esterno della Nuova Repubblica",
+  "n": 140,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Hutt, regione autonoma del Clan Hutt",
+  "n": 106,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: Spazio Hutt (neutrale)",
+  "n": 106,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Hutt, sotto i clan Hutt",
+  "n": 105,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Hutt",
+  "n": 105,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "Mondo della Nuova Repubblica",
+  "n": 74,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "19 BBY: spazio separatista",
+  "n": 44,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: Repubblica; occupato o conteso dai Separatisti",
+  "n": 42,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: spazio separatista; occupato o conteso dai Separatisti",
+  "n": 41,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: spazio separatista; 19 BBY: Repubblica; occupato o conteso dai Separatisti",
+  "n": 41,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: Repubblica; 19 BBY: spazio separatista",
+  "n": 38,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Allineato alla Repubblica pochi mesi prima del 232 BBY",
+  "n": 30,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Zona di Occlusione dei Nihil dal 228 BBY",
+  "n": 26,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Mondo del Primo Ordine",
+  "n": 24,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: spazio separatista; membro della Confederazione",
+  "n": 20,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: spazio separatista; 19 BBY: Repubblica; membro della Confederazione",
+  "n": 19,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; affiliato all'Alleanza Ribelle",
+  "n": 18,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: settore conteso",
+  "n": 18,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Primo Ordine nella guerra fredda, 29–34 ABY; prima del 29 ABY Nuova Repubblica",
+  "n": 17,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; base dell'Alleanza Ribelle",
+  "n": 16,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: settore conteso; 19 BBY: Repubblica; membro della Confederazione",
+  "n": 15,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Occupato o conteso dai Separatisti",
+  "n": 15,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: settore conteso; 19 BBY: Repubblica; occupato o conteso dai Separatisti",
+  "n": 13,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Mondo della Nuova Repubblica; mondo del Primo Ordine",
+  "n": 12,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Il settore faceva parte della Repubblica; poi Zona di Occlusione dei Nihil dal 229–228 BBY",
+  "n": 12,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: neutrale (Consiglio dei Sistemi Neutrali)",
+  "n": 12,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Il settore faceva parte della Repubblica",
+  "n": 12,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamenti razziati dai Nihil (231 BBY); poi Zona di Occlusione dei Nihil dal 229–228 BBY",
+  "n": 9,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: Repubblica; membro della Confederazione",
+  "n": 8,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamenti razziati dai Nihil (231 BBY)",
+  "n": 7,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamenti nel settore; poi Zona di Occlusione dei Nihil dal 230 BBY",
+  "n": 5,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: settore conteso; occupato o conteso dai Separatisti",
+  "n": 4,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Base della Resistenza",
+  "n": 4,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "19 BBY: spazio separatista; occupato o conteso dai Separatisti",
+  "n": 2,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: settore conteso; membro della Confederazione",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; base dell'Alleanza Ribelle su Folor",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Hutt; mondo del Primo Ordine",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "Spazio Hutt, sotto i clan Hutt; affiliato all'Alleanza Ribelle",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Colonizzato come possibile colonia della Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Uno dei membri più antichi della Repubblica nell'Orlo Esterno (230 BBY)",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Membro della Repubblica fin dai primi tempi",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Avamposto Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Avamposto dei Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; base dell'Alleanza Ribelle su Aeos Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Uno dei membri principali della Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Rappresentato nella Repubblica dal senatore Izzet Noor (232 BBY)",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamenti nel settore Dail",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Membro della Repubblica (formalmente) come parte della Clan Assembly di Ryloth; poi Zona di Occlusione dei Nihil dal 229–228 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Membro della Repubblica attraverso la Clan Assembly; poi Zona di Occlusione dei Nihil dal 229–228 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; base dell'Alleanza Ribelle su Yavin 4",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Avamposto Jedi e templi su Banchii e Hon-Tallos",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamento",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; base dell'Alleanza Ribelle su Mirrin Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Coloni di decine di specie, tre stazioni orbitali",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Coloni nella Frontiera Galattica",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: Repubblica; 19 BBY: spazio separatista; occupato o conteso dai Separatisti",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Tempio Jedi; insediamento San Tekka con il permesso della Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Avamposto della Repubblica; poi Zona di Occlusione dei Nihil dal 230 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamento difeso dai Jedi (229 BBY); poi Zona di Occlusione dei Nihil dal 230 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: neutrale (Consiglio dei Sistemi Neutrali); membro della Confederazione",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "22–20 BBY: neutrale (Consiglio dei Sistemi Neutrali); occupato o conteso dai Separatisti",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "cwl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Pianeta della Repubblica nella Frontiera Galattica; poi Zona di Occlusione dei Nihil dal 230 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamenti; poi Zona di Occlusione dei Nihil dal 230 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Colonia rodiana; poi Zona di Occlusione dei Nihil dal 230 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; base dell'Alleanza Ribelle nella Choah Belt",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Colonia Yarkora e monasteri Ming Po",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Mondo del Primo Ordine; base della Resistenza",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Pianeta della Repubblica con un tempio Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamento di Wyke Town",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; base dell'Alleanza Ribelle su D'Qar",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Base della Resistenza su D'Qar",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "nrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Membro della Repubblica da circa quindici millenni; poi Zona di Occlusione dei Nihil dal 230 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Base della Republic Defense Coalition (229–228 BBY)",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Roccaforte della Repubblica; poi Zona di Occlusione dei Nihil dal 229–228 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Impero Galattico; base dell'Alleanza Ribelle su Orto Plutonia",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Tempio Jedi; poi Zona di Occlusione dei Nihil dal 229–228 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Ammesso nella Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Insediamento sulla luna di Saltear; poi Zona di Occlusione dei Nihil dal 229–228 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Colonizzato: Colonia indipendente fondata verso il 244 BBY",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Annesso alla Repubblica: Membro della Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Presenza dei Jedi; porto verso lo Spazio Selvaggio",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Tempio Jedi (Dalna non faceva parte della Repubblica)",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Starlight Beacon, la stazione della Repubblica nella Frontiera",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Laboratorio di ricerca della Repubblica sulla Shattered Moon e fari dei Jedi verso Tanalorr",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Presenza della Repubblica o dei Jedi: Maestra Jedi Indara di stanza (132 BBY); regione indipendente",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "hrl"
+   }
+  ]
+ },
+ {
+  "it": "Affiliato all'Alleanza Ribelle",
+  "n": 1,
+  "contesto": [
+   {
+    "era": "gcl"
+   }
+  ]
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "file": "etichette_en.json",
+  "it": "Macroregione",
+  "en_attuale": "Quadrant/region",
+  "en_proposta": "Macro-region",
+  "motivo": "Stessa etichetta di riga della scheda già tradotta in ui_en.json (id 185 'Macroregione' -> 'Macro-region'): la stessa parola non può avere due traduzioni. In alternativa tenere 'Quadrant/region' (Wookieepedia, infobox System, campo 'Quadrants/regions') e cambiare ui_en id 185; ma va scelta una sola forma.",
+  "gravita": "errore"
+ },
+ {
+  "file": "eventi_en.json",
+  "it": "Battaglia di Castilon",
+  "en_attuale": "Battle of Castilon",
+  "en_proposta": "Battle of Castilon (se u=Battle_of_Castilon, 34 ABY) / Battle at Castilon (se u=Battle_at_Castilon, 4 ABY)",
+  "motivo": "Il nome italiano copre due eventi diversi con titoli Wookieepedia diversi ('Battle of Castilon' e 'Battle at Castilon', verificati via API). In eras.json la battaglia del 4 ABY ha u=Battle_at_Castilon: con una sola voce prenderebbe il titolo sbagliato. Serve una traduzione per slug, non per nome italiano.",
+  "gravita": "errore"
+ },
+ {
+  "file": "eventi_en.json",
+  "it": "Liberazione di Kashyyyk",
+  "en_attuale": "Liberation of Kashyyyk",
+  "en_proposta": "Liberation of Kashyyyk (se u=Liberation_of_Kashyyyk) / Liberation on Kashyyyk (se u=Liberation_on_Kashyyyk)",
+  "motivo": "Due articoli Wookieepedia distinti ('Liberation of Kashyyyk', Nuova Repubblica; 'Liberation on Kashyyyk', missione di Cal Kestis): l'evento con slug Liberation_on_Kashyyyk avrebbe il titolo sbagliato. Serve una traduzione per slug.",
+  "gravita": "errore"
+ },
+ {
+  "file": "ui_en.json",
+  "it": "Annesso: mondi e settori membri, ammessi o allineati alla Repubblica",
+  "en_attuale": "Annexed: member worlds and sectors admitted to or aligned with the Republic",
+  "en_proposta": "Joined: member worlds and sectors admitted to or aligned with the Republic",
+  "motivo": "Incoerenza con stato_ere_en.json, dove il prefisso 'Annesso alla Repubblica:' è reso 'Joined the Republic:' in 15 voci (scelta corretta: 'annexed' fa pensare a una conquista). La legenda (ui_en id 392) deve usare lo stesso termine delle schede. Basta cambiare questa sola stringa invece di 15 voci.",
+  "gravita": "errore"
+ },
+ {
+  "file": "ui_en.json",
+  "it": "Primo Ordine nella guerra fredda (29–34 ABY): i settori dei mondi che si staccarono dalla Nuova Repubblica per unirsi a lui",
+  "en_attuale": "First Order in the cold war (29–34 ABY): sectors of the worlds that broke away from the New Republic to join it",
+  "en_proposta": "First Order during the Cold War (29–34 ABY): sectors of the worlds that broke away from the New Republic to join it",
+  "motivo": "Wookieepedia: 'Cold War' (29–34 ABY, Nuova Repubblica–Primo Ordine) ha la maiuscola; il 'cold war' minuscolo è un'altra voce (Eiram–E'ronoh). Va allineato a stato_ere_en.json ('First Order during the Cold War, 29–34 ABY').",
+  "gravita": "errore"
+ },
+ {
+  "file": "ui_en.json",
+  "it": "Mondi del Primo Ordine: prima di Hosnian Prime quelli della guerra fredda, poi tutti quelli noti",
+  "en_attuale": "First Order worlds: cold war worlds before Hosnian Prime, then all known worlds",
+  "en_proposta": "First Order worlds: Cold War worlds before Hosnian Prime, then all known worlds",
+  "motivo": "Nome proprio, titolo Wookieepedia 'Cold War'; coerenza con stato_ere_en.json.",
+  "gravita": "errore"
+ },
+ {
+  "file": "tipi_en.json",
+  "it": "Zona",
+  "en_attuale": "Area",
+  "en_proposta": "Zone",
+  "motivo": "Più vicino all'italiano e coerente con 'Zona di Occlusione' -> 'Occlusion Zone' (ui_en.json); 'Area' va comunque bene.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "tipi_en.json",
+  "it": "Località con navi dismesse",
+  "en_attuale": "Starship graveyard",
+  "en_proposta": "Ship graveyard",
+  "motivo": "Su Wookieepedia 'Starship graveyard' rimanda a un luogo preciso ('Starship Graveyard (Hoth)'); il termine generico usato è 'Ship graveyard'.",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "etichette_en.json",
+  "it": "Orbita attorno a",
+  "en_attuale": "Orbits",
+  "en_proposta": "Orbited body",
+  "motivo": "Wookieepedia, infobox CelestialBody: campo 'Orbited body' (i valori sono il corpo orbitato).",
+  "gravita": "miglioramento"
+ },
+ {
+  "file": "etichette_en.json",
+  "it": "In orbita attorno a",
+  "en_attuale": "Orbits",
+  "en_proposta": "Orbited body",
+  "motivo": "Come 'Orbita attorno a': stessa scelta per tutte e due le voci.",
+  "gravita": "miglioramento"
+ }
+]

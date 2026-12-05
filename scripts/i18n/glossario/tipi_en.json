@@ -1,0 +1,428 @@
+[
+ {
+  "it": "Sistema",
+  "en": "System",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta",
+  "en": "Planet",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Oggetto astronomico",
+  "en": "Astronomical object",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Luna",
+  "en": "Moon",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Nebulosa",
+  "en": "Nebula",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "legends",
+  "en": "legends",
+  "certezza": "alta",
+  "nota": "tag already English (Legends continuity); kept as is"
+ },
+ {
+  "it": "secondaria",
+  "en": "minor",
+  "certezza": "media",
+  "nota": "no context; assumed route rank 'rotta secondaria' -> UI 'Minor hyperspace route'"
+ },
+ {
+  "it": "Stazione spaziale",
+  "en": "Space station",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso stellare",
+  "en": "Star cluster",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Gigante gassoso",
+  "en": "Gas giant",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Località",
+  "en": "Location",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Campo di asteroidi",
+  "en": "Asteroid field",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Stazione",
+  "en": "Station",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Stella",
+  "en": "Star",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Località non precisata",
+  "en": "Unspecified location",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Asteroide",
+  "en": "Asteroid",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Zona",
+  "en": "Zone",
+  "certezza": "alta",
+  "nota": "zones of space such as Keller's Void, Shaddow Pass; 'Zone' also possible"
+ },
+ {
+  "it": "Buco nero",
+  "en": "Black hole",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Luogo d'interesse",
+  "en": "Point of interest",
+  "certezza": "alta",
+  "nota": "Wookieepedia 'Points of interest'"
+ },
+ {
+  "it": "Pulsar",
+  "en": "Pulsar",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Fascia",
+  "en": "Belt",
+  "certezza": "alta",
+  "nota": "asteroid belts (Saberhing, Aniras)"
+ },
+ {
+  "it": "Planetoide",
+  "en": "Planetoid",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Corpo celeste",
+  "en": "Celestial body",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Campo di relitti",
+  "en": "Wreckage field",
+  "certezza": "media",
+  "nota": "'relitti' = wrecks (e.g. Abregado); distinct from 'Campo di detriti' = Debris field"
+ },
+ {
+  "it": "Regione",
+  "en": "Region",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Cantiere orbitale",
+  "en": "Orbital shipyard",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Pianeta minore",
+  "en": "Minor planet",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "principale",
+  "en": "major",
+  "certezza": "media",
+  "nota": "no context; assumed route rank 'rotta principale' -> UI 'Major hyperspace route'"
+ },
+ {
+  "it": "Oggetto astronomico non precisato",
+  "en": "Unspecified astronomical object",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Spazioporto asteroidale",
+  "en": "Asteroid spaceport",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Cantiere",
+  "en": "Shipyard",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Campo di detriti",
+  "en": "Debris field",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Luogo nello spazio",
+  "en": "Location in space",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso di buchi neri",
+  "en": "Black hole cluster",
+  "certezza": "alta",
+  "nota": "Maw Cluster"
+ },
+ {
+  "it": "Stelle di neutroni",
+  "en": "Neutron stars",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Località con navi dismesse",
+  "en": "Ship graveyard",
+  "certezza": "alta",
+  "nota": "Zero Drift; literal 'Location with decommissioned ships'"
+ },
+ {
+  "it": "Pozzo gravitazionale",
+  "en": "Gravity well",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Resto di supernova",
+  "en": "Supernova remnant",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Punto di passaggio iperspaziale",
+  "en": "Hyperspace waypoint",
+  "certezza": "media",
+  "nota": "Sereeda; literal 'hyperspace transit point'"
+ },
+ {
+  "it": "Fenomeno stellare",
+  "en": "Stellar phenomenon",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Cintura di asteroidi",
+  "en": "Asteroid belt",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Nana nera",
+  "en": "Black dwarf",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Spazioporto clandestino",
+  "en": "Clandestine spaceport",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Sistema binario di buchi neri",
+  "en": "Binary black hole system",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Formazione dello spazio profondo",
+  "en": "Deep-space formation",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Cometa",
+  "en": "Comet",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Fascia asteroidale",
+  "en": "Asteroid belt",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Stazione ad anello",
+  "en": "Ring station",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Stazione da battaglia",
+  "en": "Battle station",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Gruppo di pianeti",
+  "en": "Group of planets",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Anello",
+  "en": "Ring",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Anelli",
+  "en": "Rings",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Campo minato",
+  "en": "Minefield",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Singolarità",
+  "en": "Singularity",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso di comete",
+  "en": "Comet cluster",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Piattaforme di difesa",
+  "en": "Defense platforms",
+  "certezza": "alta",
+  "nota": "Golan defense platforms"
+ },
+ {
+  "it": "Posto di controllo",
+  "en": "Checkpoint",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Gruppo di lune",
+  "en": "Group of moons",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Stazioni spaziali",
+  "en": "Space stations",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Anello di detriti",
+  "en": "Debris ring",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Anelli di rottami",
+  "en": "Scrap rings",
+  "certezza": "media",
+  "nota": "'rottami' = scrap/junk; 'Junk rings' also possible"
+ },
+ {
+  "it": "Stazione spaziale (atmosferica)",
+  "en": "Space station (atmospheric)",
+  "certezza": "alta",
+  "nota": "Skystrike Academy"
+ },
+ {
+  "it": "Planetoidi",
+  "en": "Planetoids",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Ammasso",
+  "en": "Cluster",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di cristalli",
+  "en": "Crystal belt",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Fascia di asteroidi",
+  "en": "Asteroid belt",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Barriera",
+  "en": "Barrier",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Monolito",
+  "en": "Monolith",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Impianto di recupero",
+  "en": "Salvage facility",
+  "certezza": "alta",
+  "nota": "Reklam Station"
+ },
+ {
+  "it": "Stazione spaziale (deposito di carburante)",
+  "en": "Space station (fuel depot)",
+  "certezza": "alta",
+  "nota": "Colossus"
+ },
+ {
+  "it": "Campo di frammenti",
+  "en": "Fragment field",
+  "certezza": "alta",
+  "nota": ""
+ }
+]

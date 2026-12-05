@@ -1,0 +1,572 @@
+[
+ {
+  "it": "Regione",
+  "n": 7522,
+  "contesto": []
+ },
+ {
+  "it": "Griglia galattica",
+  "n": 7455,
+  "contesto": []
+ },
+ {
+  "it": "Macroregione",
+  "n": 6828,
+  "contesto": []
+ },
+ {
+  "it": "Settore",
+  "n": 5779,
+  "contesto": []
+ },
+ {
+  "it": "Rotte",
+  "n": 2025,
+  "contesto": []
+ },
+ {
+  "it": "Classe",
+  "n": 1004,
+  "contesto": []
+ },
+ {
+  "it": "Corpi in orbita",
+  "n": 948,
+  "contesto": []
+ },
+ {
+  "it": "Luoghi d’interesse",
+  "n": 852,
+  "contesto": []
+ },
+ {
+  "it": "Affiliazione",
+  "n": 849,
+  "contesto": []
+ },
+ {
+  "it": "Terreno",
+  "n": 755,
+  "contesto": []
+ },
+ {
+  "it": "Mondo natale di",
+  "n": 609,
+  "contesto": []
+ },
+ {
+  "it": "Atmosfera",
+  "n": 568,
+  "contesto": []
+ },
+ {
+  "it": "Specie native",
+  "n": 542,
+  "contesto": []
+ },
+ {
+  "it": "Sistema",
+  "n": 478,
+  "contesto": []
+ },
+ {
+  "it": "Fauna",
+  "n": 408,
+  "contesto": []
+ },
+ {
+  "it": "Specie presenti",
+  "n": 339,
+  "contesto": []
+ },
+ {
+  "it": "Lune",
+  "n": 282,
+  "contesto": []
+ },
+ {
+  "it": "Stelle",
+  "n": 276,
+  "contesto": []
+ },
+ {
+  "it": "Città principali",
+  "n": 275,
+  "contesto": []
+ },
+ {
+  "it": "Clima",
+  "n": 274,
+  "contesto": []
+ },
+ {
+  "it": "Tipo",
+  "n": 218,
+  "contesto": []
+ },
+ {
+  "it": "Flora",
+  "n": 212,
+  "contesto": []
+ },
+ {
+  "it": "Sottosettore",
+  "n": 204,
+  "contesto": []
+ },
+ {
+  "it": "Esportazioni",
+  "n": 192,
+  "contesto": []
+ },
+ {
+  "it": "Orbita attorno a",
+  "n": 179,
+  "contesto": []
+ },
+ {
+  "it": "Lingue",
+  "n": 160,
+  "contesto": []
+ },
+ {
+  "it": "Abitanti",
+  "n": 158,
+  "contesto": []
+ },
+ {
+  "it": "Governo",
+  "n": 137,
+  "contesto": []
+ },
+ {
+  "it": "Acqua in superficie",
+  "n": 129,
+  "contesto": []
+ },
+ {
+  "it": "Popolazione",
+  "n": 121,
+  "contesto": []
+ },
+ {
+  "it": "Altre specie",
+  "n": 113,
+  "contesto": []
+ },
+ {
+  "it": "Griglia",
+  "n": 90,
+  "contesto": []
+ },
+ {
+  "it": "Corpi documentati",
+  "n": 88,
+  "contesto": []
+ },
+ {
+  "it": "Diametro",
+  "n": 82,
+  "contesto": []
+ },
+ {
+  "it": "Aspetto",
+  "n": 74,
+  "contesto": []
+ },
+ {
+  "it": "Pianeta",
+  "n": 72,
+  "contesto": []
+ },
+ {
+  "it": "Stazioni spaziali",
+  "n": 67,
+  "contesto": []
+ },
+ {
+  "it": "Durata dell’anno",
+  "n": 46,
+  "contesto": []
+ },
+ {
+  "it": "Importazioni",
+  "n": 41,
+  "contesto": []
+ },
+ {
+  "it": "Gruppi",
+  "n": 35,
+  "contesto": []
+ },
+ {
+  "it": "Durata del giorno",
+  "n": 35,
+  "contesto": []
+ },
+ {
+  "it": "Posizione",
+  "n": 31,
+  "contesto": []
+ },
+ {
+  "it": "Gravità",
+  "n": 22,
+  "contesto": []
+ },
+ {
+  "it": "Lune documentate",
+  "n": 22,
+  "contesto": []
+ },
+ {
+  "it": "Asteroidi",
+  "n": 19,
+  "contesto": []
+ },
+ {
+  "it": "Soli",
+  "n": 19,
+  "contesto": []
+ },
+ {
+  "it": "Altre forme di vita",
+  "n": 16,
+  "contesto": []
+ },
+ {
+  "it": "Rotte documentate",
+  "n": 16,
+  "contesto": []
+ },
+ {
+  "it": "Altri oggetti",
+  "n": 15,
+  "contesto": []
+ },
+ {
+  "it": "Campi di asteroidi",
+  "n": 15,
+  "contesto": []
+ },
+ {
+  "it": "Risorse",
+  "n": 12,
+  "contesto": []
+ },
+ {
+  "it": "Acqua",
+  "n": 10,
+  "contesto": []
+ },
+ {
+  "it": "Altri nomi",
+  "n": 8,
+  "contesto": []
+ },
+ {
+  "it": "Demonimo",
+  "n": 7,
+  "contesto": []
+ },
+ {
+  "it": "Battaglie",
+  "n": 6,
+  "contesto": []
+ },
+ {
+  "it": "Eventi",
+  "n": 6,
+  "contesto": []
+ },
+ {
+  "it": "Nebulose",
+  "n": 6,
+  "contesto": []
+ },
+ {
+  "it": "Nome e aspetto",
+  "n": 6,
+  "contesto": []
+ },
+ {
+  "it": "Origine",
+  "n": 5,
+  "contesto": []
+ },
+ {
+  "it": "Colore",
+  "n": 5,
+  "contesto": []
+ },
+ {
+  "it": "Coordinate",
+  "n": 5,
+  "contesto": []
+ },
+ {
+  "it": "Nebulosa",
+  "n": 4,
+  "contesto": []
+ },
+ {
+  "it": "Posizione orbitale",
+  "n": 4,
+  "contesto": []
+ },
+ {
+  "it": "Armamento",
+  "n": 4,
+  "contesto": []
+ },
+ {
+  "it": "Ruolo",
+  "n": 4,
+  "contesto": []
+ },
+ {
+  "it": "Proprietario",
+  "n": 4,
+  "contesto": []
+ },
+ {
+  "it": "Altri luoghi",
+  "n": 3,
+  "contesto": []
+ },
+ {
+  "it": "Distruzione",
+  "n": 3,
+  "contesto": []
+ },
+ {
+  "it": "Comandante",
+  "n": 3,
+  "contesto": []
+ },
+ {
+  "it": "Dove",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Storia",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Pianeti",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Uso",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Satelliti del pianeta",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Formazione",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Scudi",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Hangar",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Dotazione",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Comandanti",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Anelli",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Superficie abitabile",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Stazioni",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Strutture",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Stazioni in orbita",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Contenuto",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Collegamento",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Moto",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Costo",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Energia",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Scafo",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Costruttori",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Equipaggio",
+  "n": 2,
+  "contesto": []
+ },
+ {
+  "it": "Visitatori noti",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Caratteristiche",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Atmosfera di Nacon",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Comete",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Esportazioni principali",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Centro del sistema",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Oggetti",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Stato",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Distanza di Coruscant",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Collocazione",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Superficie",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Orbita",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Posizione di Bestine IV",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Iperguida",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "In orbita attorno a",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Distrutta",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Scudo",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Progettista",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Dimensioni",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Comparsa",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Nel sistema",
+  "n": 1,
+  "contesto": []
+ },
+ {
+  "it": "Costruzione",
+  "n": 1,
+  "contesto": []
+ }
+]
