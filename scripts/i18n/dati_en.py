@@ -34,7 +34,8 @@ def traduci(o, T, chiave, stat):
         if chiave in TECNICHE or not o.strip(): return o
         if o in T:
             stat['tradotte'] += 1; return T[o]
-        if ITALIANO.search(o): stat['mancanti'][o] = stat['mancanti'].get(o, 0) + 1
+        if ITALIANO.search(o):
+            m = stat['mancanti'].setdefault(o, [0, set()]); m[0] += 1; m[1].add(chiave)
         return o
     if isinstance(o, dict):
         r = {k: traduci(v, T, k, stat) for k, v in o.items()}
@@ -70,10 +71,11 @@ def main():
         open(os.path.join(DST, f + '.json'), 'w').write(testo)
         hashes[f] = hashlib.sha1(testo.encode()).hexdigest()[:10]
     M = stat['mancanti']
-    print(f'memoria: {len(T)} frasi · tradotte nei dati: {stat["tradotte"]} · frasi italiane ancora senza traduzione: {len(M)} distinte ({sum(M.values())} in tutto)')
+    print(f'memoria: {len(T)} frasi · tradotte nei dati: {stat["tradotte"]} · frasi italiane ancora senza traduzione: {len(M)} distinte ({sum(v[0] for v in M.values())} in tutto)')
     json.dump(hashes, open(os.path.join(DST, 'versioni.json'), 'w'))
     if '--rapporto' in sys.argv:
-        json.dump(sorted(M.items(), key=lambda x: -x[1]), open(os.path.join(QUI, 'mancanti.json'), 'w'), ensure_ascii=False, indent=0)
+        L = [{'it': k, 'n': v[0], 'chiavi': sorted(map(str, v[1]))} for k, v in sorted(M.items(), key=lambda x: -x[1][0])]
+        json.dump(L, open(os.path.join(QUI, 'mancanti.json'), 'w'), ensure_ascii=False, indent=0)
         print('elenco in scripts/i18n/mancanti.json')
 
 if __name__ == '__main__':

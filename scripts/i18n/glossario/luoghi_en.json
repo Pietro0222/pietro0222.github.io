@@ -2217,5 +2217,12 @@
   "certezza": "alta",
   "fonte": "Colonies",
   "nota": ""
+ },
+ {
+  "it": "Durkteel Loop, Grande Ramo di Kashyyyk, Via della Notte, Rotta di Randon",
+  "en": "Durkteel Loop, Great Kashyyyk Branch, Nightroad, Randon Run",
+  "certezza": "alta",
+  "fonte": "Great Kashyyyk Branch; Nightroad; Randon Run",
+  "nota": "dopo la correzione del doppione Nightroad nei dati italiani"
  }
 ]
