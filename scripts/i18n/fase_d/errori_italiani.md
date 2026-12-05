@@ -28,3 +28,11 @@
 - Dalna—Sump con trattino lungo in l06385, corto altrove.
 - l06896 (Tancon): «avervi preso un blaster agli insorti» → «di avervi preso un colpo di blaster degli insorti» (Wookieepedia: insurgent blaster bolt).
 - l09254 (Corulag): Andor e i convogli di kyber (articolo: Horuz/Patriim); l09197 (Tython): frase di era imperiale sotto «L'era dell'Alta Repubblica»; l09115: id Riesa–Calipsa ma testo «fra Jinda e Calipsa, passando per Riesa».
+- l09292 (Coruscant, popolazione): «90.000.000.000.000 (132 BBY; stima)»; infobox Wookieepedia: 2,981,780,000,000 — verificare.
+- l09287 (Coruscant): «smascherò il clone Fives» → «si rivelò al clone Fives».
+- l09338/l09340 (Athulla, Vardos): Shriv Suurgav è maschio → «il combattente della Resistenza Shriv Suurgav», «diretti», «catturati».
+- «il Taglio» / «del Taglio» / «nel Taglio» per la Slice (l09425, l09533, l09632) → «la Slice».
+- l09501: titolo «La caduta della Fisher» (inglese "Fisher down": un pescatore, non una nave).
+- l09629 (Lonera): secondo paragrafo ripetuto (una volta «senatrice», una «senatore»): togliere l'ultimo.
+- l09656 (Cymoon 1): titolo «Caratteristiche» sopra la storia → «Storia».
+- l09731 (Jarbanov): furono i caccia TIE a recuperare i relitti; Wookieepedia: fu l'incrociatore portacaccia Aerie a raccogliere i relitti di nove TIE dagli anelli.
