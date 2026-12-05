@@ -13,9 +13,12 @@
 <meta property="og:url" content="https://cambusadelfalcon.it/holomap/kudo/">
 <meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/kudo-photo.webp">
 <meta name="twitter:card" content="summary_large_image">
-<style>html,body{margin:0;background:#03070d;color:#7fa9bd;font:14px/1.6 'IBM Plex Mono',ui-monospace,monospace}.porta{max-width:640px;margin:18vh auto 0;padding:20px;opacity:.55}.porta h1{font:600 20px/1.2 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfe9f4}.porta a{color:#6fd9ff}</style>
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
 </head>
 <body>
+<div class="carica">Accensione del proiettore…</div>
 <article class="porta"><h1>Kudo</h1><p>Kudo si trova nell&#x27;Orlo Interno, nel settore Corvair, nel quadrante K-14 della Griglia Galattica Standard.</p><p>Il sistema Kudo, detto anche sistema Kudon o sistema Corvair, si trovava nel settore Corvair dell&#x27;Orlo Interno. Comprendeva il pianeta desertico Kudo, con la sua terza luna Kudo III, e Corvair II. Durante la Guerra Civile Galattica lo Star Destroyer Celerity risultò in avaria nel sistema, e i piloti della 204ª Ala Caccia Imperiale, inviati a proteggere una squadra di manutenzione a bordo del Summit, vennero attaccati dai caccia TIE al loro arrivo.</p><p><a href="../#kudo">Apri Kudo nella mappa di HOLOMAP</a></p></article>
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
