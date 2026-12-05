@@ -144,6 +144,10 @@ SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempest
               ("mondo natale dell'omonima specie.\n\nGli ultimi esemplari erano morti insieme al loro mondo natale.", "mondo natale dell'omonima specie."),
               ('resa inservibile dalla derivava galattica', 'resa inservibile dalla deriva galattica'),
               ('la Corsa Commerciale Triellus', 'la Rotta Commerciale Triellus'),
+              ("dell'Orlo Intermedio e dei Confini Occidentali", "dell'Orlo Intermedio e dei Western Reaches"),
+              ("dell'Orlo Esterno e dei Confini Occidentali", "dell'Orlo Esterno e dei Western Reaches"),
+              ('Uno dei sette pianeti del sistema Chandrila:', 'Uno degli almeno sette pianeti del sistema Chandrila:'),
+              (" In epoca imperiale la 15th Deep Core Reserve Fleet gestiva un posto di blocco con interdizione iperspaziale sull'unica rotta conosciuta fra il sistema Empress Teta e l'interno del Nucleo Profondo.\n\nL'era imperiale\n", "\n\nL'era imperiale\nSotto l'Impero Galattico la 15th Deep Core Reserve Fleet gestiva un posto di blocco con interdizione iperspaziale sull'unica rotta conosciuta fra il sistema Empress Teta e l'interno del Nucleo Profondo. "),
               ('62% Zygerrian, 14% Thalassian', '62% Zygerrian, 21% umani, 14% Thalassian'),   # Kowak, infobox Wookieepedia
               ('il pirata ishi tib Pendewqell vi si rifugiò.', 'il pirata ishi tib Pendewqell pensò di rifugiarvisi.'),   # Wasco, Wookieepedia
               ('colpita nel 232 BBY da un\'Emergenza del Grande Disastro', 'colpita nel 232 BBY da un\'Emersione del Grande Disastro'),
@@ -161,8 +165,9 @@ def testi(o):
     for k, v in list(o.items()):
         if isinstance(v, str): o[k] = _sost(v)
         elif isinstance(v, list):   # righe delle schede [etichetta, valore]
-            for riga in v:
+            for i, riga in enumerate(v):
                 if isinstance(riga, list) and len(riga) == 2 and isinstance(riga[1], str): riga[1] = _sost(riga[1])
+                elif isinstance(riga, str): v[i] = _sost(riga)   # paragrafi delle rotte (lore)
 for d in (cards, views):
     cammina(d, testi)
 salva('cards', cards); salva('views', views)
