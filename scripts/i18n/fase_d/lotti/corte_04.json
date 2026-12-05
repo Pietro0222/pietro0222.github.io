@@ -8,7 +8,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"itani-nebula"
 ],
 "file": "cards"
 },
@@ -24,7 +24,7 @@
 "Pianeti"
 ],
 "dove": [
-"sysCards",
+"koboh-abyss",
 "tanalorr"
 ],
 "file": "cards"
@@ -38,7 +38,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"koboh-abyss"
 ],
 "file": "cards"
 },
@@ -51,7 +51,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Corridoio Namadii"
 ],
 "file": "cards"
 },
@@ -67,7 +67,7 @@
 "Rotte"
 ],
 "dove": [
-"routeLore",
+"Grande Ramo di Kashyyyk",
 "umbara"
 ],
 "file": "cards"
@@ -81,7 +81,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Grande Ramo di Kashyyyk"
 ],
 "file": "cards"
 },
@@ -94,7 +94,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Grande Rotta Gran"
 ],
 "file": "cards"
 },
@@ -107,7 +107,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta Commerciale Metellos"
 ],
 "file": "cards"
 },
@@ -120,7 +120,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Byss"
 ],
 "file": "cards"
 },
@@ -133,7 +133,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Commenor"
 ],
 "file": "cards"
 },
@@ -146,7 +146,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Giju"
 ],
 "file": "cards"
 },
@@ -159,7 +159,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Quellor"
 ],
 "file": "cards"
 },
@@ -172,7 +172,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Randon"
 ],
 "file": "cards"
 },
@@ -185,7 +185,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta Nexus"
 ],
 "file": "cards"
 },
@@ -251,8 +251,8 @@
 ],
 "etichette": [],
 "dove": [
-"onod-i",
-"routeLore"
+"Karfeddion–Kriselist hyperlane",
+"onod-i"
 ],
 "file": "cards"
 },
@@ -265,7 +265,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Trax Tube"
 ],
 "file": "cards"
 },
@@ -278,7 +278,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Condotta del Santuario"
 ],
 "file": "cards"
 },
@@ -291,7 +291,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Corridoio Commerciale Ison"
 ],
 "file": "cards"
 },
@@ -304,7 +304,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Corridoio Salin"
 ],
 "file": "cards"
 },
@@ -317,7 +317,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Diramazione di Ilosian"
 ],
 "file": "cards"
 },
@@ -330,7 +330,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Diramazione di Koda"
 ],
 "file": "cards"
 },
@@ -343,7 +343,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Diramazione di Koda"
 ],
 "file": "cards"
 },
@@ -356,7 +356,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Incrocio di Lutrillian"
 ],
 "file": "cards"
 },
@@ -369,7 +369,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Batuu–Ponemah"
 ],
 "file": "cards"
 },
@@ -382,7 +382,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Batuu–Ponemah"
 ],
 "file": "cards"
 },
@@ -395,7 +395,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Bothawui–Druckenwell"
 ],
 "file": "cards"
 },
@@ -408,7 +408,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Eiattu–Taltos"
 ],
 "file": "cards"
 },
@@ -421,7 +421,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Gerrenthum–Eriadu"
 ],
 "file": "cards"
 },
@@ -434,7 +434,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Karfeddion–Belsavis"
 ],
 "file": "cards"
 },
@@ -447,7 +447,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Karfeddion–Dolla"
 ],
 "file": "cards"
 },
@@ -460,7 +460,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Karfeddion–Eriadu"
 ],
 "file": "cards"
 },
@@ -473,7 +473,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Lannik–Leritor"
 ],
 "file": "cards"
 },
@@ -489,8 +489,8 @@
 "Rotte"
 ],
 "dove": [
-"forrn",
-"routeLore"
+"Iperrotta Manda–Mon Gazza",
+"forrn"
 ],
 "file": "cards"
 },
@@ -503,7 +503,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Sanrafsix–Cotellier"
 ],
 "file": "cards"
 },
@@ -516,7 +516,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Pabol Sleheyron"
 ],
 "file": "cards"
 },
@@ -529,7 +529,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Pabol Sleheyron"
 ],
 "file": "cards"
 },
@@ -542,7 +542,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta Commerciale Spar"
 ],
 "file": "cards"
 },
@@ -555,7 +555,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta Commerciale Triellus"
 ],
 "file": "cards"
 },
@@ -568,7 +568,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta dei Cinque Veli"
 ],
 "file": "cards"
 },
@@ -581,7 +581,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta dei Cinque Veli"
 ],
 "file": "cards"
 },
@@ -594,7 +594,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Bothan"
 ],
 "file": "cards"
 },
@@ -607,7 +607,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Hollastin"
 ],
 "file": "cards"
 },
@@ -620,7 +620,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Houche"
 ],
 "file": "cards"
 },
@@ -633,7 +633,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Kaaga"
 ],
 "file": "cards"
 },
@@ -646,7 +646,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Sisar"
 ],
 "file": "cards"
 },
@@ -659,7 +659,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta Mercantile di Manda"
 ],
 "file": "cards"
 },
@@ -672,7 +672,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Via di Ovise"
 ],
 "file": "cards"
 },
@@ -685,7 +685,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta regionale Skangravi–Mestun"
 ],
 "file": "cards"
 },
@@ -698,7 +698,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Bubble Wink"
 ],
 "file": "cards"
 },
@@ -711,7 +711,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Corridoio del Vento di Morte"
 ],
 "file": "cards"
 },
@@ -724,7 +724,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Freccia di Myto"
 ],
 "file": "cards"
 },
@@ -737,7 +737,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Axxila–Tangrene"
 ],
 "file": "cards"
 },
@@ -750,7 +750,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Dalna—Sump"
 ],
 "file": "cards"
 },
@@ -763,7 +763,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Lianna–Jaminere"
 ],
 "file": "cards"
 },
@@ -776,7 +776,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Oseon–Junkfort Station"
 ],
 "file": "cards"
 },
@@ -789,7 +789,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Sharlissia–Triton"
 ],
 "file": "cards"
 },
@@ -802,7 +802,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta commerciale dell'Orlo Esterno"
 ],
 "file": "cards"
 },
@@ -815,7 +815,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta Cranan-Excarga"
 ],
 "file": "cards"
 },
@@ -828,7 +828,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Braxant"
 ],
 "file": "cards"
 },
@@ -841,7 +841,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Braxant"
 ],
 "file": "cards"
 },
@@ -854,7 +854,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Kessel"
 ],
 "file": "cards"
 },
@@ -867,7 +867,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Lipsec"
 ],
 "file": "cards"
 },
@@ -880,7 +880,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Lipsec"
 ],
 "file": "cards"
 },
@@ -893,7 +893,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Listehol"
 ],
 "file": "cards"
 },
@@ -906,7 +906,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rotta di Listehol"
 ],
 "file": "cards"
 },
@@ -919,7 +919,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Traccia di Bakura"
 ],
 "file": "cards"
 },
@@ -932,7 +932,8 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Tunnel di Shaltin",
+"Tunnel di Shaltin (tratto Legends)"
 ],
 "file": "cards"
 },
@@ -945,7 +946,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Sleheyron–Kintan"
 ],
 "file": "cards"
 },
@@ -958,7 +959,9 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Junction-Tierell Loop",
+"Pinooran Spur",
+"Yavin Bypass"
 ],
 "file": "cards"
 },
@@ -971,7 +974,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Rago–Keitum"
 ],
 "file": "cards"
 },
@@ -984,7 +987,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Rago–Murgo"
 ],
 "file": "cards"
 },
@@ -997,7 +1000,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Bescane–Dubrillion"
 ],
 "file": "cards"
 },
@@ -1010,7 +1013,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Garqi–Borosk"
 ],
 "file": "cards"
 },
@@ -1023,7 +1026,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Garqi–Borosk"
 ],
 "file": "cards"
 },
@@ -1036,7 +1039,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rampa Rapids"
 ],
 "file": "cards"
 },
@@ -1049,7 +1052,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Lo'Uran–Lythos"
 ],
 "file": "cards"
 },
@@ -1062,7 +1065,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Zorfe Trete"
 ],
 "file": "cards"
 },
@@ -1075,7 +1078,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Tertiary Solenbaran"
 ],
 "file": "cards"
 },
@@ -1088,7 +1091,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Rudrig-Gbu Way"
 ],
 "file": "cards"
 },
@@ -1101,7 +1104,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Lianna–Jaminere (tratto Legends)"
 ],
 "file": "cards"
 },
@@ -1114,7 +1117,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Minntooine Spur"
 ],
 "file": "cards"
 },
@@ -1127,7 +1130,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Minntooine–Eridicon"
 ],
 "file": "cards"
 },
@@ -1140,7 +1143,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Minntooine–Poseidenna"
 ],
 "file": "cards"
 },
@@ -1153,7 +1156,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Buchich–Krinemonen"
 ],
 "file": "cards"
 },
@@ -1166,7 +1169,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Perin–Brosi"
 ],
 "file": "cards"
 },
@@ -1179,7 +1182,8 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Nightroad",
+"The Crystal Passage"
 ],
 "file": "cards"
 },
@@ -1192,7 +1196,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Durkteel Loop (tratto Legends)"
 ],
 "file": "cards"
 },
@@ -1205,7 +1209,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Korphir Trace"
 ],
 "file": "cards"
 },
@@ -1218,7 +1222,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Bronsoon–Maridun"
 ],
 "file": "cards"
 },
@@ -1231,7 +1235,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Far Indosa–Near Indosa"
 ],
 "file": "cards"
 },
@@ -1244,7 +1248,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Elamposnia–Chenowei"
 ],
 "file": "cards"
 },
@@ -1257,7 +1261,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Xochtl–Bronsoon"
 ],
 "file": "cards"
 },
@@ -1270,7 +1274,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Capella–Arda"
 ],
 "file": "cards"
 },
@@ -1283,7 +1287,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Capella–Little Capella"
 ],
 "file": "cards"
 },
@@ -1296,7 +1300,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Mannova–Betshish"
 ],
 "file": "cards"
 },
@@ -1309,7 +1313,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Tenara–Korphir"
 ],
 "file": "cards"
 },
@@ -1322,7 +1326,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Karsten's World–Pygorix"
 ],
 "file": "cards"
 },
@@ -1335,7 +1339,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Sy-Y"
 ],
 "file": "cards"
 },
@@ -1348,7 +1352,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Nasirii–Kor Vosadii"
 ],
 "file": "cards"
 },
@@ -1361,7 +1365,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Besadii–Kor Hestilic"
 ],
 "file": "cards"
 },
@@ -1374,7 +1378,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Hestilic–Kor Nijiladii"
 ],
 "file": "cards"
 },
@@ -1387,7 +1391,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Hestilic–Kor Vosadii"
 ],
 "file": "cards"
 },
@@ -1400,7 +1404,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Hestilic–Mulatan"
 ],
 "file": "cards"
 },
@@ -1413,7 +1417,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Hestilic–Nar Chunna"
 ],
 "file": "cards"
 },
@@ -1426,7 +1430,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Nar Chunna–Kor Utoradii"
 ],
 "file": "cards"
 },
@@ -1439,7 +1443,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Bootana Shagplan–Elgit"
 ],
 "file": "cards"
 },
@@ -1452,7 +1456,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Bootana Shagplan–Langoona"
 ],
 "file": "cards"
 },
@@ -1465,7 +1469,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Gos Hutta–Kor Desilijic"
 ],
 "file": "cards"
 },
@@ -1478,7 +1482,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Gos Hutta–Kor Oktanivii"
 ],
 "file": "cards"
 },
@@ -1491,7 +1495,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Gos Hutta–Kor Usilic"
 ],
 "file": "cards"
 },
@@ -1504,7 +1508,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Hunamma–Kor Usilic"
 ],
 "file": "cards"
 },
@@ -1517,7 +1521,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Hunamma–Kor Utoradii"
 ],
 "file": "cards"
 },
@@ -1530,7 +1534,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Oktanivii–Pybus"
 ],
 "file": "cards"
 },
@@ -1543,7 +1547,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Desilijic–Groth"
 ],
 "file": "cards"
 },
@@ -1556,7 +1560,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Desilijic–Huloon"
 ],
 "file": "cards"
 },
@@ -1569,7 +1573,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Anjiliac–Huloon"
 ],
 "file": "cards"
 },
@@ -1582,7 +1586,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Anjiliac–Langoona"
 ],
 "file": "cards"
 },
@@ -1595,7 +1599,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Groth–Kor Gejalli"
 ],
 "file": "cards"
 },
@@ -1608,7 +1612,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Groth–Saki"
 ],
 "file": "cards"
 },
@@ -1621,7 +1625,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Jiramma–Huloon"
 ],
 "file": "cards"
 },
@@ -1634,7 +1638,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kor Gejalli–Kor Trinivii"
 ],
 "file": "cards"
 },
@@ -1647,7 +1651,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Ziugen–Poytta"
 ],
 "file": "cards"
 },
@@ -1660,7 +1664,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Sakidopa–Saki"
 ],
 "file": "cards"
 },
@@ -1673,7 +1677,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Sakiduba–Saki"
 ],
 "file": "cards"
 },
@@ -1686,7 +1690,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Sakifwanna–Cyax"
 ],
 "file": "cards"
 },
@@ -1699,7 +1703,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Sakifwanna–Saki"
 ],
 "file": "cards"
 },
@@ -1712,7 +1716,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Moralan–Usk"
 ],
 "file": "cards"
 },
@@ -1725,7 +1729,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Nar Haaska–Saqqar"
 ],
 "file": "cards"
 },
@@ -1738,7 +1742,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Nar Haaska–Droxu"
 ],
 "file": "cards"
 },
@@ -1751,7 +1755,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Unagin–Riileb"
 ],
 "file": "cards"
 },
@@ -1764,7 +1768,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Lutrillia–Darlyn Boda"
 ],
 "file": "cards"
 },
@@ -1777,7 +1781,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Burnin Konn–Allyuen"
 ],
 "file": "cards"
 },
@@ -1790,7 +1794,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Burnin Konn–Ione"
 ],
 "file": "cards"
 },
@@ -1803,7 +1807,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Burnin Konn–Tokmia"
 ],
 "file": "cards"
 },
@@ -1816,7 +1820,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Burnin Konn–Gutretee"
 ],
 "file": "cards"
 },
@@ -1829,7 +1833,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kir–Kamar"
 ],
 "file": "cards"
 },
@@ -1842,7 +1846,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Trindello-Endor Route"
 ],
 "file": "cards"
 },
@@ -1855,7 +1859,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Vex–Firrerre"
 ],
 "file": "cards"
 },
@@ -1868,7 +1872,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Veron Route"
 ],
 "file": "cards"
 },
@@ -1881,7 +1885,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Velga Route"
 ],
 "file": "cards"
 },
@@ -1894,7 +1898,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Cyimarra–Skärtis"
 ],
 "file": "cards"
 },
@@ -1907,7 +1911,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Paramatan–Aquella"
 ],
 "file": "cards"
 },
@@ -1920,7 +1924,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Nantama–Senex"
 ],
 "file": "cards"
 },
@@ -1933,7 +1937,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Knores–Nars"
 ],
 "file": "cards"
 },
@@ -1946,7 +1950,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Neelanon–Asmeru"
 ],
 "file": "cards"
 },
@@ -1959,7 +1963,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Crovna–Simoom"
 ],
 "file": "cards"
 },
@@ -1972,7 +1976,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Hestria–Kedorzha"
 ],
 "file": "cards"
 },
@@ -1985,7 +1989,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Valorsi–Malador"
 ],
 "file": "cards"
 },
@@ -1998,7 +2002,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Carsanza–Zyluria"
 ],
 "file": "cards"
 },
@@ -2011,7 +2015,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Little Talhovi–Arporatal-Lanin"
 ],
 "file": "cards"
 },
@@ -2024,7 +2028,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Talhovi–Pirralor"
 ],
 "file": "cards"
 },
@@ -2037,7 +2041,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Umthyg–Farstone"
 ],
 "file": "cards"
 },
@@ -2050,7 +2054,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Tyluun–Tinallis"
 ],
 "file": "cards"
 },
@@ -2063,7 +2067,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kalgo–Kamur"
 ],
 "file": "cards"
 },
@@ -2076,7 +2080,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kalgo–Suliana"
 ],
 "file": "cards"
 },
@@ -2089,7 +2093,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Denebia–Suliana"
 ],
 "file": "cards"
 },
@@ -2102,7 +2106,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Suliana–Anturus"
 ],
 "file": "cards"
 },
@@ -2115,7 +2119,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Suliana–Port Evokk"
 ],
 "file": "cards"
 },
@@ -2128,7 +2132,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Suliana–Shoon"
 ],
 "file": "cards"
 },
@@ -2141,7 +2145,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Usnia–Tekurr'k"
 ],
 "file": "cards"
 },
@@ -2154,7 +2158,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Atron–Hovan"
 ],
 "file": "cards"
 },
@@ -2167,7 +2171,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Ogem–Tarsa"
 ],
 "file": "cards"
 },
@@ -2180,7 +2184,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Belsavis–Garnib"
 ],
 "file": "cards"
 },
@@ -2193,7 +2197,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Vagaari Corridor"
 ],
 "file": "cards"
 },
@@ -2206,7 +2210,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Cressus Route"
 ],
 "file": "cards"
 },
@@ -2219,7 +2223,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kinoss–Csilla"
 ],
 "file": "cards"
 },
@@ -2232,7 +2236,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Thearterra–Avidich"
 ],
 "file": "cards"
 },
@@ -2245,7 +2249,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Avidich–Oyokal"
 ],
 "file": "cards"
 },
@@ -2258,7 +2262,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Csilla–Rentor"
 ],
 "file": "cards"
 },
@@ -2271,7 +2275,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Csilla–Rhigal"
 ],
 "file": "cards"
 },
@@ -2284,7 +2288,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Rhigal–Colonial Station Chaf"
 ],
 "file": "cards"
 },
@@ -2297,7 +2301,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Noris–Ornfra"
 ],
 "file": "cards"
 },
@@ -2310,7 +2314,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Csilla–Cormit"
 ],
 "file": "cards"
 },
@@ -2323,7 +2327,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Tumus–Blyte"
 ],
 "file": "cards"
 },
@@ -2336,7 +2340,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Tumus–Javis"
 ],
 "file": "cards"
 },
@@ -2349,7 +2353,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Riesa–Calipsa"
 ],
 "file": "cards"
 },
@@ -2362,7 +2366,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Shifa–Calipsa"
 ],
 "file": "cards"
 },
@@ -2375,7 +2379,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Calipsa–Aleron"
 ],
 "file": "cards"
 },
@@ -2388,7 +2392,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kamper–Netolio"
 ],
 "file": "cards"
 },
@@ -2401,7 +2405,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Nyssa–Lastelle"
 ],
 "file": "cards"
 },
@@ -2414,7 +2418,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Obelia–Neona"
 ],
 "file": "cards"
 },
@@ -2427,7 +2431,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Gilliana–Achillea"
 ],
 "file": "cards"
 },
@@ -2440,7 +2444,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Doris–Dorella"
 ],
 "file": "cards"
 },
@@ -2453,7 +2457,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Tavya–Jappe"
 ],
 "file": "cards"
 },
@@ -2466,7 +2470,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Gania–Mrlsst"
 ],
 "file": "cards"
 },
@@ -2479,7 +2483,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Bilios–Lupani"
 ],
 "file": "cards"
 },
@@ -2492,7 +2496,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Rellio–Soterios"
 ],
 "file": "cards"
 },
@@ -2505,7 +2509,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Shella–Procopia"
 ],
 "file": "cards"
 },
@@ -2518,7 +2522,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Vycinyth–Crella"
 ],
 "file": "cards"
 },
@@ -2531,7 +2535,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Procopia–Lynx"
 ],
 "file": "cards"
 },
@@ -2544,7 +2548,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Mrlsst–Don II"
 ],
 "file": "cards"
 },
@@ -2557,7 +2561,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Lusk–Don I"
 ],
 "file": "cards"
 },
@@ -2570,7 +2574,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Dolis–Jaemus"
 ],
 "file": "cards"
 },
@@ -2583,7 +2587,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Parshoone–Entralla"
 ],
 "file": "cards"
 },
@@ -2596,7 +2600,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Marquarra–Borosk"
 ],
 "file": "cards"
 },
@@ -2609,7 +2613,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Cezith–Venestria"
 ],
 "file": "cards"
 },
@@ -2622,7 +2626,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Anx Minor–Gravlex Med"
 ],
 "file": "cards"
 },
@@ -2635,7 +2639,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Plesstil–Veragi"
 ],
 "file": "cards"
 },
@@ -2648,7 +2652,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"The Throat"
 ],
 "file": "cards"
 },
@@ -2661,7 +2665,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Febrini–Gallinore"
 ],
 "file": "cards"
 },
@@ -2674,7 +2678,9 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Ediorung–Rbollea",
+"Iperrotta Febrini–Gallinore",
+"Iperrotta Selab–Thrakia"
 ],
 "file": "cards"
 },
@@ -2687,7 +2693,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Ediorung–Rbollea"
 ],
 "file": "cards"
 },
@@ -2700,7 +2706,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Selab–Thrakia"
 ],
 "file": "cards"
 },
@@ -2713,7 +2719,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Jovaria–Lemmi"
 ],
 "file": "cards"
 },
@@ -2726,7 +2732,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Gallinore–Talcharaim"
 ],
 "file": "cards"
 },
@@ -2739,7 +2745,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Rainboh–Rynmar"
 ],
 "file": "cards"
 },
@@ -2752,7 +2758,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Telkur Station–Andalia"
 ],
 "file": "cards"
 },
@@ -2765,7 +2771,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Telkur Station–Chosper"
 ],
 "file": "cards"
 },
@@ -2778,7 +2784,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Brolsam–Torize"
 ],
 "file": "cards"
 },
@@ -2791,7 +2797,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Torize–Oon Tien"
 ],
 "file": "cards"
 },
@@ -2804,7 +2810,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Oon Tien–Kolatill"
 ],
 "file": "cards"
 },
@@ -2817,7 +2823,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Oon Tien–Mairne"
 ],
 "file": "cards"
 },
@@ -2830,7 +2836,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Aaris–Mairne"
 ],
 "file": "cards"
 },
@@ -2843,7 +2849,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Kolatill–Aaris"
 ],
 "file": "cards"
 },
@@ -2856,7 +2862,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Mairne–Gandle Ott"
 ],
 "file": "cards"
 },
@@ -2869,7 +2875,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Peirs–Ivatch"
 ],
 "file": "cards"
 },
@@ -2882,7 +2888,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Shintel–Pembric"
 ],
 "file": "cards"
 },
@@ -2895,7 +2901,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Sebiris–Galtea"
 ],
 "file": "cards"
 },
@@ -2908,7 +2914,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Timbra Ott–Jangelle"
 ],
 "file": "cards"
 },
@@ -2921,7 +2927,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Uukaablis–Qu'mock"
 ],
 "file": "cards"
 },
@@ -2934,7 +2940,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Shatuun–Danoor"
 ],
 "file": "cards"
 },
@@ -2947,7 +2953,7 @@
 ],
 "etichette": [],
 "dove": [
-"routeLore"
+"Iperrotta Danoor–Demonsgate"
 ],
 "file": "cards"
 },
@@ -2961,8 +2967,8 @@
 ],
 "etichette": [],
 "dove": [
-"antar-4",
-"routeLore"
+"Rotta Commerciale Nanth'ri",
+"antar-4"
 ],
 "file": "cards"
 },
@@ -2981,9 +2987,9 @@
 "Orbita attorno a"
 ],
 "dove": [
-"mimban",
-"routeLore",
-"sysViews"
+"Rotta Commerciale Nanth'ri",
+"circarpous",
+"mimban"
 ],
 "file": "cards"
 },
@@ -2999,8 +3005,7 @@
 "Stelle"
 ],
 "dove": [
-"empress-teta",
-"sysViews"
+"empress-teta"
 ],
 "file": "views"
 },
@@ -3015,7 +3020,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"sysViews"
+"empress-teta"
 ],
 "file": "views"
 },
@@ -3030,7 +3035,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"empress-teta"
 ],
 "file": "views"
 },
@@ -3047,7 +3052,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews",
+"empress-teta",
 "utapau"
 ],
 "file": "views"
@@ -3398,7 +3403,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"tython"
 ],
 "file": "views"
 },
@@ -3413,7 +3418,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"sysViews"
+"tython"
 ],
 "file": "views"
 },
@@ -3428,7 +3433,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"tython"
 ],
 "file": "views"
 },
@@ -3443,7 +3448,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"tython"
 ],
 "file": "views"
 },
@@ -3667,7 +3672,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"dybrin"
 ],
 "file": "views"
 },
@@ -3682,7 +3687,9 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"brentaal",
+"dybrin",
+"kitel-phard"
 ],
 "file": "views"
 },
@@ -3861,8 +3868,8 @@
 "Stelle"
 ],
 "dove": [
-"sha-qarot",
-"sysViews"
+"fex",
+"sha-qarot"
 ],
 "file": "views"
 },
@@ -3877,7 +3884,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"fex"
 ],
 "file": "views"
 },
@@ -3892,7 +3899,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"fex"
 ],
 "file": "views"
 },
@@ -3967,8 +3974,7 @@
 "Stelle"
 ],
 "dove": [
-"cosia",
-"sysViews"
+"cosia"
 ],
 "file": "views"
 },
@@ -3983,7 +3989,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"cosia"
 ],
 "file": "views"
 },
@@ -3998,7 +4004,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"cosia"
 ],
 "file": "views"
 },
@@ -4174,7 +4180,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"cerberon"
 ],
 "file": "views"
 },
@@ -4189,7 +4195,7 @@
 "Altri oggetti"
 ],
 "dove": [
-"sysViews"
+"cerberon"
 ],
 "file": "views"
 },
@@ -4206,7 +4212,7 @@
 ],
 "dove": [
 "asteroide-cer952b",
-"sysViews"
+"cerberon"
 ],
 "file": "views"
 },
@@ -4221,7 +4227,7 @@
 "Centro del sistema"
 ],
 "dove": [
-"sysViews"
+"cerberon"
 ],
 "file": "views"
 },
@@ -4241,7 +4247,8 @@
 ],
 "dove": [
 "arvala-7",
-"sysViews"
+"cerberon",
+"genetia"
 ],
 "file": "views"
 },
@@ -4600,7 +4607,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"alderaan"
 ],
 "file": "views"
 },
@@ -4615,7 +4622,7 @@
 "Campi di asteroidi"
 ],
 "dove": [
-"sysViews"
+"alderaan"
 ],
 "file": "views"
 },
@@ -4632,8 +4639,7 @@
 "Stelle"
 ],
 "dove": [
-"alderaan",
-"sysViews"
+"alderaan"
 ],
 "file": "views"
 },
@@ -4833,7 +4839,7 @@
 ],
 "dove": [
 "atrisia",
-"sysViews"
+"kitel-phard"
 ],
 "file": "views"
 },
@@ -4937,7 +4943,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"brentaal"
 ],
 "file": "views"
 },
@@ -5038,7 +5044,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"chandrila"
 ],
 "file": "views"
 },
@@ -5055,8 +5061,7 @@
 "Stelle"
 ],
 "dove": [
-"chandrila",
-"sysViews"
+"chandrila"
 ],
 "file": "views"
 },
@@ -5071,7 +5076,7 @@
 "Pianeti"
 ],
 "dove": [
-"sysViews"
+"chandrila"
 ],
 "file": "views"
 },
@@ -5458,7 +5463,7 @@
 ],
 "dove": [
 "cantieri-di-nadiri",
-"sysViews"
+"nadiri"
 ],
 "file": "views"
 },
@@ -5585,7 +5590,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"corellia"
 ],
 "file": "views"
 },
@@ -5600,7 +5605,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"corellia"
 ],
 "file": "views"
 },
@@ -5619,7 +5624,7 @@
 "dove": [
 "corellia",
 "selonia",
-"sysViews"
+"talus"
 ],
 "file": "views"
 },
@@ -5634,7 +5639,7 @@
 "Tipo"
 ],
 "dove": [
-"sysViews"
+"corellia"
 ],
 "file": "views"
 },
@@ -5649,7 +5654,7 @@
 "Colore"
 ],
 "dove": [
-"sysViews"
+"corellia"
 ],
 "file": "views"
 },
@@ -5978,7 +5983,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"coruscant"
 ],
 "file": "views"
 },
@@ -5993,7 +5998,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"coruscant"
 ],
 "file": "views"
 },
@@ -6010,8 +6015,7 @@
 "Stelle"
 ],
 "dove": [
-"coruscant",
-"sysViews"
+"coruscant"
 ],
 "file": "views"
 },
@@ -6026,7 +6030,7 @@
 "Tipo"
 ],
 "dove": [
-"sysViews"
+"coruscant"
 ],
 "file": "views"
 },
@@ -6041,7 +6045,7 @@
 "Colore"
 ],
 "dove": [
-"sysViews"
+"coruscant"
 ],
 "file": "views"
 },
@@ -6056,7 +6060,7 @@
 "Distanza di Coruscant"
 ],
 "dove": [
-"sysViews"
+"coruscant"
 ],
 "file": "views"
 },
@@ -6701,7 +6705,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"hosnian"
 ],
 "file": "views"
 },
@@ -6718,8 +6722,8 @@
 "Stelle"
 ],
 "dove": [
-"hosnian-prime",
-"sysViews"
+"hosnian",
+"hosnian-prime"
 ],
 "file": "views"
 },
@@ -6738,9 +6742,9 @@
 "Posizione"
 ],
 "dove": [
+"hosnian",
 "mandalore",
-"pianeta-non-catalogato-1",
-"sysViews"
+"pianeta-non-catalogato-1"
 ],
 "file": "views"
 },
@@ -6954,7 +6958,7 @@
 "Orbita attorno a"
 ],
 "dove": [
-"sysViews"
+"hosnian"
 ],
 "file": "views"
 },
@@ -6969,7 +6973,7 @@
 "Formazione"
 ],
 "dove": [
-"sysViews"
+"hosnian"
 ],
 "file": "views"
 },
@@ -6988,7 +6992,7 @@
 ],
 "dove": [
 "cantieri-di-kuat",
-"sysViews"
+"kuat"
 ],
 "file": "views"
 },
@@ -7150,7 +7154,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"skako"
 ],
 "file": "views"
 },
@@ -7415,7 +7419,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"vardos"
 ],
 "file": "views"
 },
@@ -7605,7 +7609,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"velusia"
 ],
 "file": "views"
 },
@@ -7818,7 +7822,7 @@
 "Lune documentate"
 ],
 "dove": [
-"sysViews"
+"dutar"
 ],
 "file": "views"
 },
@@ -8025,7 +8029,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"glavis"
 ],
 "file": "views"
 },
@@ -8206,8 +8210,7 @@
 "Stelle"
 ],
 "dove": [
-"abregado",
-"sysViews"
+"abregado"
 ],
 "file": "views"
 },
@@ -8223,8 +8226,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"abregado",
-"sysViews"
+"abregado"
 ],
 "file": "views"
 },
@@ -8239,7 +8241,7 @@
 "Altri oggetti"
 ],
 "dove": [
-"sysViews"
+"abregado"
 ],
 "file": "views"
 },
@@ -8254,7 +8256,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"abregado"
 ],
 "file": "views"
 },
@@ -8269,7 +8271,7 @@
 "Rotte documentate"
 ],
 "dove": [
-"sysViews"
+"abregado"
 ],
 "file": "views"
 },
@@ -8284,7 +8286,7 @@
 "Tipo"
 ],
 "dove": [
-"sysViews"
+"abregado"
 ],
 "file": "views"
 },
@@ -8327,7 +8329,7 @@
 "Origine"
 ],
 "dove": [
-"sysViews"
+"abregado"
 ],
 "file": "views"
 },
@@ -8342,7 +8344,7 @@
 "Battaglie"
 ],
 "dove": [
-"sysViews"
+"abregado"
 ],
 "file": "views"
 },
@@ -8763,7 +8765,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"cato-neimoidia"
 ],
 "file": "views"
 },
@@ -8778,7 +8780,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"cato-neimoidia"
 ],
 "file": "views"
 },
@@ -8795,8 +8797,7 @@
 "Stelle"
 ],
 "dove": [
-"cato-neimoidia",
-"sysViews"
+"cato-neimoidia"
 ],
 "file": "views"
 },
@@ -8809,7 +8810,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"cato-neimoidia"
 ],
 "file": "views"
 },
@@ -8913,7 +8914,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"neimoidia"
 ],
 "file": "views"
 },
@@ -8928,7 +8929,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"neimoidia"
 ],
 "file": "views"
 },
@@ -8943,7 +8944,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"neimoidia"
 ],
 "file": "views"
 },
@@ -8956,7 +8957,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"neimoidia"
 ],
 "file": "views"
 },
@@ -9166,7 +9167,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"ghorman"
 ],
 "file": "views"
 },
@@ -9183,8 +9184,7 @@
 "Stelle"
 ],
 "dove": [
-"ghorman",
-"sysViews"
+"ghorman"
 ],
 "file": "views"
 },
@@ -9197,7 +9197,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"ghorman"
 ],
 "file": "views"
 },
@@ -9346,7 +9346,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"bardotta"
 ],
 "file": "views"
 },
@@ -9361,7 +9361,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"bardotta"
 ],
 "file": "views"
 },
@@ -9600,7 +9600,7 @@
 "Rotte"
 ],
 "dove": [
-"sysViews"
+"fondor"
 ],
 "file": "views"
 },
@@ -9615,7 +9615,7 @@
 "Rotte documentate"
 ],
 "dove": [
-"sysViews"
+"fondor"
 ],
 "file": "views"
 },
@@ -9923,7 +9923,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"balmorra"
 ],
 "file": "views"
 },
@@ -10009,7 +10009,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"halcyon"
 ],
 "file": "views"
 },
@@ -10184,8 +10184,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"carida",
-"sysViews"
+"carida"
 ],
 "file": "views"
 },
@@ -10200,7 +10199,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"carida"
 ],
 "file": "views"
 },
@@ -10319,8 +10318,7 @@
 ],
 "dove": [
 "cantiere-orbitale-cc-24",
-"castell",
-"sysViews"
+"castell"
 ],
 "file": "views"
 },
@@ -10408,7 +10406,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"acomber"
 ],
 "file": "views"
 },
@@ -10423,7 +10421,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"kudo"
 ],
 "file": "views"
 },
@@ -10438,7 +10436,7 @@
 "Lune documentate"
 ],
 "dove": [
-"sysViews"
+"kudo"
 ],
 "file": "views"
 },
@@ -10701,7 +10699,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"onderon"
 ],
 "file": "views"
 },
@@ -10716,7 +10714,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"onderon"
 ],
 "file": "views"
 },
@@ -10733,8 +10731,7 @@
 "Stelle"
 ],
 "dove": [
-"onderon",
-"sysViews"
+"onderon"
 ],
 "file": "views"
 },
@@ -10747,7 +10744,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"onderon"
 ],
 "file": "views"
 },
@@ -11188,7 +11185,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"antar"
 ],
 "file": "views"
 },
@@ -11203,7 +11200,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"antar"
 ],
 "file": "views"
 },
@@ -11641,8 +11638,7 @@
 ],
 "dove": [
 "calcoraan",
-"calcoraan-depot",
-"sysViews"
+"calcoraan-depot"
 ],
 "file": "views"
 },
@@ -11881,7 +11877,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"jakku"
 ],
 "file": "views"
 },
@@ -11896,7 +11892,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"jakku"
 ],
 "file": "views"
 },
@@ -11911,7 +11907,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"jakku"
 ],
 "file": "views"
 },
@@ -11926,7 +11922,7 @@
 "Settore"
 ],
 "dove": [
-"sysViews"
+"jakku"
 ],
 "file": "views"
 },
@@ -11941,7 +11937,7 @@
 "Colore"
 ],
 "dove": [
-"sysViews"
+"jakku"
 ],
 "file": "views"
 },
@@ -12184,8 +12180,8 @@
 "Corpi in orbita"
 ],
 "dove": [
-"mechis-iii",
-"sysViews"
+"mechis",
+"mechis-iii"
 ],
 "file": "views"
 },
@@ -12258,7 +12254,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"obroa-skai"
 ],
 "file": "views"
 },
@@ -12288,7 +12284,6 @@
 "Stelle"
 ],
 "dove": [
-"sysViews",
 "taanab"
 ],
 "file": "views"
@@ -12304,7 +12299,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"taanab"
 ],
 "file": "views"
 },
@@ -12319,7 +12314,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"taanab"
 ],
 "file": "views"
 },
@@ -12495,7 +12490,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"bathoris"
 ],
 "file": "views"
 },
@@ -12539,7 +12534,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"orchis"
 ],
 "file": "views"
 },
@@ -12608,7 +12603,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"bestine"
 ],
 "file": "views"
 },
@@ -12623,7 +12618,7 @@
 "Posizione di Bestine IV"
 ],
 "dove": [
-"sysViews"
+"bestine"
 ],
 "file": "views"
 },
@@ -12855,8 +12850,7 @@
 "Stelle"
 ],
 "dove": [
-"quarzite",
-"sysViews"
+"quarzite"
 ],
 "file": "views"
 },
@@ -12871,7 +12865,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"sysViews"
+"quarzite"
 ],
 "file": "views"
 },
@@ -12886,7 +12880,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"quarzite"
 ],
 "file": "views"
 },
@@ -13117,7 +13111,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"risso"
 ],
 "file": "views"
 },
@@ -13394,8 +13388,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"paqualis-iii",
-"sysViews"
+"paqualis-iii"
 ],
 "file": "views"
 },
@@ -13423,7 +13416,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"pijal"
 ],
 "file": "views"
 },
@@ -13438,7 +13431,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"pijal"
 ],
 "file": "views"
 },
@@ -13749,7 +13742,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"neral"
 ],
 "file": "views"
 },
@@ -13999,9 +13992,9 @@
 "Pianeta"
 ],
 "dove": [
+"hynestia",
 "hynestia-prime",
-"luna-non-catalogata-1",
-"sysViews"
+"luna-non-catalogata-1"
 ],
 "file": "views"
 },
@@ -14149,7 +14142,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"thrinittik"
 ],
 "file": "views"
 },
@@ -14771,7 +14764,7 @@
 "Pianeta"
 ],
 "dove": [
-"sysViews",
+"vagadarr",
 "vagadarr-prime"
 ],
 "file": "views"
@@ -14860,7 +14853,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"sysViews"
+"sorca-retreat"
 ],
 "file": "views"
 },
@@ -15025,9 +15018,9 @@
 "Pianeta"
 ],
 "dove": [
+"gulhadar",
 "gulhadar-iii",
-"luna-non-catalogata-1",
-"sysViews"
+"luna-non-catalogata-1"
 ],
 "file": "views"
 },
@@ -15174,8 +15167,8 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"ordo-tera-spaceport",
-"sysViews"
+"ordo-tera",
+"ordo-tera-spaceport"
 ],
 "file": "views"
 },
@@ -15190,7 +15183,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"ordo-tera"
 ],
 "file": "views"
 },
@@ -15207,8 +15200,7 @@
 ],
 "dove": [
 "cymoon",
-"cymoon-1",
-"sysViews"
+"cymoon-1"
 ],
 "file": "views"
 },
@@ -15223,8 +15215,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"cymoon",
-"sysViews"
+"cymoon"
 ],
 "file": "views"
 },
@@ -15328,8 +15319,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"megalox-beta",
-"sysViews"
+"megalox-beta"
 ],
 "file": "views"
 },
@@ -15374,8 +15364,7 @@
 "Rotte"
 ],
 "dove": [
-"stobar",
-"sysViews"
+"stobar"
 ],
 "file": "views"
 },
@@ -15537,9 +15526,9 @@
 "Lune"
 ],
 "dove": [
+"circarpous",
 "mimban",
-"minemoon",
-"sysViews"
+"minemoon"
 ],
 "file": "views"
 },
@@ -16086,8 +16075,7 @@
 "Stelle"
 ],
 "dove": [
-"shili",
-"sysViews"
+"shili"
 ],
 "file": "views"
 },
@@ -16218,7 +16206,6 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews",
 "umbara"
 ],
 "file": "views"
@@ -16382,7 +16369,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"balagash"
 ],
 "file": "views"
 },
@@ -16397,8 +16384,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"balagash",
-"sysViews"
+"balagash"
 ],
 "file": "views"
 },
@@ -16628,8 +16614,8 @@
 "Corpi in orbita"
 ],
 "dove": [
-"iktotchon",
-"sysViews"
+"iktotch",
+"iktotchon"
 ],
 "file": "views"
 },
@@ -16947,7 +16933,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"dhandu"
 ],
 "file": "views"
 },
@@ -17109,7 +17095,7 @@
 "Campi di asteroidi"
 ],
 "dove": [
-"sysViews"
+"middian"
 ],
 "file": "views"
 },
@@ -17227,8 +17213,8 @@
 "Corpi in orbita"
 ],
 "dove": [
-"ploo-ii",
-"sysViews"
+"ploo",
+"ploo-ii"
 ],
 "file": "views"
 },
@@ -17381,7 +17367,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"sepan"
 ],
 "file": "views"
 },
@@ -17448,8 +17434,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"jarbanov",
-"sysViews"
+"jarbanov"
 ],
 "file": "views"
 },
@@ -17494,7 +17479,6 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews",
 "thustra"
 ],
 "file": "views"
@@ -17685,7 +17669,7 @@
 "Campi di asteroidi"
 ],
 "dove": [
-"sysViews"
+"ring-of-kafrene"
 ],
 "file": "views"
 },
@@ -17716,8 +17700,8 @@
 "Corpi in orbita"
 ],
 "dove": [
-"garen-iv",
-"sysViews"
+"garen",
+"garen-iv"
 ],
 "file": "views"
 },
@@ -17919,7 +17903,6 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews",
 "uba"
 ],
 "file": "views"
@@ -18023,7 +18006,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"ordo-moon"
 ],
 "file": "views"
 },
@@ -18068,8 +18051,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"bothawui",
-"sysViews"
+"bothawui"
 ],
 "file": "views"
 },
@@ -18099,8 +18081,7 @@
 "Rotte"
 ],
 "dove": [
-"aleen",
-"sysViews"
+"aleen"
 ],
 "file": "views"
 },
@@ -18117,7 +18098,6 @@
 ],
 "dove": [
 "aleen",
-"sysViews",
 "trohlu"
 ],
 "file": "views"
@@ -18133,8 +18113,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"aleen",
-"sysViews"
+"aleen"
 ],
 "file": "views"
 },
@@ -18472,8 +18451,7 @@
 ],
 "dove": [
 "ord-mantell",
-"phelbos",
-"sysViews"
+"phelbos"
 ],
 "file": "views"
 },
@@ -18488,7 +18466,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"ord-mantell"
 ],
 "file": "views"
 },
@@ -18503,7 +18481,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"sysViews"
+"ord-mantell"
 ],
 "file": "views"
 },
@@ -18518,7 +18496,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"ord-mantell"
 ],
 "file": "views"
 },
@@ -18536,8 +18514,8 @@
 "Lune"
 ],
 "dove": [
+"ord-mantell",
 "phelbos",
-"sysViews",
 "vizsla-keep-09"
 ],
 "file": "views"
@@ -18556,8 +18534,8 @@
 "Orbita attorno a"
 ],
 "dove": [
+"ord-mantell",
 "phelbos",
-"sysViews",
 "vizsla-keep-09"
 ],
 "file": "views"
@@ -18812,8 +18790,7 @@
 "Nebulose"
 ],
 "dove": [
-"kijimi",
-"sysViews"
+"kijimi"
 ],
 "file": "views"
 },
@@ -19090,7 +19067,7 @@
 "Stelle"
 ],
 "dove": [
-"sysViews"
+"naboo"
 ],
 "file": "views"
 },
@@ -19105,7 +19082,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"naboo"
 ],
 "file": "views"
 },
@@ -19120,8 +19097,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"naboo",
-"sysViews"
+"naboo"
 ],
 "file": "views"
 },
@@ -19625,7 +19601,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"eroudac"
 ],
 "file": "views"
 },
@@ -19874,7 +19850,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"malastare"
 ],
 "file": "views"
 },
@@ -19890,8 +19866,7 @@
 "Stelle"
 ],
 "dove": [
-"malastare",
-"sysViews"
+"malastare"
 ],
 "file": "views"
 },
@@ -19906,8 +19881,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"malastare",
-"sysViews"
+"malastare"
 ],
 "file": "views"
 },
@@ -20080,7 +20054,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"sysViews"
+"var-shaa"
 ],
 "file": "views"
 },
@@ -20643,9 +20617,9 @@
 "Campi di asteroidi"
 ],
 "dove": [
+"sinta",
 "sinta-glacier",
-"sinta-iv",
-"sysViews"
+"sinta-iv"
 ],
 "file": "views"
 },
@@ -20661,8 +20635,8 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sinta-iv",
-"sysViews"
+"sinta",
+"sinta-iv"
 ],
 "file": "views"
 },
@@ -20821,8 +20795,8 @@
 "Corpi in orbita"
 ],
 "dove": [
-"onod-i",
-"sysViews"
+"onod",
+"onod-i"
 ],
 "file": "views"
 },
@@ -20910,7 +20884,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"glee-anselm"
 ],
 "file": "views"
 },
@@ -21258,7 +21232,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"kwenn"
 ],
 "file": "views"
 },
@@ -21331,7 +21305,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"sysViews"
+"ubrikkia"
 ],
 "file": "views"
 },
@@ -21400,8 +21374,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"ando",
-"sysViews"
+"ando"
 ],
 "file": "views"
 },
@@ -21760,8 +21733,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"kashyyyk",
-"sysViews"
+"kashyyyk"
 ],
 "file": "views"
 },
@@ -22284,7 +22256,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"sysViews"
+"drazkel"
 ],
 "file": "views"
 },
@@ -22299,8 +22271,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"drazkel",
-"sysViews"
+"drazkel"
 ],
 "file": "views"
 },
@@ -22315,8 +22286,7 @@
 "Stazioni spaziali"
 ],
 "dove": [
-"drazkel",
-"sysViews"
+"drazkel"
 ],
 "file": "views"
 },
@@ -22415,8 +22385,8 @@
 "Corpi in orbita"
 ],
 "dove": [
-"ottega",
-"sysViews"
+"ithor",
+"ottega"
 ],
 "file": "views"
 },
@@ -22728,8 +22698,7 @@
 ],
 "dove": [
 "roche-asteroid-field",
-"shantipole",
-"sysViews"
+"shantipole"
 ],
 "file": "views"
 },
@@ -22980,7 +22949,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"vandor"
 ],
 "file": "views"
 },
@@ -22995,7 +22964,6 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews",
 "vandor"
 ],
 "file": "views"
@@ -23525,7 +23493,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"ruusan"
 ],
 "file": "views"
 },
@@ -23540,8 +23508,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"ruusan",
-"sysViews"
+"ruusan"
 ],
 "file": "views"
 },
@@ -23646,7 +23613,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"jedha"
 ],
 "file": "views"
 },
@@ -23948,8 +23915,7 @@
 ],
 "dove": [
 "montross",
-"skystrike-academy",
-"sysViews"
+"skystrike-academy"
 ],
 "file": "views"
 },
@@ -23964,7 +23930,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"ro-mira"
 ],
 "file": "views"
 },
@@ -23979,7 +23945,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"ro-mira"
 ],
 "file": "views"
 },
@@ -24097,7 +24063,7 @@
 "Lune"
 ],
 "dove": [
-"sysViews"
+"forrn"
 ],
 "file": "views"
 },
@@ -24112,8 +24078,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"forrn",
-"sysViews"
+"forrn"
 ],
 "file": "views"
 },
@@ -24199,7 +24164,7 @@
 "Corpi in orbita"
 ],
 "dove": [
-"sysViews"
+"voxx-cluster"
 ],
 "file": "views"
 },
@@ -24215,8 +24180,8 @@
 "Sistema"
 ],
 "dove": [
-"sysViews",
-"voxx-asteroids"
+"voxx-asteroids",
+"voxx-cluster"
 ],
 "file": "views"
 },
@@ -25768,7 +25733,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"socorro"
 ],
 "file": "views"
 },
@@ -26161,7 +26126,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"galidraan"
 ],
 "file": "views"
 },
@@ -26557,7 +26522,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"ilum"
 ],
 "file": "views"
 },
@@ -27010,7 +26975,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"toydaria"
 ],
 "file": "views"
 },
@@ -27023,7 +26988,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"toydaria"
 ],
 "file": "views"
 },
@@ -27653,7 +27618,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"tatooine"
 ],
 "file": "views"
 },
@@ -27666,7 +27631,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"tatooine"
 ],
 "file": "views"
 },
@@ -27679,7 +27644,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"tatooine"
 ],
 "file": "views"
 },
@@ -27692,7 +27657,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"tatooine"
 ],
 "file": "views"
 },
@@ -28099,7 +28064,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"mustafar"
 ],
 "file": "views"
 },
@@ -28772,7 +28737,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"geonosis"
 ],
 "file": "views"
 },
@@ -29037,7 +29002,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"geonosis"
 ],
 "file": "views"
 },
@@ -29432,7 +29397,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"yavin"
 ],
 "file": "views"
 },
@@ -29445,7 +29410,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"endor"
 ],
 "file": "views"
 },
@@ -29458,7 +29423,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"endor"
 ],
 "file": "views"
 },
@@ -29471,7 +29436,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"endor"
 ],
 "file": "views"
 },
@@ -29484,7 +29449,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"endor"
 ],
 "file": "views"
 },
@@ -30464,7 +30429,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"atollon"
 ],
 "file": "views"
 },
@@ -31125,7 +31090,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"dathomir"
 ],
 "file": "views"
 },
@@ -31639,7 +31604,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"felucia"
 ],
 "file": "views"
 },
@@ -31904,7 +31869,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"felucia"
 ],
 "file": "views"
 },
@@ -32473,7 +32438,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"batuu"
 ],
 "file": "views"
 },
@@ -32486,7 +32451,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"batuu"
 ],
 "file": "views"
 },
@@ -32499,7 +32464,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"batuu"
 ],
 "file": "views"
 },
@@ -32512,7 +32477,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"batuu"
 ],
 "file": "views"
 },
@@ -32862,7 +32827,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"scarif"
 ],
 "file": "views"
 },
@@ -33022,7 +32987,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"sullust"
 ],
 "file": "views"
 },
@@ -33211,7 +33176,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"dagobah"
 ],
 "file": "views"
 },
@@ -33994,7 +33959,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"dantooine"
 ],
 "file": "views"
 },
@@ -34680,7 +34645,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"mygeeto"
 ],
 "file": "views"
 },
@@ -34835,7 +34800,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"saleucami"
 ],
 "file": "views"
 },
@@ -35445,7 +35410,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"anaxes"
 ],
 "file": "views"
 },
@@ -35458,7 +35423,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"anaxes"
 ],
 "file": "views"
 },
@@ -35764,7 +35729,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"tenoo"
 ],
 "file": "views"
 },
@@ -36662,7 +36627,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"abafar"
 ],
 "file": "views"
 },
@@ -36998,7 +36963,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"lotho-minor"
 ],
 "file": "views"
 },
@@ -41778,7 +41743,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"toshara"
 ],
 "file": "views"
 },
@@ -41791,7 +41756,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"toshara"
 ],
 "file": "views"
 },
@@ -41804,7 +41769,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"toshara"
 ],
 "file": "views"
 },
@@ -41817,7 +41782,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"toshara"
 ],
 "file": "views"
 },
@@ -41830,7 +41795,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysViews"
+"toshara"
 ],
 "file": "views"
 },

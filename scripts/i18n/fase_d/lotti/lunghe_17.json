@@ -8,7 +8,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"mirran"
 ],
 "file": "cards"
 },
@@ -21,7 +21,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"mirran"
 ],
 "file": "cards"
 },
@@ -34,7 +34,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"quellor"
 ],
 "file": "cards"
 },
@@ -47,7 +47,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"quellor"
 ],
 "file": "cards"
 },
@@ -60,7 +60,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"albrae-don"
 ],
 "file": "cards"
 },
@@ -73,7 +73,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"albrae-don"
 ],
 "file": "cards"
 },
@@ -86,7 +86,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"reena"
 ],
 "file": "cards"
 },
@@ -101,7 +101,7 @@
 "Luoghi d’interesse"
 ],
 "dove": [
-"sysCards"
+"reena"
 ],
 "file": "cards"
 },
@@ -114,7 +114,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"reena"
 ],
 "file": "cards"
 },
@@ -127,7 +127,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"yir-tangee"
 ],
 "file": "cards"
 },
@@ -140,7 +140,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"yir-tangee"
 ],
 "file": "cards"
 },
@@ -153,7 +153,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tristall"
 ],
 "file": "cards"
 },
@@ -166,7 +166,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tristall"
 ],
 "file": "cards"
 },
@@ -179,7 +179,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"narq"
 ],
 "file": "cards"
 },
@@ -192,7 +192,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"narq"
 ],
 "file": "cards"
 },
@@ -205,7 +205,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"foundry"
 ],
 "file": "cards"
 },
@@ -218,7 +218,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"foundry"
 ],
 "file": "cards"
 },
@@ -231,7 +231,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"goliath-mal"
 ],
 "file": "cards"
 },
@@ -244,7 +244,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"goliath-mal"
 ],
 "file": "cards"
 },
@@ -257,8 +257,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards",
-"sysViews"
+"noctu"
 ],
 "file": "cards"
 },
@@ -271,8 +270,7 @@
 ],
 "etichette": [],
 "dove": [
-"noctu",
-"sysCards"
+"noctu"
 ],
 "file": "cards"
 },
@@ -285,7 +283,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ketz"
 ],
 "file": "cards"
 },
@@ -298,7 +296,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ketz"
 ],
 "file": "cards"
 },
@@ -311,7 +309,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ketz"
 ],
 "file": "cards"
 },
@@ -324,7 +322,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"loronar"
 ],
 "file": "cards"
 },
@@ -337,7 +335,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"loronar"
 ],
 "file": "cards"
 },
@@ -350,7 +348,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tholoth"
 ],
 "file": "cards"
 },
@@ -363,7 +361,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tholoth"
 ],
 "file": "cards"
 },
@@ -376,7 +374,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ruoss-minor"
 ],
 "file": "cards"
 },
@@ -389,7 +387,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ruoss-minor"
 ],
 "file": "cards"
 },
@@ -402,7 +400,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ambria"
 ],
 "file": "cards"
 },
@@ -415,7 +413,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ambria"
 ],
 "file": "cards"
 },
@@ -428,7 +426,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"chadawa"
 ],
 "file": "cards"
 },
@@ -441,7 +439,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"chadawa"
 ],
 "file": "cards"
 },
@@ -454,7 +452,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ciaox-verith"
 ],
 "file": "cards"
 },
@@ -467,7 +465,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"fedovoi-end"
 ],
 "file": "cards"
 },
@@ -480,7 +478,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"fedovoi-end"
 ],
 "file": "cards"
 },
@@ -493,7 +491,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"g-tep-noi"
 ],
 "file": "cards"
 },
@@ -506,7 +504,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ghonoath"
 ],
 "file": "cards"
 },
@@ -519,7 +517,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kortatka"
 ],
 "file": "cards"
 },
@@ -532,7 +530,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kortatka"
 ],
 "file": "cards"
 },
@@ -545,7 +543,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"midgor"
 ],
 "file": "cards"
 },
@@ -558,7 +556,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"midgor"
 ],
 "file": "cards"
 },
@@ -571,7 +569,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"red-yars"
 ],
 "file": "cards"
 },
@@ -584,7 +582,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"li-toran"
 ],
 "file": "cards"
 },
@@ -597,7 +595,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"li-toran"
 ],
 "file": "cards"
 },
@@ -610,7 +608,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ephemera"
 ],
 "file": "cards"
 },
@@ -623,7 +621,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ephemera"
 ],
 "file": "cards"
 },
@@ -636,7 +634,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kooriva"
 ],
 "file": "cards"
 },
@@ -651,7 +649,7 @@
 "Affiliazione"
 ],
 "dove": [
-"sysCards"
+"kooriva"
 ],
 "file": "cards"
 },
@@ -664,7 +662,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kooriva"
 ],
 "file": "cards"
 },
@@ -677,7 +675,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"lechra"
 ],
 "file": "cards"
 },
@@ -690,7 +688,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"lechra"
 ],
 "file": "cards"
 },
@@ -703,7 +701,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"barlok"
 ],
 "file": "cards"
 },
@@ -716,7 +714,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"barlok"
 ],
 "file": "cards"
 },
@@ -729,7 +727,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"dwartii"
 ],
 "file": "cards"
 },
@@ -744,7 +742,7 @@
 "Mondo natale di"
 ],
 "dove": [
-"sysCards"
+"dwartii"
 ],
 "file": "cards"
 },
@@ -757,7 +755,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"dwartii"
 ],
 "file": "cards"
 },
@@ -770,7 +768,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"telerath"
 ],
 "file": "cards"
 },
@@ -783,7 +781,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"telerath"
 ],
 "file": "cards"
 },
@@ -796,7 +794,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"dybbron"
 ],
 "file": "cards"
 },
@@ -809,7 +807,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"dybbron"
 ],
 "file": "cards"
 },
@@ -822,7 +820,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"osisis-station"
 ],
 "file": "cards"
 },
@@ -835,7 +833,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"osisis-station"
 ],
 "file": "cards"
 },
@@ -848,7 +846,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"shalam"
 ],
 "file": "cards"
 },
@@ -861,7 +859,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"thyrsus"
 ],
 "file": "cards"
 },
@@ -874,7 +872,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"thyrsus"
 ],
 "file": "cards"
 },
@@ -887,7 +885,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"harkrova"
 ],
 "file": "cards"
 },
@@ -900,7 +898,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"harkrova"
 ],
 "file": "cards"
 },
@@ -913,7 +911,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"imroosia"
 ],
 "file": "cards"
 },
@@ -926,7 +924,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"imroosia"
 ],
 "file": "cards"
 },
@@ -939,7 +937,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"niraya"
 ],
 "file": "cards"
 },
@@ -952,7 +950,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"niraya"
 ],
 "file": "cards"
 },
@@ -965,7 +963,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"pheryon"
 ],
 "file": "cards"
 },
@@ -978,7 +976,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"pheryon"
 ],
 "file": "cards"
 },
@@ -991,7 +989,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"arashar"
 ],
 "file": "cards"
 },
@@ -1004,7 +1002,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"arashar"
 ],
 "file": "cards"
 },
@@ -1017,7 +1015,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"throffdon"
 ],
 "file": "cards"
 },
@@ -1030,7 +1028,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"throffdon"
 ],
 "file": "cards"
 },
@@ -1043,7 +1041,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kalarassi"
 ],
 "file": "cards"
 },
@@ -1056,7 +1054,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kalarassi"
 ],
 "file": "cards"
 },
@@ -1069,7 +1067,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"bastatha"
 ],
 "file": "cards"
 },
@@ -1082,7 +1080,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"bastatha"
 ],
 "file": "cards"
 },
@@ -1095,7 +1093,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"eyo-dajuritz"
 ],
 "file": "cards"
 },
@@ -1108,7 +1106,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"eyo-dajuritz"
 ],
 "file": "cards"
 },
@@ -1121,7 +1119,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"minfar"
 ],
 "file": "cards"
 },
@@ -1134,7 +1132,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"minfar"
 ],
 "file": "cards"
 },
@@ -1147,7 +1145,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"polyneus"
 ],
 "file": "cards"
 },
@@ -1162,7 +1160,7 @@
 "Mondo natale di"
 ],
 "dove": [
-"sysCards"
+"polyneus"
 ],
 "file": "cards"
 },
@@ -1175,7 +1173,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"polyneus"
 ],
 "file": "cards"
 },
@@ -1188,7 +1186,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"angcord"
 ],
 "file": "cards"
 },
@@ -1201,7 +1199,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"angcord"
 ],
 "file": "cards"
 },
@@ -1214,7 +1212,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"yag-dhul"
 ],
 "file": "cards"
 },
@@ -1227,7 +1225,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"yag-dhul"
 ],
 "file": "cards"
 },
@@ -1240,7 +1238,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"fimster"
 ],
 "file": "cards"
 },
@@ -1253,7 +1251,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"fimster"
 ],
 "file": "cards"
 },
@@ -1266,7 +1264,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"plin-minor"
 ],
 "file": "cards"
 },
@@ -1279,7 +1277,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"plin-minor"
 ],
 "file": "cards"
 },
@@ -1292,7 +1290,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"dunnak"
 ],
 "file": "cards"
 },
@@ -1305,7 +1303,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"dunnak"
 ],
 "file": "cards"
 },
@@ -1318,7 +1316,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ubduria"
 ],
 "file": "cards"
 },
@@ -1331,7 +1329,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ubduria"
 ],
 "file": "cards"
 },
@@ -1344,7 +1342,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"relatta"
 ],
 "file": "cards"
 },
@@ -1357,7 +1355,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"relatta"
 ],
 "file": "cards"
 },
@@ -1370,7 +1368,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"rentaxius"
 ],
 "file": "cards"
 },
@@ -1383,7 +1381,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"rentaxius"
 ],
 "file": "cards"
 },
@@ -1396,7 +1394,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"bravais"
 ],
 "file": "cards"
 },
@@ -1409,7 +1407,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"bravais"
 ],
 "file": "cards"
 },
@@ -1422,7 +1420,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tertiary-usaita"
 ],
 "file": "cards"
 },
@@ -1435,7 +1433,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tertiary-usaita"
 ],
 "file": "cards"
 },
@@ -1448,7 +1446,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tertiary-usaita"
 ],
 "file": "cards"
 },
@@ -1461,7 +1459,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"arreyel"
 ],
 "file": "cards"
 },
@@ -1474,7 +1472,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"arreyel"
 ],
 "file": "cards"
 },
@@ -1487,7 +1485,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"erub"
 ],
 "file": "cards"
 },
@@ -1500,7 +1498,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"erub"
 ],
 "file": "cards"
 },
@@ -1513,7 +1511,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"netalych"
 ],
 "file": "cards"
 },
@@ -1526,7 +1524,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"netalych"
 ],
 "file": "cards"
 },
@@ -1539,7 +1537,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"perithal"
 ],
 "file": "cards"
 },
@@ -1552,7 +1550,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"perithal"
 ],
 "file": "cards"
 },
@@ -1565,7 +1563,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"espirion"
 ],
 "file": "cards"
 },
@@ -1578,7 +1576,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"espirion"
 ],
 "file": "cards"
 },
@@ -1591,7 +1589,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"mardona"
 ],
 "file": "cards"
 },
@@ -1604,7 +1602,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"mardona"
 ],
 "file": "cards"
 },
@@ -1617,7 +1615,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"spirana"
 ],
 "file": "cards"
 },
@@ -1630,7 +1628,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"spirana"
 ],
 "file": "cards"
 },
@@ -1643,7 +1641,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"zeitooine"
 ],
 "file": "cards"
 },
@@ -1656,7 +1654,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"zeitooine"
 ],
 "file": "cards"
 },
@@ -1669,7 +1667,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"havel-prime"
 ],
 "file": "cards"
 },
@@ -1682,7 +1680,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"havel-prime"
 ],
 "file": "cards"
 },
@@ -1695,7 +1693,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"prakith"
 ],
 "file": "cards"
 },
@@ -1708,7 +1706,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"prakith"
 ],
 "file": "cards"
 },
@@ -1721,7 +1719,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"aloxl"
 ],
 "file": "cards"
 },
@@ -1734,7 +1732,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"aloxl"
 ],
 "file": "cards"
 },
@@ -1747,7 +1745,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"eremond"
 ],
 "file": "cards"
 },
@@ -1760,7 +1758,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"eremond"
 ],
 "file": "cards"
 },
@@ -1773,7 +1771,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"eremond"
 ],
 "file": "cards"
 },
@@ -1786,7 +1784,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ojom"
 ],
 "file": "cards"
 },
@@ -1799,7 +1797,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ojom"
 ],
 "file": "cards"
 },
@@ -1812,7 +1810,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"botor"
 ],
 "file": "cards"
 },
@@ -1825,7 +1823,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"botor"
 ],
 "file": "cards"
 },
@@ -1838,7 +1836,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tinnel"
 ],
 "file": "cards"
 },
@@ -1851,7 +1849,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tinnel"
 ],
 "file": "cards"
 },
@@ -1864,7 +1862,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"asheris"
 ],
 "file": "cards"
 },
@@ -1877,7 +1875,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"asheris"
 ],
 "file": "cards"
 },
@@ -1890,7 +1888,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"asheris"
 ],
 "file": "cards"
 },
@@ -1903,7 +1901,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"rekkana"
 ],
 "file": "cards"
 },
@@ -1916,7 +1914,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"rekkana"
 ],
 "file": "cards"
 },
@@ -1929,7 +1927,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"samaria"
 ],
 "file": "cards"
 },
@@ -1942,7 +1940,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"samaria"
 ],
 "file": "cards"
 },
@@ -1955,7 +1953,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"dowut"
 ],
 "file": "cards"
 },
@@ -1968,7 +1966,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"dowut"
 ],
 "file": "cards"
 },
@@ -1981,7 +1979,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"hindle"
 ],
 "file": "cards"
 },
@@ -1994,7 +1992,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"hindle"
 ],
 "file": "cards"
 },
@@ -2007,7 +2005,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"khomm"
 ],
 "file": "cards"
 },
@@ -2020,7 +2018,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"khomm"
 ],
 "file": "cards"
 },
@@ -2033,7 +2031,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"rubinero"
 ],
 "file": "cards"
 },
@@ -2046,7 +2044,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"rubinero"
 ],
 "file": "cards"
 },
@@ -2059,7 +2057,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"andara"
 ],
 "file": "cards"
 },
@@ -2072,7 +2070,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"andara"
 ],
 "file": "cards"
 },
@@ -2085,7 +2083,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"bleuf"
 ],
 "file": "cards"
 },
@@ -2098,7 +2096,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"bleuf"
 ],
 "file": "cards"
 },
@@ -2111,7 +2109,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"obumubo"
 ],
 "file": "cards"
 },
@@ -2124,7 +2122,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"obumubo"
 ],
 "file": "cards"
 },
@@ -2137,7 +2135,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"obumubo"
 ],
 "file": "cards"
 },
@@ -2150,7 +2148,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kelada"
 ],
 "file": "cards"
 },
@@ -2163,7 +2161,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"argai-minor"
 ],
 "file": "cards"
 },
@@ -2176,7 +2174,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"argai-minor"
 ],
 "file": "cards"
 },
@@ -2189,7 +2187,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"sern-prime"
 ],
 "file": "cards"
 },
@@ -2202,7 +2200,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"sern-prime"
 ],
 "file": "cards"
 },
@@ -2215,7 +2213,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"borleias"
 ],
 "file": "cards"
 },
@@ -2228,7 +2226,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"borleias"
 ],
 "file": "cards"
 },
@@ -2241,7 +2239,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"choss"
 ],
 "file": "cards"
 },
@@ -2254,7 +2252,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"choss"
 ],
 "file": "cards"
 },
@@ -2267,7 +2265,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"galagolos"
 ],
 "file": "cards"
 },
@@ -2280,7 +2278,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"galagolos"
 ],
 "file": "cards"
 },
@@ -2293,7 +2291,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"gwongdeen"
 ],
 "file": "cards"
 },
@@ -2306,7 +2304,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"gwongdeen"
 ],
 "file": "cards"
 },
@@ -2319,7 +2317,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"oreenda-fayeet"
 ],
 "file": "cards"
 },
@@ -2332,7 +2330,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"oreenda-fayeet"
 ],
 "file": "cards"
 },
@@ -2345,7 +2343,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kanzi"
 ],
 "file": "cards"
 },
@@ -2358,7 +2356,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kanzi"
 ],
 "file": "cards"
 },
@@ -2371,7 +2369,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"berchest"
 ],
 "file": "cards"
 },
@@ -2384,7 +2382,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"berchest"
 ],
 "file": "cards"
 },
@@ -2397,7 +2395,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"charissia"
 ],
 "file": "cards"
 },
@@ -2410,7 +2408,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"charissia"
 ],
 "file": "cards"
 },
@@ -2423,7 +2421,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"charissia"
 ],
 "file": "cards"
 },
@@ -2436,7 +2434,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"vetine"
 ],
 "file": "cards"
 },
@@ -2449,7 +2447,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"vetine"
 ],
 "file": "cards"
 },
@@ -2462,7 +2460,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"nouane"
 ],
 "file": "cards"
 },
@@ -2475,7 +2473,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"nouane"
 ],
 "file": "cards"
 },
@@ -2488,7 +2486,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tirahnn"
 ],
 "file": "cards"
 },
@@ -2501,7 +2499,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tirahnn"
 ],
 "file": "cards"
 },
@@ -2514,7 +2512,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"phothrell"
 ],
 "file": "cards"
 },
@@ -2527,7 +2525,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"phothrell"
 ],
 "file": "cards"
 },
@@ -2540,7 +2538,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"arvaka-prime"
 ],
 "file": "cards"
 },
@@ -2553,7 +2551,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"arvaka-prime"
 ],
 "file": "cards"
 },
@@ -2566,7 +2564,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"virkoi"
 ],
 "file": "cards"
 },
@@ -2579,7 +2577,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"virkoi"
 ],
 "file": "cards"
 },
@@ -2592,7 +2590,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"devshi"
 ],
 "file": "cards"
 },
@@ -2605,7 +2603,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"devshi"
 ],
 "file": "cards"
 },
@@ -2618,7 +2616,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"devshi"
 ],
 "file": "cards"
 },
@@ -2631,7 +2629,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"marquinn"
 ],
 "file": "cards"
 },
@@ -2644,7 +2642,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"marquinn"
 ],
 "file": "cards"
 },
@@ -2657,7 +2655,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"chasmeene"
 ],
 "file": "cards"
 },
@@ -2670,7 +2668,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"chasmeene"
 ],
 "file": "cards"
 },
@@ -2683,7 +2681,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tyegin"
 ],
 "file": "cards"
 },
@@ -2696,7 +2694,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tyegin"
 ],
 "file": "cards"
 },
@@ -2709,7 +2707,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"mathas"
 ],
 "file": "cards"
 },
@@ -2722,7 +2720,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"mathas"
 ],
 "file": "cards"
 },
@@ -2735,7 +2733,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"amethia-prime"
 ],
 "file": "cards"
 },
@@ -2748,7 +2746,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"amethia-prime"
 ],
 "file": "cards"
 },
@@ -2761,7 +2759,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"horain"
 ],
 "file": "cards"
 },
@@ -2774,7 +2772,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"horain"
 ],
 "file": "cards"
 },
@@ -2787,7 +2785,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"oulanne"
 ],
 "file": "cards"
 },
@@ -2800,7 +2798,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"oulanne"
 ],
 "file": "cards"
 },
@@ -2813,7 +2811,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"fennesa"
 ],
 "file": "cards"
 },
@@ -2826,7 +2824,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kizan"
 ],
 "file": "cards"
 },
@@ -2839,7 +2837,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kizan"
 ],
 "file": "cards"
 },
@@ -2852,7 +2850,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tellik"
 ],
 "file": "cards"
 },
@@ -2865,7 +2863,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"tellik"
 ],
 "file": "cards"
 },
@@ -2878,7 +2876,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"torku"
 ],
 "file": "cards"
 },
@@ -2891,7 +2889,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"torku"
 ],
 "file": "cards"
 },
@@ -2904,7 +2902,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"helmaxa"
 ],
 "file": "cards"
 },
@@ -2917,7 +2915,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"helmaxa"
 ],
 "file": "cards"
 },
@@ -2930,7 +2928,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"pasher"
 ],
 "file": "cards"
 },
@@ -2943,7 +2941,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"pasher"
 ],
 "file": "cards"
 },
@@ -2956,7 +2954,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"lansend"
 ],
 "file": "cards"
 },
@@ -2969,7 +2967,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"lansend"
 ],
 "file": "cards"
 },
@@ -2982,7 +2980,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"skaradosh"
 ],
 "file": "cards"
 },
@@ -2995,7 +2993,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"skaradosh"
 ],
 "file": "cards"
 },
@@ -3008,7 +3006,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"gilvaanen"
 ],
 "file": "cards"
 },
@@ -3021,7 +3019,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"gilvaanen"
 ],
 "file": "cards"
 },
@@ -3034,7 +3032,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"karken"
 ],
 "file": "cards"
 },
@@ -3047,7 +3045,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"karken"
 ],
 "file": "cards"
 },
@@ -3060,7 +3058,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ridley"
 ],
 "file": "cards"
 },
@@ -3073,7 +3071,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"ridley"
 ],
 "file": "cards"
 },
@@ -3086,7 +3084,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"banfoden-prime"
 ],
 "file": "cards"
 },
@@ -3099,7 +3097,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"banfoden-prime"
 ],
 "file": "cards"
 },
@@ -3112,7 +3110,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"barayfe"
 ],
 "file": "cards"
 },
@@ -3125,7 +3123,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"barayfe"
 ],
 "file": "cards"
 },
@@ -3138,7 +3136,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"devalok"
 ],
 "file": "cards"
 },
@@ -3151,7 +3149,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"devalok"
 ],
 "file": "cards"
 },
@@ -3164,7 +3162,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"haneli"
 ],
 "file": "cards"
 },
@@ -3177,7 +3175,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"haneli"
 ],
 "file": "cards"
 },
@@ -3190,7 +3188,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"zaloriis"
 ],
 "file": "cards"
 },
@@ -3203,7 +3201,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"zaloriis"
 ],
 "file": "cards"
 },
@@ -3216,7 +3214,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"grimdock"
 ],
 "file": "cards"
 },
@@ -3231,7 +3229,7 @@
 "Luoghi d’interesse"
 ],
 "dove": [
-"sysCards"
+"grimdock"
 ],
 "file": "cards"
 },
@@ -3244,7 +3242,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"grimdock"
 ],
 "file": "cards"
 },
@@ -3257,7 +3255,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"grimdock"
 ],
 "file": "cards"
 },
@@ -3270,7 +3268,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"baroli"
 ],
 "file": "cards"
 },
@@ -3283,7 +3281,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"baroli"
 ],
 "file": "cards"
 },
@@ -3296,7 +3294,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kinyen"
 ],
 "file": "cards"
 },
@@ -3309,7 +3307,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"kinyen"
 ],
 "file": "cards"
 },
@@ -3322,7 +3320,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"persis"
 ],
 "file": "cards"
 },
@@ -3335,7 +3333,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"persis"
 ],
 "file": "cards"
 },
@@ -3348,7 +3346,7 @@
 ],
 "etichette": [],
 "dove": [
-"sysCards"
+"validusia"
 ],
 "file": "cards"
 }

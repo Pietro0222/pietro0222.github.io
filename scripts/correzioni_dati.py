@@ -57,6 +57,61 @@ def geonosis(o):
 cammina(eras, geonosis)
 salva('eras', eras)
 
+# 4. Esiti che parlano dei dati invece che della battaglia («Il testo non riporta l'esito») -> «Esito sconosciuto» (Pietro, 5/12/2026)
+def esiti(o):
+    e = o.get('e')
+    if not isinstance(e, str): return
+    v = e
+    for a in ("Esito non documentato.", "Il testo disponibile non ne riporta l'esito.", "Esito non riportato."):
+        if v == a: v = 'Esito sconosciuto.'
+    for a in ("Il testo non riporta l'esito; ", "Il testo disponibile non ne riporta l'esito; "):
+        if v.startswith(a): r = v[len(a):]; v = 'Esito sconosciuto. ' + r[:1].upper() + r[1:]
+    v = v.replace('; il testo non indica un vincitore netto.', ', senza un vincitore netto.')
+    if v != e: o['e'] = v; fatte.append('esito: ' + v[:60])
+cammina(eras, esiti)
+
+# 5-7. Singoli errori nelle ere
+SOST_ERE = [
+    ('Vittoria della gotra di Fett:', 'Vittoria della banda di Fett:'),
+    ('finì nelle mani della senatrice Yarua', 'finì nelle mani del senatore Yarua'),
+    # Wookieepedia (Attack on the Kassina Outpost): vittoria imperiale di Pirro, vittoria strategica dell'Alleanza
+    ('Vittoria ribelle: i dati imperiali sugli Alpha Droid furono cancellati',
+     "Vittoria imperiale di Pirro, ma vittoria strategica dell'Alleanza Ribelle: i dati imperiali sugli Alpha Droid furono cancellati"),
+]
+def ere_testi(o):
+    for k in ('e', 'x'):
+        v = o.get(k)
+        if isinstance(v, str):
+            for a, b in SOST_ERE:
+                if a in v and b not in v: v = v.replace(a, b); fatte.append('ere: ' + b[:50])
+            o[k] = v
+cammina(eras, ere_testi)
+salva('eras', eras)
+
+# 8. Basath: la luna di ghiaccio si chiama Basath (Wookieepedia «Basath»), non «Pianeta non catalogato»
+cards = carica('cards')
+b = cards.get('sysCards', {}).get('basath')
+if b:
+    vecchia = 'Conteneva la luna Pianeta non catalogato.'
+    for o in [b] + (b.get('bodies') or []):
+        if vecchia in (o.get('desc') or ''):
+            o['desc'] = o['desc'].replace(vecchia, 'Conteneva Basath, una luna di ghiaccio.'); fatte.append('Basath: descrizione')
+    for c in b.get('bodies') or []:
+        if c.get('name') == 'Pianeta non catalogato': c['name'] = 'Basath'; fatte.append('Basath: nome della luna')
+
+# 9. Valori ripetuti due volte nella stessa riga (una volta in inglese, una in italiano)
+DOPPI = [('Eighth Brother, Ottavo Fratello', 'Eighth Brother'), ('Fifth Brother, Quinto Fratello', 'Fifth Brother'),
+         ('Huwawan, Huwawani', 'Huwawani'), ('Una specie a base di mercurio, Specie a base di mercurio', 'Una specie a base di mercurio')]
+def doppi(o):
+    for k in ('astro', 'fisiche', 'sociali'):
+        for riga in o.get(k) or []:
+            if isinstance(riga, list) and len(riga) == 2 and isinstance(riga[1], str):
+                for a, bb in DOPPI:
+                    if a in riga[1]: riga[1] = riga[1].replace(a, bb); fatte.append('doppione: ' + bb)
+for d in (cards, views):
+    cammina(d, doppi)
+salva('cards', cards); salva('views', views)
+
 # versioni dei file dati nella pagina
 p = open(PAGINA).read()
 for n in ('core', 'cards', 'views', 'eras', 'images'):

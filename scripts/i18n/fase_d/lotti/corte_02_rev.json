@@ -1,0 +1,14 @@
+[
+ {
+  "id": "c06836",
+  "en_proposta": "Galactic Centre",
+  "motivo": "The source article for this object (fonti.json, buco-nero-supermassiccio) is the canon Wookieepedia article 'Galactic Centre'. 'Galactic Center' is the title of the separate Legends article. Rule 1 requires the official name exactly as Wookieepedia writes it, so the proper name overrides the American-spelling rule.",
+  "gravita": "errore"
+ },
+ {
+  "id": "c07155",
+  "en_proposta": "Incrocio",
+  "motivo": "marcatore interno degli incroci senza nome (mai mostrato): il codice lo confronta; resta uguale per non confonderlo con i sistemi Junction",
+  "gravita": "errore"
+ }
+]

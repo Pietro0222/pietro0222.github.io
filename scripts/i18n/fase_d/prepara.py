@@ -27,8 +27,11 @@ def raccogli():
                 for v in o: w(v, k, etichetta, dove, file)
     for f in ['eras', 'core', 'cards', 'views']:
         d = DE.senza_timeline(f, json.load(open(os.path.join(DE.SRC, f + '.json'))))
-        if f in ('cards', 'views'):   # chiavi = id dei sistemi
-            for sid, v in d.items(): w(v, sid, None, sid, f)
+        if f in ('cards', 'views'):   # cards.json = {sysCards:{id:...}, routeLore:{id:...}}, views.json = {sysViews:{id:...}}
+            for gruppo, dd in d.items():
+                if isinstance(dd, dict):
+                    for sid, v in dd.items(): w(v, sid, None, sid, f)
+                else: w(dd, gruppo, None, None, f)
         else: w(d, None, None, None, f)
     out = []
     for x in V.values():
@@ -37,7 +40,8 @@ def raccogli():
     return out
 
 if __name__ == '__main__':
-    tipo = sys.argv[1]; per = int(sys.argv[2]) if len(sys.argv) > 2 else 3500
+    tipo = sys.argv[1]; assert tipo in ('corte', 'lunghe'), 'uso: prepara.py corte|lunghe [dimensione]'
+    per = int(sys.argv[2]) if len(sys.argv) > 2 else 3500
     L = [x for x in raccogli() if (len(x['it']) <= 60) == (tipo == 'corte')]
     os.makedirs(os.path.join(QUI, 'lotti'), exist_ok=True)
     if tipo == 'lunghe':   # pacchetti di circa `per` caratteri, nell'ordine: ere, rotte, schede dei sistemi, resto
