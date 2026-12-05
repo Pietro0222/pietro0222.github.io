@@ -3,7 +3,9 @@
 Quando una frase italiana viene corretta, la sua traduzione gia' rivista resta valida (o va cambiata allo stesso modo):
 per ogni frase in memoria che contiene il testo vecchio si aggiunge la frase corretta con la traduzione aggiornata.
 Scrive scripts/i18n/memoria/zz_ponte.json. Uso: python3 scripts/i18n/ponte.py"""
-import json, os, glob
+import json, os, glob, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import termini_it
 QUI = os.path.dirname(os.path.abspath(__file__))
 # (italiano vecchio, italiano nuovo, inglese vecchio o None = invariato, inglese nuovo)
 PONTE = [
@@ -97,10 +99,15 @@ PONTE = [
     ('dove si rifugiarono Lourna Dee e altri Nihil.', 'dove Lourna Dee e alcuni Jedi si recarono in cerca di Muglan Tarantyne.',
      None, 'Tropical jungle planet that Lourna Dee and a number of Jedi visited in search of Muglan Tarantyne.'),
 ]
+# correzioni solo di italiano (fase G): la traduzione inglese resta valida
+for _e in json.load(open(os.path.join(QUI, '..', 'dati_correzioni', 'fatti_it.json'))):
+    if _e['tipo'] == 'lingua' and _e['vecchio']:
+        PONTE.append((termini_it.applica(_e['vecchio']), termini_it.applica(_e['nuovo'] or ''), None, None))
 mem = {}
-for f in sorted(glob.glob(os.path.join(QUI, 'memoria', '*.json'))):
+for f in sorted(glob.glob(os.path.join(QUI, 'glossario', '*_en.json'))) + sorted(glob.glob(os.path.join(QUI, 'memoria', '*.json'))):
     if f.endswith('zz_ponte.json'): continue
-    for x in json.load(open(f)): mem.setdefault(x['it'], x['en'])
+    for x in json.load(open(f)):
+        if isinstance(x, dict) and x.get('it') is not None and x.get('en') is not None and not x.get('skip'): mem.setdefault(x['it'], x['en'])
 out = []
 # le correzioni si applicano in sequenza alla stessa frase (come in correzioni_dati.py): si compongono
 for it, en in mem.items():
@@ -110,6 +117,7 @@ for it, en in mem.items():
             nit = nit.replace(a, b)
             if eb is not None and ea is None: nen = eb            # frase intera nuova
             elif ea is not None: nen = nen.replace(ea, eb)        # se il revisore l'ha gia' cambiata, resta com'e'
+    nit = termini_it.applica(nit)   # nomi italiani ufficiali: l'inglese non cambia
     if nit != it and nit not in mem: out.append({'it': nit, 'en': nen})
 json.dump(out, open(os.path.join(QUI, 'memoria', 'zz_ponte.json'), 'w'), ensure_ascii=False, indent=0)
 print(len(out), 'frasi corrette collegate alla traduzione')

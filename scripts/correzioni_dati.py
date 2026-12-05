@@ -199,26 +199,125 @@ SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempest
               ('; la pagina non vi colloca alcun sistema.', '.'),   # nota redazionale rimasta nel testo (Black Nebula)
               ('dove si rifugiarono Lourna Dee e altri Nihil.', 'dove Lourna Dee e alcuni Jedi si recarono in cerca di Muglan Tarantyne.'),  # Lanjer, Wookieepedia
               ]
+import sys as _sys; _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import termini_it   # nomi italiani ufficiali (fase G)
 def _sost(v):
     for a, bb in SOST_TESTI:
         if a in v: v = v.replace(a, bb); fatte.append('testo: ' + bb[:60])
+    w = termini_it.applica(v)
+    if w != v: fatte.append('nome: ' + w[:60]); v = w
     return v
 def testi(o):
     for k, v in list(o.items()):
         if isinstance(v, str): o[k] = _sost(v)
         elif isinstance(v, list):   # righe delle schede [etichetta, valore]
             for i, riga in enumerate(v):
-                if isinstance(riga, list) and len(riga) == 2 and isinstance(riga[1], str): riga[1] = _sost(riga[1])
+                if isinstance(riga, list) and len(riga) == 2 and isinstance(riga[1], str):
+                    riga[1] = _sost(riga[1])
+                    if isinstance(riga[0], str): riga[0] = termini_it.applica(riga[0])   # coppie di nomi (incroci delle rotte)
                 elif isinstance(riga, str): v[i] = _sost(riga)   # paragrafi delle rotte (lore)
 core = carica('core')
-for d in (cards, views, core):
+for d in (cards, views, core, eras):
     cammina(d, testi)
+salva('eras', eras)
 # le schede delle rotte sono indicizzate per nome: la chiave va corretta come il nome della rotta, o la scheda resta vuota
 for d in (cards, views, core):
     if isinstance(d.get('routeLore'), dict):
         d['routeLore'] = {_sost(k): v for k, v in d['routeLore'].items()}
 _nomi = {r['name'] for r in core['routes']}
 assert all(k in _nomi for k in cards.get('routeLore', {})), [k for k in cards['routeLore'] if k not in _nomi]
+
+# 10b. Correzioni dei fatti e dell'italiano scheda per scheda (fase G: controllo di ogni testo sugli articoli di Wookieepedia)
+#      dati in scripts/dati_correzioni/fatti_it.json: id della scheda, percorso, frammento vecchio → nuovo
+def _nodo(radice, percorso):
+    padre, chiave, o = None, None, radice
+    for tok in re.findall(r'[^.\[\]]+|\[\d+\]', percorso)[1:]:
+        k = int(tok[1:-1]) if tok.startswith('[') else tok
+        if isinstance(o, dict) and isinstance(k, str) and k in o or isinstance(o, list) and isinstance(k, int) and k < len(o):
+            padre, chiave, o = o, k, o[k]
+        else: return None, None, None
+    return padre, chiave, o
+def _rx(v):
+    a = r'(?<!\w)' if re.match(r'\w', v) else ''
+    b = r'(?!\w)' if re.search(r'\w$', v) else ''
+    return re.compile(a + re.escape(v) + b)
+def _sub(t, v, n):
+    return _rx(v).sub(lambda m: n, t)
+def _cambia(padre, chiave, o, v, n):
+    """applica la correzione a un testo o a una riga [etichetta, valore]; vero se ha cambiato qualcosa"""
+    if isinstance(o, str):
+        if o.strip() == v.strip() and n == '' and isinstance(padre, list): padre[chiave] = None; return True   # elemento da togliere
+        if _rx(v).search(o) and not (v in n and n in o):
+            padre[chiave] = _sub(o, v, n); return True
+        return False
+    if isinstance(o, list) and len(o) == 2 and all(isinstance(x, str) for x in o):
+        riga = o[0] + ': ' + o[1]
+        if (v == riga or (v.startswith(o[0] + ': ') and _rx(v).search(riga))) and not (v in n and n in riga):
+            if n == '': padre[chiave] = None; return True          # riga da togliere (si pulisce dopo)
+            if n.startswith(o[0] + ': '): o[1] = _sub(riga, v, n)[len(o[0]) + 2:]; return True
+            if v == riga and ': ' in n: o[0], o[1] = n.split(': ', 1); return True   # cambia anche l'etichetta
+        if _rx(v).search(o[1]) and not (v in n and n in o[1]):
+            o[1] = _sub(o[1], v, n).strip(' ,;')
+            if not o[1] and isinstance(padre, list): padre[chiave] = None   # riga rimasta vuota
+            return True
+    return False
+def _uguali(o, orig, v, n):
+    """applica la correzione ai testi identici a quello corretto (lo stesso testo nella carta e nella vista)"""
+    if isinstance(o, dict): it = list(o.items())
+    elif isinstance(o, list): it = list(enumerate(o))
+    else: return
+    for c, x in it:
+        t = (x[0] + ': ' + x[1]) if isinstance(x, list) and len(x) == 2 and all(isinstance(y, str) for y in x) else x
+        if t == orig: _cambia(o, c, x, v, n)
+        elif isinstance(x, (dict, list)): _uguali(x, orig, v, n)
+def _tutti(o, v, n):
+    """applica la correzione a ogni testo della scheda (lo stesso testo può stare in più viste)"""
+    k = 0
+    if isinstance(o, dict):
+        for c, x in list(o.items()):
+            k += _cambia(o, c, x, v, n) or _tutti(x, v, n)
+    elif isinstance(o, list):
+        for c, x in enumerate(list(o)):
+            k += _cambia(o, c, x, v, n) or _tutti(x, v, n)
+    return k
+_sysc = {s_['id']: s_ for s_ in core['systems']}
+_FATTI = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dati_correzioni', 'fatti_it.json')))
+for _giro in range(3):   # alcune correzioni diventano applicabili dopo altre della stessa scheda
+  mancate = []
+  for e in _FATTI:
+    v, n = termini_it.applica(e['vecchio'] or ''), termini_it.applica(e['nuovo'] or '')
+    if not v: continue
+    radice = e['percorso'].split('.')[0].split('[')[0]
+    i = e['id']
+    if i.startswith('rotta:'): R = {'routeLore': cards['routeLore'].get(termini_it.applica(i[6:]))}
+    elif i.startswith('regione:'): R = {'regLore': (core.get('regLore') or {}).get(i[8:])}
+    else: R = {'cards': cards['sysCards'].get(i), 'views': views['sysViews'].get(i), 'core': _sysc.get(i)}
+    T_ = R.get(radice)
+    if T_ is None: mancate.append(('scheda?', e)); continue
+    # 1) nel punto indicato; 2) negli stessi testi copiati altrove nella scheda (carta e vista); 3) se il punto è cambiato, ovunque nella scheda
+    padre, chiave, o = _nodo({'_': T_}, 'x._.' + e['percorso'].split('.', 1)[1]) if '.' in e['percorso'] else ({'_': T_}, '_', T_)
+    orig = (o[0] + ': ' + o[1]) if isinstance(o, list) and len(o) == 2 and all(isinstance(x, str) for x in o) else o
+    if o is not None and isinstance(orig, str) and _cambia(padre, chiave, o, v, n):
+        if not (n == '' and orig == o): _uguali(R, orig, v, n)   # un elemento tolto da un elenco non si toglie anche dalle sue copie
+        fatte.append('fatto: ' + i); continue
+    if n and _tutti(R, v, n): fatte.append('fatto: ' + i); continue
+    testi_ = []
+    def _raccogli(o):
+        if isinstance(o, str): testi_.append(o)
+        elif isinstance(o, dict): [_raccogli(x) for x in o.values()]
+        elif isinstance(o, list):
+            if len(o) == 2 and all(isinstance(x, str) for x in o): testi_.append(o[0] + ': ' + o[1])
+            else: [_raccogli(x) for x in o]
+    _raccogli(R)
+    gia = not any(_rx(v).search(t) and not (v in n and n in t) for t in testi_)   # già applicata
+    if not gia and n: mancate.append(('testo?', e))
+def _pulisci(o):
+    if isinstance(o, dict): [_pulisci(x) for x in o.values()]
+    elif isinstance(o, list):
+        if None in o: o[:] = [x for x in o if x is not None]
+        [_pulisci(x) for x in o]
+for d_ in (cards, views, core): _pulisci(d_)
+for m, e in mancate: print('correzione non applicata', m, e['id'], e['percorso'], (e['vecchio'] or '')[:60])
 salva('core', core)
 
 # 11. Righe delle schede copiate per errore da un altro corpo (revisori fase D): si tolgono
