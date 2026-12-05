@@ -178,6 +178,15 @@ SOST_TESTI = [('dalla pericoloso campo', 'dal pericoloso campo'), ('Muro Tempest
               ('compresa il tenente anziano della Marina Imperiale Iden Versio', 'compresa la tenente anziana della Marina Imperiale Iden Versio'),
               ('e Palpatine cercò di proteggerlo dalle conseguenze politiche', 'e Palpatine cercò di proteggere Tarkin dalle conseguenze politiche'),
               ("dall'Tecno Unione", 'dalla Tecno Unione'),
+              ("\n\nStoria\nNel 132 BBY la Maestra Jedi Indara era di stanza in un villaggio di Ueda. L'assassina sensibile alla Forza Mae Aniseya la rintracciò in un locale e la sfidò, attaccando diversi avventori finché Indara non intervenne per fermarla; Mae la uccise nello scontro che seguì.\n\nStoria\nUn tempo Ueda era sede di redditizie attività di taglio e lavorazione del legname, e i predoni attaccavano il pianeta per impadronirsi dei materiali lavorati. Nel 132 BBY Ueda era entrato a far parte della Repubblica da meno di ottant'anni e quelle attività erano cessate. Quell'anno l'assassina sith Mae-ho Aniseya vi uccise la Maestra Jedi Indara a Point Ueda.", "\n\nStoria\nUn tempo Ueda era sede di redditizie attività di taglio e lavorazione del legname, e i predoni attaccavano il pianeta per impadronirsi dei materiali lavorati. Nel 132 BBY Ueda era entrato a far parte della Repubblica da meno di ottant'anni e quelle attività erano cessate.\n\nNel 132 BBY la Maestra Jedi Indara era di stanza in un villaggio di Ueda. L'assassina sensibile alla Forza Mae Aniseya la rintracciò in un locale e la sfidò, attaccando diversi avventori finché Indara non intervenne per fermarla; Mae la uccise nello scontro che seguì."),
+              ("Durante l'Alta Repubblica l'esploratrice Lene Kostana e il Maestro Jedi Sifo-Dyas si recarono su Rishi", "Durante l'era della Repubblica la Maestra Jedi Lene Kostana e il suo padawan Sifo-Dyas si recarono su Rishi"),
+              ('con i comandanti Cody e Rex', 'con il comandante Cody e il capitano Rex'),
+              ("nella parte dei Nuovl'Orlo Esterno", "nella parte dei Nuovi Territori dell'Orlo Esterno"),
+              ('Yarrum era un corpo del sistema Tenoo', 'Yarrum era un pianeta del sistema Tenoo'),
+              ('con Star Destroyer in orbita', 'con almeno uno Star Destroyer in orbita'),
+              ('ne scrisse nel suo diario, pubblicato dopo il 35 ABY.', 'ne scrisse nel suo diario, pubblicato non prima del 35 ABY.'),
+              ('allevavano i kirruk', 'dipendevano dai kirruk nativi'),
+              ('la giornalista Kitrin Braves', "l'autrice Kitrin Braves"),
               ('62% Zygerrian, 14% Thalassian', '62% Zygerrian, 21% umani, 14% Thalassian'),   # Kowak, infobox Wookieepedia
               ('il pirata ishi tib Pendewqell vi si rifugiò.', 'il pirata ishi tib Pendewqell pensò di rifugiarvisi.'),   # Wasco, Wookieepedia
               ('colpita nel 232 BBY da un\'Emergenza del Grande Disastro', 'colpita nel 232 BBY da un\'Emersione del Grande Disastro'),
@@ -200,6 +209,22 @@ def testi(o):
                 elif isinstance(riga, str): v[i] = _sost(riga)   # paragrafi delle rotte (lore)
 for d in (cards, views):
     cammina(d, testi)
+
+# 11. Righe delle schede copiate per errore da un altro corpo (revisori fase D): si tolgono
+RIGHE_DA_TOGLIERE = [
+    ('Specie presenti', 'Umani, Caphex, Cyclorriani, Mohseniani, Mythrol, Reesariani, Shahkirin, Talpiddiani, Tarsunt', 'Ajara'),   # sono di Ajan Kloss
+    ('Fauna', 'Aglis flyer, Falena apono, Gushiro, Kama bird, Robuma, Ronga bug, Slygel, Varaki, Ratto yubesho', 'Toshaal'),          # sono di Toshara
+]
+def righe(o):
+    if o.get('name') not in {n for _, _, n in RIGHE_DA_TOGLIERE}: return
+    for box in (o, o.get('info') or {}):
+        for k in ('astro', 'fisiche', 'sociali'):
+            v = box.get(k)
+            if isinstance(v, list):
+                nv = [r for r in v if not (isinstance(r, list) and len(r) == 2 and (r[0], r[1], o['name']) in RIGHE_DA_TOGLIERE)]
+                if len(nv) < len(v): box[k] = nv; fatte.append('riga tolta: ' + o['name'])
+for d in (cards, views):
+    cammina(d, righe)
 salva('cards', cards); salva('views', views)
 
 # versioni dei file dati nella pagina

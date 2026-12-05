@@ -71,7 +71,7 @@ def main():
     os.makedirs(DST, exist_ok=True); hashes = {}
     for f in FILES:
         d = json.load(open(os.path.join(SRC, f + '.json')))
-        out = d if f == 'images' else senza_timeline(f, traduci(d, T, None, stat))
+        out = d if f == 'images' else traduci(senza_timeline(f, d), T, None, stat)
         testo = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
         open(os.path.join(DST, f + '.json'), 'w').write(testo)
         hashes[f] = hashlib.sha1(testo.encode()).hexdigest()[:10]

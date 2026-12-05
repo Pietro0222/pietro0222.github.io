@@ -10,3 +10,4 @@
 - "% other" → "% Other" nelle righe della popolazione.
 - "the Bothan Space" / "the Hutt Space" / "the Chiss Space" → senza articolo. "Viper probe droid" maiuscolo o minuscolo: una forma sola.
 - "Durante l'Alta Repubblica" reso "During the High Republic" senza "era" (lunghe_15: l07440, l07569, l07610, l07611, l07715, l07852). Testi brevi di rotte Legends con/senza articolo (corte_04 vs lunghe_19).
+- «pozzo gravitazionale»: gravity sink o gravity well secondo l'articolo di Wookieepedia di ciascun oggetto (decidere nella passata finale).
