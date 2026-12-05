@@ -1,0 +1,140 @@
+[
+ {
+  "id": "l05867",
+  "en_proposta": "The Naporar system was a star system in the Unknown Regions, in Chiss Space, that contained the planet of the same name. Naporar belonged to the Chiss Ascendancy and was the headquarters of the Chiss Expansionary Defense Fleet: at the Expansionary Fleet complex Mitth'ali'astov received her sky-walker training, while at its medcenter Mitth'raw'nuruodo underwent physical therapy after the Vagaari pirate operations.\n\nWhen the city of Csaplar was targeted by three alien warships, four Expansionary Fleet warships were sent from Naporar to support the defenses of Csilla. During the civil unrest between Chiss families, Supreme Admiral Ja'fosk also ordered ships from the fleet to meet at Naporar, after the Syndicure had demanded they keep their distance from other Chiss worlds.",
+  "motivo": "Csaplar is the capital city of Csilla, not a planet (Wookieepedia \"Csaplar\": capital city of the planet Csilla; the Naporar article just says \"After Csaplar was targeted\"). Italian fix: «Quando il pianeta Csaplar fu preso di mira» → «Quando la città di Csaplar fu presa di mira».",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05870",
+  "en_proposta": "The Noris system was a star system in Chiss Space, in the Unknown Regions, that contained the celestial body Noris, part of the territory of the Chiss Ascendancy.\n\nIn 18 BBY the Clarr light cruiser Orisson, after discovering ships of the fleet of the Grysk \"Jixtus\" in the Junkyard asteroid field of the Rhigal system, journeyed to the planet Ornfra under orders of Patriarch Rivlex, but there it was engaged by the FateSpinner, a Shatter-class WarMaster of the same fleet. Captain Roscu wondered if they had been followed, but concluded that the enemy could not have known their destination, as there were multiple celestial bodies along that hyperspace vector, Noris among them.",
+  "motivo": "Awkward double possessive \"\"Jixtus\"'s\"; Italian says «navi» (ships), not warships.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l05875",
+  "en_proposta": "The Rentor system was a star system in Chiss Space, in the Unknown Regions, that contained the planet Rentor. It was a terrestrial world with an atmosphere breathable for the Chiss, whose inhabitants spoke Cheunh; although close to Csilla, capital of the Chiss Ascendancy, it was considered a backwater and was neither a political nor a cultural hub.\n\nHistory\nAround 4300 BBY, when a cataclysm rendered most of Csilla's surface uninhabitable, some of its residents moved to Rentor. The planet was home to a branch of the Kivu family: in 56 BBY Kivu'rik'ardok, known as Vurika, left it to join the sky-walker corps, and around 39 BBY her brother Kivu'raw'nuru, Vurawn, a student at a local school, was visited by Syndic Mitth'urf'ianico (Thurfian) at the suggestion of General Ba'kif. While escorting him to the Mitth family complex on the planet, Thurfian learned that Vurawn had already been officially taken into the Mitth family under the name Mitth'raw'nuru, Thrawn.\n\nIn 18 BBY the Boadil and Irizi families were working on a defense platform at Rentor. That same year Thurfian, by then Patriarch of the Mitth, offered Irizi Syndic Zistalmu the two patrol ships and the light cruiser he kept at Rentor to help the Clarr under Grysk attack at Jamiron, but the offer was rejected because the ships would not have arrived in time.",
+  "motivo": "Shared decision: «del settore Spazio Chiss» → \"in Chiss Space\" (no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05889",
+  "en_proposta": "The Thrago system was a star system in Chiss Space, in the Unknown Regions, located in grid square H-8 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «del settore Spazio Chiss» → \"in Chiss Space\" (no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05896",
+  "en_proposta": "The Pastoria system was a star system in the Juris sector of the Outer Rim, crossed by the Five Veils Route, that contained the planet Pastoria. The homeworld of the Pastorians, the planet had a breathable atmosphere and was ruled by a monarchy; by 232 BBY a technician from Pastoria had served aboard the High Republic cruiser Castellan, which later crashed on the moon Toshara.\n\nLater the Resistance's Black Squadron traveled there to persuade King Siroc to join the struggle against the First Order, but was tricked into helping the sovereign kill the closest rival to his throne: that way, when the First Order arrived, it would be Siroc who negotiated, rather than the rival, whose resistance would have gotten the Pastorians killed.",
+  "motivo": "Simple past after \"By N BBY\" → past perfect (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05929",
+  "en_proposta": "The Kabal system was a star system in the Mayagil sector of the Outer Rim, located at the junction of the hyperlane between the Sanrafsix and Cotellier systems and the one connecting the Sharlissia system to Triton.",
+  "motivo": "Unnamed link → \"hyperlane\" (shared rule); source: \"at the junction of a hyperlane between the Sanrafsix and Cotellier systems and a hyperlane between the Sharlissia system and Triton\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l05981",
+  "en_proposta": "The Hero Twins were a pair of black holes orbiting one another, created by the collapse of two stars, in deep space far from any known space lane. Their intense gravitational field disrupted space, causing the illusion that the surrounding stars were rotating around them. In 17 BBY, aboard a requisitioned Star Destroyer, Orson Krennic headed the first weaponized test there of Galen Erso's research into kyber crystals as part of Project Celestial Power, proving that they could power a superlaser.",
+  "motivo": "\"headed there, from …, the first test\" reads as \"travelled there\"; reorder (source: \"Krennic headed the test aboard a requisitioned Imperial Star Destroyer\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06033",
+  "en_proposta": "Spice Terminus was a location in the Outer Rim, situated in the Parmic sector along the Llanic Spice Run.",
+  "motivo": "Route name already ends in \"Run\": never add \"hyperspace route\" after it (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06059",
+  "en_proposta": "The Corlaasi system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06060",
+  "en_proposta": "The Dorcin system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06061",
+  "en_proposta": "The Eliad system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06064",
+  "en_proposta": "The Karideph system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06068",
+  "en_proposta": "The Pergitor system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06069",
+  "en_proposta": "The Regellia system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06071",
+  "en_proposta": "The Travnin system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, that contained the location Travnin. The Rimma Trade Route connected it to the Tarabba Prime and Kennerla systems.\n\nHistory\nDuring the High Republic era the system was part of the section of the Outer Rim that the Galactic Republic had designated as the Galactic Frontier, removed far enough from the central regions to be meant for explorers. In 232 BBY a passenger transport headed to Travnin was intercepted by the Nihil: on the orders of their leader Marchion Ro, the Tempest Runner Pan Eyta kidnapped seven passengers, who were then locked up on the Gaze Electric and tortured with electricity to prevent Jedi Master Loden Greatstorm from concentrating on the Force.\n\nIn 230 BBY the system fell within the Occlusion Zone, the area of the Frontier cut off from the rest of Republic space by the barrier known as the Stormwall, which prevented hyperspace travel. In 228 BBY, after the fall of the Stormwall, the Nihil surrendered and the Occlusion Zone was dissolved: its worlds were able to rejoin the Republic, although some chose independence and others remained under the control of individual Nihil warlords.",
+  "motivo": "Route name already ends in \"Trade Route\": never add \"hyperspace route\" after it (shared rule).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06075",
+  "en_proposta": "The Gesaril system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06078",
+  "en_proposta": "The Onadax system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06082",
+  "en_proposta": "A small moon with a Rodian colony in the High Republic era; after it was trapped in the Occlusion Zone, the Nihil killed half of its inhabitants and burned the settlement.",
+  "motivo": "Dangling modifier: \"trapped in the Occlusion Zone, the Nihil…\" makes the Nihil the ones trapped.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06084",
+  "en_proposta": "The Quockra system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06085",
+  "en_proposta": "The Shesharile system was a star system in the Minos Cluster, in the Outer Rim and the Western Reaches, located in grid square M-20 of the Standard Galactic Grid.",
+  "motivo": "Shared decision: «settore Ammasso Minos» → \"in the Minos Cluster\" (Wookieepedia form, no \"sector\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06181",
+  "en_proposta": "Dankayo, in the system of the same name in the Colonies (grid square L-9), was a suspected base of rebel operations. In 3 ABY an Imperial Security Bureau report identified it among the possible targets for Viper probe droids, by cross-referencing areas with a high degree of suspicious activity with the sparsely settled areas favored by the rebels.",
+  "motivo": "\"the Colonies system of the same name\" is ambiguous (reads as a system named Colonies).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06243",
+  "en_proposta": "The Panatha system was a star system in the Pacanth Reach, in the Outer Rim, located in grid square H-16 of the Standard Galactic Grid.",
+  "motivo": "Same case as the Chiss Space / Minos Cluster decision: Wookieepedia (Panatha system) \"located in the Pacanth Reach of the Outer Rim Territories\", no \"sector\"; all other Pacanth Reach entries of this batch say \"in the Pacanth Reach, in the Outer Rim\". Italian fix: «del settore Pacanth Reach» → «del Pacanth Reach».",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06308",
+  "en_proposta": "The Ceiran system contained the location Ceiran. In 40 BBY the jewel thief Pax Maripher, on the moon of the planet Pijal, contrasted it with Coruscant while comparing kyber crystals with kohlen crystals in front of Jedi Master Qui-Gon Jinn and his Padawan Obi-Wan Kenobi.",
+  "motivo": "\"the location of Ceiran\" reads as \"where Ceiran is\"; the name is in apposition, as elsewhere in the batch (\"contained the location Dankayo\"); Wookieepedia: \"It contained Ceiran, a location…\".",
+  "gravita": "miglioramento"
+ }
+]

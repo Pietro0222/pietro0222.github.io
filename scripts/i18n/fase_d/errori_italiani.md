@@ -24,3 +24,4 @@
 - l05594 (Iskalon, testo breve): la Tantive IV che passa da Iskalon verso Tatooine non è negli articoli canon (forse Legends).
 - l05804 (Eclipse): fonti.json punta all'evento astronomico; il testo descrive un oggetto del Nucleo Profondo (forse Eclipse Legends).
 - l05867 (Naporar): «il pianeta Csaplar» — Csaplar è la capitale di Csilla, non un pianeta.
+- l06134: Triellus Trade Route «Molavar e Tatooine» nella scheda del gigante gassoso, «tra Roon e Tatooine» nel testo del sistema.

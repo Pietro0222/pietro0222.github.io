@@ -6,3 +6,5 @@
 - specie con maiuscola nel testo corrente ("Human" fuori dalle righe delle schede) → minuscola.
 - "the moon X Moon", "X Trade Route hyperspace route" → forme senza doppioni.
 - «settore Spazio Chiss» / «settore Ammasso Minos» → "in Chiss Space" / "in the Minos Cluster" (forma Wookieepedia, senza "sector").
+- Apertura delle schede: «del settore X, nell'Orlo Esterno» reso sia "in the X sector, in the Outer Rim" sia "in the X sector of the Outer Rim": scegliere una forma e uniformare con uno script. Skangravi: titolo Wookieepedia con trattino corto (Skangravi-Mestun Regional Hyperlane).
+- "% other" → "% Other" nelle righe della popolazione.
