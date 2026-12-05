@@ -190,11 +190,11 @@ body.insys .era-lg{display:none!important}body.insys #v-mac,body.insys .era-dd{d
 @media (max-width:700px){.era-menu{position:fixed;left:max(10px,env(safe-area-inset-left,0px));right:auto;top:calc(56px + env(safe-area-inset-top,0px));min-width:0;width:min(280px,calc(100vw - 20px));max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto}.era-menu button{padding:11px 12px}}  /* giro 1480 (Pietro: «alcuni menu a tendina escono dallo schermo da telefono»): il menu delle ere si apre dal bordo sinistro, dentro lo schermo */
 @media (max-width:700px){.era-dd .cur{display:none}body[data-era=hr] #v-era::after,body[data-era=cw] #v-era::after,body[data-era=gcw] #v-era::after,body[data-era=nr] #v-era::after{content:'';display:inline-block;width:6px;height:6px;margin-left:7px;vertical-align:1px;background:#ffd21f;transform:rotate(45deg)}body[data-era=cw] #v-era::after{background:#ff3b4e}body[data-era=gcw] #v-era::after{background:#e8323c}body[data-era=nr] #v-era::after{background:#58b4ff}
 .era-lg,.era-lg.cw,.era-lg.gc,.era-lg.nr{top:calc(54px + env(safe-area-inset-top,0px));left:max(8px,env(safe-area-inset-left,0px));right:max(8px,env(safe-area-inset-right,0px));width:auto;max-height:52vh;padding:10px 12px;font-size:11.5px}
-.era-lg h3{display:flex;align-items:baseline;gap:6px;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.era-lg h3>span{margin-left:0}.era-lg:not(.open) h3{margin:0}.era-lg h3::after{content:'Legenda ▾';margin-left:auto;font-family:var(--f-mono,inherit);font-size:10px;letter-spacing:.08em;color:var(--ink);opacity:.75;text-transform:none}
-.era-lg.open h3{margin-bottom:8px}.era-lg.open h3::after{content:'Chiudi ▴'}.era-lg:not(.open)>:not(h3){display:none}.era-lg:not(.open){left:auto;padding:8px 12px;overflow:hidden}}
+.era-lg h3{display:flex;align-items:baseline;gap:6px;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.era-lg h3>span{margin-left:0}.era-lg:not(.open) h3{margin:0}.era-lg h3::after{content:'Legend ▾';margin-left:auto;font-family:var(--f-mono,inherit);font-size:10px;letter-spacing:.08em;color:var(--ink);opacity:.75;text-transform:none}
+.era-lg.open h3{margin-bottom:8px}.era-lg.open h3::after{content:'Close ▴'}.era-lg:not(.open)>:not(h3){display:none}.era-lg:not(.open){left:auto;padding:8px 12px;overflow:hidden}}
 /* giro 1480 (Pietro: «controlla le sovrapposizioni anche sui computer»): fra 701 e 1100 px la legenda delle ere si chiude come sul telefono,
    il nome dell'era nel tasto diventa un rombo, la ricerca si restringe invece di finire sotto il titolo */
-@media (min-width:701px) and (max-width:1100px){.era-lg h3{display:flex;align-items:baseline;gap:6px;cursor:pointer}.era-lg h3::after{content:'Legenda ▾';margin-left:auto;font-size:10px;letter-spacing:.08em;opacity:.75;text-transform:none}.era-lg.open h3{margin-bottom:8px}.era-lg.open h3::after{content:'Chiudi ▴'}.era-lg:not(.open)>:not(h3){display:none}.era-lg:not(.open){padding:8px 12px;overflow:hidden}.top .search{flex:0 1 320px;min-width:130px}.top .search .sfield{width:100%}.top .search input{width:100%}}
+@media (min-width:701px) and (max-width:1100px){.era-lg h3{display:flex;align-items:baseline;gap:6px;cursor:pointer}.era-lg h3::after{content:'Legend ▾';margin-left:auto;font-size:10px;letter-spacing:.08em;opacity:.75;text-transform:none}.era-lg.open h3{margin-bottom:8px}.era-lg.open h3::after{content:'Close ▴'}.era-lg:not(.open)>:not(h3){display:none}.era-lg:not(.open){padding:8px 12px;overflow:hidden}.top .search{flex:0 1 320px;min-width:130px}.top .search .sfield{width:100%}.top .search input{width:100%}}
 @media (min-width:701px) and (max-width:1100px){.backb .ico{display:inline}.backb .tx,.nextb .tx{display:none}.backb,.nextb{padding:6px 12px;font-size:16px;line-height:1}}  /* giro 1480 (Pietro: «dentro un sistema i pulsanti si sovrappongono o escono dallo schermo»): su schermi medi i tasti del sistema diventano frecce */
 @media (min-width:701px) and (max-width:1000px){.era-dd .cur{display:none}body[data-era=hr] #v-era::after,body[data-era=cw] #v-era::after,body[data-era=gcw] #v-era::after,body[data-era=nr] #v-era::after{content:'';display:inline-block;width:6px;height:6px;margin-left:7px;vertical-align:1px;background:#ffd21f;transform:rotate(45deg)}body[data-era=cw] #v-era::after{background:#ff3b4e}body[data-era=gcw] #v-era::after{background:#e8323c}body[data-era=nr] #v-era::after{background:#58b4ff}}
 .era-lg b.dm{flex:0 0 14px;height:10px;margin-top:4px;position:relative}.era-lg b.dm::after{content:'';position:absolute;left:6.5px;top:7px;width:1px;height:6px;background:var(--c);opacity:.7}b.dm::before{content:'';position:absolute;left:3px;top:-1px;width:8px;height:8px;background:var(--c);transform:rotate(45deg);box-shadow:0 0 6px var(--c)}
@@ -280,7 +280,7 @@ body.era-on .reg:not(.era){--rc:#b4c3d0!important}body.era-on[data-era=hr] .reg.
 #v-anim[aria-pressed="false"] .ao{opacity:.45}
 /* Ere: the menu opens as a list inside the panel; the chosen era is shown under the title */
 #side .era-dd{position:static}
-#side .era-dd .cur{display:block!important}#side .era-dd .cur::before{content:none}#side .era-dd .cur:empty::before{content:'Nessuna era scelta'}
+#side .era-dd .cur{display:block!important}#side .era-dd .cur::before{content:none}#side .era-dd .cur:empty::before{content:'No era selected'}
 #side #v-era::after{content:none!important}
 #side #v-era .sv{width:auto;height:auto;border:0;background:none;border-radius:0}
 #side #v-era .sv::after{content:'';position:static;display:block;width:8px;height:8px;border-radius:0;background:none;border:solid var(--ink-dim);border-width:0 1.6px 1.6px 0;transform:rotate(45deg) translate(-2px,-2px)}
@@ -536,7 +536,7 @@ html .reg{font-size:calc(7.6px*var(--rk,1)*var(--rs,1)*var(--pk,1))}html .cell{f
 </div>
 
 <aside class="side" id="side" aria-label="Menu" hidden>
-  <div class="sh"><span>Menu</span><nav class="lingua" aria-label="Lingua · Language"><a href="./" hreflang="it" lang="it">IT</a><a href="../en/holomap/" hreflang="en" lang="en" aria-current="true">EN</a></nav><button type="button" class="sx" id="m-close" aria-label="Close menu">×</button></div>
+  <div class="sh"><span>Menu</span><nav class="lingua" aria-label="Language · Lingua"><a href="./" hreflang="it" lang="it">IT</a><a href="../en/holomap/" hreflang="en" lang="en" aria-current="true">EN</a></nav><button type="button" class="sx" id="m-close" aria-label="Close menu">×</button></div>
   <button class="chip sitem" id="v-anim" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8 1.5 9.7 6.3 14.5 8 9.7 9.7 8 14.5 6.3 9.7 1.5 8 6.3 6.3Z" fill="currentColor"/><path class="ao" d="M15.5 11.5 16.3 13.7 18.5 14.5 16.3 15.3 15.5 17.5 14.7 15.3 12.5 14.5 14.7 13.7Z" fill="currentColor"/></svg><span class="st"><b>Animations</b><small>Flowing routes, orbits, clouds and star flares</small></span><span class="sv"></span></button>
   <button class="chip sitem" id="v-mac" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 2.5v4M10 13.5v4M2.5 10h4M13.5 10h4" stroke="currentColor" stroke-width="1.4"/></svg><span class="st"><b>Macro-regions</b><small>Macro-regions instead of regions and sectors</small></span><span class="sv"></span></button>
   <div class="era-dd"><button class="chip sitem" id="v-era" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 5v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="st"><b>Eras</b><small class="cur"></small></span><span class="sv"></span></button>
@@ -4989,7 +4989,7 @@ document.querySelectorAll('#side .lingua a:not([aria-current])').forEach(a=>a.ad
 /* Sistemi esplorabili (menu laterale): elenco dalla A alla Z dei sistemi in cui si puo' entrare; un tocco porta al sistema come la ricerca */
 {const side=document.getElementById('side'),btn=document.getElementById('v-sys');
   if(side&&btn){
-    const L=QI.filter(it=>it.t==='sys'&&/^Sistema esplorabile/.test(it.m)).sort((a,b)=>a.name.localeCompare(b.name,'it',{sensitivity:'base'}));
+    const L=QI.filter(it=>it.t==='sys'&&/^Explorable system/.test(it.m)).sort((a,b)=>a.name.localeCompare(b.name,'it',{sensitivity:'base'}));
     const lett=it=>{const c=NRM(it.name).trim().charAt(0).toUpperCase();return /[A-Z]/.test(c)?c:'#'};
     const G=new Map();for(const it of L){const k=lett(it);if(!G.has(k))G.set(k,[]);G.get(k).push(it)}
     const K=[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];if(G.has('#'))K.push('#');
@@ -5007,7 +5007,7 @@ document.querySelectorAll('#side .lingua a:not([aria-current])').forEach(a=>a.ad
     P.querySelector('.lett').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b||b.disabled)return;const k=b.dataset.k;
       P.querySelectorAll('.lett button').forEach(x=>x.setAttribute('aria-expanded',String(x===b&&k!==cur)));
       if(k===cur){cur=null;lista.hidden=true;return}cur=k;
-      const A=G.get(k)||[];lista.innerHTML=`<div class="lt">${esc(k)} · ${A.length} ${A.length===1?'system':'systems'}</div>`+A.map((it,i)=>`<button type="button" data-i="${i}"><b>${esc(it.name)}</b>${(t=>t?'<small>'+esc(t)+'</small>':'')(it.m.replace(/^Sistema esplorabile,?\s*/,''))}</button>`).join('');
+      const A=G.get(k)||[];lista.innerHTML=`<div class="lt">${esc(k)} · ${A.length} ${A.length===1?'system':'systems'}</div>`+A.map((it,i)=>`<button type="button" data-i="${i}"><b>${esc(it.name)}</b>${(t=>t?'<small>'+esc(t)+'</small>':'')(it.m.replace(/^Explorable system,?\s*/,''))}</button>`).join('');
       lista.hidden=false;lista.scrollTop=0});
     lista.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b||!cur)return;const it=(G.get(cur)||[])[+b.dataset.i];if(!it)return;
       apri(false);window.sideMenu&&window.sideMenu(false);qGo(it)});

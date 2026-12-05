@@ -66,7 +66,12 @@ REGEX = [('/^Clic per entrare/', '/^Click to enter/'), ('/^Clic per/', '/^Click 
          ("a.slice(0,-1).join(', ')+' e '+a[a.length-1]", "a.slice(0,-1).join(', ')+' and '+a[a.length-1]"),
          ("${A.length===1?'sistema':'sistemi'}", "${A.length===1?'system':'systems'}"),
          ("<summary>${L.length} personaggi</summary>", "<summary>${L.length} characters</summary>"),
-         ("(e.message||'errore')", "(e.message||'error')")]
+         ("(e.message||'errore')", "(e.message||'error')"),
+         # testi scritti nel CSS
+         ("content:'Nessuna era scelta'", "content:'No era selected'"), ("content:'Legenda ▾'", "content:'Legend ▾'"), ("content:'Chiudi ▴'", "content:'Close ▴'"),
+         # elenco dalla A alla Z: i sistemi esplorabili si riconoscono dalla loro descrizione, che qui e' in inglese
+         ("/^Sistema esplorabile/.test(it.m)", "/^Explorable system/.test(it.m)"), ("it.m.replace(/^Sistema esplorabile,?\\s*/,'')", "it.m.replace(/^Explorable system,?\\s*/,'')"),
+         ('aria-label="Lingua · Language"', 'aria-label="Language · Lingua"')]
 
 def main():
     D = dizionario(); usati = set()
