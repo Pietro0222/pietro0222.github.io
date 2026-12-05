@@ -43,12 +43,29 @@ def traduci(o, T, chiave, stat):
     if isinstance(o, list): return [traduci(v, T, chiave, stat) for v in o]
     return o
 
+def senza_timeline(nome, d):
+    """Pietro: la versione inglese non ha collegamenti alla timeline (solo citazioni Wookieepedia).
+    Via i link delle battaglie (tl), le Apparizioni e il colore lilla (systems[].ap, tlw) e l'indice delle opere (eras.works)."""
+    def via(o):
+        if isinstance(o, dict):
+            if isinstance(o.get('tl'), list): o.pop('tl')
+            for v in o.values(): via(v)
+        elif isinstance(o, list):
+            for v in o: via(v)
+    via(d)
+    if nome == 'core':
+        d['tlw'] = []
+        for s in d.get('systems', []):
+            if isinstance(s.get('ap'), list): s.pop('ap')
+    if nome == 'eras': d.get('eras', {}).pop('works', None)
+    return d
+
 def main():
     T = memoria(); stat = {'tradotte': 0, 'mancanti': {}}
     os.makedirs(DST, exist_ok=True); hashes = {}
     for f in FILES:
         d = json.load(open(os.path.join(SRC, f + '.json')))
-        out = d if f == 'images' else traduci(d, T, None, stat)
+        out = d if f == 'images' else senza_timeline(f, traduci(d, T, None, stat))
         testo = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
         open(os.path.join(DST, f + '.json'), 'w').write(testo)
         hashes[f] = hashlib.sha1(testo.encode()).hexdigest()[:10]

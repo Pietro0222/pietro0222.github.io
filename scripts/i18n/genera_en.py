@@ -61,7 +61,9 @@ def valori_dati():
     return V
 
 # confronti scritti come espressioni regolari nel codice, legati a frasi dell'interfaccia tradotte
-REGEX = [('/^Clic per entrare/', '/^Click to enter/'), ('/^Clic per/', '/^Click to/'),
+REGEX = [  # Pietro: niente timeline nella versione inglese -> via la voce lilla della legenda
+         ('<span><b class="dot" style="background:#cf9dff;box-shadow:0 0 6px #cf9dff"></b>appears in the timeline</span>', ''),
+         ('/^Clic per entrare/', '/^Click to enter/'), ('/^Clic per/', '/^Click to/'),
          # frasi composte nel codice con parti troppo corte per il dizionario (cambiate solo qui, nel punto esatto)
          ("a.slice(0,-1).join(', ')+' e '+a[a.length-1]", "a.slice(0,-1).join(', ')+' and '+a[a.length-1]"),
          ("${A.length===1?'sistema':'sistemi'}", "${A.length===1?'system':'systems'}"),

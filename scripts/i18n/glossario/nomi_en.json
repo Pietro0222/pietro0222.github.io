@@ -2206,10 +2206,10 @@
  },
  {
   "it": "Stazione Adelphi",
-  "en": "Adelphi Station",
-  "certezza": "media",
-  "fonte": "Adelphi",
-  "nota": "no Wookieepedia station of this name; the New Republic outpost on Adelphi is \"Adelphi Base\""
+  "en": "New Republic staging outpost",
+  "certezza": "alta",
+  "fonte": "New Republic staging outpost",
+  "nota": "stazione in orbita attorno ad Adelphi; nome canonico Wookieepedia (Pietro: nome canonico inglese)"
  },
  {
   "it": "Lune di Iego",
