@@ -81,6 +81,12 @@ REGEX = [  # Pietro: niente timeline nella versione inglese -> via la voce lilla
          ('/\\s*\\(?aspetto stimato\\)?\\.?/gi', '/\\s*\\(?estimated appearance\\)?\\.?/gi'),
          ('/non si è acceso/', '/failed to power up/'),
          ("'luna':kind.toLowerCase()", "'moon':kind.toLowerCase()"),
+         # ordine inglese: «Arkanis sector», non «Sector Arkanis» (senza ripetere se il nome contiene già «sector»)
+         ("sec&&'Sector '+sec,s.sub&&'Subsector '+s.sub", "sec&&(/sector/i.test(sec)?sec:sec+' sector'),s.sub&&(/sector/i.test(s.sub)?s.sub:s.sub+' subsector')"),
+         ("', sector '+sec", "', '+(/sector/i.test(sec)?sec:sec+' sector')"),
+         # in italiano il tipo sta all'inizio del nome («Luna non catalogata», «Luna di Chandrila»); in inglese può stare in fondo
+         # («Uncatalogued moon», «Chandrila's moon»): basta che il nome contenga la parola
+         ("const rep=kind&&nm(b).toLowerCase().startsWith(kind.toLowerCase());", "const rep=kind&&new RegExp('\\\\b'+kind.replace(/[.*+?^${}()|[\\]\\\\]/g,'\\\\$&')+'\\\\b','i').test(nm(b));"),
          # filtro finale delle righe doppie nella scheda dei sistemi non esplorabili
          ("sp.filter(q=>!/^(Corpi in orbita|Pianeta|Lune|Asteroidi|Campi di asteroidi|Stazioni|Stazioni spaziali|Stazioni in orbita.*|Altri oggetti|Comete)$/.test(q[0]))",
           "sp.filter(q=>!/^(Orbiting bodies|Planet|Moons|Asteroids|Asteroid fields|Stations|Space stations|Orbiting stations.*|Other objects|Comets)$/.test(q[0]))"),

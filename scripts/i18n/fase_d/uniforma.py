@@ -19,6 +19,7 @@ REGOLE = [
     ('human minuscolo nel testo', r'(?<![.:!?]\s)(?<!^)\bHuman(s?)\b(?!,| \(|\d| and Zabrak)', r'human\1', lambda e: len(e) > 60 and '%' not in e),
     ('Galactic Centre (articolo canon)', r'\bGalactic Center\b', 'Galactic Centre', None),
     ('toward', r'\btowards\b', 'toward', None),
+    ('catalogued (come «Uncatalogued» in tutta la mappa)', r'\bcataloged\b', 'catalogued', None),
 ]
 
 def main():

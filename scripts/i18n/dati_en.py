@@ -43,6 +43,8 @@ def traduci(o, T, chiave, stat):
             m = stat['mancanti'].setdefault(o, [0, set()]); m[0] += 1; m[1].add(chiave)
         return o
     if isinstance(o, dict):
+        if chiave == 'routeLore':   # schede delle rotte: la chiave è il nome della rotta, che in inglese è tradotto
+            return {traduci(k, T, 'name', stat): traduci(v, T, k, stat) for k, v in o.items()}
         if chiave == 'names':   # nomi dei territori delle ere, con chiavi-codice ('c', 'w'...): sono testo
             return {k: traduci(v, T, 'name', stat) for k, v in o.items()}
         r = {k: traduci(v, T, k, stat) for k, v in o.items()}

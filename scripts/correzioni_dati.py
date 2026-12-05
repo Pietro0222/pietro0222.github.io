@@ -213,6 +213,12 @@ def testi(o):
 core = carica('core')
 for d in (cards, views, core):
     cammina(d, testi)
+# le schede delle rotte sono indicizzate per nome: la chiave va corretta come il nome della rotta, o la scheda resta vuota
+for d in (cards, views, core):
+    if isinstance(d.get('routeLore'), dict):
+        d['routeLore'] = {_sost(k): v for k, v in d['routeLore'].items()}
+_nomi = {r['name'] for r in core['routes']}
+assert all(k in _nomi for k in cards.get('routeLore', {})), [k for k in cards['routeLore'] if k not in _nomi]
 salva('core', core)
 
 # 11. Righe delle schede copiate per errore da un altro corpo (revisori fase D): si tolgono
