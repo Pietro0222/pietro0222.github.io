@@ -3,6 +3,8 @@
 Non modifica la versione italiana. Traduzioni dell'interfaccia: scripts/i18n/ui_en.json (it -> en).
 Uso: python3 scripts/i18n/genera_en.py   (richiede node con acorn e acorn-walk: npm i acorn acorn-walk in scripts/i18n)"""
 import json, os, re, subprocess, sys, html as H
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dati_en as DE
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 RADICE = os.path.dirname(os.path.dirname(QUI))
@@ -63,6 +65,22 @@ def valori_dati():
 # confronti scritti come espressioni regolari nel codice, legati a frasi dell'interfaccia tradotte
 REGEX = [  # Pietro: niente timeline nella versione inglese -> via la voce lilla della legenda
          ('<span><b class="dot" style="background:#cf9dff;box-shadow:0 0 6px #cf9dff"></b>appears in the timeline</span>', ''),
+         # dati inglesi: holomap/data/en/ (versioni da data/en/versioni.json, sostituite in main)
+         ("fetch('data/'+n+'.json?v='+v)", "fetch('data/en/'+n+'.json?v='+v)"),
+         # confronti del codice con i dati scritti come espressioni regolari o inizi di nome (dati ora in inglese)
+         ("n.startsWith('Iperrotta ')", "n.endsWith(' hyperlane')"), ("r.name.startsWith('Iperrotta ')", "r.name.endsWith(' hyperlane')"),
+         ('/non catalogata/i', '/uncatalogued/i'), ('/non catalogat/i', '/uncatalogued/i'), ('/minore/i', '/minor planet/i'), ('/stazion/i', '/station/i'),
+         ('/^Mondo natale di$/', '/^Homeworld of$/'), ('/^Specie native$/', '/^Native species$/'), ('/relitt/i', '/wreck/i'),
+         ('/^lune\\b/i', '/^(uncatalogued )?moons\\b/i'),
+         ("const W={due:2,tre:3,quattro:4,cinque:5,sei:6,sette:7,otto:8}", "const W={two:2,three:3,four:4,five:5,six:6,seven:7,eight:8}"),
+         ('/\\b(due|tre|quattro|cinque|sei|sette|otto)\\s+lune\\b/', '/\\b(two|three|four|five|six|seven|eight)\\s+moons\\b/'),
+         ('/^Oggetto/', '/^(Unspecified )?[Aa]stronomical object/'), ('/^Lun/', '/^Moon/'),
+         ('/^(Pianeta|Oggetto)/', '/^(Planet|Minor planet|(Unspecified )?[Aa]stronomical object)\\b/'),
+         ('/^Sistema/', '/^(System|Binary black hole system)/'),
+         ('/^(Corpi in orbita|Pianeta)$/', '/^(Orbiting bodies|Planet)$/'),
+         ('/\\s*\\(?aspetto stimato\\)?\\.?/gi', '/\\s*\\(?estimated appearance\\)?\\.?/gi'),
+         ('/non si è acceso/', '/failed to power up/'),
+         ('/occupat|membro|Consiglio|affiliat|base |mondo d/i', '/occupied|occupation|member|Council|affiliat|aligned|\\bbase\\b|homeworld|\\bworld\\b/i'),
          ('/^Clic per entrare/', '/^Click to enter/'), ('/^Clic per/', '/^Click to/'),
          # frasi composte nel codice con parti troppo corte per il dizionario (cambiate solo qui, nel punto esatto)
          ("a.slice(0,-1).join(', ')+' e '+a[a.length-1]", "a.slice(0,-1).join(', ')+' and '+a[a.length-1]"),
@@ -79,17 +97,20 @@ def main():
     D = dizionario(); usati = set()
     s = open(SRC).read()
     L = json.loads(subprocess.run(['node', os.path.join(QUI, 'letterali.js'), SRC], capture_output=True, text=True, check=True).stdout)
-    # una frase che e' anche un valore dei dati e che il codice usa per confronti o come chiave resta in italiano
-    # finche' non si traducono anche i dati (altrimenti la mappa non riconosce piu' i dati)
+    # Le frasi del codice uguali a un valore dei dati prendono la stessa traduzione dei dati (memoria di dati_en.py):
+    # cosi' i confronti del codice con i dati inglesi (kind==='Luna' -> 'Moon', chiavi degli oggetti...) restano veri.
     V = valori_dati()
-    inizi = {v[:n] for v in V for n in range(3, min(len(v), 40) + 1)}   # per i confronti con startsWith('Iperrotta ')
-    bloccate = {x['val'].strip() for x in L if x['cmp'] and (x['val'].strip() in V or x['val'] in inizi)}
-    for k in list(D):
-        if k in bloccate: del D[k]
-    print('frasi lasciate in italiano perche\' legate ai dati:', len(bloccate & set(json.load(open(os.path.join(QUI, 'ui_en.json'))) and {x['it'] for x in json.load(open(os.path.join(QUI, 'ui_en.json'))) if not x['skip']})), sorted(bloccate & {x['it'] for x in json.load(open(os.path.join(QUI, 'ui_en.json'))) if not x['skip']}))
+    T = DE.memoria()
+    dati_senza = sorted({x['val'].strip() for x in L if x['cmp'] and x['val'].strip() in V and x['val'].strip() not in T
+                         and DE.ITALIANO.search(x['val'])})
+    if dati_senza: print('ATTENZIONE: confronti del codice con dati ancora senza traduzione:', dati_senza)
     cambi = []
     for x in L:
-        nv = traduci_valore(x['val'], D, usati)
+        k = x['val'].strip()
+        if k in V and (x['cmp'] or k in T):
+            nv = x['val'].replace(k, T[k]) if k in T else x['val']
+        else:
+            nv = traduci_valore(x['val'], D, usati)
         if nv == x['val']: continue
         if x['q'] == '`':
             # TemplateElement: s..e copre solo il testo grezzo
@@ -109,6 +130,11 @@ def main():
     for a, b in REGEX:
         assert s.count(a) >= 1, 'espressione non trovata: ' + a
         s = s.replace(a, b)
+    # versioni dei file dati inglesi
+    ver = json.load(open(os.path.join(RADICE, 'holomap', 'data', 'en', 'versioni.json')))
+    for n, h in ver.items():
+        s, k = re.subn(r'\["' + n + r'","[0-9a-f]{10}"\]', f'["{n}","{h}"]', s, count=1)
+        assert k == 1, 'versione non trovata: ' + n
     s = testata(s)
     os.makedirs(os.path.dirname(DST), exist_ok=True)
     open(DST, 'w').write(s)

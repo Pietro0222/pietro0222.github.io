@@ -1,0 +1,8318 @@
+[
+{
+"id": "l00000",
+"it": "Prima espansione, dopo l'assalto della Repubblica al Muro Tempesta",
+"n": 1,
+"chiavi": [
+"text"
+],
+"etichette": [],
+"dove": [],
+"file": "eras"
+},
+{
+"id": "l00001",
+"it": "Jedi e Repubblica mediarono una tregua e un trattato di pace, che la Battaglia di Jedha mise subito a rischio.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"eiram"
+],
+"file": "eras"
+},
+{
+"id": "l00002",
+"it": "Eiram ed E'ronoh, due pianeti dello stesso sistema, si combatterono più volte nel corso dei secoli, tanto che il conflitto fu chiamato anche la Guerra Eterna. L'ultima fase durò dal 387 al 382 BBY.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"eiram"
+],
+"file": "eras"
+},
+{
+"id": "l00003",
+"it": "Vittoria dei Nihil: la stazione, simbolo della Repubblica nell'Orlo Esterno, precipitò su Eiram.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"eiram"
+],
+"file": "eras"
+},
+{
+"id": "l00004",
+"it": "Marchion Ro fece entrare nella stazione Starlight Beacon tre sabotatori e sette Senza Nome, creature capaci di separare i Jedi dalla Forza. Una bomba fece uscire la stazione dall'orbita e la fece cadere su Eiram; i Jedi salvarono quanti più sopravvissuti poterono dalle due metà in caduta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"eiram"
+],
+"file": "eras"
+},
+{
+"id": "l00005",
+"it": "La pace fra Eiram ed E'ronoh fu messa a rischio e il Sentiero della Mano Aperta ne accusò i Jedi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00006",
+"it": "Jedi e Repubblica invitarono i rappresentanti di Eiram ed E'ronoh nella Città Santa di Jedha per firmare il trattato di pace. La diffidenza fra i due pianeti e le rivolte scatenate dal Sentiero della Mano Aperta trasformarono il vertice in una battaglia fra le loro truppe, nel mezzo degli scontri fra le sette della luna.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00007",
+"it": "Vittoria dei Jedi: il Sentiero della Mano Aperta fu sciolto, ma i Dalnani incolparono i Jedi dei loro morti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"dalna"
+],
+"file": "eras"
+},
+{
+"id": "l00008",
+"it": "Gruppi di Jedi arrivarono al complesso del Sentiero della Mano Aperta su Dalna per indagare sul suo ruolo nella guerra fra Eiram ed E'ronoh e nella Battaglia di Jedha. Il culto, guidato da Marda Ro, li attaccò e liberò i Senza Nome, che uccisero molti Jedi; con l'arrivo dei rinforzi della Repubblica, di Eiram e di E'ronoh lo scontro si allargò e morirono molti abitanti del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dalna"
+],
+"file": "eras"
+},
+{
+"id": "l00009",
+"it": "La Repubblica e i Jedi salvarono il sistema; Avar Kriss fu chiamata «l'Eroe di Hetzal».",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hetzal"
+],
+"file": "eras"
+},
+{
+"id": "l00010",
+"it": "I frammenti della nave Legacy Run, distrutta nell'iperspazio, riemersero in tutto l'Orlo Esterno e i viaggi iperspaziali furono sospesi. Nel sistema Hetzal, con quaranta miliardi di abitanti, i detriti minacciavano tutti i mondi abitati e la Repubblica e l'Ordine Jedi organizzarono un enorme soccorso. In segreto il disastro era stato provocato dai Nihil.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hetzal"
+],
+"file": "eras"
+},
+{
+"id": "l00011",
+"it": "Vittoria della Repubblica, dei Jedi e di Eriadu; la Maestra Jora Malli morì nello scontro.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kur-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00012",
+"it": "Una flotta della Repubblica, dei Jedi e di Eriadu affrontò i Nihil nella Kur Nebula. Lo scontro era stato preparato dall'Occhio dei Nihil Marchion Ro, che mandò a morire la Tempesta di Kassav Milliko per far credere alla Repubblica che i predoni fossero ormai sconfitti e nasconderne il vero numero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kur-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00013",
+"it": "Vittoria dei Nihil: Valo fu devastato e morirono centinaia di migliaia di persone.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"valo"
+],
+"file": "eras"
+},
+{
+"id": "l00014",
+"it": "I Nihil attaccarono il pianeta Valo mentre vi si teneva la Fiera della Repubblica, che aveva richiamato visitatori da tutta la galassia. L'attacco, ricordato come la Tragedia di Valo, fu un colpo durissimo per la Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"valo"
+],
+"file": "eras"
+},
+{
+"id": "l00015",
+"it": "I Nihil si arresero: fu la fine del conflitto con i Nihil, e subito dopo Hetzal fu liberato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"eriadu"
+],
+"file": "eras"
+},
+{
+"id": "l00016",
+"it": "La Repubblica, l'Ordine Jedi e gli Eriaduani, furiosi per l'occupazione del loro mondo, combatterono i Nihil per il controllo di Eriadu, uno dei principali rifugi dei predoni; si unirono anche altre fazioni nemiche dei Nihil.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"eriadu"
+],
+"file": "eras"
+},
+{
+"id": "l00017",
+"it": "Primi anni di guerra: la massima espansione della Confederazione",
+"n": 1,
+"chiavi": [
+"text"
+],
+"etichette": [],
+"dove": [],
+"file": "eras"
+},
+{
+"id": "l00018",
+"it": "La Repubblica respinse l'attacco, ma la leader umbarana Rhy Cesca fu assassinata e la raffineria subì gravi danni.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"bespin"
+],
+"file": "eras"
+},
+{
+"id": "l00019",
+"it": "Nell'ultimo anno della guerra i Separatisti attaccarono la raffineria neutrale di Storm Basin, nel gigante gassoso Bespin, servendosi del culto dell'Infinite Coil di Kundri Fathom. Lo scopo era uccidere Rhy Cesca, capo dei partigiani umbarani, che aveva avviato uno scambio di prigionieri con Anakin Skywalker. La Repubblica respinse l'attacco, ma Cesca fu assassinata e la raffineria subì gravi danni.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bespin"
+],
+"file": "eras"
+},
+{
+"id": "l00020",
+"it": "Nel 19 BBY predoni al servizio dei Separatisti colpirono più volte Kashyyyk, e in particolare l'antica città di Kachirho. I Wookiee difesero il loro mondo con l'aiuto del Maestro Yoda, che fece cessare gli attacchi e fu nominato Difensore dell'Albero Casa; la città rimase però danneggiata.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00021",
+"it": "La Repubblica respinse l'invasione separatista, nonostante il caos provocato dall'Ordine 66.",
+"n": 2,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00022",
+"it": "Una delle ultime grandi battaglie della guerra: nel 19 BBY i Separatisti lanciarono un'offensiva contro Kashyyyk e la Repubblica, ormai al massimo della sua forza, difese il pianeta insieme ai Wookiee. La vittoria fu repubblicana, ma durante la battaglia arrivò l'Ordine 66: Yoda dovette fuggire e l'Impero iniziò l'occupazione del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00023",
+"it": "La Repubblica vinse: il dottor Nuvo Vindi fu catturato e la diffusione del virus dell'Ombra Blu fu bloccata.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00024",
+"it": "Le forze della Repubblica fecero irruzione in un laboratorio segreto separatista nascosto su Naboo, dove il dottor Nuvo Vindi aveva riportato in vita il virus Ombra Blu e ne aveva creato una variante che si diffondeva nell'aria. L'incursione impedì che le bombe con il virus venissero liberate e Vindi fu catturato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00025",
+"it": "L'attacco separatista a Theed fu sventato e Grievous cadde prigioniero dei gungan, ma fu poi scambiato con Anakin Skywalker, catturato da Dooku.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00026",
+"it": "Il ministro gungan Rish Loo spinse il capo Lyonie verso un'alleanza con i Separatisti, mentre Anakin Skywalker, Padmé Amidala e Jar Jar Binks cercavano di impedirlo. Dopo un tentato assassinio lo scontro sventò l'attacco separatista a Theed; Grievous e Anakin furono catturati, poi scambiati e rilasciati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00027",
+"it": "All'inizio della guerra la Guardia di Coruscant fece irruzione nel palazzo di Ziro the Hutt, su Coruscant, per liberare la senatrice Padmé Amidala che vi era tenuta prigioniera. Il blitz riuscì: Padmé fu salvata e Ziro arrestato dalla Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00028",
+"it": "L'attentato separatista riuscì: Coruscant fu colpita da blackout e incendi, i negoziati di pace fallirono e passò la legge che deregolamentava le banche.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00029",
+"it": "Per far fallire i negoziati di pace tra Repubblica e Separatisti, il conte Dooku fece colpire la rete elettrica centrale di Coruscant. Droidi infiltrati uccisero i tecnici e si fecero esplodere dentro il generatore, provocando blackout e incendi in tutta la capitale e mettendo in crisi le trattative.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00030",
+"it": "I Jedi sventarono l'attentato e il capitano separatista Rackham Sear morì; in seguito Depa Billaba scelse Caleb Dume come suo Padawan.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00031",
+"it": "Pochi mesi prima della fine della guerra il capitano separatista Rackham Sear tentò di far esplodere una bomba nel Tempio Jedi su Coruscant. I Jedi sventarono l'attentato e Sear morì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00032",
+"it": "Vittoria decisiva della Repubblica: Palpatine fu liberato e il Conte Dooku ucciso, ma Grievous fuggì prolungando la guerra.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00033",
+"it": "Nel 19 BBY i Separatisti colpirono il cuore della Repubblica rapendo il Cancelliere Palpatine e attaccando Coruscant in superficie e in orbita. Anakin Skywalker e Obi-Wan Kenobi liberarono il Cancelliere a bordo dell'ammiraglia di Grievous; fu una vittoria decisiva della Repubblica, in cui morì il conte Dooku.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00034",
+"it": "I cloni assaltarono la nuova base separatista e uccisero l'ufficiale che la dirigeva, marito della senatrice Mina Bonteri.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"aargonar"
+],
+"file": "eras"
+},
+{
+"id": "l00035",
+"it": "Intorno al 22 BBY un contingente di cloni attaccò una base separatista appena costruita sul pianeta Aargonar. Nell'attacco morì il marito di Mina Bonteri, ufficiale dell'esercito della Confederazione.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"aargonar"
+],
+"file": "eras"
+},
+{
+"id": "l00036",
+"it": "La Repubblica attaccò e chiuse la fabbrica di droidi separatista, in funzione almeno dal 22 BBY.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"akiva"
+],
+"file": "eras"
+},
+{
+"id": "l00037",
+"it": "Negli ultimi anni della guerra le forze della Repubblica attaccarono una fabbrica di droidi separatista su Akiva. Le rovine della battaglia rimasero sul pianeta per decenni, ancora piene di resti di droidi da battaglia.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"akiva"
+],
+"file": "eras"
+},
+{
+"id": "l00038",
+"it": "La Repubblica abbatté la nave del generale Kalani, che rimase bloccato su Agamar con i suoi droidi e, credendo a un inganno, ignorò l'ordine di disattivazione rimanendo attivo per diciassette anni.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"agamar"
+],
+"file": "eras"
+},
+{
+"id": "l00039",
+"it": "Intorno al 19 BBY il droide stratega generale Kalani attendeva su Agamar con le forze superstiti della sconfitta di Onderon, per ordine di Dooku. La sua nave di supporto fu attaccata dalla Repubblica sopra il pianeta, dando inizio allo scontro.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"agamar"
+],
+"file": "eras"
+},
+{
+"id": "l00040",
+"it": "L'esito dello scontro non è noto; tra le vittime ci furono i genitori di Wuher.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"arkax-station"
+],
+"file": "eras"
+},
+{
+"id": "l00041",
+"it": "Durante la guerra si combatté una battaglia sulla stazione Arkax. I droidi separatisti uccisero i genitori di Wuher, che da allora sviluppò un odio profondo per i droidi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"arkax-station"
+],
+"file": "eras"
+},
+{
+"id": "l00042",
+"it": "Lo scontro fu sanguinoso e costò innumerevoli perdite alla Repubblica; il testo non indica un vincitore netto.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"abrion-major"
+],
+"file": "eras"
+},
+{
+"id": "l00043",
+"it": "Battaglia sanguinosa dei primi tempi della guerra, intorno al 22 BBY. La Repubblica vinse a caro prezzo: subì perdite pesanti, ma Obi-Wan Kenobi riuscì a impadronirsi dei piani di un mega cannone ionico. Anni dopo, su Tatooine, Kenobi ripensava ancora a quei giorni.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"abrion-major"
+],
+"file": "eras"
+},
+{
+"id": "l00044",
+"it": "Secondo la leggenda la Repubblica vinse; un droide tattico separatista passò dalla sua parte.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"alamass"
+],
+"file": "eras"
+},
+{
+"id": "l00045",
+"it": "Secondo le leggende raccontate durante la guerra, sul pianeta Alamass si combatté una battaglia vinta dalla Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"alamass"
+],
+"file": "eras"
+},
+{
+"id": "l00046",
+"it": "La Repubblica subì una sconfitta disastrosa: la 100ª compagnia clone fu quasi annientata e il capitano Tesh Keff Hawks, usato come capro espiatorio, fu espulso dall'esercito.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"antine"
+],
+"file": "eras"
+},
+{
+"id": "l00047",
+"it": "Uno dei primi scontri della guerra, intorno al 22 BBY. La 100ª compagnia di cloni del capitano Tesh Keff Hawks, agli ordini del generale Jedi Pong Krell, fu mandata contro una fortezza nemica e quasi annientata: fu una disfatta per la Repubblica e Hawks venne usato come capro espiatorio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"antine"
+],
+"file": "eras"
+},
+{
+"id": "l00048",
+"it": "La Repubblica vinse, ma il pianeta fu così devastato che i suoi abitanti dovettero emigrare come profughi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"amaltanna"
+],
+"file": "eras"
+},
+{
+"id": "l00049",
+"it": "La Repubblica sconfisse i Separatisti su Amaltanna, ma i danni furono così gravi che gli abitanti dovettero essere trasferiti come profughi su mondi come Naboo e Alderaan.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"amaltanna"
+],
+"file": "eras"
+},
+{
+"id": "l00050",
+"it": "La Repubblica vinse, ma milioni di persone morirono e il pianeta divenne inabitabile.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"atraken"
+],
+"file": "eras"
+},
+{
+"id": "l00051",
+"it": "Repubblica e Separatisti si contesero Atraken per le sue ricche risorse minerarie. La Repubblica vinse, ma i combattimenti uccisero milioni di persone e resero il pianeta inabitabile.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"atraken"
+],
+"file": "eras"
+},
+{
+"id": "l00052",
+"it": "Nel 19 BBY la Repubblica ingaggiò i mercenari della Zero Company per recuperare la memoria della corazzata separatista Ossic Hand, in manutenzione nei cantieri di Orinda. La squadra di Tesh Hawks scaricò i dati, ma fu poi attaccata dalle forze dell'Infinite Coil.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"orinda"
+],
+"file": "eras"
+},
+{
+"id": "l00053",
+"it": "La Repubblica strappò Cato Neimoidia ai separatisti, che in seguito lo riconquistarono costringendola a un nuovo assalto verso la fine della guerra.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "eras"
+},
+{
+"id": "l00054",
+"it": "Dopo essere passato ai Separatisti, Cato Neimoidia, uno dei mondi forziere dei Neimoidiani, fu riconquistato dalla Repubblica, che ne riprese il controllo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "eras"
+},
+{
+"id": "l00055",
+"it": "I separatisti vinsero e ripresero Cato Neimoidia, dopo che Skywalker e Tano erano stati richiamati su Coruscant per l'attentato al Tempio Jedi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "eras"
+},
+{
+"id": "l00056",
+"it": "Nelle fasi finali della guerra i Separatisti invasero Cato Neimoidia, che la Repubblica aveva conquistato in precedenza. Anakin Skywalker e Ahsoka Tano presero parte alla difesa, ma la Confederazione ebbe la meglio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "eras"
+},
+{
+"id": "l00057",
+"it": "Nute Gunray sfuggì alla cattura, ma la Repubblica s'impadronì della sua sedia meccanica, ricca di indizi sui Sith dietro la guerra.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "eras"
+},
+{
+"id": "l00058",
+"it": "Nell'ultimo anno di guerra il 212° battaglione e la 501ª legione, guidati da Anakin Skywalker e Obi-Wan Kenobi, assaltarono la roccaforte di Nute Gunray su Cato Neimoidia per catturarlo. Il viceré riuscì a fuggire; la Repubblica si impadronì solo della sua sedia meccanica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "eras"
+},
+{
+"id": "l00059",
+"it": "La Repubblica conquistò Cato Neimoidia nelle ultime ore della guerra, ma Plo Koon fu poi ucciso dai suoi piloti con l'Ordine 66.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "eras"
+},
+{
+"id": "l00060",
+"it": "Una delle ultime battaglie della guerra: il 442° battaglione d'assedio del Maestro Plo Koon conquistò Cato Neimoidia, sede della Federazione dei Mercanti. Poco dopo, durante un pattugliamento, Plo Koon fu ucciso dai suoi stessi cloni con l'Ordine 66.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "eras"
+},
+{
+"id": "l00061",
+"it": "I separatisti prevalsero: il Maestro Jedi Bolla Ropal morì, l'avamposto repubblicano fu distrutto e Cad Bane fuggì con l'olocron e il cristallo di memoria kyber.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"devaron"
+],
+"file": "eras"
+},
+{
+"id": "l00062",
+"it": "Il cacciatore di taglie Cad Bane, al servizio dei Sith e a capo di una flotta separatista, rapì il Maestro Jedi Bolla Ropal su Devaron per costringerlo ad aprire un olocron rubato al Tempio. Ropal morì sotto tortura, l'avamposto repubblicano fu distrutto e Bane fuggì con l'olocron e il cristallo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"devaron"
+],
+"file": "eras"
+},
+{
+"id": "l00063",
+"it": "La Repubblica ottenne una vittoria strategica: il blocco separatista si ritirò e l'occupazione del pianeta finì, e lo scontro divenne un modello di cooperazione tra Jedi e cloni.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"christophsis"
+],
+"file": "eras"
+},
+{
+"id": "l00064",
+"it": "All'inizio della guerra l'esercito droide del generale Loathsom conquistò Christophsis per le sue risorse. Obi-Wan Kenobi e Anakin Skywalker ruppero il blocco e liberarono il pianeta: la Repubblica usò poi questa campagna come esempio per il morale delle truppe.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"christophsis"
+],
+"file": "eras"
+},
+{
+"id": "l00065",
+"it": "Il Conte Dooku riuscì a fuggire con l'aiuto di Sidious e Grievous, mentre Quinlan Vos respinse il lato oscuro e fu catturato e poi graziato; Asajj Ventress cadde nello scontro.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"christophsis"
+],
+"file": "eras"
+},
+{
+"id": "l00066",
+"it": "Almeno due anni dopo la prima battaglia, il Consiglio Jedi mandò Quinlan Vos a uccidere Dooku, la cui nave doveva fermarsi su Christophsis. L'agguato fallì: la torre separatista fu distrutta, Asajj Ventress morì e Dooku riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"christophsis"
+],
+"file": "eras"
+},
+{
+"id": "l00067",
+"it": "La Repubblica prevalse: la duchessa Satine Kryze arrivò sana e salva su Coruscant e il senatore traditore Tal Merrik rimase ucciso.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mandalore"
+],
+"file": "eras"
+},
+{
+"id": "l00068",
+"it": "Durante il viaggio della duchessa Satine Kryze verso Coruscant, a bordo della sua nave Coronet scoppiò uno scontro con agenti separatisti. La Repubblica ebbe la meglio, Satine arrivò sana e salva e il senatore traditore Tal Merrik morì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mandalore"
+],
+"file": "eras"
+},
+{
+"id": "l00069",
+"it": "Nessuna vittoria netta: il 224° rimase impegnato in una lunga lotta e, nato l'Impero, i Mimbanesi non ebbero la libertà promessa e furono combattuti dagli ex alleati.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"circarpous"
+],
+"file": "eras"
+},
+{
+"id": "l00070",
+"it": "Su Mimban, pianeta paludoso, i Mud Jumpers della 224ª divisione e i cloni della 501ª legione combatterono contro i Separatisti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"circarpous"
+],
+"file": "eras"
+},
+{
+"id": "l00071",
+"it": "Il testo non riporta l'esito; il maestro Jedi Wom-Nii Gnaden morì speronando una fregata separatista.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"crombach-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00072",
+"it": "Nella nebulosa Crombach le flotte della Repubblica e dei Separatisti si scontrarono. Il Maestro Jedi Wom-Nii Gnaden guidò un bombardiere contro una fregata separatista e morì quando il suo velivolo si schiantò contro la nave nemica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"crombach-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00073",
+"it": "Kenobi e i suoi cloni riuscirono a fuggire dopo aver aiutato i Qubey.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"caliban"
+],
+"file": "eras"
+},
+{
+"id": "l00074",
+"it": "Nei primi tempi della guerra Grievous invase la luna di Caliban e catturò Obi-Wan Kenobi con parte del 212° battaglione. Alleati con i nativi Qubey, il Jedi e i cloni riuscirono a fuggire e a riunire una famiglia qubey.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"caliban"
+],
+"file": "eras"
+},
+{
+"id": "l00075",
+"it": "La Repubblica rispose all'attacco inviando un battaglione di cloni guidato dal Jedi Cyruss Okent.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"bracca"
+],
+"file": "eras"
+},
+{
+"id": "l00076",
+"it": "Poche settimane dopo l'inizio della guerra i Separatisti colpirono all'improvviso Bracca, nell'Orlo Intermedio. La Repubblica mandò un battaglione di cloni guidato dal neo cavaliere Jedi Cyruss Okent.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bracca"
+],
+"file": "eras"
+},
+{
+"id": "l00077",
+"it": "Dopo essere state bloccate, le forze repubblicane guidate da un Jedi ottennero una vittoria sanguinosa.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"celes"
+],
+"file": "eras"
+},
+{
+"id": "l00078",
+"it": "I Separatisti costruirono su Celes IV una fortezza con scudi che impedivano l'assalto dall'orbita. Un gruppo di forze repubblicane, guidato da un Jedi, rimase a lungo inchiodato prima di ottenere una vittoria sanguinosa.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"celes"
+],
+"file": "eras"
+},
+{
+"id": "l00079",
+"it": "Le forze di Mace Windu respinsero l'attacco separatista, ma rimasero a corto di rifornimenti medici.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"dantooine"
+],
+"file": "eras"
+},
+{
+"id": "l00080",
+"it": "Nelle settimane dopo la prima battaglia di Geonosis il Maestro Mace Windu guidò la difesa di Dantooine contro l'esercito droide. Le linee repubblicane tennero, ma le truppe ebbero bisogno di rifornimenti medici.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dantooine"
+],
+"file": "eras"
+},
+{
+"id": "l00081",
+"it": "I separatisti vinsero, conquistarono Falleen e distrussero il gruppo da battaglia repubblicano di stanza sul pianeta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"falleen"
+],
+"file": "eras"
+},
+{
+"id": "l00082",
+"it": "Nel 22 BBY, durante la campagna della stazione Skytop, Dooku, Grievous e Ventress guidarono i Separatisti su Falleen. La Confederazione conquistò il pianeta e distrusse il gruppo di battaglia repubblicano che lo proteggeva.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"falleen"
+],
+"file": "eras"
+},
+{
+"id": "l00083",
+"it": "Vinsero i separatisti: la base di Hondo fu distrutta e Florrum cadde in mano alla Confederazione, ma Ahsoka Tano, i giovani Jedi, Hondo e alcuni pirati riuscirono a fuggire.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"florrum"
+],
+"file": "eras"
+},
+{
+"id": "l00084",
+"it": "I Separatisti assediarono il quartier generale della banda di pirati di Hondo Ohnaka su Florrum. Il complesso fu distrutto e il pianeta cadde nelle mani della Confederazione.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"florrum"
+],
+"file": "eras"
+},
+{
+"id": "l00085",
+"it": "Le squadriglie repubblicane misero in fuga le forze di Grievous, che persero almeno 131 unità, e i Jedi poterono raggiungere Geonosis.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"dorin"
+],
+"file": "eras"
+},
+{
+"id": "l00086",
+"it": "Nel 21 BBY gli squadroni di caccia di Anakin Skywalker e Ahsoka Tano si scontrarono vicino a Dorin con le forze del generale Grievous, il cui attacco doveva servire da diversivo. I Separatisti furono messi in rotta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dorin"
+],
+"file": "eras"
+},
+{
+"id": "l00087",
+"it": "Eeth Koth fu liberato, ma la Repubblica non riuscì a catturare il generale Grievous.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"saleucami"
+],
+"file": "eras"
+},
+{
+"id": "l00088",
+"it": "Dopo che Grievous ebbe catturato il Maestro Eeth Koth, la Repubblica attaccò su Saleucami per liberarlo. Koth fu salvato, ma Grievous sfuggì alla cattura.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"saleucami"
+],
+"file": "eras"
+},
+{
+"id": "l00089",
+"it": "Dopo cinque mesi la Repubblica conquistò Saleucami, ma con l'Ordine 66 Stass Allie fu uccisa e il pianeta passò sotto il controllo imperiale.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"saleucami"
+],
+"file": "eras"
+},
+{
+"id": "l00090",
+"it": "Una delle campagne più lunghe degli Assedi dell'Orlo Esterno: per cinque mesi le legioni di Oppo Rancisis e Quinlan Vos e la 91ª ricognizione combatterono contro una grande forza separatista su Saleucami, fino alla vittoria della Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"saleucami"
+],
+"file": "eras"
+},
+{
+"id": "l00091",
+"it": "La Repubblica fu costretta a ritirarsi dal pianeta, con ripercussioni sul suo sforzo bellico in tutto il settore.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00092",
+"it": "Primo scontro per il controllo di Felucia: le forze repubblicane, sul punto di essere travolte dai Separatisti, dovettero ritirarsi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00093",
+"it": "I separatisti distrussero la stazione medica repubblicana in orbita attorno a Felucia.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00094",
+"it": "I Separatisti distrussero la stazione medica repubblicana in orbita attorno a Felucia. Obi-Wan, Anakin e Ahsoka, mandati a indagare, furono attaccati da una stazione automatica di caccia droidi lasciata sul posto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00095",
+"it": "La Repubblica conquistò l'avamposto e ottenne il controllo di Felucia e della regione circostante, ma Ahsoka Tano fu catturata da cacciatori trandoshani.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00096",
+"it": "Dopo la ritirata della prima battaglia, Anakin Skywalker e Ahsoka Tano tornarono all'offensiva su Felucia e la Repubblica ottenne il controllo del pianeta e della regione. In seguito Ahsoka fu catturata da una gilda di cacciatori di Trandoshani.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00097",
+"it": "La Repubblica vinse lo scontro, ma la Maestra Jedi Aayla Secura fu uccisa dai suoi stessi cloni durante l'Ordine 66.",
+"n": 2,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00098",
+"it": "Terza grande battaglia per Felucia e tra le ultime della guerra. La Maestra Aayla Secura guidava le truppe repubblicane quando arrivò l'Ordine 66: i suoi cloni le si rivoltarono contro e la uccisero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00099",
+"it": "La Repubblica dovette ritirarsi, ma riuscì a evacuare migliaia di civili su una nave capitale.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"devalok"
+],
+"file": "eras"
+},
+{
+"id": "l00100",
+"it": "I Separatisti assediarono per settimane Devalok, pur senza alcun valore strategico, devastando il pianeta. La Repubblica arrivò a combattere ma dovette ritirarsi, riuscendo però a evacuare migliaia di civili.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"devalok"
+],
+"file": "eras"
+},
+{
+"id": "l00101",
+"it": "I droidi separatisti quasi distrussero il Tempio di Ilum, ma Luminara Unduli e Barriss Offee furono salvate da Yoda.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ilum"
+],
+"file": "eras"
+},
+{
+"id": "l00102",
+"it": "Quattro mesi dopo l'inizio della guerra droidi camaleonte separatisti attaccarono il Tempio Jedi di Ilum, dove la Maestra Luminara Unduli e Barriss Offee si trovavano per la costruzione della spada laser. Il tempio fu quasi distrutto e le due Jedi rimasero sepolte, finché Yoda non le salvò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ilum"
+],
+"file": "eras"
+},
+{
+"id": "l00103",
+"it": "La Repubblica respinse l'attacco e salvò gli impianti di clonazione di Tipoca City, ma l'assalto rivelò fughe di informazioni e la vulnerabilità di ogni suo pianeta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kamino"
+],
+"file": "eras"
+},
+{
+"id": "l00104",
+"it": "Grievous e Ventress guidarono un grande attacco contro Kamino per distruggere le fabbriche di cloni di Tipoca City. I Jedi e i cloni respinsero l'assalto, ma l'attacco dimostrò che nessun mondo della Repubblica era al sicuro.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kamino"
+],
+"file": "eras"
+},
+{
+"id": "l00105",
+"it": "Durante la guerra si combatté anche su Kamino, il mondo delle fabbriche di cloni, al di là del bordo della galassia. Il Maestro Jedi nautolano Kit Fisto vi prese parte combattendo contro i droidi separatisti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kamino"
+],
+"file": "eras"
+},
+{
+"id": "l00106",
+"it": "La Repubblica ottenne una vittoria tattica e occupò Geonosis, ma i vertici separatisti fuggirono con il grosso dell'esercito e Dooku portò via i piani della Morte Nera: finiva la Crisi Separatista e cominciavano le Guerre dei Cloni.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"geonosis"
+],
+"file": "eras"
+},
+{
+"id": "l00107",
+"it": "La battaglia che nel 22 BBY aprì le Guerre dei Cloni: la Repubblica schierò per la prima volta l'esercito dei cloni per salvare i Jedi prigionieri su Geonosis. Fu una vittoria tattica repubblicana, ma i capi separatisti fuggirono e la guerra si allargò a tutta la galassia.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"geonosis"
+],
+"file": "eras"
+},
+{
+"id": "l00108",
+"it": "Netta vittoria repubblicana: le fabbriche di droidi furono distrutte, la regina Karina la Grande morì, Poggle il Minore fu catturato e Geonosis fu rioccupato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"geonosis"
+],
+"file": "eras"
+},
+{
+"id": "l00109",
+"it": "Nel 21 BBY la Repubblica invase Geonosis per fermare le fabbriche di droidi dell'arciduca Poggle il Minore. Fu una vittoria decisiva: la fabbrica principale venne distrutta e la regina Karina la Grande morì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"geonosis"
+],
+"file": "eras"
+},
+{
+"id": "l00110",
+"it": "L'arciduca Poggle il Minore, prigioniero della Repubblica, scatenò in segreto una rivolta dei Geonosiani. Grazie ai disordini riuscì a fuggire dai Separatisti, e la sommossa sabotò anche il progetto segretissimo in costruzione nell'orbita di Geonosis.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"geonosis"
+],
+"file": "eras"
+},
+{
+"id": "l00111",
+"it": "Vinse la Repubblica: i coloni togruta furono liberati, il custode Agruss morì, l'impianto di Kadavo fu distrutto e il rinato Impero schiavista zygerriano crollò.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kadavo"
+],
+"file": "eras"
+},
+{
+"id": "l00112",
+"it": "Le forze della Repubblica attaccarono Kadavo, dove lo Schiavismo zygerriano, alleato dei Separatisti, teneva prigionieri i coloni togruta rapiti da Kiros. I coloni furono liberati, la struttura per gli schiavi distrutta e il custode Agruss ucciso.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kadavo"
+],
+"file": "eras"
+},
+{
+"id": "l00113",
+"it": "Vinsero i separatisti: il battaglione di Depa Billaba perse il novanta per cento degli uomini e la Jedi, sconfitta da Grievous, rimase in coma per sei mesi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"haruun-kal"
+],
+"file": "eras"
+},
+{
+"id": "l00114",
+"it": "Nel 19 BBY la Maestra Depa Billaba guidò il suo battaglione contro i Separatisti su Haruun Kal. Grievous organizzò un massacro che uccise il novanta per cento dei suoi cloni e la sconfisse in duello: Billaba cadde in coma.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"haruun-kal"
+],
+"file": "eras"
+},
+{
+"id": "l00115",
+"it": "Il battaglione di Depa Billaba costrinse i separatisti del colonnello Sear a ritirarsi verso le loro navette.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kardoa"
+],
+"file": "eras"
+},
+{
+"id": "l00116",
+"it": "Scontro su Kardoa tra Repubblica e Separatisti, vinto dalla Repubblica; il colonnello Coburn Sear riuscì però a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kardoa"
+],
+"file": "eras"
+},
+{
+"id": "l00117",
+"it": "I separatisti avevano il sopravvento e Orson Krennic previde il ritiro della Repubblica e la caduta del pianeta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"grange"
+],
+"file": "eras"
+},
+{
+"id": "l00118",
+"it": "I Separatisti assediarono Grange per oltre due mesi. La marina repubblicana resistette, ma era in svantaggio, e Orson Krennic prevedeva che la Repubblica si sarebbe ritirata lasciando cadere il pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"grange"
+],
+"file": "eras"
+},
+{
+"id": "l00119",
+"it": "I separatisti di Grievous annientarono le forze repubbliche, diffondendo paura e scoraggiamento tra le truppe della Repubblica.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hypori"
+],
+"file": "eras"
+},
+{
+"id": "l00120",
+"it": "Nel 22 BBY il 442° battaglione d'assedio e il 212° battaglione combatterono su Hypori contro l'esercito droide del generale Grievous. La Repubblica fu travolta: le sue forze vennero massacrate e diversi Jedi caddero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hypori"
+],
+"file": "eras"
+},
+{
+"id": "l00121",
+"it": "Kenobi e Rex raggiunsero il punto di evacuazione repubblicano insieme a \"Bats\", il droide da battaglia che si era ribellato ai separatisti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"horain"
+],
+"file": "eras"
+},
+{
+"id": "l00122",
+"it": "Durante la battaglia su Horain un droide da battaglia B1 colpito da un colpo di blaster sviluppò una coscienza e passò dalla parte della Repubblica. Il droide, soprannominato Bats, entrò poi nell'esercito repubblicano.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"horain"
+],
+"file": "eras"
+},
+{
+"id": "l00123",
+"it": "Il testo non riporta l'esito; i Jedi affrontarono Dooku e Ventress dopo che i separatisti avevano preso in ostaggio il parlamento.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hisseen"
+],
+"file": "eras"
+},
+{
+"id": "l00124",
+"it": "Nel 22 BBY i Separatisti assediarono Hisseen e presero il parlamento. Obi-Wan Kenobi, Plo Koon e Anakin Skywalker arrivarono con i cloni, affrontarono Dooku e Ventress e salvarono il governo del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hisseen"
+],
+"file": "eras"
+},
+{
+"id": "l00125",
+"it": "La distruzione delle principali stazioni di ricarica dei droidi lasciò ai separatisti, secondo il comandante Sticks, appena una settimana di autonomia prima di dover interrompere l'offensiva.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hebekrr"
+],
+"file": "eras"
+},
+{
+"id": "l00126",
+"it": "All'inizio della guerra l'esercito droide assediò le città del ricco pianeta neutrale Hebekrr per conquistarlo. Una compagnia di cloni guidata dal Jedi Sivad e dal comandante Sticks difese i civili dagli attacchi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hebekrr"
+],
+"file": "eras"
+},
+{
+"id": "l00127",
+"it": "Durante gli scontri nel settore Humbarine, i Separatisti bombardarono dall'orbita la capitale Humbarine, mondo rappresentato nel Senato. Il pianeta fu completamente bruciato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"humbarine"
+],
+"file": "eras"
+},
+{
+"id": "l00128",
+"it": "All'inizio della guerra i Separatisti attaccarono a sorpresa Hanna City, capitale di Chandrila, disturbando le comunicazioni e bombardandola dalle corazzate. Chandrila non aveva quasi un esercito, ma lo scudo deflettore della città resistette e la capitale si salvò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"chandrila"
+],
+"file": "eras"
+},
+{
+"id": "l00129",
+"it": "Vinse la Repubblica e i separatisti si ritirarono; Asajj Ventress, tradita da Dooku, fu creduta morta ma sopravvisse.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"sullust"
+],
+"file": "eras"
+},
+{
+"id": "l00130",
+"it": "Battaglia per il controllo di Sullust. Ventress guidava i Separatisti, ma Dooku cercò di ucciderla per dimostrare la sua fedeltà a Darth Sidious. Fu creduta morta, invece riuscì a fuggire; i Separatisti si ritirarono e la Repubblica vinse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sullust"
+],
+"file": "eras"
+},
+{
+"id": "l00131",
+"it": "Vinse la Repubblica: Riff Tamson fu ucciso, i separatisti furono respinti, mon calamari e quarren si riconciliarono e il principe Lee-Char fu incoronato re.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00132",
+"it": "Sul mondo oceanico di Mon Cala i Quarren, sostenuti dai Separatisti, si ribellarono ai Mon Calamari. La Repubblica e i Jedi intervennero: il comandante separatista Riff Tamson fu ucciso e i due popoli si riconciliarono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00133",
+"it": "La Repubblica Galattica ebbe la meglio sulle forze separatiste presenti sul pianeta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"metalorn"
+],
+"file": "eras"
+},
+{
+"id": "l00134",
+"it": "Nel 19 BBY, durante gli Assedi dell'Orlo Esterno, la Repubblica affrontò su Metalorn le forze separatiste guidate dal droide stratega Linwodo, e vinse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"metalorn"
+],
+"file": "eras"
+},
+{
+"id": "l00135",
+"it": "La Repubblica liberò Kiros e sventò la minaccia delle bombe, ma scoprì che i coloni togruta erano già stati deportati come schiavi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kiros"
+],
+"file": "eras"
+},
+{
+"id": "l00136",
+"it": "La Repubblica intervenne su Kiros, occupato da Separatisti e Zygerriani, e vinse la battaglia, ma non riuscì a trovare i coloni togruta che erano stati rapiti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kiros"
+],
+"file": "eras"
+},
+{
+"id": "l00137",
+"it": "Vinse la Repubblica: il capitano Tarkin distrusse il ripetitore dell'HoloNet e mise fine alle trasmissioni di propaganda separatista, ma l'assedio che seguì devastò il pianeta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"murkhana"
+],
+"file": "eras"
+},
+{
+"id": "l00138",
+"it": "Nel 21 BBY il capitano Wilhuff Tarkin guidò l'attacco repubblicano contro i Separatisti su Murkhana. Distrusse il ripetitore dell'HoloNet che trasmetteva la propaganda separatista dello Shadowfeed.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"murkhana"
+],
+"file": "eras"
+},
+{
+"id": "l00139",
+"it": "I ripetuti attacchi repubblicani devastarono il pianeta nel corso di anni.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"murkhana"
+],
+"file": "eras"
+},
+{
+"id": "l00140",
+"it": "Durante la guerra la Repubblica bombardò Murkhana più volte nel corso degli anni. Il pianeta ne uscì devastato e il suo ecosistema crollò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"murkhana"
+],
+"file": "eras"
+},
+{
+"id": "l00141",
+"it": "L'esito dello scontro non è noto: gli archivi ricordano soprattutto la tenace difesa organizzata dall'Alleanza Corporativa.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"murkhana"
+],
+"file": "eras"
+},
+{
+"id": "l00142",
+"it": "Nel 19 BBY, durante gli Assedi dell'Orlo Esterno, i cloni repubblicani attaccarono Murkhana City. La capitale fu difesa da forze come la Brigata Vibroblade, mercenari al soldo dell'Alleanza Corporativa separatista.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"murkhana"
+],
+"file": "eras"
+},
+{
+"id": "l00143",
+"it": "Vinse la Repubblica: Tarkin fu liberato e le informazioni sulla Rotta Nexus arrivarono ai vertici repubblicani, ma il Maestro Even Piell morì; cadde anche il comandante della prigione, Osi Sobeck.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lola-sayu"
+],
+"file": "eras"
+},
+{
+"id": "l00144",
+"it": "Jedi e cloni si infiltrarono nella Cittadella, la prigione separatista di Lola Sayu, per liberare il Maestro Even Piell e il capitano Tarkin, che conoscevano le coordinate della Rotta Nexus. La missione riuscì, anche se Piell morì, e il direttore Osi Sobeck fu ucciso.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lola-sayu"
+],
+"file": "eras"
+},
+{
+"id": "l00145",
+"it": "La Repubblica e i dug vinsero grazie alla bomba elettroprotonica, che disattivò l'intero esercito droide; seguì il Trattato di Malastare, ma l'esplosione risvegliò la Bestia Zillo.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "eras"
+},
+{
+"id": "l00146",
+"it": "Una delle battaglie più feroci della guerra: i Separatisti mandarono un grande esercito su Malastare per togliere alla Repubblica il suo carburante. La bomba elettro-protonica della scienziata Sionver Boll disattivò i droidi, ma aprì una voragine da cui emerse la Bestia Zillo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "eras"
+},
+{
+"id": "l00147",
+"it": "Il testo non riporta l'esito; il comandante Wolffe sopravvisse allo scontro con Asajj Ventress perdendo l'occhio destro.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"khorm"
+],
+"file": "eras"
+},
+{
+"id": "l00148",
+"it": "Tra il 22 e il 21 BBY la Repubblica di Anakin Skywalker e del comandante Wolffe combatté su Khorm contro le truppe di Asajj Ventress per le risorse del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"khorm"
+],
+"file": "eras"
+},
+{
+"id": "l00149",
+"it": "Jedi e cloni difesero il villaggio lurmen: Skywalker distrusse il cannone Defoliator e catturò il generale Lok Durd.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"maridun"
+],
+"file": "eras"
+},
+{
+"id": "l00150",
+"it": "Nel 21 BBY un gruppo di Jedi e cloni rimasti bloccati su Maridun difese un villaggio di Lurmen dalle truppe del generale neimoidiano Lok Durd, venute a provare un cannone che uccideva gli esseri viventi ma risparmiava i droidi. Il villaggio fu salvo e Durd catturato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"maridun"
+],
+"file": "eras"
+},
+{
+"id": "l00151",
+"it": "Su Mrinzebon i cloni della Repubblica combatterono contro i droidi da battaglia separatisti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mrinzebon"
+],
+"file": "eras"
+},
+{
+"id": "l00152",
+"it": "Il testo non riporta l'esito; fu la battaglia del primo impiego dei piloti clone sui caccia V-19 Torrent.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"muunilinst"
+],
+"file": "eras"
+},
+{
+"id": "l00153",
+"it": "La Repubblica vinse la battaglia di Muunilinst, il mondo dei banchieri del Clan Bancario; i piloti clone dei caccia V-19 vi entrarono per la prima volta in azione. La guerra portò la galassia sull'orlo della rovina finanziaria.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"muunilinst"
+],
+"file": "eras"
+},
+{
+"id": "l00154",
+"it": "I soldati clone respinsero i droidi separatisti, ma le infrastrutture del pianeta furono devastate e servì una missione di soccorso.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"langston"
+],
+"file": "eras"
+},
+{
+"id": "l00155",
+"it": "All'inizio della guerra i Separatisti attaccarono il ricco pianeta Langston devastandone le infrastrutture. I cloni respinsero i droidi e una settimana dopo Anakin Skywalker e D'urban Wen-Hurd guidarono una missione di aiuti per la popolazione.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"langston"
+],
+"file": "eras"
+},
+{
+"id": "l00156",
+"it": "Dopo che Maul ebbe catturato Dooku e Grievous, i Jedi guidati da Mace Windu e Obi-Wan Kenobi assaltarono il suo avamposto, Vizsla Keep 09. Lo scontro finì senza vincitori: Maul, Dooku e Grievous fuggirono e la Maestra Tiplee morì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ord-mantell"
+],
+"file": "eras"
+},
+{
+"id": "l00157",
+"it": "I Talz respinsero i Pantorani e il presidente Chi Cho morì; la senatrice Riyo Chuchi negoziò la pace lasciando Orto Plutonia ai Talz.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"pantora"
+],
+"file": "eras"
+},
+{
+"id": "l00158",
+"it": "Su Orto Plutonia, creduto disabitato, i droidi di una base separatista nascosta provocarono i Talz nativi, e la guarnigione repubblicana di Glid Station rimase in mezzo. I Talz annientarono sia i droidi sia i cloni.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"pantora"
+],
+"file": "eras"
+},
+{
+"id": "l00159",
+"it": "I ribelli onderoniani, aiutati in segreto dai Jedi, distrussero la squadra di droidi ed evacuarono la loro base.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"onderon"
+],
+"file": "eras"
+},
+{
+"id": "l00160",
+"it": "Nel 20 BBY, durante la guerra civile di Onderon, i Separatisti scoprirono il quartier generale dei ribelli e mandarono una squadra di droidi ad annientarli. I ribelli vinsero e riuscirono a evacuare la base.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"onderon"
+],
+"file": "eras"
+},
+{
+"id": "l00161",
+"it": "Lo scontro si trascinò fino alla fine della guerra; la nascita dell'Impero aprì però una nuova stagione di conflitto su Onderon.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"onderon"
+],
+"file": "eras"
+},
+{
+"id": "l00162",
+"it": "Nel 19 BBY, durante gli Assedi dell'Orlo Esterno, i Separatisti tornarono ad attaccare Onderon, liberato l'anno prima dai ribelli sostenuti dalla Repubblica, e assediarono il pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"onderon"
+],
+"file": "eras"
+},
+{
+"id": "l00163",
+"it": "Su Nal Kapok Repubblica e Separatisti combatterono una battaglia che il droide R0-GR, veterano della guerra, ricordava come la peggiore della sua vita.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nal-kapok"
+],
+"file": "eras"
+},
+{
+"id": "l00164",
+"it": "Scontro su Oktaro tra Separatisti e Repubblica, vinto dalla Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"oktaro"
+],
+"file": "eras"
+},
+{
+"id": "l00165",
+"it": "Le forze repubblicane furono annientate e il Generale Jedi Sannen fu ucciso da una MagnaGuardia.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"parein"
+],
+"file": "eras"
+},
+{
+"id": "l00166",
+"it": "Sulla quarta luna di Parein II il generale Jedi Sannen guidò la Repubblica contro Grievous e le sue guardie MagnaGuard, al loro debutto. Le forze repubblicane furono distrutte.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"parein"
+],
+"file": "eras"
+},
+{
+"id": "l00167",
+"it": "La Repubblica combatté per togliere ai Separatisti il controllo di Olkrastrus IV. Il governo civile separatista cedette il potere, ma le truppe si ritirarono nelle terre selvagge e continuarono a combattere anche sotto l'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"olkrastrus"
+],
+"file": "eras"
+},
+{
+"id": "l00168",
+"it": "L'esito militare non è noto; la fattoria di Fond Dachris fu bombardata per errore dalla Repubblica.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"noomis-riga"
+],
+"file": "eras"
+},
+{
+"id": "l00169",
+"it": "Durante un'incursione repubblicana su Noomis Riga, Sim Aloo denunciò falsamente il vicino Fond Dachris come separatista: la Repubblica bombardò la sua fattoria e Aloo se ne prese le terre.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"noomis-riga"
+],
+"file": "eras"
+},
+{
+"id": "l00170",
+"it": "La Confederazione vinse e Ryloth fu occupato dai separatisti e dalla Tecno Unione di Wat Tambor.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00171",
+"it": "Nel 22 BBY le forze separatiste di Wat Tambor invasero Ryloth, travolsero la guarnigione e la resistenza twi'lek e occuparono l'intero pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00172",
+"it": "La Repubblica spezzò il blocco separatista su Ryloth e costrinse la flotta nemica a ritirarsi, aprendo la strada alla liberazione del pianeta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00173",
+"it": "Durante la controffensiva su Ryloth la Repubblica ruppe il blocco separatista attorno al pianeta. Dopo un primo assalto fallito, Anakin Skywalker simulò una resa e speronò le navi nemiche, e Ahsoka Tano guidò i caccia nella manovra decisiva.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00174",
+"it": "Il 212° battaglione liberò Nabat, consentendo alla flotta d'invasione di sbarcare il grosso delle truppe per il resto della campagna di Ryloth.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00175",
+"it": "Durante la battaglia di Ryloth, nel 21 BBY, il 212° battaglione liberò la città di Nabat dai Separatisti, aprendo la strada allo sbarco delle forze repubblicane.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00176",
+"it": "Kenobi conquistò il deserto di Jixuan e assicurò alla Repubblica il controllo dell'emisfero meridionale di Ryloth.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00177",
+"it": "Durante la battaglia di Ryloth Obi-Wan Kenobi e i suoi cloni liberarono i villaggi del sud, tra cui Nabat, e conquistarono il deserto di Jixuan, prendendo il controllo dell'emisfero meridionale del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00178",
+"it": "La Repubblica respinse l'attacco annientando i droidi, ma il 91° corpo perse oltre metà degli effettivi, spingendo Mace Windu a chiedere aiuto alla resistenza twi'lek.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00179",
+"it": "Alle porte di Lessu la 91ª ricognizione di Mace Windu fu attaccata dall'esercito droide. Le perdite furono pesanti, oltre la metà della forza, ma alla fine la Repubblica vinse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00180",
+"it": "I bombardieri separatisti colpirono diversi villaggi twi'lek, ma Anakin Skywalker e Ahsoka Tano li abbatterono prima che potessero radere al suolo Lessu.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00181",
+"it": "Vicino alla sconfitta, Dooku ordinò a Wat Tambor di bombardare con armi incendiarie i villaggi twi'lek attorno a Lessu, per mostrare quanto sarebbe costata la vittoria della Repubblica. I caccia di Anakin Skywalker intervennero contro i bombardieri.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00182",
+"it": "Vinsero la Repubblica e i ribelli twi'lek: Lessu fu liberata, Ryloth tornò libera dai separatisti e l'Emiro Wat Tambor fu catturato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00183",
+"it": "Lo scontro finale della battaglia di Ryloth, ricordato come «il martello di Ryloth». Le truppe di Mace Windu e la resistenza twi'lek di Cham Syndulla liberarono la capitale Lessu e catturarono l'emiro Wat Tambor.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00184",
+"it": "I separatisti vinsero distruggendo la task force di Aayla Secura, che fu salvata da Anakin Skywalker; la sconfitta dimostrò che la vittoria finale della Repubblica non era scontata.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"quell"
+],
+"file": "eras"
+},
+{
+"id": "l00185",
+"it": "Nel 21 BBY la flotta della Maestra Aayla Secura fu attaccata in orbita attorno a Quell da fregate separatiste comandate da un droide stratega. Le navi repubblicane subirono perdite pesanti e la battaglia si concluse con una vittoria separatista; Secura, Anakin e Ahsoka precipitarono su Maridun.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"quell"
+],
+"file": "eras"
+},
+{
+"id": "l00186",
+"it": "La Repubblica prevalse, ma il soldato clone Tup uccise la generale Jedi Tiplar eseguendo in anticipo l'Ordine 66 e fu inviato su Kamino per essere esaminato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ringo-vinda"
+],
+"file": "eras"
+},
+{
+"id": "l00187",
+"it": "L'ammiraglio separatista Trench conquistò i cantieri orbitali di Ringo Vinda e la Repubblica tentò di riprenderli con la 501ª legione. L'avanzata si fermò quando il clone Tup, per un guasto al chip inibitore, uccise all'improvviso la Maestra Tiplar: fu la prima esecuzione anticipata dell'Ordine 66.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ringo-vinda"
+],
+"file": "eras"
+},
+{
+"id": "l00188",
+"it": "La Repubblica vinse sotto la guida dei generali Jedi Anakin Skywalker e Huulik.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"sedratis"
+],
+"file": "eras"
+},
+{
+"id": "l00189",
+"it": "Anakin Skywalker e il Jedi Huulik guidarono le forze repubblicane alla vittoria su Sedratis. Decenni dopo Luke Skywalker venne a sapere di questa battaglia e del ruolo di suo padre.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sedratis"
+],
+"file": "eras"
+},
+{
+"id": "l00190",
+"it": "La Repubblica vinse: i cloni distrussero la stazione per spegnere il falso segnale di via libera, avvertendo la Repubblica dell'attacco a Kamino e costringendo i separatisti a ritirarsi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"rishi"
+],
+"file": "eras"
+},
+{
+"id": "l00191",
+"it": "All'inizio della guerra i Separatisti si infiltrarono nella stazione Rishi, avamposto repubblicano sulla luna di Rishi, per mantenere attivo il segnale di via libera e attaccare Kamino di sorpresa. I cloni sopravvissuti fecero saltare la stazione per dare l'allarme.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"rishi"
+],
+"file": "eras"
+},
+{
+"id": "l00192",
+"it": "I Geonosiani alleati dei Separatisti cercarono di conquistare Rishi per le sue risorse. Il capo Gwark e i Rishii, insieme al Maestro Kit Fisto e alle sue truppe, li cacciarono dal pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"rishi"
+],
+"file": "eras"
+},
+{
+"id": "l00193",
+"it": "Vinsero i separatisti: lo Star Destroyer di Adi Gallia fu distrutto e la Jedi catturata da Grievous, anche se in seguito fu liberata da Plo Koon.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"patitite-pattuna"
+],
+"file": "eras"
+},
+{
+"id": "l00194",
+"it": "Nel 20 BBY la nave ammiraglia della Maestra Adi Gallia fu sorpresa vicino a Patitite Pattuna dalla flotta di Grievous. Il reattore fu gravemente danneggiato e Gallia fu catturata dai Separatisti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"patitite-pattuna"
+],
+"file": "eras"
+},
+{
+"id": "l00195",
+"it": "La Repubblica riconquistò Scipio e i muun cedettero all'Ufficio del Cancelliere il controllo delle banche, rafforzando enormemente il potere di Palpatine.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"scipio"
+],
+"file": "eras"
+},
+{
+"id": "l00196",
+"it": "Rush Clovis, messo a capo del Clan Bancario, fu costretto da Dooku ad alzare i tassi alla Repubblica, e le truppe separatiste occuparono Scipio. La Repubblica e i Jedi liberarono il pianeta; il Clan Bancario fu sciolto e le sue proprietà passarono all'ufficio del Cancelliere.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"scipio"
+],
+"file": "eras"
+},
+{
+"id": "l00197",
+"it": "La Repubblica vinse: R2-D2 fu salvato e la stazione distrutta, ma Grievous riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ruusan"
+],
+"file": "eras"
+},
+{
+"id": "l00198",
+"it": "La Repubblica scoprì che i Separatisti spiavano le sue trasmissioni da una base segreta, la stazione Skytop, su una luna del sistema Ruusan. Anakin, Ahsoka e una squadra di cloni la assaltarono, recuperarono R2-D2 e la distrussero; Grievous però fuggì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ruusan"
+],
+"file": "eras"
+},
+{
+"id": "l00199",
+"it": "Il testo non riporta l'esito; i relitti dello scontro restarono nel sistema per decenni.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ruusan"
+],
+"file": "eras"
+},
+{
+"id": "l00200",
+"it": "Nel sistema Ruusan, nell'Orlo Intermedio, si scontrarono navi repubblicane, tra cui un Venator e un Acclamator, e almeno una corazzata Lucrehulk separatista. Anni dopo i rottami della battaglia vennero ancora usati da cacciatori di taglie.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ruusan"
+],
+"file": "eras"
+},
+{
+"id": "l00201",
+"it": "La Repubblica riconquistò e occupò Umbara e il generale Pong Krell fu giustiziato per tradimento, ma l'invasione restò controversa e alimentò una resistenza partigiana.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"umbara"
+],
+"file": "eras"
+},
+{
+"id": "l00202",
+"it": "La campagna di Umbara fu vinta dalla Repubblica, ma divenne famosa per il tradimento del generale Jedi Pong Krell, che mandava a morire i suoi cloni sperando di diventare apprendista di Dooku. Krell fu scoperto e giustiziato dai cloni della 501ª.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"umbara"
+],
+"file": "eras"
+},
+{
+"id": "l00203",
+"it": "La Repubblica vinse: Rotta fu salvato e riportato su Tatooine e il piano dei Sith dietro il rapimento venne scoperto.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"teth"
+],
+"file": "eras"
+},
+{
+"id": "l00204",
+"it": "Una delle prime battaglie della guerra: i cloni di Anakin e Ahsoka assaltarono il monastero B'omarr su Teth per liberare Rotta, il figlioletto di Jabba the Hutt rapito dai Separatisti. Il piccolo fu riportato a Tatooine e la Repubblica ottenne il passaggio nei territori degli Hutt.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"teth"
+],
+"file": "eras"
+},
+{
+"id": "l00205",
+"it": "I separatisti danneggiarono gravemente la stazione, che dopo la guerra fu però riattivata dall'Impero Galattico.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"truwel"
+],
+"file": "eras"
+},
+{
+"id": "l00206",
+"it": "Negli ultimi giorni della guerra i Separatisti attaccarono la piattaforma difensiva orbitale repubblicana Sentinel Flare e la danneggiarono gravemente. Dopo la guerra l'Impero la rimise in funzione.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"truwel"
+],
+"file": "eras"
+},
+{
+"id": "l00207",
+"it": "L'arrivo dei rinforzi del Generale Grievous costrinse l'Ammiraglio Dorrun e la Repubblica alla ritirata.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"serolonis"
+],
+"file": "eras"
+},
+{
+"id": "l00208",
+"it": "Nel 19 BBY la flotta separatista invase Serolonis e la Repubblica mandò l'ammiraglio Dorrun: si combatté in orbita, nell'atmosfera e a terra. I Separatisti e il culto dell'Infinite Coil vinsero, ma la Zero Company recuperò dati preziosi sul culto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"serolonis"
+],
+"file": "eras"
+},
+{
+"id": "l00209",
+"it": "Kenobi uccise il Generale Grievous e la Repubblica liberò Utapau, evento considerato la fine simbolica delle Guerre dei Cloni.",
+"n": 2,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"utapau"
+],
+"file": "eras"
+},
+{
+"id": "l00210",
+"it": "L'ultima grande battaglia della guerra: Obi-Wan Kenobi trovò Grievous su Utapau e lo uccise, mentre i cloni di Cody liberavano il pianeta dai droidi. Durante la battaglia scattò l'Ordine 66 e Kenobi fu abbattuto dai suoi stessi uomini, salvandosi per miracolo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"utapau"
+],
+"file": "eras"
+},
+{
+"id": "l00211",
+"it": "Il tentativo di catturare il Conte Dooku fallì: il Sith fuggì dal pianeta con i pirati weequay di Hondo Ohnaka.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"vanqor"
+],
+"file": "eras"
+},
+{
+"id": "l00212",
+"it": "Nel 21 BBY la Repubblica tentò di catturare Dooku: Anakin si fece prendere prigioniero sulla sua nave e Obi-Wan lo liberò nel sistema Vanqor. I due affrontarono il conte, ma Dooku riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vanqor"
+],
+"file": "eras"
+},
+{
+"id": "l00213",
+"it": "La Repubblica mandò un'operazione per distruggere una base d'ascolto separatista su Vanqor. Quinlan Vos, che lavorava in segreto per Dooku, aveva fatto trapelare il piano, e i Separatisti evacuarono la base prima dell'arrivo dei Jedi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vanqor"
+],
+"file": "eras"
+},
+{
+"id": "l00214",
+"it": "Dopo perdite enormi, nell'ultimo anno di guerra la Repubblica rinunciò al pianeta e lo sottopose a un bombardamento orbitale che distrusse molte fabbriche e navi di entrambe le parti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"xorrn"
+],
+"file": "eras"
+},
+{
+"id": "l00215",
+"it": "Dopo l'inizio della guerra la Repubblica scoprì sotto la superficie di Xorrn fabbriche di droidi illegali costruite dai Geonosiani. Il pianeta divenne per anni un campo di battaglia, ma gli assalti non riuscirono a distruggerle.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"xorrn"
+],
+"file": "eras"
+},
+{
+"id": "l00216",
+"it": "La Repubblica distrusse le fabbriche di droidi e numerose navi separatiste, lasciando la superficie di Xorrn disseminata di relitti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"xorrn"
+],
+"file": "eras"
+},
+{
+"id": "l00217",
+"it": "Nel 19 BBY, dopo tanti assalti falliti contro le fabbriche sotterranee di Xorrn, la Repubblica decise che conquistare il pianeta non valeva altre perdite e lo fece bombardare dall'orbita.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"xorrn"
+],
+"file": "eras"
+},
+{
+"id": "l00218",
+"it": "La base separatista fu assediata e molti droidi da battaglia distrutti; i droidi al cortosis C-B3, sabotati, si rivelarono inefficaci.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"wrea"
+],
+"file": "eras"
+},
+{
+"id": "l00219",
+"it": "Durante l'assedio di una base separatista su Wrea furono impiegati droidi in cortosis C-B3, ma il loro progetto era stato sabotato e si rivelarono inutili: molti furono distrutti e lasciati sul pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"wrea"
+],
+"file": "eras"
+},
+{
+"id": "l00220",
+"it": "Fu una vittoria tattica separatista, con la flotta di Plo Koon distrutta, ma strategica per la Repubblica: Koon e alcuni cloni si salvarono e rivelarono l'esistenza della Malevolence.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"abregado"
+],
+"file": "eras"
+},
+{
+"id": "l00221",
+"it": "Nel 22 BBY la flotta del Maestro Plo Koon scoprì la nuova nave di Grievous, la Malevolence, e fu disattivata dal suo cannone ionico e distrutta. Plo Koon e pochi cloni si salvarono su una capsula, recuperati da Anakin e Ahsoka: la Repubblica scoprì così l'arma segreta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"abregado"
+],
+"file": "eras"
+},
+{
+"id": "l00222",
+"it": "La Repubblica ottenne una vittoria decisiva: la Malevolence fu distrutta, il centro medico salvato e Padmé Amidala liberata, anche se Grievous riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kaliida-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00223",
+"it": "Anakin Skywalker guidò l'attacco che distrusse la Malevolence, la nave di Grievous che aveva annientato varie flotte repubblicane con il suo cannone ionico. La battaglia salvò il centro medico di Kaliida Shoals e la senatrice Padmé Amidala.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kaliida-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00224",
+"it": "La Repubblica vinse, impedendo ai rinforzi separatisti di raggiungere Grievous.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kaliida-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00225",
+"it": "Mentre Grievous era impegnato vicino alla nebulosa Kaliida, la Maestra Luminara Unduli intercettò e fermò una flotta di rinforzi separatisti mandata in suo aiuto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kaliida-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00226",
+"it": "I separatisti vinsero: la Malevolence distrusse la task force repubblicana e uccise il maestro Ares Nune.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"phu"
+],
+"file": "eras"
+},
+{
+"id": "l00227",
+"it": "Nel 22 BBY, cercando la nave misteriosa che stava distruggendo le flotte repubblicane, una task force di tre Venator del Maestro Ares Nune finì nel sistema Phu. Fu distrutta dalla Malevolence di Grievous.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"phu"
+],
+"file": "eras"
+},
+{
+"id": "l00228",
+"it": "Asajj Ventress annientò tutti i soldati clone, ma non trovò il manufatto Jedi e ne seguì le tracce fino a Naboo.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"staggec"
+],
+"file": "eras"
+},
+{
+"id": "l00229",
+"it": "Palpatine, cioè Darth Sidious, rivelò a un gruppo di cloni la missione di Asajj Ventress sulla luna di Staggec, dove cercava un manufatto Jedi. I cloni le tesero un'imboscata nel tempio abbandonato, ma Ventress li uccise tutti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"staggec"
+],
+"file": "eras"
+},
+{
+"id": "l00230",
+"it": "Il manufatto Jedi conteso finì nelle mani del senatore Yarua.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"bursant"
+],
+"file": "eras"
+},
+{
+"id": "l00231",
+"it": "Nel 22 BBY su Bursant ci fu un'imboscata legata alla ricerca di un manufatto Jedi, che finì nelle mani della senatrice Yarua.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bursant"
+],
+"file": "eras"
+},
+{
+"id": "l00232",
+"it": "La Repubblica respinse i separatisti e Grievous fu costretto alla ritirata, ma Depa Billaba rimase gravemente ferita.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mygeeto"
+],
+"file": "eras"
+},
+{
+"id": "l00233",
+"it": "Grievous e il colonnello Coburn Sear guidavano una forza separatista su Mygeeto, mondo legato al Clan Bancario. La Repubblica, inizialmente in inferiorità, vinse; Sear morì e Grievous fuggì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mygeeto"
+],
+"file": "eras"
+},
+{
+"id": "l00234",
+"it": "Mygeeto fu conquistato per l'Impero Galattico, ma il Maestro Jedi Ki-Adi-Mundi fu ucciso dalle sue truppe durante l'Ordine 66.",
+"n": 2,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mygeeto"
+],
+"file": "eras"
+},
+{
+"id": "l00235",
+"it": "Ultimo atto della campagna triennale per Mygeeto, negli ultimi giorni della guerra. Durante la battaglia scattò l'Ordine 66 e il Maestro Ki-Adi-Mundi fu ucciso dai suoi cloni; il pianeta passò all'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mygeeto"
+],
+"file": "eras"
+},
+{
+"id": "l00236",
+"it": "La Repubblica, guidata da Quinlan Vos, conquistò Boz Pity eliminando le basi da cui i separatisti razziavano il suo territorio.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"boz-pity"
+],
+"file": "eras"
+},
+{
+"id": "l00237",
+"it": "Durante gli Assedi dell'Orlo Esterno la Repubblica assediò Boz Pity, da cui i Separatisti lanciavano incursioni devastanti. Fu uno degli assedi più duri della guerra e coinvolse capi e combattenti importanti di entrambe le parti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"boz-pity"
+],
+"file": "eras"
+},
+{
+"id": "l00238",
+"it": "La Repubblica liberò Kaller, ma la Maestra Depa Billaba fu uccisa con l'Ordine 66 e il suo Padawan Caleb Dume riuscì a fuggire.",
+"n": 2,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kaller"
+],
+"file": "eras"
+},
+{
+"id": "l00239",
+"it": "Kaller era caduto in mano ai Separatisti del generale Kleeve. La Maestra Depa Billaba lo liberò con il suo battaglione, ma con l'Ordine 66 i cloni la uccisero; il suo padawan Caleb Dume riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kaller"
+],
+"file": "eras"
+},
+{
+"id": "l00240",
+"it": "Vinse la Repubblica: Anaxes non cadde in mano separatista, l'ammiraglio Trench morì e la sua flotta fu distrutta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"anaxes"
+],
+"file": "eras"
+},
+{
+"id": "l00241",
+"it": "Nel 19 BBY l'ammiraglio Trench attaccò per mesi Anaxes, roccaforte repubblicana con cantieri fondamentali. La Repubblica resistette e Trench fu ucciso.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"anaxes"
+],
+"file": "eras"
+},
+{
+"id": "l00242",
+"it": "I separatisti sfondarono le linee repubblicane, ma lo spegnimento dei droidi ordinato da Darth Vader pose fine all'offensiva.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lokori"
+],
+"file": "eras"
+},
+{
+"id": "l00243",
+"it": "Su Lokori si combatté nel 19 BBY uno degli ultimi scontri tra Separatisti e Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lokori"
+],
+"file": "eras"
+},
+{
+"id": "l00244",
+"it": "La Repubblica sconfisse le forze droidi e conquistò Yerbana, ponendo fine alle sofferenze dei civili.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"yerbana"
+],
+"file": "eras"
+},
+{
+"id": "l00245",
+"it": "Durante gli Assedi dell'Orlo Esterno il 212° battaglione di Obi-Wan Kenobi e del comandante Cody combatté su Yerbana subendo perdite pesanti. La Repubblica conquistò infine il pianeta, che rimase danneggiato per anni.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"yerbana"
+],
+"file": "eras"
+},
+{
+"id": "l00246",
+"it": "Nel 19 BBY la Repubblica attaccò a ondate Serenno, il mondo natale di Dooku, durante la campagna nel settore D'Astan, ma non riuscì a conquistarlo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"serenno"
+],
+"file": "eras"
+},
+{
+"id": "l00247",
+"it": "La Repubblica ottenne una vittoria strategica: la flotta separatista fu distrutta e l'avanzata nell'Orlo Intermedio fermata, ma Grievous fuggì.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"bothawui"
+],
+"file": "eras"
+},
+{
+"id": "l00248",
+"it": "Battaglia chiave dell'inizio della guerra, combattuta vicino a Bothawui. La vittoria repubblicana fermò l'avanzata separatista nell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bothawui"
+],
+"file": "eras"
+},
+{
+"id": "l00249",
+"it": "Cercando R2-D2, Anakin e Ahsoka salirono sulla nave dello sciacallo Gha Nachkt e furono assaliti da due droidi sentinella IG-86. Li sconfissero, ma non trovarono R2-D2, anche se in realtà era a bordo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bothawui"
+],
+"file": "eras"
+},
+{
+"id": "l00250",
+"it": "Nel 22 BBY Anakin Skywalker e il capitano Rex combatterono su Arantara; Rex fu ferito e Anakin lo trasse in salvo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"arantara"
+],
+"file": "eras"
+},
+{
+"id": "l00251",
+"it": "La Repubblica voleva una base nell'Orlo Esterno: sulla luna Rugosa Yoda e tre cloni affrontarono le truppe di Asajj Ventress. Il loro coraggio convinse il re dei Toydariani, Katuunko, ad allearsi con la Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"rugosa"
+],
+"file": "eras"
+},
+{
+"id": "l00252",
+"it": "Una squadra di cloni disertori guidata da Heater, mandata dal comandante Wolffe, si infiltrò in un deposito d'armi separatista e lo fece saltare, dopo aver distrutto il droide stratega che lo comandava.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"melagawni"
+],
+"file": "eras"
+},
+{
+"id": "l00253",
+"it": "Nel 20 BBY a bordo dell'incrociatore di lusso Halcyon Anakin Skywalker affrontò in duello Asajj Ventress; nello scontro morì il senatore Zast Tri'vak.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"halcyon"
+],
+"file": "eras"
+},
+{
+"id": "l00254",
+"it": "Ascesa dell'Impero: la Grande Purga dei Jedi e le prime cellule ribelli",
+"n": 1,
+"chiavi": [
+"text"
+],
+"etichette": [],
+"dove": [],
+"file": "eras"
+},
+{
+"id": "l00255",
+"it": "Vittoria ribelle: i dati imperiali sugli Alpha Droid furono cancellati e le sonde Viper riprogrammate per aiutare i ribelli di Akiva.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"akiva"
+],
+"file": "eras"
+},
+{
+"id": "l00256",
+"it": "L'Alleanza Ribelle e la squadra di Kay Vess assaltarono l'avamposto imperiale Kassina, su Akiva, per cancellare i dati sui droidi sonda Viper Alpha e riprogrammarli in aiuto dei ribelli locali. L'Impero respinse l'attacco a caro prezzo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"akiva"
+],
+"file": "eras"
+},
+{
+"id": "l00257",
+"it": "Vittoria ribelle: ND-5 fu liberato, il Revelator distrutto e Sliro Barsha e Jaylen Vrax rimasero uccisi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"akiva"
+],
+"file": "eras"
+},
+{
+"id": "l00258",
+"it": "Nel 3 ABY la squadra di Kay Vess, con l'Alleanza e un sindacato criminale, attaccò l'astronave imperiale Revelator nel sistema di Akiva per liberare il droide ND-5. La nave fu distrutta e i ribelli vinsero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"akiva"
+],
+"file": "eras"
+},
+{
+"id": "l00259",
+"it": "Vittoria della Nuova Repubblica: Wedge Antilles fu liberato, Shale e Tashu catturati e Akiva divenne il primo mondo dell'Orlo Esterno a unirsi alla Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"akiva"
+],
+"file": "eras"
+},
+{
+"id": "l00260",
+"it": "Mesi dopo Endor la Nuova Repubblica combatté su Akiva contro l'Impero, che vi teneva un vertice segreto guidato dall'ammiraglia Rae Sloane. Wedge Antilles fu liberato, la generale Shale e il consigliere Tashu catturati, e Akiva entrò nella Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"akiva"
+],
+"file": "eras"
+},
+{
+"id": "l00261",
+"it": "Arkanis cadde in mano alla Nuova Repubblica dopo che il comandante Brendol Hux e suo figlio erano stati portati in salvo.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"arkanis"
+],
+"file": "eras"
+},
+{
+"id": "l00262",
+"it": "Nel 5 ABY, dopo Endor, la Nuova Repubblica assediò la roccaforte imperiale di Arkanis. Il comandante Brendol Hux e i cadetti della sua accademia furono fatti fuggire dalla flotta di Gallius Rax, e la Repubblica conquistò il pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"arkanis"
+],
+"file": "eras"
+},
+{
+"id": "l00263",
+"it": "I ribelli irruppero nell'ufficio del governatore Magé, che fu stordito e neutralizzato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"allst-prime"
+],
+"file": "eras"
+},
+{
+"id": "l00264",
+"it": "Tra il 2 e l'1 BBY la 61ª fanteria mobile ribelle del capitano Micha Evon combatté su Allst Prime contro le forze del governatore Magé. Durante lo scontro l'ufficiale Cait morì e Evon dovette prendere il suo posto a guidare gli X-wing.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"allst-prime"
+],
+"file": "eras"
+},
+{
+"id": "l00265",
+"it": "Dopo che l'Impero ebbe dismesso la prigione Accresker, questa fu lanciata contro il pianeta Tiferep Major e a bordo scoppiò uno scontro tra Darth Vader, i ribelli e la dottoressa Chelli Aphra. La prigione si schiantò sul pianeta e Aphra fu catturata da Cornelius Evazan.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tiferep-major"
+],
+"file": "eras"
+},
+{
+"id": "l00266",
+"it": "Vittoria della Nuova Repubblica: la Cittadella di Treinhaus fu ridotta in rovina e i dati in essa custoditi furono recuperati.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"argai-minor"
+],
+"file": "eras"
+},
+{
+"id": "l00267",
+"it": "Dopo Endor la Nuova Repubblica attaccò la Cittadella Treinhaus, base dei resti imperiali su Argai Minor, con truppe di terra e gli squadroni della generale Hera Syndulla. Dopo giorni di combattimenti e bombardamenti la cittadella fu distrutta e i repubblicani recuperarono informazioni dell'intelligence imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"argai-minor"
+],
+"file": "eras"
+},
+{
+"id": "l00268",
+"it": "Durante la guerra civile galattica su Andelm IV scoppiò una ribellione contro l'Impero, sostenuta da membri dell'Alleanza Ribelle.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"andelm"
+],
+"file": "eras"
+},
+{
+"id": "l00269",
+"it": "Nel 3 ABY la marina imperiale sconfisse una flotta ribelle nel sistema Altyr, nel settore Morshdine, distruggendo una nave capitale. La HoloNet la presentò come la prova della superiorità dell'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"altyr"
+],
+"file": "eras"
+},
+{
+"id": "l00270",
+"it": "Vittoria della Nuova Repubblica e dell'Insurrezione: Bespin fu liberato dal governo imperiale, ma il governatore Adelhard sfuggì alla cattura.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"bespin"
+],
+"file": "eras"
+},
+{
+"id": "l00271",
+"it": "Nel 5 ABY, durante il Blocco di Ferro del settore Anoat, Lobot e Lando Calrissian organizzarono con la Guardia Alata di Bespin una rivolta contro il governatore Ubrik Adelhard. Insieme alla rivolta dell'Anoat liberarono Cloud City dai resti imperiali, ma Adelhard riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bespin"
+],
+"file": "eras"
+},
+{
+"id": "l00272",
+"it": "Vittoria ribelle: Cawa City fu liberata dall'occupazione imperiale, ma entrambe le parti subirono pesanti perdite.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"sterdic"
+],
+"file": "eras"
+},
+{
+"id": "l00273",
+"it": "Diciassette giorni dopo Endor l'Alleanza combatté per liberare Sterdic IV dall'Impero ormai in frantumi. La battaglia di Cawa City si concluse con una vittoria ribelle.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sterdic"
+],
+"file": "eras"
+},
+{
+"id": "l00274",
+"it": "L'Impero riuscì a deviare la flotta repubblicana nella Nebulosa Ringali.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"chandrila"
+],
+"file": "eras"
+},
+{
+"id": "l00275",
+"it": "Lo Star Destroyer Overseer attaccò, in un campo di rottami vicino a Sissubo, la flotta che scortava il prototipo di corazzata Starhawk diretto a Chandrila. L'Impero riuscì a spingere le navi della Nuova Repubblica dentro la nebulosa Ringali.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"chandrila"
+],
+"file": "eras"
+},
+{
+"id": "l00276",
+"it": "Gli attentati orchestrati da Gallius Rax ferirono Mon Mothma e Kyrsta Agate e uccisero o ferirono molti altri capi della Nuova Repubblica, tra cui Hostis Ij.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"chandrila"
+],
+"file": "eras"
+},
+{
+"id": "l00277",
+"it": "Nel 5 ABY ex prigionieri della prigione di Ashmead's Lock, manipolati dall'Impero, attaccarono Hanna City su Chandrila durante la festa della Liberazione per uccidere i capi della Nuova Repubblica. Molti dirigenti furono uccisi o feriti, tra cui la cancelliera Mon Mothma.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"chandrila"
+],
+"file": "eras"
+},
+{
+"id": "l00278",
+"it": "Nel 5 ABY gli Accoliti dell'Oltre, su ordine del governatore Adelhard, attaccarono Chandrila, capitale della Nuova Repubblica, per assassinare la senatrice Leia Organa.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"chandrila"
+],
+"file": "eras"
+},
+{
+"id": "l00279",
+"it": "Su Blacktar Cyst la 61ª fanteria mobile ribelle combatté contro il 204° stormo di caccia imperiale. Nello scontro il soldato Pol Andrissus rimase sfigurato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"blacktar-cyst"
+],
+"file": "eras"
+},
+{
+"id": "l00280",
+"it": "Vittoria della Nuova Repubblica: l'accademia per assaltatori di Uyter fu conquistata e chiusa.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"uyter"
+],
+"file": "eras"
+},
+{
+"id": "l00281",
+"it": "Pochi mesi dopo Endor Impero e Nuova Repubblica si scontrarono a Central City, su Uyter, e l'accademia imperiale degli assaltatori fu distrutta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"uyter"
+],
+"file": "eras"
+},
+{
+"id": "l00282",
+"it": "I ribelli portarono a termine l'attacco, servito a coprire le spedizioni verso Crait; i dettagli dello scontro non sono documentati.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"calderos-station"
+],
+"file": "eras"
+},
+{
+"id": "l00283",
+"it": "Nel 3 BBY i ribelli attaccarono la stazione imperiale Calderos, punto di passaggio nello spazio profondo, per nascondere le spedizioni verso il loro avamposto su Crait.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"calderos-station"
+],
+"file": "eras"
+},
+{
+"id": "l00284",
+"it": "Vittoria imperiale; Darth Vader dovette però compiere un atterraggio di fortuna su Cianap.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cianap"
+],
+"file": "eras"
+},
+{
+"id": "l00285",
+"it": "Nei cieli di Cianap l'Alleanza Ribelle combatté contro l'Impero. Il TIE Advanced di Darth Vader fu danneggiato e il Sith dovette atterrare in emergenza sul pianeta; alla fine prevalsero gli imperiali.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cianap"
+],
+"file": "eras"
+},
+{
+"id": "l00286",
+"it": "Tra il 3 e il 4 ABY, su Brentaal IV, le ex ancelle di Padmé Dormé, Eirtaé, Saché e Rabé difesero un villaggio dall'esercito di droidi dello skakoano Jul Tambor, mentre cercavano la loro compagna Sabé. Tambor fuggì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"brentaal"
+],
+"file": "eras"
+},
+{
+"id": "l00287",
+"it": "Ingannato da Sabé, che gli aveva fatto credere che Darth Vader fosse a Kantiema, su Brentaal IV, Jul Tambor bombardò la città pur sapendo che vi si trovavano dei profughi skakoani. Il gesto rivelò ai suoi seguaci le sue vere ambizioni.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"brentaal"
+],
+"file": "eras"
+},
+{
+"id": "l00288",
+"it": "Vittoria della Nuova Repubblica: le navi di disturbo imperiali furono distrutte e le comunicazioni nel settore ripristinate.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"brentaal"
+],
+"file": "eras"
+},
+{
+"id": "l00289",
+"it": "L'Impero inviò navi di sorveglianza a disturbare le comunicazioni della Nuova Repubblica nel settore Bormea, poi sempre più forze, come preludio a un'invasione. La Nuova Repubblica distrusse le navi di disturbo e ristabilì le comunicazioni.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"brentaal"
+],
+"file": "eras"
+},
+{
+"id": "l00290",
+"it": "Secondo le voci, la Nuova Repubblica fece precipitare nell'oceano uno Star Destroyer imperiale.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"castilon"
+],
+"file": "eras"
+},
+{
+"id": "l00291",
+"it": "Secondo le voci delle cantine, nel 4 ABY sul pianeta oceanico Castilon si combatté una battaglia in cui la Nuova Repubblica fece precipitare in mare uno Star Destroyer imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"castilon"
+],
+"file": "eras"
+},
+{
+"id": "l00292",
+"it": "Vittoria ribelle: la Fabbrica d'Armi Alfa fu distrutta e Darth Vader, ritenuto responsabile, perse parte del suo potere.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cymoon"
+],
+"file": "eras"
+},
+{
+"id": "l00293",
+"it": "Poco dopo Yavin, Han Solo si presentò come emissario di Jabba per un affare d'armi alla Fabbrica d'Armi Alpha su Cymoon 1, con Luke e Leia come guardie del corpo. Una volta dentro, i ribelli distrussero la fabbrica, infliggendo un duro colpo all'esercito imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cymoon"
+],
+"file": "eras"
+},
+{
+"id": "l00294",
+"it": "Vittoria strategica ribelle: i piani della Morte Nera furono trasmessi alla flotta, ma Rogue One e gran parte delle forze impegnate andarono perdute.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"scarif"
+],
+"file": "eras"
+},
+{
+"id": "l00295",
+"it": "La prima grande battaglia della guerra civile galattica, nel 1 BBY. La squadra Rogue One di Jyn Erso si infiltrò nell'archivio imperiale di Scarif mentre la flotta ribelle attaccava lo scudo planetario: i piani della Morte Nera furono trasmessi all'Alleanza, ma quasi tutti i combattenti morirono e la Morte Nera distrusse la base.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"scarif"
+],
+"file": "eras"
+},
+{
+"id": "l00296",
+"it": "Gli scontri distrussero tutte le navi della flotta imperiale di Desevro tranne il Tormentor.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"desevro"
+],
+"file": "eras"
+},
+{
+"id": "l00297",
+"it": "Dopo Endor la flotta imperiale di Desevro, al comando del capitano Amos, combatté più volte contro la Nuova Repubblica. Le battaglie, giudicate inutili e sconsiderate, distrussero tutte le navi della flotta tranne il Tormentor.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"desevro"
+],
+"file": "eras"
+},
+{
+"id": "l00298",
+"it": "Vittoria imperiale: lo Squadrone Titan ottenne le coordinate del settore del Progetto Starhawk, ma lo Star Destroyer Tormentor andò perduto.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"desevro"
+],
+"file": "eras"
+},
+{
+"id": "l00299",
+"it": "L'Impero attaccò su due fronti un convoglio della Nuova Repubblica sopra Desevro: lo Star Destroyer Overseer della capitana Terisa Kerrill cercava le coordinate del Progetto Starhawk, e il Tormentor del capitano Amos attaccava dall'altro lato. Il convoglio fu distrutto, ma anche il Tormentor andò perduto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"desevro"
+],
+"file": "eras"
+},
+{
+"id": "l00300",
+"it": "Nel 19 BBY, dopo che Mace Windu aveva tentato di arrestare Palpatine, Anakin Skywalker, ormai Darth Vader, guidò la 501ª legione all'assalto del Tempio Jedi su Coruscant. Il Tempio fu messo a ferro e fuoco e quasi tutti i Jedi presenti, bambini compresi, furono uccisi: iniziava la Grande Purga Jedi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00301",
+"it": "Diversi cacciatori di taglie si radunarono nella taverna di BG-RT per uccidere il cyborg Beilert Valance, che li aveva derubati delle loro taglie. In realtà era stato Valance ad attirarli lì: cominciò la sparatoria e sopravvisse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00302",
+"it": "Vittoria ribelle: la statua dell'Imperatore fu colpita e la notizia si diffuse sull'HoloNet, al prezzo di due piloti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00303",
+"it": "Intorno al 3 ABY l'Alleanza attaccò Coruscant per danneggiare una statua dell'imperatore Palpatine, mentre lui e Vader erano distratti da un'anomalia nella Forza. Il colpo riuscì, ma Bryen Rowne e Freyta Smyth morirono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00304",
+"it": "Il colonnello Soran Keize del 204° stormo cercò di distruggere un archivio segreto sotto il distretto Verity di Coruscant, dove Palpatine aveva catalogato tutti i crimini commessi dagli imperiali. Keize fu ucciso e la missione fallì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00305",
+"it": "Tra il 2 BBY e il 3 ABY l'Alleanza e l'Impero si scontrarono a Distilon; vi combatterono anche Wedge Antilles e Derek Klivian.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"distilon"
+],
+"file": "eras"
+},
+{
+"id": "l00306",
+"it": "Vittoria di Luke Skywalker: l'incrociatore interdittore imperiale e i suoi caccia furono distrutti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"daalang"
+],
+"file": "eras"
+},
+{
+"id": "l00307",
+"it": "Nel sistema Daalang un incrociatore interdittore imperiale tirò fuori dall'iperspazio la nave di Luke Skywalker, la Desert Jewel. Luke sconfisse i TIE e sganciò una carica sismica che distrusse l'incrociatore.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"daalang"
+],
+"file": "eras"
+},
+{
+"id": "l00308",
+"it": "Vittoria imperiale: l'Alleanza perse molti rifornimenti e la caccia alla base ribelle si fece più serrata.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"derra"
+],
+"file": "eras"
+},
+{
+"id": "l00309",
+"it": "Dopo Yavin, mentre l'Impero cercava la nuova base ribelle, un convoglio dell'Alleanza fu teso in un agguato vicino a Derra, nella Regione di Espansione. I ribelli persero rifornimenti importanti e la caccia imperiale si intensificò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"derra"
+],
+"file": "eras"
+},
+{
+"id": "l00310",
+"it": "Vittoria decisiva ribelle: la seconda Morte Nera fu distrutta, Darth Sidious e Darth Vader morirono e l'Alleanza poté fondare la Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"endor"
+],
+"file": "eras"
+},
+{
+"id": "l00311",
+"it": "La battaglia decisiva della guerra civile galattica, nel 4 ABY. Mentre i ribelli distruggevano il generatore dello scudo su Endor e la flotta attaccava la seconda Morte Nera, Luke affrontava Vader e l'Imperatore: Anakin Skywalker si redense uccidendo Palpatine, e la stazione esplose.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"endor"
+],
+"file": "eras"
+},
+{
+"id": "l00312",
+"it": "I Pathfinder ribelli conquistarono l'avamposto e vi trovarono informazioni sui piani imperiali, scoprendo che la guerra non era ancora finita.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"endor"
+],
+"file": "eras"
+},
+{
+"id": "l00313",
+"it": "La mattina dopo la battaglia di Endor gli Esploratori di Han Solo assaltarono un avamposto di superstiti imperiali sulla luna boscosa, che speravano di contrattaccare, e lo conquistarono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"endor"
+],
+"file": "eras"
+},
+{
+"id": "l00314",
+"it": "Successo ribelle: Jyn Erso fu liberata dal campo di Wobani e condotta su Yavin 4, avviando la ricerca dei piani della Morte Nera.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"wobani"
+],
+"file": "eras"
+},
+{
+"id": "l00315",
+"it": "Nel 1 BBY l'Alleanza liberò Jyn Erso, figlia dello scienziato Galen Erso, da un convoglio di prigionieri imperiali su Wobani. Le serviva per ritrovare il padre, che stava costruendo la Morte Nera.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"wobani"
+],
+"file": "eras"
+},
+{
+"id": "l00316",
+"it": "L'Impero rase al suolo il complesso Tak-Beam con un bombardamento orbitale, uccidendo molti presenti, tra cui il ribelle Hendri Underholt.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"durkteel"
+],
+"file": "eras"
+},
+{
+"id": "l00317",
+"it": "Lo stesso giorno di Endor l'Impero mandò tre Star Destroyer su Durkteel per un sospetto incontro di ribelli vicino al centro industriale. Invece di arrestarli, bombardò dall'orbita il complesso Tak-Beam, facendo molte vittime.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"durkteel"
+],
+"file": "eras"
+},
+{
+"id": "l00318",
+"it": "Vittoria imperiale: lo Star Destroyer Dauntless lasciò Fondor con i satelliti per l'Operazione Cenere intatti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"fondor"
+],
+"file": "eras"
+},
+{
+"id": "l00319",
+"it": "Poco dopo Endor l'Alleanza attaccò una stazione dei cantieri di Fondor, da cui lo Star Destroyer Dauntless stava partendo con i satelliti dell'Operazione Cinder. L'Impero, con l'Inferno Squad, vinse e mise al sicuro i satelliti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"fondor"
+],
+"file": "eras"
+},
+{
+"id": "l00320",
+"it": "Poco prima della battaglia di Jakku la Nuova Repubblica combatté contro l'Impero nei cantieri navali di Fondor e vinse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"fondor"
+],
+"file": "eras"
+},
+{
+"id": "l00321",
+"it": "Vittoria ribelle: il convoglio di profughi alderaaniani fu salvato e il capitano Lindon Javes passò all'Alleanza.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"fostar-haven"
+],
+"file": "eras"
+},
+{
+"id": "l00322",
+"it": "I sopravvissuti di Alderaan si erano radunati nella stazione di Fostar Haven e l'Impero li attaccò. I ribelli vinsero e salvarono il convoglio di profughi; il comandante imperiale Lindon Javes passò all'Alleanza.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"fostar-haven"
+],
+"file": "eras"
+},
+{
+"id": "l00323",
+"it": "Vittoria della Nuova Repubblica: la postazione d'ascolto imperiale fu distrutta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"esseles"
+],
+"file": "eras"
+},
+{
+"id": "l00324",
+"it": "La Nuova Repubblica distrusse una base d'ascolto imperiale sopra Esseles, per attirare lo Star Destroyer Overseer e rallentare la caccia imperiale ai cantieri di Nadiri.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"esseles"
+],
+"file": "eras"
+},
+{
+"id": "l00325",
+"it": "Le divisioni ribelli respinsero l'attacco e il comandante Zahra dovette ritirarsi senza compiere la sua vendetta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"elessia"
+],
+"file": "eras"
+},
+{
+"id": "l00326",
+"it": "Nel 3 ABY la comandante imperiale Ellian Zahra intercettò la quarta e la settima divisione ribelle che cercavano di riunirsi dopo Hoth. L'Alleanza vinse a Elessia, le divisioni si riunirono e la flotta di Zahra si ritirò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"elessia"
+],
+"file": "eras"
+},
+{
+"id": "l00327",
+"it": "Nel 3 ABY, sopra Jekara, il Consiglio degli Hutt attaccò il Super Star Destroyer Executor di Vader per riprendersi Han Solo congelato nella carbonite. L'Impero vinse: il Consiglio fu sterminato e Jabba rimase l'unico capo del clan.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jekara"
+],
+"file": "eras"
+},
+{
+"id": "l00328",
+"it": "Dopo Hoth la task force imperiale Corrupter dell'ammiraglio Holtz attaccò più volte la base d'addestramento ribelle di Folor. Gli squadroni di Varth e Pash Cracken la difesero e l'Alleanza vinse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"commenor"
+],
+"file": "eras"
+},
+{
+"id": "l00329",
+"it": "Dopo Endor l'Impero colpì Commenor nell'ambito dell'Operazione Cinder, il piano postumo di Palpatine. La civiltà del pianeta fu rasa al suolo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"commenor"
+],
+"file": "eras"
+},
+{
+"id": "l00330",
+"it": "I ribelli fuggirono con il droide EG-86 e, riconciliatisi con Ketsu Onyo, lo consegnarono agli uomini di Bail Organa.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"garel"
+],
+"file": "eras"
+},
+{
+"id": "l00331",
+"it": "Nel 4 BBY Sabine Wren guidò una missione nello spazioporto di Garel City per recuperare il droide EG-86, conteso anche dalla cacciatrice di taglie Ketsu Onyo. Dopo lo scontro con gli assaltatori i ribelli e Onyo fuggirono con il droide.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"garel"
+],
+"file": "eras"
+},
+{
+"id": "l00332",
+"it": "La maggior parte della flotta ribelle sfuggì all'Impero, pur perdendo almeno una nave.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"garel"
+],
+"file": "eras"
+},
+{
+"id": "l00333",
+"it": "Nel 3 BBY l'Impero scoprì che la cellula Phoenix si trovava nello spazioporto di Garel City e l'agente Kallus e l'ammiraglio Konstantine la attaccarono. I ribelli dovettero ritirarsi dal pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"garel"
+],
+"file": "eras"
+},
+{
+"id": "l00334",
+"it": "Successo ribelle, che tuttavia non mostrò la piena forza dell'Alleanza.",
+"n": 2,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"garel",
+"ord-biniir"
+],
+"file": "eras"
+},
+{
+"id": "l00335",
+"it": "L'Alleanza lanciò un attacco di grande risonanza contro obiettivi imperiali su Garel. Fu un successo, anche se non mostrò ancora tutta la forza dei ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"garel"
+],
+"file": "eras"
+},
+{
+"id": "l00336",
+"it": "Vittoria imperiale: quasi tutti i ribelli furono uccisi e l'ammiraglio Verette fu catturato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ghost-moon"
+],
+"file": "eras"
+},
+{
+"id": "l00337",
+"it": "Dopo Yavin la Task Force 99 imperiale del sergente Kreel abbatté una navetta ribelle sulla vulcanica Ghost Moon. I superstiti tesero un'imboscata con cecchini, ma l'Impero vinse e catturò l'ammiraglio Verette.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ghost-moon"
+],
+"file": "eras"
+},
+{
+"id": "l00338",
+"it": "Nonostante l'agguato imperiale, la Nuova Repubblica conquistò Govneh Ridge, ma a prezzo di molti caduti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nag-ubdur"
+],
+"file": "eras"
+},
+{
+"id": "l00339",
+"it": "Su Nag Ubdur le truppe imperiali tesero un agguato ai soldati della Nuova Repubblica a Govneh Ridge. Nonostante le perdite, i repubblicani conquistarono la cresta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nag-ubdur"
+],
+"file": "eras"
+},
+{
+"id": "l00340",
+"it": "Il 204° Stormo inseguì la Hellion's Dare per giorni, decimandone le scorte; alla fine entrambe le navi rimasero gravemente danneggiate e immobilizzate.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"oridol-cluster"
+],
+"file": "eras"
+},
+{
+"id": "l00341",
+"it": "Il 204° stormo imperiale attaccò più volte la fregata della Nuova Repubblica Hellion's Dare nell'ammasso Oridol, fino a distruggerla.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"oridol-cluster"
+],
+"file": "eras"
+},
+{
+"id": "l00342",
+"it": "Il 204º Stormo caccia imperiale si rese responsabile di un massacro durante lo scontro.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"grumwall"
+],
+"file": "eras"
+},
+{
+"id": "l00343",
+"it": "Tra lo 0 e l'1 ABY il 204° stormo di caccia imperiale affrontò le forze ribelli vicino al sistema Grumwall e compì un massacro. Il generale Jan Dodonna ne scrisse poi un rapporto, annotato in seguito dalla disertrice Yrica Quell.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"grumwall"
+],
+"file": "eras"
+},
+{
+"id": "l00344",
+"it": "L'Impero colpì le linee di rifornimento repubblicane su Gorse per distogliere la Flotta di Difesa dai cantieri di Nadiri.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"gorse"
+],
+"file": "eras"
+},
+{
+"id": "l00345",
+"it": "Per ordine dell'ammiraglia Rae Sloane un gruppo di battaglia imperiale colpì le linee di rifornimento della Nuova Repubblica a Gorse, per allontanare la flotta di difesa dai cantieri di Nadiri e poter attaccare il Progetto Starhawk.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"gorse"
+],
+"file": "eras"
+},
+{
+"id": "l00346",
+"it": "Vittoria tattica imperiale con la distruzione dello Starhawk, ma vittoria strategica repubblicana: gli ingegneri del progetto si salvarono e la flotta imperiale subì gravi perdite.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"galitan"
+],
+"file": "eras"
+},
+{
+"id": "l00347",
+"it": "Grande battaglia nella nebulosa Ringali, vicino alla luna Galitan: lo Star Destroyer Overseer e i rinforzi dell'ammiraglia Sloane attaccarono la corazzata Starhawk e la flotta di Nadiri. La Starhawk fu distrutta, ma la Nuova Repubblica ottenne comunque una vittoria strategica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"galitan"
+],
+"file": "eras"
+},
+{
+"id": "l00348",
+"it": "Vittoria tattica imperiale: la Base Echo fu distrutta, ma il grosso dei ribelli riuscì a evacuare e Vader non catturò Luke Skywalker.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hoth"
+],
+"file": "eras"
+},
+{
+"id": "l00349",
+"it": "Nel 3 ABY Darth Vader guidò l'invasione del pianeta ghiacciato Hoth per distruggere la Base Eco e catturare Luke Skywalker. I camminatori AT-AT sfondarono le difese e la base fu distrutta; i ribelli riuscirono a evacuare, ma dovettero disperdersi. Fu la peggiore sconfitta sul campo dell'Alleanza.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hoth"
+],
+"file": "eras"
+},
+{
+"id": "l00350",
+"it": "L'Alleanza bombardò la base imperiale di Imdaar, approfittando dell'Impero indebolito dalla perdita della Morte Nera.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"imdaar"
+],
+"file": "eras"
+},
+{
+"id": "l00351",
+"it": "Nel 0 ABY, dopo la distruzione della Morte Nera, i ribelli bombardarono una base di rifornimento imperiale su Imdaar. Fu uno degli oltre dodici attacchi con cui l'Alleanza cercò di approfittare dell'Impero ferito.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"imdaar"
+],
+"file": "eras"
+},
+{
+"id": "l00352",
+"it": "Un TIE e un X-wing furono distrutti; i ribelli fuggirono come voleva l'Impero, che li attirò così nella trappola di Endor.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hudalla"
+],
+"file": "eras"
+},
+{
+"id": "l00353",
+"it": "Poco prima di Endor lo squadrone Corona sorvegliò per giorni una riunione della marina imperiale nel sistema Hudalla. Quattro intercettori TIE li scovarono: i ribelli ottennero informazioni sulla flotta, ma l'Impero ne approfittò per preparare la trappola di Endor.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hudalla"
+],
+"file": "eras"
+},
+{
+"id": "l00354",
+"it": "La Nuova Repubblica distrusse la prigione segreta dell'ISB e i complessi civili della luna; l'agente Romwell Krass Junior perse la famiglia e fuggì a stento.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hyborea"
+],
+"file": "eras"
+},
+{
+"id": "l00355",
+"it": "Un mese prima della liberazione di Kashyyyk la Nuova Repubblica attaccò la luna di Hyborea, in mano imperiale, distruggendo la prigione segreta dell'ISB e i complessi civili.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hyborea"
+],
+"file": "eras"
+},
+{
+"id": "l00356",
+"it": "I ribelli presero i rifornimenti, ma persero un uomo catturato e l'Impero scoprì la loro base, costringendoli a evacuarla.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"imvur"
+],
+"file": "eras"
+},
+{
+"id": "l00357",
+"it": "Tra il 4 e il 3 BBY la cellula ribelle di Ryden fece irruzione nella base imperiale di Imvur per rubare rifornimenti. I ribelli fuggirono con il bottino, ma l'Impero scoprì dove si trovavano.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"imvur"
+],
+"file": "eras"
+},
+{
+"id": "l00358",
+"it": "Vittoria ribelle: i due AT-AT di Viggen furono messi fuori combattimento e la base fu evacuata e poi distrutta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"imvur"
+],
+"file": "eras"
+},
+{
+"id": "l00359",
+"it": "Tra il 4 e il 3 BBY l'Impero attaccò la base ribelle di Imvur per vendicare un'incursione precedente. L'assalto fu fermato da tre carri leggeri e dalla navetta Phantom; i ribelli evacuarono e distrussero la base.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"imvur"
+],
+"file": "eras"
+},
+{
+"id": "l00360",
+"it": "L'Inferno Squad imperiale prese parte all'incursione di Ja-bess, conclusa con una vittoria dell'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ja-bess"
+],
+"file": "eras"
+},
+{
+"id": "l00361",
+"it": "Dopo Yavin si combatté uno scontro su Hradreek, nell'Orlo Esterno, durante il quale furono distrutte le spade laser di Darth Atrius.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hradreek"
+],
+"file": "eras"
+},
+{
+"id": "l00362",
+"it": "Vittoria ribelle: Luke, Leia e Han lasciarono Hubin e il clan Markona si unì all'Alleanza, ma Thane Markona perse la vita.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"dene-gois-cluster"
+],
+"file": "eras"
+},
+{
+"id": "l00363",
+"it": "Sulla luna Hubin ribelli e Impero si scontrarono. Han, Luke e Leia riuscirono a fuggire e il clan Markona si unì all'Alleanza, ma Thane Markona morì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dene-gois-cluster"
+],
+"file": "eras"
+},
+{
+"id": "l00364",
+"it": "L'esito non è documentato; l'obiettivo era recuperare la Volt Cobra.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"novka"
+],
+"file": "eras"
+},
+{
+"id": "l00365",
+"it": "Leia, Luke, Han e Tula Markona attaccarono un deposito imperiale di veicoli sequestrati su Novka per recuperare la Volt Cobra, l'astronave di Sana Starros. Il deposito fu danneggiato e la nave recuperata.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"novka"
+],
+"file": "eras"
+},
+{
+"id": "l00366",
+"it": "Tra il 3 e il 4 ABY gli assaltatori del capitano imperiale Cerasus Ehllo attaccarono la casa degli Starros su Hosnian Prime per riprendersi la moglie Aryssha, andata lì a partorire. Lei fu portata via, mentre Sana Starros e i suoi parenti fuggirono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "eras"
+},
+{
+"id": "l00367",
+"it": "Vittoria ribelle: l'attacco imperiale ai Mondi del Nucleo fu respinto, ma l'Accordance andò perduta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "eras"
+},
+{
+"id": "l00368",
+"it": "Mentre si combatteva a Endor, un'armata imperiale tentò un attacco a sorpresa ai Mondi del Nucleo ai confini del sistema Hosnian. Gli incrociatori ribelli Accordance e Temperance la respinsero; l'Accordance andò perduta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "eras"
+},
+{
+"id": "l00369",
+"it": "Vittoria ribelle: il generale Sorin fu ucciso e il villaggio di Haven si salvò.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ison"
+],
+"file": "eras"
+},
+{
+"id": "l00370",
+"it": "Sul pianeta Ison il generale imperiale Sorin si scontrò con una squadra di ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ison"
+],
+"file": "eras"
+},
+{
+"id": "l00371",
+"it": "Vittoria decisiva della Nuova Repubblica: Gallius Rax morì, la detonazione del nucleo di Jakku fu sventata e la guerra civile galattica si chiuse con la Concordanza Galattica, segnando la caduta dell'Impero.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"jakku"
+],
+"file": "eras"
+},
+{
+"id": "l00372",
+"it": "L'ultima grande battaglia della guerra civile galattica, nel 5 ABY: il consigliere Gallius Rax concentrò le forze imperiali superstiti su Jakku e la Nuova Repubblica le attaccò in superficie e in orbita. Rax fu ucciso, fu impedita la detonazione del nucleo del pianeta e lo Star Destroyer Ravager precipitò nel deserto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jakku"
+],
+"file": "eras"
+},
+{
+"id": "l00373",
+"it": "Un infiltrato ribelle fece esplodere una bomba nei cantieri di Kuat. Nell'esplosione morirono i genitori di Gideon Hask, che rimase orfano a dieci anni.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kuat"
+],
+"file": "eras"
+},
+{
+"id": "l00374",
+"it": "L'Alleanza colpì i cantieri navali di Kuat, sfruttando la debolezza dell'Impero dopo la perdita della Morte Nera.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kuat"
+],
+"file": "eras"
+},
+{
+"id": "l00375",
+"it": "Nel 0 ABY, dopo la distruzione della Morte Nera, l'Alleanza bombardò i cantieri di Kuat. L'ammiraglio Ackbar lo ricordò come esempio delle azioni ribelli dopo Yavin.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kuat"
+],
+"file": "eras"
+},
+{
+"id": "l00376",
+"it": "Vittoria della Nuova Repubblica: Moff Pollus Maksim si arrese, diciassette Star Destroyer furono catturati e Rae Sloane propose colloqui di pace.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kuat"
+],
+"file": "eras"
+},
+{
+"id": "l00377",
+"it": "Nei mesi dopo Endor la Nuova Repubblica combatté per settimane contro l'Impero per i cantieri della Kuat Drive Yards, in orbita attorno a Kuat, e inflisse pesanti perdite ai difensori. La conquista dei cantieri tolse all'Impero una fonte vitale di navi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kuat"
+],
+"file": "eras"
+},
+{
+"id": "l00378",
+"it": "Nel 19 BBY la Repubblica e i Wookiee difesero Kashyyyk dall'offensiva separatista, una delle ultime battaglie delle Guerre dei Cloni. Con l'Ordine 66 i cloni si rivoltarono contro i Jedi, Yoda fuggì e l'Impero iniziò l'occupazione del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00379",
+"it": "L'Impero conquistò Kashyyyk dopo un assedio e ridusse in schiavitù molti Wookiee.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00380",
+"it": "Subito dopo le Guerre dei Cloni l'Impero conquistò Kashyyyk con un assedio. I cloni, che avevano combattuto al fianco dei Wookiee, si rivoltarono contro di loro, e per ordine di Palpatine i Wookiee furono ridotti in schiavitù.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00381",
+"it": "Il comandante wookiee Choyyssyk fu catturato e rinchiuso nella raffineria imperiale, da cui fu liberato mesi dopo.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00382",
+"it": "Intorno al 14 BBY la resistenza wookiee attaccò un avamposto imperiale su Kashyyyk. Il comandante Choyyssyk fu catturato e rinchiuso nella raffineria imperiale, finché Cal Kestis e i Partigiani di Saw Gerrera non lo liberarono mesi dopo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00383",
+"it": "I Wookiee prigionieri della raffineria furono liberati, ma l'arrivo dei rinforzi imperiali costrinse i Partigiani a lasciare Kashyyyk.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00384",
+"it": "Nel 14 BBY Cal Kestis e l'equipaggio della Mantis, con i Partigiani di Saw Gerrera, cercarono il capo Tarfful, colpirono le linee di rifornimento imperiali e liberarono i Wookiee prigionieri della raffineria imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00385",
+"it": "Vittoria della Nuova Repubblica: i Wookiee e il loro pianeta natale furono liberati dal dominio imperiale.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00386",
+"it": "La Nuova Repubblica combatté contro il territorio imperiale G5-623, una fazione separatasi dall'Impero, per liberare Kashyyyk. La vittoria pose fine all'occupazione e i Wookiee furono liberati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00387",
+"it": "Nel 19 BBY esplose una bomba nella Città Santa di Jedha durante una processione di lutto per l'Ordine Jedi appena distrutto dall'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00388",
+"it": "Durante la Grande Purga Jedi l'Impero attaccò l'Archivio costruito da Cere Junda su Jedha, dopo il tradimento di Bode Akuna. Gran parte di ciò che restava degli archivi Jedi fu distrutto, ma l'Inquisitorio non trovò la rete del Sentiero Nascosto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00389",
+"it": "Prima della battaglia su Jedha si combatté nella città santa di Jedha City.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00390",
+"it": "I Partigiani sottrassero i cristalli kyber al convoglio imperiale e catturarono Jyn Erso, Cassian Andor e i due Guardiani dei Whills.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00391",
+"it": "Nel 1 BBY i Partigiani di Saw Gerrera attaccarono a Jedha City un convoglio imperiale carico di cristalli kyber. Cassian Andor, Jyn Erso, K-2SO, Chirrut Îmwe e Baze Malbus rimasero coinvolti; i Partigiani si presero i cristalli e catturarono i ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00392",
+"it": "Vittoria ribelle: le operazioni minerarie imperiali su Jedha furono sventate.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00393",
+"it": "Durante la guerra civile galattica, ribelli guidati da Leia Organa combatterono sulla luna sacra di Jedha mentre cercavano di contattare i Partigiani superstiti di Saw Gerrera.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jedha"
+],
+"file": "eras"
+},
+{
+"id": "l00394",
+"it": "La Hellion's Dare fuggì nell'iperspazio, ma l'Impero catturò un A-wing e ne usò i registri per seguirne le tracce.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"jiruus"
+],
+"file": "eras"
+},
+{
+"id": "l00395",
+"it": "Nelle settimane dopo Endor, caccia TIE attaccarono la fregata Hellion's Dare in orbita sopra Jiruus. Gli squadroni Riot e Hound la difesero prima di fuggire nell'iperspazio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jiruus"
+],
+"file": "eras"
+},
+{
+"id": "l00396",
+"it": "Vittoria imperiale: la corvetta della Nuova Repubblica fu distrutta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"jendorn"
+],
+"file": "eras"
+},
+{
+"id": "l00397",
+"it": "Nel sistema Jendorn i TIE del 204° stormo distrussero una corvetta della Nuova Repubblica scortata da X-wing. Grazie a un fenomeno elettromagnetico del sistema, le immagini della battaglia rimasero impresse nelle nubi di polvere.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jendorn"
+],
+"file": "eras"
+},
+{
+"id": "l00398",
+"it": "Luke Skywalker abbatté due caccia TIE e permise alla nave kupohana di fuggire, ritirandosi poi prima dell'arrivo di altri caccia.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"llanic"
+],
+"file": "eras"
+},
+{
+"id": "l00399",
+"it": "Settimane dopo Yavin, Luke Skywalker attaccò le forze imperiali che sopra Llanic stavano assalendo un'astronave kupohana. Alla fine entrambe le navi riuscirono a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"llanic"
+],
+"file": "eras"
+},
+{
+"id": "l00400",
+"it": "Vittoria imperiale: l'Ottava Divisione ribelle fu completamente distrutta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "eras"
+},
+{
+"id": "l00401",
+"it": "Subito dopo Hoth la comandante Ellian Zahra individuò le divisioni disperse della flotta ribelle. Vicino a Malastare l'ottava divisione fu bloccata da un interdittore e completamente distrutta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "eras"
+},
+{
+"id": "l00402",
+"it": "Vittoria ribelle: l'Impero perse la stazione di comunicazione e lo scudo planetario, e con essi il controllo di Malastare.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "eras"
+},
+{
+"id": "l00403",
+"it": "Dopo Endor il sedicente Gran Moff Valco Pandion abbandonò la stazione di comunicazione imperiale su Malastare. L'Alleanza approfittò della ritirata e vinse la battaglia per il pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "eras"
+},
+{
+"id": "l00404",
+"it": "Un anno dopo la nascita dell'Impero, Vader arrivò su Mon Cala per scoprire se un Jedi consigliava il re Lee-Char. I negoziati fallirono e scoppiò la battaglia: i Mon Calamari distrussero la loro stessa Dac City annientando gran parte delle truppe imperiali.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00405",
+"it": "Nel 18 BBY, dopo la battaglia di Dac City, i sottomarini mon calamari del comandante Gial Ackbar attaccarono la base volante del colonnello imperiale Bergon nell'emisfero nord. La base fu distrutta e Bergon morì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00406",
+"it": "Durante l'invasione imperiale di Mon Cala il re Lee-Char affidò all'ammiraglio Raddus la difesa delle regioni polari meridionali. Quando l'Impero iniziò a bombardarle, Raddus fece decollare tutti gli incrociatori, che forzarono il blocco e fuggirono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00407",
+"it": "Vittoria ribelle: la flotta mercantile di Mon Cala forzò il blocco imperiale e passò all'Alleanza.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00408",
+"it": "Nel 1 ABY i Mon Calamari si sollevarono contro l'occupazione imperiale, mentre Leia e gli eroi di Yavin cercavano di portare la flotta mercantile di Mon Cala nell'Alleanza. La flotta si unì ai ribelli forzando il blocco imperiale, ma il re Lee-Char fu ucciso.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00409",
+"it": "Gli attacchi imperiali contribuirono ad allontanare la Flotta di Difesa della Nuova Repubblica dai cantieri di Nadiri.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00410",
+"it": "L'ammiraglia Rae Sloane lanciò una serie di attacchi lampo nell'orbita di Mon Cala per attirare lontano dai cantieri di Nadiri la flotta della Nuova Repubblica e colpire il Progetto Starhawk. L'inganno riuscì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mon-cala"
+],
+"file": "eras"
+},
+{
+"id": "l00411",
+"it": "Vittoria tattica imperiale: l'Alleanza perse oltre metà degli incrociatori, quasi tutti i caccia e molti comandanti, ma i superstiti riuscirono a fuggire.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mako-ta"
+],
+"file": "eras"
+},
+{
+"id": "l00412",
+"it": "Nel 1 ABY la spia Trios rivelò a Vader la posizione dei cantieri spaziali ribelli di Mako-Ta e lo Squadrone della Morte li attaccò. L'Alleanza perse oltre metà dei suoi incrociatori e molti membri dell'alto comando.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mako-ta"
+],
+"file": "eras"
+},
+{
+"id": "l00413",
+"it": "Prima di Endor il 204° stormo imperiale bombardò Mek'tradi per stanare una cellula ribelle, facendo una strage. La tenente Yrica Quell, che vi aveva partecipato, ne rimase sconvolta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mek-tradi"
+],
+"file": "eras"
+},
+{
+"id": "l00414",
+"it": "Nessun vincitore: i due schieramenti decisero di sospendere i combattimenti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mordal"
+],
+"file": "eras"
+},
+{
+"id": "l00415",
+"it": "Nel 4 ABY imperiali e ribelli si combatterono nella città di Maborn, su Mordal, ciascuno da un lato della città. La famiglia Ballast rimase intrappolata in mezzo e i genitori furono feriti cercando di salvare la figlia; lo scontro finì in parità.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mordal"
+],
+"file": "eras"
+},
+{
+"id": "l00416",
+"it": "L'avamposto della Nuova Repubblica su Mon Gazza fu distrutto.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mon-gazza"
+],
+"file": "eras"
+},
+{
+"id": "l00417",
+"it": "Nel 5 ABY il 204° stormo imperiale attaccò e distrusse l'avamposto della Nuova Repubblica sul pianeta Mon Gazza.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mon-gazza"
+],
+"file": "eras"
+},
+{
+"id": "l00418",
+"it": "L'Alleanza lanciò un attacco di grande risonanza contro obiettivi imperiali su Ord Biniir. Fu un successo, anche se non mostrò ancora tutta la forza dei ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ord-biniir"
+],
+"file": "eras"
+},
+{
+"id": "l00419",
+"it": "L'Impero respinse i ribelli, che subirono gravi perdite, e mantenne il controllo di Nevarro fino alla fine della guerra.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00420",
+"it": "Entro il 5 ABY le forze ribelli sbarcarono su Nevarro e marciarono verso la città, che si trovava in un terreno senza ripari. Subirono perdite pesanti e l'Impero mantenne il controllo del pianeta fino alla fine della guerra.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00421",
+"it": "L'Impero distrusse le navi attraccate, uccise gli abitanti della stazione e se ne impadronì del carico.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"parozha"
+],
+"file": "eras"
+},
+{
+"id": "l00422",
+"it": "Intorno al 5 ABY gli squadroni del 204° stormo imperiale attaccarono la stazione di rifornimento di Parozha VII, passata alla Nuova Repubblica: distrussero le navi attraccate e squarciarono le stive, uccidendo gli abitanti e impadronendosi del carico.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"parozha"
+],
+"file": "eras"
+},
+{
+"id": "l00423",
+"it": "L'Impero colpì le linee di rifornimento repubblicane su Onderon per distogliere la Flotta di Difesa dai cantieri di Nadiri.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"onderon"
+],
+"file": "eras"
+},
+{
+"id": "l00424",
+"it": "Per ordine dell'ammiraglia Rae Sloane un gruppo di battaglia imperiale colpì Onderon, sulle linee di rifornimento della Nuova Repubblica, per allontanarne la flotta dai cantieri di Nadiri e colpire il Progetto Starhawk.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"onderon"
+],
+"file": "eras"
+},
+{
+"id": "l00425",
+"it": "Vittoria imperiale: i motori e l'iperguida della corazzata Starhawk furono danneggiati.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nadiri"
+],
+"file": "eras"
+},
+{
+"id": "l00426",
+"it": "Nel 4 ABY lo Star Destroyer Overseer attaccò i cantieri di Nadiri, quartier generale del Progetto Starhawk, dove la Nuova Repubblica stava costruendo la sua nuova corazzata. Il prototipo Starhawk subì danni ai motori e all'iperguida.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nadiri"
+],
+"file": "eras"
+},
+{
+"id": "l00427",
+"it": "Tra il 2 BBY e il 3 ABY l'Alleanza e l'Impero si scontrarono a Perimako Major; vi combatterono anche Wedge Antilles e Derek Klivian.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"perimako-major"
+],
+"file": "eras"
+},
+{
+"id": "l00428",
+"it": "Su Portocari si combatté una battaglia tra l'Impero e l'Alleanza Ribelle.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"portocari"
+],
+"file": "eras"
+},
+{
+"id": "l00429",
+"it": "Dopo Endor la Nuova Repubblica liberò il pianeta Rekkana dal controllo imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"rekkana"
+],
+"file": "eras"
+},
+{
+"id": "l00430",
+"it": "La Nuova Repubblica attaccò il deposito, ma l'Overseer approfittò del caos per sottrarre il baradio necessario a distruggere lo Starhawk.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"remitik"
+],
+"file": "eras"
+},
+{
+"id": "l00431",
+"it": "La Nuova Repubblica attaccò il deposito di munizioni imperiale del sistema Remitik. Lo Star Destroyer Overseer partecipò alla difesa e ne approfittò per rubare il baradium del deposito; quasi tutti gli attaccanti furono distrutti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"remitik"
+],
+"file": "eras"
+},
+{
+"id": "l00432",
+"it": "L'Impero distrusse la base ribelle, dove anni dopo non restava alcuna forma di vita.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"polis-massa"
+],
+"file": "eras"
+},
+{
+"id": "l00433",
+"it": "Anni prima del 3 ABY l'Impero scoprì una base ribelle sul planetoide Polis Massa, nell'Orlo Esterno, e la bombardò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"polis-massa"
+],
+"file": "eras"
+},
+{
+"id": "l00434",
+"it": "Nel 3 ABY Darth Vader andò su Polis Massa per capire come era morta Padmé Amidala e si scontrò con gli Amidaliani, i fedeli della defunta regina. Le loro forze furono annientate: un centinaio di morti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"polis-massa"
+],
+"file": "eras"
+},
+{
+"id": "l00435",
+"it": "Un incrociatore mon calamari della Nuova Repubblica, costretto alla fuga con l'iperguida danneggiata, precipitò su Polaar.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"polaar"
+],
+"file": "eras"
+},
+{
+"id": "l00436",
+"it": "Intorno al 5 ABY, in uno degli ultimi scontri della guerra, un incrociatore mon calamari della Nuova Repubblica fu costretto alla fuga vicino a Polaar. Con l'iperguida danneggiata uscì dall'iperspazio troppo vicino al pianeta e vi si schiantò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"polaar"
+],
+"file": "eras"
+},
+{
+"id": "l00437",
+"it": "Vittoria ribelle: gran parte del convoglio fu distrutta e il commodoro Freylon rimase ucciso.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ponolapo"
+],
+"file": "eras"
+},
+{
+"id": "l00438",
+"it": "Tra il 3 e il 4 ABY una piccola flotta ribelle tese un agguato a un convoglio imperiale scortato dallo Star Destroyer Steadfast vicino a Ponolapo. Gran parte del convoglio fu distrutta e il commodoro Freylon fu ucciso.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ponolapo"
+],
+"file": "eras"
+},
+{
+"id": "l00439",
+"it": "Vittoria ribelle: i cloni e gli Spettri distrussero o catturarono gli AT-AT di Kallus, e Rex si unì ai ribelli.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"seelos"
+],
+"file": "eras"
+},
+{
+"id": "l00440",
+"it": "Nel 4 BBY l'Impero attaccò su Seelos i ribelli e i vecchi cloni Rex, Wolffe e Gregor. La cellula Phoenix sconfisse gli imperiali e fuggì, e il capitano Rex si unì allo squadrone Phoenix.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"seelos"
+],
+"file": "eras"
+},
+{
+"id": "l00441",
+"it": "Vittoria della Nuova Repubblica: liberando tre rancor, alcuni schiavi ribaltarono lo scontro e la miniera fu liberata.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"sevarcos"
+],
+"file": "eras"
+},
+{
+"id": "l00442",
+"it": "Mesi dopo Endor la Nuova Repubblica attaccò una miniera di spezia imperiale su Sevarcos. L'Impero stava vincendo quando tre schiavi liberarono i rancor tenuti prigionieri: le bestie travolsero gli imperiali e gli schiavi furono liberati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sevarcos"
+],
+"file": "eras"
+},
+{
+"id": "l00443",
+"it": "Nel 3 ABY un militante della resistenza sullustana sabotò l'impianto minerario di Inyusu Tor infilando in una tubatura stracci imbevuti di sostanze chimiche: gli estrattori si bloccarono e i separatori magnetici finirono nella lava.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sullust"
+],
+"file": "eras"
+},
+{
+"id": "l00444",
+"it": "Vittoria ribelle: parte di Sullust fu liberata, ma la perdita della Thunderstrike costrinse ad abbandonare l'Operazione Ringbreaker.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"sullust"
+],
+"file": "eras"
+},
+{
+"id": "l00445",
+"it": "Nel 3 ABY, nell'ambito dell'Operazione Ringbreaker, la Twilight Company ribelle attaccò l'impianto minerario di Inyusu Tor sul vulcanico Sullust. Una parte del pianeta fu liberata, ma l'operazione fu poi sospesa.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sullust"
+],
+"file": "eras"
+},
+{
+"id": "l00446",
+"it": "Vittoria della Nuova Repubblica, che dopo mesi di combattimenti strappò Sullust all'Impero.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"sullust"
+],
+"file": "eras"
+},
+{
+"id": "l00447",
+"it": "Dopo mesi di combattimenti seguiti a Endor, la Nuova Repubblica liberò Sullust dall'Impero. Ackbar e Mon Mothma accompagnarono il consigliere Sian Tevv alla cerimonia d'insediamento.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sullust"
+],
+"file": "eras"
+},
+{
+"id": "l00448",
+"it": "Durante o dopo il 1 BBY si combatté una battaglia sulla luna Shard, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"shard"
+],
+"file": "eras"
+},
+{
+"id": "l00449",
+"it": "Luke Skywalker eliminò tutte le forze imperiali presenti nel tempio.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"devaron"
+],
+"file": "eras"
+},
+{
+"id": "l00450",
+"it": "Nel tempio Jedi di Eedit, su Devaron, Luke Skywalker si scontrò con le forze imperiali: fu il suo primo vero duello con la spada laser.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"devaron"
+],
+"file": "eras"
+},
+{
+"id": "l00451",
+"it": "Nel 5 ABY gli Accoliti dell'Oltre attaccarono un avamposto della Nuova Repubblica su Devaron. Durante l'assalto l'accolito Remi tentò di uccidere l'ex amante Kiza per riprendersi la spada laser, ma fu lei a ucciderlo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"devaron"
+],
+"file": "eras"
+},
+{
+"id": "l00452",
+"it": "Vittoria ribelle: il blocco fu spezzato e le basi imperiali distrutte, anche se C-3PO rimase prigioniero dell'Impero.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tureen"
+],
+"file": "eras"
+},
+{
+"id": "l00453",
+"it": "Dopo Yavin l'Impero scoprì che Tureen VII aiutava i ribelli, lo circondò con un blocco e mise basi sulle sue due lune. Dopo tre tentativi falliti l'Alleanza riuscì a portare aiuti e a distruggere le basi lunari.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tureen"
+],
+"file": "eras"
+},
+{
+"id": "l00454",
+"it": "Vittoria dell'Alleanza Ribelle: la torre trasmittente di Crucival cadde e il superstite Hazram Namir si unì alla Twilight Company.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"crucival"
+],
+"file": "eras"
+},
+{
+"id": "l00455",
+"it": "Su Crucival l'Impero armò i civili per difendere la torre di trasmissione, poi li abbandonò e si rifugiò sotto lo scudo, usandoli come carne da cannone. La 61ª fanteria mobile ribelle travolse le difese e conquistò la torre.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"crucival"
+],
+"file": "eras"
+},
+{
+"id": "l00456",
+"it": "Vittoria imperiale: cinque Shrike su sei furono perduti, ma l'Impero non riuscì a catturare prigionieri.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"taanab"
+],
+"file": "eras"
+},
+{
+"id": "l00457",
+"it": "Il giorno dopo la battaglia di Yavin l'agente dell'ISB Alecia Beck tese un'imboscata su Taanab agli Shrike, agenti dell'Alleanza. L'Impero li sconfisse, ma non riuscì a prendere prigionieri.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"taanab"
+],
+"file": "eras"
+},
+{
+"id": "l00458",
+"it": "Famosa battaglia del 4 ABY in cui Lando Calrissian sconfisse una flotta di pirati in orbita attorno a Taanab con una manovra audace. Lando pensava che proprio questa vittoria gli fosse valsa la promozione a generale dell'Alleanza.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"taanab"
+],
+"file": "eras"
+},
+{
+"id": "l00459",
+"it": "Vittoria imperiale: Kallus catturò i due ufficiali disertori e recuperò le informazioni che portavano con sé.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"thrad"
+],
+"file": "eras"
+},
+{
+"id": "l00460",
+"it": "Nel 4 BBY due ex ufficiali imperiali, Swain e Cogon, fuggirono su Thrad per passare ai ribelli con informazioni segrete. L'agente Kallus li raggiunse con uno Star Destroyer, li catturò e recuperò i dati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"thrad"
+],
+"file": "eras"
+},
+{
+"id": "l00461",
+"it": "Han Solo sfuggì agli imperiali con i dati recuperati grazie all'arrivo della Squadra Inferno.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"takodana"
+],
+"file": "eras"
+},
+{
+"id": "l00462",
+"it": "Han Solo, aiutato dal disertore Ralsius Paldora, cercava su Takodana dei cubi di dati nascosti in una foresta, fondamentali per liberare Kashyyyk. Le forze imperiali lo intercettarono, ma l'arrivo dell'Inferno Squad gli permise di fuggire con i dati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"takodana"
+],
+"file": "eras"
+},
+{
+"id": "l00463",
+"it": "Vittoria imperiale: lo squadrone di Y-wing fu annientato e solo Nath Tensent riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"trenchenovu"
+],
+"file": "eras"
+},
+{
+"id": "l00464",
+"it": "Sei mesi prima di Endor gli Y-wing di Nath Tensent attaccarono i cantieri di Trenchenovu. Il 204° stormo imperiale li sorprese e lo Star Destroyer Sanction tagliò loro la ritirata; l'attacco fallì e Tensent lasciò l'Alleanza.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"trenchenovu"
+],
+"file": "eras"
+},
+{
+"id": "l00465",
+"it": "Vittoria ribelle: i cantieri e lo Star Destroyer in manutenzione furono distrutti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"taris"
+],
+"file": "eras"
+},
+{
+"id": "l00466",
+"it": "Gli squadroni ribelli Blade e Rogue attaccarono i cantieri imperiali di Taris, dove era in manutenzione uno Star Destroyer. I bombardieri distrussero cantiere e nave mentre Rogue teneva lontani i TIE.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"taris"
+],
+"file": "eras"
+},
+{
+"id": "l00467",
+"it": "Nel 3 ABY i cacciatori di taglie assoldati da Domina Tagge, a cui la dottoressa Chelli Aphra aveva ucciso il nipote, le tesero un agguato su Taris. Aphra riuscì a sfuggire alla cattura.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"taris"
+],
+"file": "eras"
+},
+{
+"id": "l00468",
+"it": "Vittoria imperiale: il 204° Stormo abbatté uno dopo l'altro i ribelli in fuga.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"trydara"
+],
+"file": "eras"
+},
+{
+"id": "l00469",
+"it": "Il 204° stormo imperiale attaccò le forze ribelli sopra Trydara e le abbatté una a una mentre cercavano di fuggire. Anni dopo Yrica Quell, che vi aveva combattuto, ne ebbe visioni dal punto di vista di un pilota ribelle.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"trydara"
+],
+"file": "eras"
+},
+{
+"id": "l00470",
+"it": "Vittoria della Nuova Repubblica: lo Star Destroyer Victorum fu catturato e usato per respingere i rinforzi imperiali.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"yavin"
+],
+"file": "eras"
+},
+{
+"id": "l00471",
+"it": "Il Gruppo Talus della Nuova Repubblica intrappolò lo Star Destroyer Victorum nell'atmosfera di Yavin Prime; con lo squadrone Vanguard e una squadra d'abbordaggio prese la nave e respinse i rinforzi imperiali. Il Victorum fu usato poi per il Progetto Starhawk.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"yavin"
+],
+"file": "eras"
+},
+{
+"id": "l00472",
+"it": "Vittoria della Nuova Repubblica: lo Star Destroyer catturato sfuggì a forze imperiali soverchianti e raggiunse i cantieri di Nadiri.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"yavin"
+],
+"file": "eras"
+},
+{
+"id": "l00473",
+"it": "Dopo la cattura, lo Star Destroyer Victorum fu difeso dallo squadrone Vanguard in un campo di rottami contro una forza imperiale molto più grande. La Nuova Repubblica vinse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"yavin"
+],
+"file": "eras"
+},
+{
+"id": "l00474",
+"it": "Vittoria ribelle: la base segreta dell'ISB fu eliminata e i ribelli ottennero le informazioni per contrastare l'Operazione Cenere.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"wretch-of-tayron"
+],
+"file": "eras"
+},
+{
+"id": "l00475",
+"it": "Nel 4 ABY gli Esploratori di Han Solo attaccarono una base segreta dell'ISB al Wretch of Tayron. Dopo aver abbattuto un AT-ST che aprì una breccia nelle mura, entrarono e distrussero la base, recuperando informazioni preziose.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"wretch-of-tayron"
+],
+"file": "eras"
+},
+{
+"id": "l00476",
+"it": "Vittoria imperiale: i ribelli si dispersero e il comandante Karbin morì, ma la dottoressa Aphra fu catturata dall'Alleanza.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"vrogas-vas"
+],
+"file": "eras"
+},
+{
+"id": "l00477",
+"it": "Grazie alle informazioni della dottoressa Aphra, Darth Vader andò su Vrogas Vas a cercare Luke Skywalker. Abbatté molti caccia ribelli, fu speronato e precipitò, ma continuò a combattere a terra; l'arrivo della flotta imperiale disperse i ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vrogas-vas"
+],
+"file": "eras"
+},
+{
+"id": "l00478",
+"it": "Vittoria della Nuova Repubblica: il cantiere imperiale di Var-Shaa fu distrutto, ma al prezzo di pesanti perdite.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"var-shaa"
+],
+"file": "eras"
+},
+{
+"id": "l00479",
+"it": "Dopo Endor una squadra navale della Nuova Repubblica colpì un importante cantiere imperiale in orbita sopra Var-Shaa. Le perdite furono pesanti, ma il cantiere fu distrutto e gli imperiali si ritirarono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"var-shaa"
+],
+"file": "eras"
+},
+{
+"id": "l00480",
+"it": "Su Xorrn e nella sua orbita una coalizione di Vecchi Mandaloriani, ribelli e clan locali combatté contro una task force navale e un esercito d'invasione dell'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"xorrn"
+],
+"file": "eras"
+},
+{
+"id": "l00481",
+"it": "Vittoria della Nuova Repubblica: l'Overseer fu danneggiato e costretto alla ritirata, ma Kerrill ricavò dal navicomputer di un convoglio il settore e il sistema del Progetto Starhawk.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"zavian-abyss"
+],
+"file": "eras"
+},
+{
+"id": "l00482",
+"it": "Per impedire allo Star Destroyer Overseer di trovare il Progetto Starhawk, la Nuova Repubblica lo attirò nell'Abisso Zavian e gli tese un agguato, mostrando per la prima volta la corazzata Starhawk appena completata. L'Overseer dovette ritirarsi danneggiato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"zavian-abyss"
+],
+"file": "eras"
+},
+{
+"id": "l00483",
+"it": "Vittoria ribelle: la parata fu colpita senza danni ai civili e l'impresa fu vista in tutta la galassia.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"bar-leth"
+],
+"file": "eras"
+},
+{
+"id": "l00484",
+"it": "Mesi dopo Hoth i ribelli attaccarono la parata imperiale del Giorno dell'Unità su Bar'leth, distruggendo molti camminatori e veicoli. La vittoria, trasmessa in tutta la galassia, dimostrò che la Ribellione era ancora viva e risollevò il morale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bar-leth"
+],
+"file": "eras"
+},
+{
+"id": "l00485",
+"it": "Vittoria della Nuova Repubblica: la fortezza di Verzan fu distrutta insieme alla sua guarnigione.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cerberon"
+],
+"file": "eras"
+},
+{
+"id": "l00486",
+"it": "Il gruppo di battaglia della generale Hera Syndulla bombardò Verzan, mondo fortezza imperiale senza atmosfera. Le difese crollarono sotto il fuoco del Lodestar e le bombe protoniche dello squadrone Alphabet.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cerberon"
+],
+"file": "eras"
+},
+{
+"id": "l00487",
+"it": "Vittoria strategica imperiale: la Lodestar e la Edict andarono distrutte e la 204ª ala caccia ottenne la superiorità aerea su Troithe.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cerberon"
+],
+"file": "eras"
+},
+{
+"id": "l00488",
+"it": "Il 204° stormo del colonnello Soran Keize attaccò le forze della Nuova Repubblica di Hera Syndulla nel sistema Cerberon. I repubblicani persero le navi Lodestar ed Edict e l'Impero ottenne il dominio dei cieli di Troithe.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cerberon"
+],
+"file": "eras"
+},
+{
+"id": "l00489",
+"it": "Il diversivo imperiale riuscì: la squadriglia Meteor fu annientata e la Lodestar rimase isolata presso Troithe, anche se l'Impero perse la portaerei Aerie e tutti i suoi droni d'addestramento.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cerberon"
+],
+"file": "eras"
+},
+{
+"id": "l00490",
+"it": "Il 204° stormo del colonnello Soran Keize attaccò nei cieli di Catadra le forze della Nuova Repubblica di Hera Syndulla, nel sistema Cerberon.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cerberon"
+],
+"file": "eras"
+},
+{
+"id": "l00491",
+"it": "Vittoria tattica della Nuova Repubblica, che conquistò il complesso minerario Core Nine e catturò il governatore ad interim Fara Yadeez, ma la 204ª ala caccia riuscì a fuggire a bordo del cargo Yadeez.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"cerberon"
+],
+"file": "eras"
+},
+{
+"id": "l00492",
+"it": "Lo squadrone di Wyl Lark e la 61ª fanteria mobile attaccarono a sorpresa le forze del 204° stormo al megaimpianto minerario Core Nine di Troithe. Con i rinforzi di Hera Syndulla la Nuova Repubblica conquistò l'impianto e catturò la governatrice imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cerberon"
+],
+"file": "eras"
+},
+{
+"id": "l00493",
+"it": "L'Alphabet Squadron della Nuova Repubblica attaccò la base del 204° Stormo Caccia Imperiale su Pandem Nai.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"pandem-nai"
+],
+"file": "eras"
+},
+{
+"id": "l00494",
+"it": "Lo squadrone Alphabet della Nuova Repubblica attaccò la base imperiale di Pandem Nai, sede del 204° stormo, nell'ambito della caccia a Shadow Wing. La comandante del gruppo, Shakara Nuress, fu uccisa.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"pandem-nai"
+],
+"file": "eras"
+},
+{
+"id": "l00495",
+"it": "Lo Star Destroyer chadawano Unyielding fu distrutto e la 204ª ala caccia lasciò il sistema, mentre la Nuova Repubblica subì pesanti perdite, soprattutto nella squadriglia Hail.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"chadawa"
+],
+"file": "eras"
+},
+{
+"id": "l00496",
+"it": "Nel 5 ABY Shadow Wing, il 204° stormo imperiale, attaccò il pianeta Chadawa nell'ambito dell'Operazione Cinder.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"chadawa"
+],
+"file": "eras"
+},
+{
+"id": "l00497",
+"it": "La 204ª ala caccia imperiale sfuggì di nuovo alle forze della Nuova Repubblica, saltando nell'iperspazio.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"red-yars"
+],
+"file": "eras"
+},
+{
+"id": "l00498",
+"it": "Nel 5 ABY le forze di Hera Syndulla, sulle tracce del 204° stormo, lo trovarono con il cargo Yadeez nel sistema Red Yars e ci fu un breve scontro. Lo stormo riuscì però a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"red-yars"
+],
+"file": "eras"
+},
+{
+"id": "l00499",
+"it": "La 204ª ala caccia imperiale riuscì a fuggire, perdendo un solo caccia TIE.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ciaox-verith"
+],
+"file": "eras"
+},
+{
+"id": "l00500",
+"it": "Nel 5 ABY le forze della generale Hera Syndulla, a bordo dello Star Destroyer Deliverance, raggiunsero il 204° stormo imperiale nel sistema Ciaox Verith. Dopo un breve scontro lo stormo e il cargo Yadeez del colonnello Keize riuscirono a sfuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ciaox-verith"
+],
+"file": "eras"
+},
+{
+"id": "l00501",
+"it": "Grazie all'intervento di Yrica Quell, ora schierata con gli imperiali, lo Yadeez sfuggì ancora una volta nell'iperspazio.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"g-tep-noi"
+],
+"file": "eras"
+},
+{
+"id": "l00502",
+"it": "Nel 5 ABY la caccia di Hera Syndulla al 204° stormo imperiale portò a un breve scontro nel sistema G'Tep'Noi. Lo stormo e il cargo Yadeez riuscirono di nuovo a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"g-tep-noi"
+],
+"file": "eras"
+},
+{
+"id": "l00503",
+"it": "La 204ª ala caccia imperiale fuggì nell'iperspazio con la corvetta rifornita, perdendo però il pilota Garl \"Snapper\" Lykan.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ghonoath"
+],
+"file": "eras"
+},
+{
+"id": "l00504",
+"it": "Nel 5 ABY Hera Syndulla raggiunse il 204° stormo nel sistema Ghonoath, dove si era fermato a rifornire una corvetta. Il cargo Yadeez e la scorta si tuffarono nell'atmosfera di un mondo radioattivo per rallentare gli inseguitori e riuscirono a scappare.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ghonoath"
+],
+"file": "eras"
+},
+{
+"id": "l00505",
+"it": "Il cargo imperiale fu messo fuori uso, ma per un colpo accidentale l'equipaggio superstite dovette essere evacuato nelle capsule di salvataggio.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"rentaxius"
+],
+"file": "eras"
+},
+{
+"id": "l00506",
+"it": "Settimane dopo Endor lo squadrone Alphabet circondò un cargo imperiale presso Rentaxius VIII e ne chiese la resa. Il capitano accettò, ma fu ucciso dal suo equipaggio e il nuovo comandante aprì il fuoco; la Nuova Repubblica vinse e mise in salvo i superstiti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"rentaxius"
+],
+"file": "eras"
+},
+{
+"id": "l00507",
+"it": "Durante il blocco imperiale del settore Anoat si combatté sul pianeta devastato Anoat: l'Impero voleva isolarlo per i segreti che custodiva, e il movimento di resistenza dell'Uprising lo combatté per impadronirsene.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"anoat"
+],
+"file": "eras"
+},
+{
+"id": "l00508",
+"it": "Vittoria ribelle: la governatrice imperiale Everi Chalis disertò e passò all'Alleanza.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"haidoral-prime"
+],
+"file": "eras"
+},
+{
+"id": "l00509",
+"it": "Nel 3 ABY la 61ª fanteria mobile ribelle attaccò le forze imperiali su Haidoral Prime. L'Alleanza vinse e la governatrice imperiale Everi Chalis passò dalla parte dei ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"haidoral-prime"
+],
+"file": "eras"
+},
+{
+"id": "l00510",
+"it": "Successo dei Partigiani, che liberarono il Twi'lek Beezer Fortuna.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00511",
+"it": "Entro il 1 BBY i Partigiani di Saw Gerrera fecero irruzione a Lessu, capitale di Ryloth, e liberarono il twi'lek Beezer Fortuna, tenuto prigioniero dall'Impero insieme ad altri sediziosi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00512",
+"it": "Durante l'offensiva ribelle nell'Orlo Intermedio, tra l'1 e il 2 ABY, la 61ª fanteria mobile del capitano Micha Evon combatté contro l'Impero nei deserti industriali di Phorsa Gedd.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"phorsa-gedd"
+],
+"file": "eras"
+},
+{
+"id": "l00513",
+"it": "I ribelli lasciarono il sistema con la Thunderstrike danneggiata e scoprirono la perdita di ipermateria che li tradiva.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"chonsetta"
+],
+"file": "eras"
+},
+{
+"id": "l00514",
+"it": "Nel 3 ABY, durante la ritirata dall'Orlo Intermedio, una dozzina di intercettori TIE seguì una perdita di ipermateria della corvetta ribelle Thunderstrike fino al sistema Chonsetta e la attaccò. La 61ª fanteria mobile riuscì a fuggire, con la nave danneggiata.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"chonsetta"
+],
+"file": "eras"
+},
+{
+"id": "l00515",
+"it": "I ribelli ottennero i materiali per riparare la Thunderstrike, ma persero otto soldati, tra cui i sergenti Ajax e Fektrin.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"redhurne"
+],
+"file": "eras"
+},
+{
+"id": "l00516",
+"it": "Nel 3 ABY la 61ª fanteria mobile ribelle assaltò un mercantile pesante imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"redhurne"
+],
+"file": "eras"
+},
+{
+"id": "l00517",
+"it": "Vittoria ribelle: i simpatizzanti furono evacuati e la Squadriglia Iron sfuggì all'Impero unendosi alla ribellione.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mykapo"
+],
+"file": "eras"
+},
+{
+"id": "l00518",
+"it": "Nel 2 BBY la cellula Phoenix organizzò l'evacuazione dei simpatizzanti ribelli di Mykapo, prima di una repressione imperiale. Sopra il pianeta lo squadrone Iron annientò una pattuglia imperiale e l'evacuazione riuscì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mykapo"
+],
+"file": "eras"
+},
+{
+"id": "l00519",
+"it": "Dopo la presa di Lothal da parte dell'Impero crebbero le attività degli insorti, tra cui le trasmissioni di speranza di Ephraim e Mira Bridger. La macchina da guerra imperiale schiacciò i gruppi ribelli con arresti di massa e repressioni.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00520",
+"it": "Nel 6 BBY alcuni insorti piazzarono detonatori su droidi sismici imperiali nelle Westhills di Lothal. Beck Ollet, Zare Leonis e Merei Spanjaf li scoprirono per caso e gli insorti fuggirono nei boschi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00521",
+"it": "Gli insorti sfuggirono all'inseguimento grazie a Zare Leonis, ma furono poi arrestati e Beck finì nel Progetto Unità.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00522",
+"it": "Nel 6 BBY il giovane Beck Ollet e due compagni piazzarono detonatori sui droidi minerari imperiali nelle Westhills di Lothal e si scontrarono con un trasporto truppe. Le operazioni minerarie furono disturbate, ma Beck e due insorti furono catturati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00523",
+"it": "Vittoria ribelle: Sabine Wren distrusse un caccia TIE e il Ghost decollò senza essere individuato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00524",
+"it": "Per far partire indisturbato il Ghost, i ribelli attaccarono un campo d'aviazione di Lothal distruggendo un caccia TIE e distraendo le forze imperiali.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00525",
+"it": "Vittoria ribelle: il Ghost abbatté il TIE del barone Valen Rudor, che precipitò nelle pianure di Lothal.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00526",
+"it": "Nel 5 BBY, sopra le pianure di Lothal, il Ghost abbatté il caccia TIE del barone Valen Rudor, che precipitò vicino a Capital City; il giovane Ezra Bridger assistette al combattimento.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00527",
+"it": "I ribelli abbatterono almeno quattro caccia TIE e fuggirono con il Phantom, ma le difese imperiali si rivelarono superiori al previsto.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00528",
+"it": "Su informazione di Ahsoka Tano, nome in codice «Fulcrum», l'equipaggio del Ghost attaccò un convoglio imperiale su Lothal. I dati sull'orario e sul percorso erano esatti, ma le difese erano state sottovalutate e i ribelli si trovarono contro diversi caccia TIE.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00529",
+"it": "Vittoria ribelle: Morad Sumar, sua moglie e un prigioniero aqualish furono liberati.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00530",
+"it": "Nel 5 BBY Ezra Bridger e Zeb Orrelios attaccarono tre trasporti truppe imperiali su Lothal e liberarono il contadino Morad Sumar, sua moglie e un prigioniero aqualish.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00531",
+"it": "Al quindicesimo anniversario del Nuovo Ordine gli Spectre fecero esplodere una bomba durante la parata del Giorno dell'Impero su Lothal, distruggendo un caccia sperimentale TIE Advanced e rovinando la festa imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00532",
+"it": "L'Impero assaltò il quartier generale del Sindacato Grigio, nell'ex taverna di Ake a Capital City su Lothal. L'operazione fu un successo completo: tutti gli occupanti morirono, tranne Merei Spanjaf, creduta un ostaggio innocente.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00533",
+"it": "Vittoria ribelle: gli Spettri seminarono gli inseguitori, e il fallimento costò la vita ad Aresko e Grint, giustiziati per ordine di Tarkin.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00534",
+"it": "Nel 4 BBY l'equipaggio del Ghost rubò rifornimenti da un impianto imperiale vicino a Jalath e sfuggì all'inseguimento. Per i continui fallimenti, il comandante Aresko e il sorvegliante Grint furono giustiziati dal Grande Inquisitore su ordine di Tarkin.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00535",
+"it": "I ribelli trasmisero il loro messaggio a Lothal, ma Kanan Jarrus fu catturato e Tarkin fece distruggere la torre.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00536",
+"it": "Nel 4 BBY gli Spectre fecero irruzione nella torre di comunicazione imperiale di Lothal per trasmettere a tutta la galassia un messaggio di ribellione. Ci riuscirono, ma Kanan Jarrus si consegnò per coprire la fuga e fu catturato dall'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00537",
+"it": "Nel 4 BBY le truppe imperiali entrarono nel campo profughi di Tarkintown, su Lothal, per cercare l'analista disertrice Ria Clarr. Clarr guidò i profughi a reagire, aiutata da Lando Calrissian, e gli imperiali furono respinti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00538",
+"it": "Nel 3 BBY Ephraim e Mira Bridger, genitori di Ezra, organizzarono la rivolta dei prigionieri di un carcere imperiale su Lothal. Molti prigionieri fuggirono, ma i due coniugi morirono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00539",
+"it": "Intorno al 1 BBY l'ISB fece irruzione contro una sospetta cellula ribelle su Lothal. Il vecchio ithoriano Jho cercò di aiutarla a fuggire, ma fu catturato e giustiziato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00540",
+"it": "Vittoria imperiale: la squadra d'attacco ribelle fu annientata e Hera Syndulla fu catturata.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00541",
+"it": "Nel 1 BBY l'Alleanza attaccò Lothal per distruggere il complesso d'armamento dove l'Impero voleva produrre i caccia TIE Defender. Il grande ammiraglio Thrawn aspettava l'attacco: la forza ribelle fu annientata e Hera Syndulla catturata.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00542",
+"it": "Netta vittoria ribelle: Lothal fu liberato dal dominio imperiale, ma Ezra Bridger scomparve insieme a Thrawn e alla Chimaera.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00543",
+"it": "Poco prima di Scarif gli Spectre, i ribelli di Ryder Azadi e i lupi di Loth liberarono Lothal. Ezra Bridger fermò i piani di Palpatine sul Mondo tra i Mondi e si sacrificò portando via Thrawn; il quartier generale imperiale fu distrutto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00544",
+"it": "Vittoria tattica imperiale: la base Chopper fu distrutta e Jun Sato ucciso, ma i superstiti ribelli fuggirono su Yavin 4.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"atollon"
+],
+"file": "eras"
+},
+{
+"id": "l00545",
+"it": "Nel 2 BBY il grande ammiraglio Thrawn scoprì la base Chopper su Atollon e la circondò con la sua flotta. I ribelli della cellula Phoenix combatterono per rompere il blocco; la base fu distrutta e il comandante Sato morì, ma i superstiti fuggirono con l'aiuto del Bendu e di Mandaloriani alleati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"atollon"
+],
+"file": "eras"
+},
+{
+"id": "l00546",
+"it": "Vittoria ribelle: l'incrociatore leggero e lo squadrone di TIE imperiali furono annientati.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"enrivi"
+],
+"file": "eras"
+},
+{
+"id": "l00547",
+"it": "Nel 3 ABY un incrociatore leggero imperiale con uno squadrone di TIE tese un agguato alle navi della 61ª fanteria mobile nel sistema Enrivi. I ribelli annientarono le forze imperiali, equipaggio compreso.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"enrivi"
+],
+"file": "eras"
+},
+{
+"id": "l00548",
+"it": "Durante la fallita offensiva ribelle nell'Orlo Intermedio, tra l'1 e il 2 ABY, la 61ª fanteria mobile conquistò su Bamayar il Palazzo Ducale e il porto di Chenodra.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bamayar"
+],
+"file": "eras"
+},
+{
+"id": "l00549",
+"it": "Durante la campagna di Coyerti, nel 3 ABY, le squadre del primo sergente Namir e del sergente Zab presero un posto di ricognizione imperiale nella giungla, poi si ritirarono per evitare i bombardieri TIE.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coyerti"
+],
+"file": "eras"
+},
+{
+"id": "l00550",
+"it": "Nel 3 ABY, durante la campagna per Coyerti, la 61ª fanteria mobile assaltò un forte imperiale strategico con una dozzina di squadre, secondo il piano del caposquadra Carver, e lo conquistò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coyerti"
+],
+"file": "eras"
+},
+{
+"id": "l00551",
+"it": "Nel 3 ABY l'Alleanza attaccò la Distilleria di Coyerti, impianto imperiale di biotossine e prodotti chimici, centro della produzione dell'Impero sul pianeta, e vinse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coyerti"
+],
+"file": "eras"
+},
+{
+"id": "l00552",
+"it": "Durante la campagna del 3 ABY la 61ª fanteria mobile attaccò la guarnigione imperiale di Coyerti. Alla fine della battaglia la guarnigione fu distrutta da una folla di abitanti del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coyerti"
+],
+"file": "eras"
+},
+{
+"id": "l00553",
+"it": "Vittoria ribelle, che però attirò la vendetta del capitano Kosh.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"bestine"
+],
+"file": "eras"
+},
+{
+"id": "l00554",
+"it": "Durante le operazioni su Tatooine i ribelli della colonnella Jennica Pierce, con l'aiuto di X-wing, attaccarono la base imperiale di Fort Sunfire e vinsero. Il capitano imperiale Kosh giurò vendetta; il forte fu poi ricostruito.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bestine"
+],
+"file": "eras"
+},
+{
+"id": "l00555",
+"it": "L'esito non è documentato; lo scontro avvenne mentre l'Alleanza abbandonava il pianeta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ord-tiddell"
+],
+"file": "eras"
+},
+{
+"id": "l00556",
+"it": "All'inizio della ritirata dall'Orlo Intermedio le forze imperiali attaccarono l'Alleanza su Ord Tiddell mentre evacuava le sue truppe.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ord-tiddell"
+],
+"file": "eras"
+},
+{
+"id": "l00557",
+"it": "Vittoria ribelle, ottenuta con alcune perdite nell'ambito dell'Operazione Ringbreaker.",
+"n": 2,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"naator",
+"xagobah"
+],
+"file": "eras"
+},
+{
+"id": "l00558",
+"it": "Nel 3 ABY, nell'ambito dell'Operazione Ringbreaker, la 61ª fanteria mobile combatté contro l'Impero tra le montagne di Naator e vinse, con alcune perdite. L'operazione colpiva obiettivi deboli per costringere l'Impero a sguarnire i cantieri di Kuat.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"naator"
+],
+"file": "eras"
+},
+{
+"id": "l00559",
+"it": "Vittoria ribelle: migliaia di mine ioniche paralizzarono per mesi il mondo-magazzino, al costo di diversi caduti tra cui Charmer.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mardona"
+],
+"file": "eras"
+},
+{
+"id": "l00560",
+"it": "Nel 3 ABY la 61ª fanteria mobile attaccò l'Impero su Mardona III; nello scontro morì il ribelle Charmer.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mardona"
+],
+"file": "eras"
+},
+{
+"id": "l00561",
+"it": "Vittoria ribelle: le fabbriche di plastoide furono distrutte, ma sedici soldati morirono per le armi biologiche imperiali.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nakadia"
+],
+"file": "eras"
+},
+{
+"id": "l00562",
+"it": "Durante l'Operazione Ringbreaker, nel 3 ABY, la Twilight Company attaccò Nakadia e distrusse le fabbriche di plastoide dove i raccolti venivano trasformati in polimeri per corazze.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nakadia"
+],
+"file": "eras"
+},
+{
+"id": "l00563",
+"it": "Vittoria ribelle a caro prezzo: la guarnigione cadde, ma la compagnia dovette fuggire all'arrivo dei rinforzi imperiali.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"obumubo"
+],
+"file": "eras"
+},
+{
+"id": "l00564",
+"it": "Nel 3 ABY, durante l'Operazione Ringbreaker, la 61ª fanteria mobile attaccò la guarnigione imperiale sulla luna Obumubo e vinse, prima dell'arrivo dei rinforzi imperiali in orbita.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"obumubo"
+],
+"file": "eras"
+},
+{
+"id": "l00565",
+"it": "Vittoria ribelle senza caduti: quasi cento trasporti di lusso imperiali andarono distrutti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"najan-rovi"
+],
+"file": "eras"
+},
+{
+"id": "l00566",
+"it": "Nel 3 ABY, durante l'Operazione Ringbreaker, la corvetta Thunderstrike, una cannoniera e due X-wing attaccarono i cantieri di Najan-Rovi dove si costruivano trasporti di lusso imperiali. Caddero in meno di un giorno senza perdite per i ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"najan-rovi"
+],
+"file": "eras"
+},
+{
+"id": "l00567",
+"it": "Nel 3 ABY venti soldati della 61ª fanteria mobile, scelti dal capitano Namir, sabotarono i macchinari delle miniere imperiali della fascia di asteroidi di Kuliquo, una trappola mortale senza aria né luce.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kuliquo"
+],
+"file": "eras"
+},
+{
+"id": "l00568",
+"it": "Nel 3 ABY, durante l'Operazione Ringbreaker, la 61ª fanteria mobile combatté contro l'Impero nei canyon di Xagobah e vinse, con alcune perdite.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"xagobah"
+],
+"file": "eras"
+},
+{
+"id": "l00569",
+"it": "Vittoria della 61ª Fanteria Mobile, ma gli assaltatori distrussero gli alveari per non lasciarli ai ribelli.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"vir-aphshire"
+],
+"file": "eras"
+},
+{
+"id": "l00570",
+"it": "Tra i campi di miele di Vir Aphshire la 61ª fanteria mobile combatté contro l'Impero proprio mentre arrivava la notizia della distruzione di Alderaan, e poi quella della Morte Nera. I ribelli vinsero, ma gli assaltatori distrussero gli alveari.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vir-aphshire"
+],
+"file": "eras"
+},
+{
+"id": "l00571",
+"it": "Vittoria ribelle: lo Star Destroyer Ultima II fu distrutto insieme all'equipaggio e all'ammiraglio Kalaxo.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ab-dalis"
+],
+"file": "eras"
+},
+{
+"id": "l00572",
+"it": "Durante l'Operazione Starlight lo Star Destroyer Ultima II dell'ammiraglio Kalaxo intrappolò l'undicesima divisione ribelle su Ab Dalis. La difesa a terra del colonnello Chouch resistette ai camminatori e lo squadrone Starlight distrusse lo Star Destroyer.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ab-dalis"
+],
+"file": "eras"
+},
+{
+"id": "l00573",
+"it": "Una delle ultime battaglie delle Guerre dei Cloni: la Maestra Aayla Secura guidava le truppe repubblicane su Felucia quando arrivò l'Ordine 66. I suoi cloni le si rivoltarono contro e la uccisero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00574",
+"it": "Nel 3 ABY lo squadrone ribelle Starlight, che cercava le divisioni della flotta disperse dopo Hoth, fu sorpreso nello spazio profondo vicino a Felucia dallo Star Destroyer Tarkin's Will. I ribelli scoprirono che la sesta divisione era stata distrutta e la pilota Shara Bey rimase intrappolata sulla nave nemica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "eras"
+},
+{
+"id": "l00575",
+"it": "Vittoria ribelle: la Tarkin's Will fu distrutta, ma la base di Panisia andò perduta e Zahra sopravvisse.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"panisia"
+],
+"file": "eras"
+},
+{
+"id": "l00576",
+"it": "Nel 3 ABY la comandante Ellian Zahra scoprì una base della flotta ribelle su Panisia e la bombardò con il suo Star Destroyer Tarkin's Will. La seconda divisione fu distrutta, ma i ribelli abbatterono il Tarkin's Will e salvarono Shara Bey.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"panisia"
+],
+"file": "eras"
+},
+{
+"id": "l00577",
+"it": "Nel 0 ABY la dottoressa Chelli Aphra, per conto di Vader, assaltò con un plotone di droidi la villa su Naboo dell'ex imbalsamatore Commodex Tahn. Tahn fu catturato e torturato dal droide 0-0-0, che scoprì che Padmé aveva avuto un figlio, poi lo uccise.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00578",
+"it": "Nel 3 ABY Darth Vader andò alla tomba di Padmé Amidala su Naboo e gli Amidaliani, che volevano vendicare Padmé e Anakin, cercarono di fermarlo, ignorando che fossero la stessa persona. Vader e i suoi death trooper si aprirono la strada fino alla tomba.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00579",
+"it": "Vittoria ribelle: Naboo fu salvato dall'Operazione Cenere, le truppe imperiali si arresero e il pianeta entrò poi nella Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00580",
+"it": "Venti giorni dopo Endor l'Impero cercò di rendere inabitabile Naboo, il pianeta natale di Palpatine, con i satelliti dell'Operazione Cinder. Leia, Lando e l'Inferno Squad, ormai passato ai ribelli, difesero il pianeta e fermarono l'attacco.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00581",
+"it": "Nel 4 ABY, su Vardos, l'Impero recuperò il protettore Gleb durante l'Operazione Cinder. In quell'occasione Iden Versio e Del Meeko disertarono e passarono dalla parte della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vardos"
+],
+"file": "eras"
+},
+{
+"id": "l00582",
+"it": "Le torrette automatiche abbatterono tutti gli assalitori, ma l'episodio scatenò l'ira di Jabba.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00583",
+"it": "Fuorilegge al servizio di Jabba the Hutt attaccarono la fattoria del mercenario Saponza su Tatooine, ma le torrette automatiche li abbatterono tutti, aprendo una disputa con Jabba.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00584",
+"it": "Un gruppo di mercenari guidato da Saponza, con camminatori AT-ST forniti dall'Impero, distrusse un accampamento di Predoni Tusken su Tatooine. Darth Vader si congratulò con loro e propose di lavorare ancora insieme.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00585",
+"it": "Durante le operazioni su Tatooine dei mercenari attaccarono a sorpresa la fattoria di Saponza, ma furono sconfitti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00586",
+"it": "Vittoria dell'Alleanza Ribelle, che scacciò da Tatooine le forze militari imperiali.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00587",
+"it": "La campagna con cui l'Alleanza cacciò le forze militari imperiali da Tatooine, conclusa con una vittoria ribelle.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00588",
+"it": "Vittoria ribelle: la stazione d'ascolto fu bombardata, primo passo verso la battaglia per Tatooine.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00589",
+"it": "Dopo aver recuperato i rifornimenti di un cargo precipitato su Tatooine, l'Alleanza lanciò la campagna per cacciare l'Impero dal pianeta: la banda di Saponza bombardò per prima la stazione d'ascolto imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00590",
+"it": "Durante le operazioni su Tatooine i ribelli attaccarono un impianto imperiale di lavorazione delle leghe e vinsero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00591",
+"it": "Poco dopo un primo attacco, i ribelli della colonnella Pierce colpirono un secondo impianto imperiale di lavorazione delle leghe su Tatooine e lo distrussero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00592",
+"it": "Durante le operazioni su Tatooine i ribelli attaccarono e distrussero il cantiere imperiale delle navette.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00593",
+"it": "Vittoria ribelle, che aprì la strada all'assalto diretto a Fort Sunfire.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00594",
+"it": "Durante le operazioni su Tatooine i ribelli della colonnella Jennica Pierce conquistarono un avamposto d'ascolto imperiale, primo passo dell'assalto a Fort Sunfire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00595",
+"it": "Vittoria ribelle: la 68ª Legione fu respinta e perse tutti i mezzi corazzati, ma tornò presto all'attacco.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00596",
+"it": "In risposta agli attacchi ribelli su Tatooine, culminati nella distruzione di Fort Sunfire, il capitano Kosh della 68ª legione assaltò la base della cellula ribelle con un AT-AT, nove AT-ST e molti altri mezzi. I ribelli resistettero e vinsero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00597",
+"it": "Durante le operazioni su Tatooine i ribelli attaccarono e sconfissero la guarnigione imperiale del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00598",
+"it": "Durante le operazioni su Tatooine i ribelli attaccarono e conquistarono la base imperiale di Fort Ironhand.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00599",
+"it": "I ribelli distrussero le basi mercenarie e respinsero il tradimento di Jabba, scoraggiando nuovi attacchi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00600",
+"it": "Jabba propose ai ribelli di Tatooine un accordo: se avessero eliminato le bande di mercenari rivali, avrebbe dato loro informazioni sulle operazioni imperiali. La colonnella Pierce, Saponza e il suo socio accettarono e sconfissero i mercenari.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00601",
+"it": "Nel Mare di Dune di Tatooine un treno a repulsione del Sindacato Pyke si scontrò con una tribù di Predoni Tusken, che subì molte perdite.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00602",
+"it": "Una tribù di Predoni Tusken, guidata da Boba Fett, assaltò un treno a repulsione del Sindacato Pyke che attraversava il deserto di Tatooine e lo mise fuori uso.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00603",
+"it": "Vittoria della Nuova Repubblica: Abednedo scampò per poco alla distruzione e molti suoi abitanti si schierarono poi con la Nuova Repubblica e la Resistenza.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"abednedo"
+],
+"file": "eras"
+},
+{
+"id": "l00604",
+"it": "Dopo Endor l'Impero attaccò Abednedo con i satelliti meteorologici dell'Operazione Cinder. La resistenza locale e una squadra di forze speciali della Nuova Repubblica salvarono il pianeta per un soffio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"abednedo"
+],
+"file": "eras"
+},
+{
+"id": "l00605",
+"it": "Dopo Endor l'Impero colpì Candovant con l'Operazione Cinder e ne rase al suolo la civiltà.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"candovant"
+],
+"file": "eras"
+},
+{
+"id": "l00606",
+"it": "Nel 3 ABY la dottoressa Chelli Aphra fu di nuovo attaccata su Burnin Konn dai cacciatori di taglie di Domina Tagge, ma sfuggì alla cattura e raggiunse la stazione Arveesh.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"burnin-konn"
+],
+"file": "eras"
+},
+{
+"id": "l00607",
+"it": "Undici mesi dopo Endor il 204° stormo del colonnello Soran Keize attaccò Dybbron III nell'ambito dell'Operazione Cinder, devastandolo, e reclutò nuovi piloti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dybbron"
+],
+"file": "eras"
+},
+{
+"id": "l00608",
+"it": "Nel 5 ABY il 204° stormo del colonnello Soran Keize attaccò Kortatka nell'ambito dell'Operazione Cinder e devastò il pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kortatka"
+],
+"file": "eras"
+},
+{
+"id": "l00609",
+"it": "Dopo l'attacco a Kortatka il 204° stormo colpì un convoglio nel sistema Midgor e lo mise fuori uso. I superstiti furono poi soccorsi dalle forze della Nuova Repubblica di Hera Syndulla.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"midgor"
+],
+"file": "eras"
+},
+{
+"id": "l00610",
+"it": "Intorno al 2 ABY, su Arbiflux, la dottoressa Chelli Aphra e la sua banda si scontrarono con cacciatori di taglie al servizio dell'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"arbiflux"
+],
+"file": "eras"
+},
+{
+"id": "l00611",
+"it": "Tra il 3 e il 4 ABY, durante la campagna ribelle per distruggere il Super Star Destroyer Vengeance, navi d'appoggio della Task Force Vengeance e della task force ribelle Liberty si scontrarono a Halbara, nel settore Elrood.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"halbara"
+],
+"file": "eras"
+},
+{
+"id": "l00612",
+"it": "L'Impero attaccò a sorpresa la base dell'Alleanza nel sistema Gelgelar mentre la task force Liberty si preparava a colpire la Task Force Vengeance. Fu la prima battaglia della campagna contro il Super Star Destroyer Vengeance.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"gelgelar"
+],
+"file": "eras"
+},
+{
+"id": "l00613",
+"it": "L'Impero attaccò la base ribelle dei cantieri Calenz nel sistema Nocto, ma la battaglia finì con la distruzione del Super Star Destroyer Vengeance. Fu lo scontro finale della campagna e liberò il settore Airam dalle forze imperiali.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nocto"
+],
+"file": "eras"
+},
+{
+"id": "l00614",
+"it": "Nel 4 ABY l'Alleanza liberò Beltire, nell'Orlo Intermedio; la pilota Shara Bey vi combatté a sostegno dello squadrone Rampant.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"beltire"
+],
+"file": "eras"
+},
+{
+"id": "l00615",
+"it": "La cellula Phoenix cercava di aprire una nuova rotta verso Lothal attraverso Concord Dawn, ma i Protettori mandaloriani di Fenn Rau, alleati dell'Impero, attaccarono lo squadrone Phoenix. Diversi piloti ribelli morirono e Hera Syndulla fu ferita.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"concord-dawn"
+],
+"file": "eras"
+},
+{
+"id": "l00616",
+"it": "Nel 5 ABY gli Accoliti dell'Oltre scatenarono una rivolta a Coronet City, su Corellia, per permettere alla recluta Kiza e a Remi di rubare una spada laser dagli archivi della stazione di sicurezza.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"corellia"
+],
+"file": "eras"
+},
+{
+"id": "l00617",
+"it": "Nel 9 BBY il governatore Quesl cercò di far separare Botajef dall'Impero per rubare le sue preziose collezioni d'arte. Il commodoro Thrawn guidò le forze imperiali, smascherò l'inganno e riportò il pianeta all'Impero senza spargimenti di sangue.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"botajef"
+],
+"file": "eras"
+},
+{
+"id": "l00618",
+"it": "Nel 4 ABY il 204° stormo imperiale fece un'incursione su Beauchen, provocando molti morti. L'agente dell'intelligence repubblicana Caern Adan sospettò il coinvolgimento dello stormo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"beauchen"
+],
+"file": "eras"
+},
+{
+"id": "l00619",
+"it": "Dopo la Grande Purga Jedi Darth Vader andò su un mondo dello Spazio Selvaggio e combatté contro i Benathy, che avevano respinto le sue richieste. Migliaia di persone morirono da entrambe le parti; i Benathy furono sottomessi, ma Vader non riuscì a uccidere il loro dio, una gigantesca bestia Zillo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"benath"
+],
+"file": "eras"
+},
+{
+"id": "l00620",
+"it": "Tra il 3 e il 4 ABY l'Alleanza combatté una battaglia sul pianeta Bakura, vinta grazie allo squadrone Blue.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bakura"
+],
+"file": "eras"
+},
+{
+"id": "l00621",
+"it": "Entro il 3 ABY la 61ª fanteria mobile ribelle combatté su Cartao, nella Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cartao"
+],
+"file": "eras"
+},
+{
+"id": "l00622",
+"it": "Tra l'1 e il 3 ABY i pirati draedani attaccarono e danneggiarono una corvetta ribelle nel sistema Cilpar. Lo squadrone Rogue li respinse; la recluta Ibti Myrak inseguì un caccia, cadde in un agguato e fu salvata dai compagni, poi sospesa dal volo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"cilpar"
+],
+"file": "eras"
+},
+{
+"id": "l00623",
+"it": "L'Impero combatté una battaglia vicino al sistema Comantira. Il futuro ammiraglio Piett ritardò di quattro secondi il lancio di un trasporto di evacuazione per salvare la navetta del futuro ammiraglio Corleque, arrivata in ritardo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"comantira"
+],
+"file": "eras"
+},
+{
+"id": "l00624",
+"it": "Dopo la fuga da Tantiss, sul pianeta Lau, Omega e Crosshair si scontrarono con le forze imperiali in un molo merci e riuscirono a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lau"
+],
+"file": "eras"
+},
+{
+"id": "l00625",
+"it": "Nel 3 ABY i cacciatori di taglie della Tagge Corporation attaccarono la dottoressa Chelli Aphra alla stazione Arveesh; questa volta la catturarono Kharrek e Just Lucky.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"arveesh-station"
+],
+"file": "eras"
+},
+{
+"id": "l00626",
+"it": "Due agenti della Nuova Repubblica cercarono di arrestare l'ex imperiale Soran Keize a Bakerstown, su Vernid. Keize li uccise con l'aiuto del compagno Klevin e fuggì per tornare al 204° stormo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vernid"
+],
+"file": "eras"
+},
+{
+"id": "l00627",
+"it": "Nel 3 BBY la marina imperiale bombardò ripetutamente dall'orbita il pianeta Bosph, con danni irreparabili e un tentativo di genocidio della specie nativa. I sopravvissuti, tenuti in quarantena, scelsero di «dimenticare» l'Impero, rifiutandosi di riconoscere che fosse mai esistito.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bosph"
+],
+"file": "eras"
+},
+{
+"id": "l00628",
+"it": "Sotto l'Impero un gruppo di sabotatori guidato da una regina geonosiana ribelle ostacolava la costruzione della Morte Nera. Vader li scoprì e li raggiunse con i death trooper nel tumulo Korakanni, su Geonosis, uccidendoli tutti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"geonosis"
+],
+"file": "eras"
+},
+{
+"id": "l00629",
+"it": "Sul pianeta Ferrok Pax la 61ª fanteria mobile, la Twilight Company, combatté contro un gruppo di guerrieri che aveva catturato soldati ribelli. La compagnia vinse, ma ne sopravvissero solo trentasette.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ferrok-pax"
+],
+"file": "eras"
+},
+{
+"id": "l00630",
+"it": "Alcuni Jedi sopravvissuti alla Purga si asserragliarono in una fortezza di montagna e resistettero ai cloni, finché non caddero sotto un assalto guidato, si dice, da Hodnar Borrum. La battaglia fu ricordata come il colpo finale della Purga.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"aakaash"
+],
+"file": "eras"
+},
+{
+"id": "l00631",
+"it": "Nel 2 BBY, in una grotta di Dathomir, Ezra Bridger e Maul affrontarono gli spiriti delle Sorelle della Notte che si erano impossessati di Kanan e Sabine. Ezra scacciò gli spiriti, mentre Maul partì alla caccia di Obi-Wan Kenobi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"aakaash"
+],
+"file": "eras"
+},
+{
+"id": "l00632",
+"it": "Entro il 1 BBY il caporale ribelle drabatan Paodok fece saltare una torre di comunicazione imperiale su Foerost.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"foerost"
+],
+"file": "eras"
+},
+{
+"id": "l00633",
+"it": "Membri del Branco Son-tuul attaccarono un insediamento imperiale su Someilk per recuperare dati dell'epoca delle Guerre dei Cloni per il loro capo, il droide 0-0-0. Ottennero i dati e distrussero l'insediamento.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"someilk"
+],
+"file": "eras"
+},
+{
+"id": "l00634",
+"it": "Il governatore Tarkin aveva costruito un complesso imperiale su Agaris per estrarre il quadanio. I nativi agariani guidati da Hffrr, spinti dalla famiglia Graf, lo attaccarono con gas velenosi e cacciarono gli imperiali sulla loro nave; poi Tarkin rispose con un bombardamento orbitale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"agaris"
+],
+"file": "eras"
+},
+{
+"id": "l00635",
+"it": "Tra il 3 e il 4 ABY quattro ex ancelle di Padmé (Dormé, Eirtaé, Saché e Rabé) combatterono contro Darth Vader su Fedalle. Furono sconfitte e accettarono di servirlo per salvare la loro compagna Sabé.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"fedalle"
+],
+"file": "eras"
+},
+{
+"id": "l00636",
+"it": "Tra il 3 e il 4 ABY il clan Starros si scontrò con l'Impero su Hynestia, cadendo in una trappola organizzata dall'ufficiale imperiale Phel Starros. Mevera e Thea Starros furono catturate.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hynestia"
+],
+"file": "eras"
+},
+{
+"id": "l00637",
+"it": "Tra il 3 e il 4 ABY un esercito di droidi radunato dai pirati di Bestoon cercò di uccidere Vader su Ringo Vinda per vendicare i droidi distrutti da lui. Il droide ZED-6-7, in segreto fedele a Vader, li tradì: i droidi furono distrutti e ricostruiti per servirlo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ringo-vinda"
+],
+"file": "eras"
+},
+{
+"id": "l00638",
+"it": "Nel 3 ABY lo Scisma imperiale, con Vader, sfidò il potere di Palpatine attaccando la cittadella Sith su Exegol, dove l'Imperatore custodiva i suoi segreti più preziosi. Fu la sfida più audace al suo dominio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"exegol"
+],
+"file": "eras"
+},
+{
+"id": "l00639",
+"it": "Nei primi anni dell'Impero l'esercito imperiale, guidato da Alexsandr Kallus, represse con brutalità una rivolta su Lasan, il mondo dei Lasat, portando la specie quasi all'estinzione. Il Senato in seguito vietò i fucili disgregatori T-7 usati nel massacro.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lasan"
+],
+"file": "eras"
+}
+]

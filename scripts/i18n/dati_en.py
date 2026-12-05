@@ -21,6 +21,11 @@ TECNICHE = {'id', 'sector', 'grid', 'mac', 'sids', 'p', 'atm', 'col', 'look', 'l
 TITOLO_DA_SLUG = {'Battle_at_Castilon': 'Battle at Castilon', 'Liberation_on_Kashyyyk': 'Liberation on Kashyyyk'}
 ITALIANO = re.compile(r"\b(il|lo|la|gli|le|un|una|del|della|dello|dei|delle|degli|di|da|per|con|non|era|erano|fu|nel|nella|sul|sulla|che|e|ed|o|sistema|pianeta|luna|stella|settore|rotta|mondo)\b|[àèéìòù]", re.I)
 
+COLORE = re.compile(r'^#[0-9a-fA-F]{3,8}$')
+def tecnica(k, o):
+    """valori che non si traducono mai: chiavi tecniche, colori, codici brevi (k: 'n','f','p1'...)"""
+    return k in TECNICHE or not o.strip() or bool(COLORE.match(o)) or (k == 'k' and len(o) <= 3) or k in ('firstColumn', 'lastColumn')
+
 def memoria():
     T = {}
     for f in sorted(glob.glob(os.path.join(QUI, 'glossario', '*_en.json'))) + sorted(glob.glob(os.path.join(QUI, 'memoria', '*.json'))):
@@ -31,7 +36,7 @@ def memoria():
 
 def traduci(o, T, chiave, stat):
     if isinstance(o, str):
-        if chiave in TECNICHE or not o.strip(): return o
+        if tecnica(chiave, o): return o
         if o in T:
             stat['tradotte'] += 1; return T[o]
         if ITALIANO.search(o):

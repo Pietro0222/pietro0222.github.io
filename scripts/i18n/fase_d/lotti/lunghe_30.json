@@ -1,0 +1,525 @@
+[
+{
+"id": "l10596",
+"it": "Grande Arena (Arena District), Backwater District, Employee District, Warehouse District",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"vespaara"
+],
+"file": "views"
+},
+{
+"id": "l10597",
+"it": "Dowutin, Gran, Umani, Jawa, Miraluka, Mon Calamari, Rodian, Trandoshani, Ugnaught, Wookiee",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"vespaara"
+],
+"file": "views"
+},
+{
+"id": "l10598",
+"it": "L'unica luna del pianeta Vespaara, nel settore Suolriep dell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luna-di-vespaara"
+],
+"file": "views"
+},
+{
+"id": "l10599",
+"it": "Desevro era un oggetto astronomico dell'Egemonia di Tion, nell'Orlo Esterno, controllato dall'Impero Galattico.\n\nStoria\nQuattro anni dopo la distruzione di Alderaan, sopra il pianeta si combatté una battaglia: l'Impero attaccò un convoglio della Nuova Repubblica che cercava di attraversare inosservato il campo di detriti diretto alla base segreta del Progetto Starhawk. Il Titan Squadron doveva seguire il convoglio e lasciarlo saltare nell'iperspazio, per calcolarne tutte le destinazioni possibili lungo la traiettoria, ma l'arrivo dello Star Destroyer classe Imperial II Tormentor, di stanza nella zona, fece fallire il piano: il Titan Squadron ottenne le coordinate del settore, ma tutte le forze della Nuova Repubblica e lo stesso Tormentor andarono distrutti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"desevro"
+],
+"file": "views"
+},
+{
+"id": "l10600",
+"it": "Campo di detriti sopra Desevro, attraverso cui un convoglio della Nuova Repubblica cercò di passare inosservato verso la base segreta del Progetto Starhawk.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"desevro"
+],
+"file": "views"
+},
+{
+"id": "l10601",
+"it": "Drahgor III, o Drahgor Three, era un pianeta terrestre del sistema Drahgor, mondo natale dei gozzo, che scavavano il sottosuolo in cerca di combustibile. Le storie tramandate fra i minatori avvertivano di non scavare troppo in profondità per non disturbare il drago Karnex, ritenuto una leggenda.\n\nDescrizione\nDrahgor III occupava la terza posizione orbitale del sistema. Era roccioso e dallo spazio appariva giallo per la coltre di nebbia gialla che lo avvolgeva; la sua densa atmosfera di tipo I, respirabile per gozzo e umani, era attraversata da fulmini quasi continui. La superficie spoglia era coperta di guglie montuose, sotto cui si aprivano grandi reti di caverne ricche di minerali da cui si ricavava combustibile; nei tunnel sotterranei vivevano i draghi Karnex, carnivori lunghi cinquanta metri che si nutrivano di roditori e piccoli mammiferi.\n\nStoria\nUna società di minatori\nI gozzo lavoravano in stormi familiari per estrarre combustibile dal pianeta; le leggende raccontavano di minatori che avevano scavato troppo a fondo risvegliando i draghi, e la trivellazione profonda era tradizionalmente vietata. Uno stormo di minatori possedeva la raffineria di Drahgor III, guidata da Floog e poi da Flanx; il cugino Flix lasciò il pianeta per diventare cantante in una cantina, fra il disappunto della famiglia.\n\nIl ritorno della leggenda\nNel 34 ABY Flix lavorava sulla Colossus, in fuga dal Primo Ordine. Flanx aveva violato il divieto trivellando in profondità e aveva aperto tunnel abitati dai draghi Karnex. A corto di carburante, la Colossus raggiunse il pianeta e mandò in superficie una navetta con Flix, Orka, Kazuda Xiono, Torra Doza e CB-23, che attraversò l'atmosfera carica di fulmini fino alla raffineria. Flanx accettò di fornire carburante in cambio della riparazione della trivella; durante la discesa un drago fece precipitare l'ascensore e, dopo la riparazione, attaccò il gruppo e trascinò via Flanx. Scoperto che le creature temevano la luce, Xiono, Flix e CB-23 lo salvarono e respinsero tre draghi con i riflettori, aiutati dalle luci della navetta; Flanx bloccò il tunnel con la trivella, si riconciliò con Flix, fermò le trivellazioni profonde e diede alla Colossus il carburante.\n\nLe storie si diffondono\nPiù tardi la cartografa e artista di creature Ardis San Tekka visitò Drahgor III, raccolse le leggende sui draghi Karnex e il racconto dell'incidente di Flanx; non riuscì a vederne nessuno, ma ne scrisse nel suo diario, pubblicato dopo il 35 ABY.\n\nAbitanti\nDrahgor III era il mondo natale dei gozzo, una specie senziente dalle lunghe membra, piumata e con il becco, orgogliosa, leale e territoriale, che lavorava in stormi familiari.\n\nLuoghi\nLa raffineria di Drahgor III, gestita da Floog e poi da Flanx, sorgeva sulle scogliere ed era collegata da un ascensore alle caverne delle miniere; era l'unica stazione di rifornimento di quella parte della galassia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"drahgor-iii"
+],
+"file": "views"
+},
+{
+"id": "l10602",
+"it": "Ashas Ree era un pianeta dell'Orlo Esterno coperto di foreste, che dallo spazio appariva verde. Vi vivevano i parvinoth, insetti bioluminescenti.\n\nStoria\nAshas Ree aveva una storia antica e oscura: un tempo era governato dai Sith, che vi costruirono un tempio custode di una reliquia di grande potere, protetta da trappole. I Jedi seppellirono poi il tempio sith e vi costruirono sopra il loro Tempio della Forza per sigillarne il potere oscuro; col tempo anche quel tempio fu abbandonato e andò in rovina.\n\nDurante la guerra fredda fra il Primo Ordine e la Resistenza il pianeta ospitava un remoto avamposto commerciale accanto al tempio Jedi, l'unico centro abitato. Mika Grey, una viaggiatrice che cercava manufatti sith per tenerli lontani dal Primo Ordine, scavò il tempio facendolo riemergere; gli abitanti, spaventati dalle leggende, fuggirono lasciando avvertimenti scritti, e Grey restò intrappolata in una camera sotterranea dopo aver toccato la reliquia.\n\nDue giorni dopo la Colossus, in fuga dal Primo Ordine, passò vicino al pianeta e mandò all'avamposto Freya Fenris, Torra Doza e Kazuda Xiono in cerca di rifornimenti; Xiono portò di nascosto i bambini Kel ed Eila. I bambini, Xiono e CB-23 sentirono le grida di Grey e scesero nel tempio sith, dove fra trappole, porte e una camera trasformata in centrifuga riuscirono a liberarla. Grey recuperò la reliquia, ma un glifo sith premuto per sbaglio da Xiono fece crollare il tempio. All'uscita trovarono i Raider del Primo Ordine dell'agente Raith, che seguivano Grey da tempo e le distrussero la nave; Grey attivò la reliquia, che uccise i Raider esaurendo il suo potere, e accettò di salire sulla Colossus.\n\nAbitanti\nAshas Ree era scarsamente popolato e l'avamposto commerciale era il suo unico centro abitato, abbandonato dopo il risveglio del tempio. Gli abitanti usavano il futhork, una scrittura originaria di Naboo.\n\nLuoghi\nL'avamposto commerciale sorgeva accanto al tempio Jedi costruito per sigillare l'antico tempio sith, oggetto di oscure leggende.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ashas-ree"
+],
+"file": "views"
+},
+{
+"id": "l10603",
+"it": "Najra-Va era un pianeta roccioso del sistema Dassal, nelle Regioni Ignote, accompagnato da una luna un tempo abitata. Come gli altri corpi del sistema fu svuotato dal Primo Ordine nel 34 ABY come prova per la superarma della Base Starkiller, ma a differenza degli altri rimase quasi intatto, attraversato però da un pozzo che passava per il centro del pianeta.\n\nDescrizione\nNajra-Va era un pianeta terrestre roccioso del Settore Epsilon 51-3, al quadrante H-7. Dopo gli esperimenti del Primo Ordine gli restò una galleria circolare lunga quanto il suo intero diametro e tutti i suoi abitanti ed ecosistemi morirono; pur senza più materia al centro, il pianeta conservava un pozzo gravitazionale nel suo nucleo. Orbitava attorno a un unico sole, scomparso a causa degli esperimenti, e probabilmente anche l'orbita della sua luna ne fu sconvolta.\n\nStoria\nDurante la guerra fredda fra il Primo Ordine e la Resistenza i pianeti e i corpi celesti del sistema furono svuotati per le prove di costruzione della Base Starkiller, che fecero scomparire anche il sole. Mentre gli altri corpi si spaccarono e andarono in pezzi, il terzo tentativo, su Najra-Va, lasciò il pianeta in gran parte intatto, forse perché fatto a potenza ridotta per calcolare i limiti dell'arma. Nel 34 ABY la spia della Resistenza Kazuda Xiono, scoperta l'attività del Primo Ordine nel sistema, vi andò con Poe Dameron: trovati i corpi svuotati e spezzati, i due attraversarono il pozzo di Najra-Va, rischiando di schiantarsi per il pozzo gravitazionale, e atterrarono sulla sua luna. Scoperti da un droide sonda, furono inseguiti di nuovo nel pozzo dai caccia TIE del maggiore Elrik Vonreg; usando la gravità a loro vantaggio fecero schiantare gli inseguitori, costringendo Vonreg alla ritirata.\n\nAbitanti\nIl sistema Dassal, Najra-Va compreso, un tempo era pieno di vita; tutti gli abitanti del pianeta morirono negli esperimenti del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"najra-va"
+],
+"file": "views"
+},
+{
+"id": "l10604",
+"it": "La luna di Najra-Va, un tempo abitata, dove Kazuda Xiono e Poe Dameron atterrarono dopo aver attraversato il pozzo del pianeta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luna-non-catalogata-1"
+],
+"file": "views"
+},
+{
+"id": "l10605",
+"it": "I resti dei pianeti e dei planetoidi del sistema Dassal, svuotati dal Primo Ordine per le prove della Base Starkiller e poi spaccati e andati in pezzi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"frammenti-dei-corpi-svuotati-di-dassal"
+],
+"file": "views"
+},
+{
+"id": "l10606",
+"it": "Andraven era un pianeta terrestre e gelido del settore Wazta, nell'Orlo Esterno, con un'atmosfera respirabile, patria della specie nativa degli andraven. Vi vivevano i wellagrin e i lupi zaba; sul pianeta si trovavano un frutteto e un ranch.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"andraven"
+],
+"file": "views"
+},
+{
+"id": "l10607",
+"it": "Vuundalla era un pianeta terrestre e boscoso del settore Bri'ahl, nell'Orlo Esterno, con un'atmosfera respirabile e un solo sole. Era abitato da una specie nativa non identificata; sul pianeta sorgevano il palazzo di Vuundalla, il laboratorio di Cyrus e un villaggio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vuundalla"
+],
+"file": "views"
+},
+{
+"id": "l10608",
+"it": "Il palazzo di Vuundalla, il laboratorio di Cyrus, un villaggio",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"vuundalla"
+],
+"file": "views"
+},
+{
+"id": "l10609",
+"it": "Cyrus Vuundir, Dafne Vuundir, Mina, Pord, Pychor Vuundir, Renaad",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"vuundalla"
+],
+"file": "views"
+},
+{
+"id": "l10610",
+"it": "Deppani era un pianeta del settore Bri'ahl, nell'Orlo Esterno, con un'atmosfera respirabile, spiagge, oceani, terreno roccioso e alberi. Vi vivevano umani, sullustani e twi'lek; sul pianeta sorgeva un villaggio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"deppani"
+],
+"file": "views"
+},
+{
+"id": "l10611",
+"it": "Hazun era un pianeta terrestre e montuoso del settore Astal, nell'Orlo Esterno, con un'atmosfera respirabile. Era il mondo della principessa Inaya e della sua famiglia reale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hazun"
+],
+"file": "views"
+},
+{
+"id": "l10612",
+"it": "Ardenniani, umani, ithoriani, mirialani, mon calamari, nautolani, rodiani, sullustani, twi’lek, wookiee",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"hazun"
+],
+"file": "views"
+},
+{
+"id": "l10613",
+"it": "Omaka era un pianeta terrestre dal clima temperato, con un'atmosfera respirabile. Nel 233 BBY vi sorgeva la fattoria del contadino umano Roog, il nonno Roog; il pianeta esportava il frutto bofa e vi crescevano i gomgourd.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"omaka"
+],
+"file": "views"
+},
+{
+"id": "l10614",
+"it": "Sil Gohtta era un corpo celeste dell'Orlo Esterno e dei Trailing Sectors, nel quadrante Q-18 della Griglia Galattica Standard, sede della Riserva naturale di Sil Gohtta, dove vivevano bifflefly, bantha e gargantua. Nel 230 BBY i Nihil crearono la Zona di Occlusione, un territorio dietro la barriera dello Stormwall che impediva i viaggi nell'iperspazio da e verso il resto della Repubblica Galattica, e Sil Gohtta vi rimase all'interno. Intorno al 228 BBY, con la caduta dello Stormwall, i Nihil si arresero e la Zona di Occlusione si dissolse: i suoi mondi poterono tornare nella Repubblica, anche se alcuni restarono indipendenti o sotto il controllo di singoli signori della guerra Nihil.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sil-gohtta"
+],
+"file": "views"
+},
+{
+"id": "l10615",
+"it": "Fobaris, un tempo chiamato Luna B, era un pianeta terrestre con un'atmosfera respirabile, scoperto dal droide 0G-LC.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fobaris"
+],
+"file": "views"
+},
+{
+"id": "l10616",
+"it": "Kondoraan era un pianeta terrestre desertico, dal clima caldo e arido, con almeno un sole e un'atmosfera respirabile. I suoi abitanti si spostavano soprattutto con le tavole da surf del cielo. Nel 232 BBY la Jedi Zia Zaldor Zanna vi portò un gruppo di giovani Jedi, che lì impararono a fare surf.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kondoraan"
+],
+"file": "views"
+},
+{
+"id": "l10617",
+"it": "Tharnaka era un pianeta terrestre con un'atmosfera respirabile, mondo natale della specie dei tharnakani e custode del manufatto della Pietra delle storie di Tharnaka. Molto prima del 233 BBY il clima del pianeta cambiò e un'inondazione lo sommerse interamente: le sue vaste pianure e le colline scomparsero senza lasciare traccia, lasciando solo scogliere.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tharnaka"
+],
+"file": "views"
+},
+{
+"id": "l10618",
+"it": "Kundu Minor, detto anche Kundu, era un pianeta terrestre e arido dell'Orlo Esterno, con almeno un sole, un'atmosfera respirabile, caverne e scogliere. Era il mondo dei besalisk Braygh e Slaygh.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kundu-minor"
+],
+"file": "views"
+},
+{
+"id": "l10619",
+"it": "Federian era un pianeta coperto di foreste dell'Orlo Esterno, con un'atmosfera respirabile, patria degli skriffle e degli erbling di Federian. Vi crescevano gli alberi di Federian della grande foresta, al centro degli interessi della Raxlo Corporation.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"federian"
+],
+"file": "views"
+},
+{
+"id": "l10620",
+"it": "Langsha-Raang era un pianeta verde con un'atmosfera respirabile, mondo natale della specie dei malangsha. Ospitava una scuola-serra di botanica, dove crescevano l'erba solare albeekiana, la vite brontolona e il fiore vreenak.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"langsha-raang"
+],
+"file": "views"
+},
+{
+"id": "l10621",
+"it": "Pianeta non catalogato del sistema Stygmarn, attorno a cui si suppone orbitasse la luna Vrant Tarnum.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pianeta-non-catalogato-1"
+],
+"file": "views"
+},
+{
+"id": "l10622",
+"it": "Vrant Tarnum era una luna terrestre e vulcanica nelle zone più lontane del sistema Stygmarn. Dallo spazio appariva di un arancione chiaro e dalla superficie il cielo era arancione; l'atmosfera di tipo I era respirabile, ma nelle zone vulcaniche odorava di fumo. La superficie, soprattutto desertica, era rocciosa, chiazzata e spezzata da canyon frastagliati, con montagne, vulcani, grandi formazioni rocciose e trincee piene di lava; forti venti rendevano difficile l'atterraggio.\n\nStoria\nDopo lo scioglimento del culto del Sentiero della Mano Aperta, nel 382 BBY, i suoi eredi, gli Anziani del Sentiero, nascosero metà della Verga delle Stagioni, capace di controllare il Grande Livellatore, in una grotta ai margini delle rovine di Kharvashark, nell'emisfero meridionale della luna. Nel 232 BBY i Nihil salvarono l'Anziano Tromak da Trymant IV per strappargli il segreto; Tromak lo confidò al giovane Krix Kamerat, che lo tradì rivelandolo a Marchion Ro. Ro e Kamerat recuperarono la reliquia e Ro vi stabilì una base Nihil; Yoda e Tromak, giunti sulla luna, furono abbattuti dai droni lasciati in orbita.\n\nYoda, ferito a un piede, lanciò un segnale di soccorso raccolto dalla pilota Nash Durango e dagli iniziati Jedi Kai Brightstar, Lys Solay e Nubs. Fra terremoti, scarabei di lava e l'eruzione del vulcano, lo raggiunsero e lo riportarono alla Crimson Firehawk, mentre Yoda e Brightstar trattenevano con la Forza il fiume di lava. Mesi dopo Lula Talisola e Vernestra Rwoh scoprirono la base Nihil, poco prima dell'attacco a Valo; più tardi l'investigatore Jedi Emerick Caphtor vi guidò una squadra della Repubblica che scacciò i Nihil dalle rovine.\n\nLuoghi\nLe rovine di Kharvashark, nell'emisfero meridionale, custodivano la grotta della reliquia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vrant-tarnum"
+],
+"file": "views"
+},
+{
+"id": "l10623",
+"it": "Aludia era un pianeta terrestre coperto di foreste, dal clima temperato, con fiumi e cascate e un'atmosfera respirabile. Era il mondo natale dei mardorsh, degli skriffle e dei maiali trumble aludiani. Nel 232 BBY il ladro di astronavi Sty Trune vi precipitò con una nave dopo uno scontro con il cacciatore di taglie Rhugo Tar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aludia"
+],
+"file": "views"
+},
+{
+"id": "l10624",
+"it": "Galjaero era un pianeta terrestre del settore Tungra, nell'Orlo Esterno, con un'atmosfera respirabile. Nel 232 BBY l'abednedo Chigg e altri ex pirati vi rimasero con l'astronave impantanata nel fango.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galjaero"
+],
+"file": "views"
+},
+{
+"id": "l10625",
+"it": "Ootoo Prime era un pianeta terrestre con un'atmosfera respirabile e grandi caverne, mondo natale della specie degli ootoo. Esportava il kuggerag e gli opali ootooani; vi viveva l'amberfly corazzata.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ootoo-prime"
+],
+"file": "views"
+},
+{
+"id": "l10626",
+"it": "Eiram era un pianeta terrestre del sistema Eiram, gemello di E'ronoh, con un'enorme distesa di oceani e una società fondata sul mare.\n\nStoria\nEiram era rivale di E'ronoh: i due mondi si contendevano il controllo del sistema, tappa nell'iperspazio, e si fecero molte guerre. Nel 382 BBY Eiram era governato dalla regina Adrialla e dalla regina consorte Odelia; al quinto anno di guerra, prolungata dalla morte accidentale del principe Niko A'lbaran sopra gli oceani di Eiram, Adrialla fece un patto con la Madre del Sentiero della Mano Aperta, scambiando un veleno ricavato da uno scorpione con dei rifornimenti. La principessa Xiri A'lbaran di E'ronoh e il principe Phan-tu Zenn di Eiram si sposarono per mettere fine alla guerra e si innamorarono; dopo la cattura di Axel Greylark, agente del Sentiero, decisero di distruggere il veleno.\n\nIl conflitto divenne una guerra fredda. Più tardi Eiram fu governato dalla regina Dima e dalla regina consorte Thandeka, che fu rapita dal Direttorio insieme al monarca Cassel di E'ronoh; finita la crisi, i due mondi si avvicinarono fra loro e alla Repubblica, permettendo la costruzione della Starlight Beacon nel loro territorio. Nel 230 BBY un ciclone coprì quasi un intero emisfero e danneggiò i desalinizzatori, unica fonte d'acqua dolce: la Repubblica fece trainare in orbita la Starlight Beacon per portare aiuti, e poco dopo la stazione fu distrutta mentre era sospesa sopra Eiram.\n\nCultura\nIl popolo di Eiram aveva un forte senso di unità e di aiuto reciproco, anche nelle crisi più gravi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"eiram"
+],
+"file": "views"
+},
+{
+"id": "l10627",
+"it": "Adrialla, Ailee, Beela, Bettyjill, Gorta, Half-Roud, Hoik, Lian Cerox, Lunnto, Nhivan Lao, Nolan, Odelia, Otto, Paternok, Pell, Phan-tu Zenn, Plana Van, Raa-lyn Las, Salas, Toworn Chordata, Vigo",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"eiram"
+],
+"file": "views"
+},
+{
+"id": "l10628",
+"it": "La Starlight Beacon, detta anche Starlight Station o semplicemente Starlight, era una grande stazione spaziale costruita durante l'Alta Repubblica sulla Frontiera Galattica, nel sistema Eiram, al centro delle zone oscure e inesplorate dell'Orlo Esterno. Voluta dalla cancelliera suprema Lina Soh fra le sue Grandi Opere e inaugurata nel 232 BBY, faceva da faro: inviava un segnale che guidava i viaggiatori in una regione difficile da navigare e potenziava le comunicazioni. Era insieme centro di comunicazioni, base militare della Republic Defense Coalition e dei Jedi, ospedale, osservatorio, centro di ricerca, mercato e centro culturale, con mostre sui mondi della Repubblica e un archivio Jedi. Nel 230 BBY, trainata in orbita su Eiram per soccorrere il pianeta dopo un ciclone, fu sabotata dai Nihil, si spezzò e precipitò su Eiram.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"starlight-beacon"
+],
+"file": "views"
+},
+{
+"id": "l10629",
+"it": "E'ronoh era un pianeta del sistema Eiram, gemello di Eiram: un mondo desertico, polveroso e roccioso, coperto di montagne, con i segni dei fiumi ormai prosciugati, canyon spazzati dalle tempeste di polvere e notti gelide. Fra i due pianeti stava Eirie, una luna in rotazione sincrona che su E'ronoh chiamavano la Luna del Tempo. La capitale, The Rook, era sede della monarchia; vi vivevano soprattutto umani e, da una generazione prima del 382 BBY, profughi pantorani.\n\nStoria\nNel 382 BBY E'ronoh era al quinto anno di guerra con Eiram, prolungata dalla morte dell'erede Niko A'lbaran durante una missione di pace. Durante l'apertura di un corridoio umanitario un caccia della Thylefire Squadron attaccò la flotta di Eiram e i Jedi del maestro Creighton Sun, con il cancelliere Orlen Mollo, intervennero per calmare la situazione. La principessa Xiri A'lbaran e il principe Phan-tu Zenn di Eiram proposero di sposarsi per portare la pace; il giorno delle nozze i complotti di Axel Greylark e del figlio del viceré Ferrel furono sventati. La firma del trattato su Jedha fallì per un attentato e gli scontri fra le due delegazioni.\n\nDurante la successiva guerra fredda E'ronoh fu governato dal pantorano Cassel, rapito dal Direttorio insieme alla regina Thandeka di Eiram; risolta la crisi, i rapporti fra i due mondi migliorarono e permisero la costruzione della Starlight Beacon. Durante l'Impero Galattico il pianeta fu sotto il controllo imperiale, con Star Destroyer in orbita, pattuglie di assaltatori e un distretto di magazzini imperiali.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"e-ronoh"
+],
+"file": "views"
+},
+{
+"id": "l10630",
+"it": "Eirie, detta la Luna del Tempo e la luna perduta, era una luna terrestre con un'atmosfera respirabile, fatta di roccia, pietra verde scuro e saline, ferma fra i pianeti gemelli Eiram ed E'ronoh. A un certo punto si staccò dalla sua orbita e andò alla deriva fra i due mondi, e nessuno dei due popoli sapeva da quale provenisse; poiché non aveva alcun valore, nessuno dei due la rivendicò. Vi si trovavano l'emporio Pedra's Pickles and Provisions, un deposito di carburante e una stazione di sosta. Durante la crisi Eiram–E'ronoh i rapitori del Direttorio tennero prigionieri i sovrani dei due mondi nelle sue grotte. Una leggenda narrava che, quando Eiram ed E'ronoh erano due esseri cosmici nati dalla polvere di stelle, la luna fosse il loro cuore comune, che muoveva i venti di E'ronoh e le maree di Eiram.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"eirie"
+],
+"file": "views"
+},
+{
+"id": "l10631",
+"it": "Pedra’s Pickles and Provisions, un deposito di carburante, una stazione di sosta",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"eirie"
+],
+"file": "views"
+},
+{
+"id": "l10632",
+"it": "Yamradi era un pianeta coperto di foreste, con un'atmosfera respirabile, dove vivevano bifflefly, uccelli burrowberry, chylaroo e qwewt di fiume. Durante l'Alta Repubblica il droide SF-R3 della Società Galattica degli Appassionati di Creature vi fu mandato a studiare i chylaroo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yamradi"
+],
+"file": "views"
+},
+{
+"id": "l10633",
+"it": "Rex Strata era un pianeta terrestre e brullo, pieno di canyon profondi e caverne; nonostante il paesaggio desolato era frequentato per la sua animata stazione commerciale. Era il mondo natale del meccanico houk Faraz e del ladro umano Ace Kallisto; la maestra Jedi Zia Zaldor Zanna vi si addestrò quando era una giovane Jedi. Dallo spazio, nelle immagini più recenti, appariva di un viola scuro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rex-strata"
+],
+"file": "views"
+},
+{
+"id": "l10634",
+"it": "Abednedo, houk, umani, ithoriani, nautolani, sullustani, twi’lek",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"rex-strata"
+],
+"file": "views"
+}
+]
