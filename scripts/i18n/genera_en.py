@@ -74,7 +74,7 @@ REGEX = [  # Pietro: niente timeline nella versione inglese -> via la voce lilla
          ('/^lune\\b/i', '/^(uncatalogued )?moons\\b/i'),
          ("const W={due:2,tre:3,quattro:4,cinque:5,sei:6,sette:7,otto:8}", "const W={two:2,three:3,four:4,five:5,six:6,seven:7,eight:8}"),
          ('/\\b(due|tre|quattro|cinque|sei|sette|otto)\\s+lune\\b/', '/\\b(two|three|four|five|six|seven|eight)\\s+(?:[a-z-]+\\s+)?moons\\b/'),
-         ('/^Oggetto/', '/^(Unspecified )?[Aa]stronomical object/'), ('/^Lun/', '/^Moon/'),
+         ('/^Oggetto/', '/^(Unspecified )?[Aa]stronomical object/'), ('/^Corpo/', '/^[Cc]elestial body/'), ('/^Lun/', '/^Moon/'),
          ('/^(Pianeta|Oggetto)/', '/^(Planet|Minor planet|(Unspecified )?[Aa]stronomical object)\\b/'),
          ('/^Sistema/', '/^(System|Binary black hole system)/'),
          ('/^(Corpi in orbita|Pianeta)$/', '/^(Orbiting bodies|Planet)$/'),

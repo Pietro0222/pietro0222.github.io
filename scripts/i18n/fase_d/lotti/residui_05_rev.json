@@ -1,0 +1,102 @@
+[
+ {
+  "id": "r05_002",
+  "en_proposta": "The Tatoo system was a binary star system in the Arkanis sector of the Outer Rim, made up of the twin suns Tatoo I and Tatoo II, orbited by Tatooine, a desert planet with three moons: Ghomrassen, Guermessa and Chenini. Farther out orbited Maldo Kreis, a former rogue planet captured by the system, on a long, elliptical orbit. Far from the heart of the galaxy and sparsely populated, the planet became a haven for smugglers under the influence of the Hutts, and it was there that Anakin and Luke Skywalker grew up.",
+  "motivo": "«dai soli gemelli» = “by the twin suns” (soli = suns), not “alone”: “alone” is an addition from a double reading of «soli»."
+ },
+ {
+  "id": "r05_009",
+  "en_proposta": "Corfai was a terrestrial astronomical object in the system of the same name, in the Corellian sector of the Core Worlds. During the Galactic Civil War, the friends Phrate Dion and Trogus Hox found a way to join the Rebel Alliance there and became starfighter pilots for the Alliance.",
+  "motivo": "Italian word order (“found a way there to join”) and unclear “its”; Wookieepedia: “Both Dion and Hox became starfighter pilots for the Alliance”."
+ },
+ {
+  "id": "r05_010",
+  "en_proposta": "A planet of the Tassio Moon system around which Tassio Moon orbited. Uncatalogued.",
+  "motivo": "Shared rule: short card texts start with an article (“A planet of the X system around which…”)."
+ },
+ {
+  "id": "r05_013",
+  "en_proposta": "The planet around which the ninth moon of Tilth orbited.",
+  "motivo": "Shared rule: short card texts start with an article."
+ },
+ {
+  "id": "r05_014",
+  "en_proposta": "A moon with a sea, the Sea of Carawak, where there was a floating depot that Grand Admiral Rae Sloane used to refuel her battleship, the Dreadstar.",
+  "motivo": "Wookieepedia (Dreadstar, Sea of Carawak): the Dreadstar is a battleship (type: Battleship), not a Super Star Destroyer; «corazzata» = battleship. Also “a floating depot stood that…” cut the relative clause off its noun and dropped «galleggiava»."
+ },
+ {
+  "id": "r05_017",
+  "en_proposta": "The planet around which the Moons of Ai'ken Prime orbited.",
+  "motivo": "Shared rules: short card texts start with an article; «Lune di X» → “Moons of X” also in running text (Wookieepedia title “Moons of Ai'ken Prime”)."
+ },
+ {
+  "id": "r05_018",
+  "en_proposta": "A group of at least two moons in the Inner Rim; from there Lord Hossferin set out to visit the queen of Ktath'atn, who had him killed by her lieutenant Bombinax.",
+  "motivo": "Shared rule: “there”, not “here”, in narration."
+ },
+ {
+  "id": "r05_019",
+  "en_proposta": "An astronomical object of the Sarjenn system around which the moon Sarjenn 3 orbited. Uncatalogued.",
+  "motivo": "Shared rule: short card texts start with an article."
+ },
+ {
+  "id": "r05_020",
+  "en_proposta": "The star of the Lasan system.",
+  "motivo": "Shared rule: short card texts start with an article (the Lasan system has one star, Lasan)."
+ },
+ {
+  "id": "r05_022",
+  "en_proposta": "A zone within the Junkyard, once richer, stripped by mining; every now and then rumors of new veins went around.",
+  "motivo": "«interna allo Junkyard» = inside the Junkyard, not an “inner” (central) zone; “emptied by the mines” is unnatural (Wookieepedia, Gem: “due to mining, was now stripped of its value”)."
+ },
+ {
+  "id": "r05_023",
+  "en_proposta": "Pressylla system's star",
+  "motivo": "Map object with a Wookieepedia title keeps it (shared rule): the article is “Pressylla system's star” (a red dwarf), cf. glossary “Bunka system's star”."
+ },
+ {
+  "id": "r05_029",
+  "en_proposta": "Rori was a small moon orbiting the planet Naboo, in the system of the same name in the Chommell sector, between the Mid Rim and the Trailing Sectors. Before the Grizmallti colonists discovered Naboo, the Elders had left their statuary on it.",
+  "motivo": "Official demonym “Grizmallti” (Rori article: “Before Grizmallti people discovered Naboo”; same fix made in lunghe_02 l01195/l01196)."
+ },
+ {
+  "id": "r05_030",
+  "en_proposta": "Elders statuary",
+  "motivo": "Card row value copied from the Wookieepedia infobox (Rori, Points of interest: “Elders statuary”)."
+ },
+ {
+  "id": "r05_033",
+  "en_proposta": "Ubrikkia was an astronomical object in the system of the same name, in the Kastolar sector, in the Kashyyyk Region and the Slice of the Mid Rim, in grid square Q-10 of the Standard Galactic Grid; the Ootmian Pabol linked it to the Haidoral Prime and Randon systems. The companies Ubrikkian, Ubrikkian Industries, Ubrikkian Ord Pedrova and Ubrikkian Transports, the Ubrikkian 9000 landspeeder and the Ubrikkian enclave, a large Imperial industrial facility in the system, shared its name.\n\nIn 231 BBY, after the Nihil attack on the Cyclor Shipyards, Senator Tia Toon stressed the gravity of the event to Supreme Chancellor Lina Soh by asking whether the raiders would strike Ubrikkia. In 228 BBY, in the war against the Nihil and their Hutt allies, the Republic Defense Coalition retook Ubrikkia from the Hutts, as Commander Velko Jahen reported to Jedi Master Elzar Mann. In 3 ABY Ubrikkia was among the destinations of transports from Mirogana Spaceport on the moon Toshara, and in 9 ABY it lay within the borders of the New Republic.",
+  "motivo": "Official names/titles: “Cyclor Shipyards” (Wookieepedia article), «Cancelliera Suprema» = “Supreme Chancellor” (“Supreme” was dropped; Ubrikkia article: “Republic Supreme Chancellor Lina Soh”), “Mirogana Spaceport” (article title), “Ubrikkian 9,000” (as Wookieepedia writes the model). ERRORE NELL'ITALIANO: Tia Toon is a male Sullustan senator (infobox: Male, he/him): «la senatrice Tia Toon» → «il senatore Tia Toon» (English “Senator” is already correct)."
+ },
+ {
+  "id": "r05_036",
+  "en_proposta": "An airless planet, the farthest from the center of the system. Uncatalogued.",
+  "motivo": "Shared rule: short card texts start with an article."
+ },
+ {
+  "id": "r05_039",
+  "en_proposta": "Maldo Kreis hot spring",
+  "motivo": "Card row value copied from the Wookieepedia infobox (Maldo Kreis, Points of interest: “Maldo Kreis hot spring”, singular article title)."
+ },
+ {
+  "id": "r05_040",
+  "en_proposta": "Knobby white ice spider",
+  "motivo": "Card row value copied from the Wookieepedia infobox (Maldo Kreis, Fauna: “Knobby white ice spider”), singular as in other Fauna rows."
+ },
+ {
+  "id": "r05_044",
+  "en_proposta": "A planet of the Arvala system, beyond the seventh orbit; Arvala-7 was once one of its moons. Uncatalogued.",
+  "motivo": "Shared rule: short card texts start with an article."
+ },
+ {
+  "id": "r05_047",
+  "en_proposta": "An asteroid field of the Fobaris system, in the Parmel sector of the Outer Rim. Uncatalogued.",
+  "motivo": "Shared rule: short card texts start with an article."
+ },
+ {
+  "id": "r05_048",
+  "en_proposta": "A red dwarf, the system's only star.",
+  "motivo": "Shared rule: short card texts start with an article."
+ }
+]

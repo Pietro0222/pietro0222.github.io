@@ -2770,5 +2770,19 @@
   "en": "Note: reduced motion is turned on in your device settings.",
   "skip": false,
   "nota": "aggiunta dopo la revisione"
+ },
+ {
+  "id": 397,
+  "it": "Corpo celeste non catalogato",
+  "en": "Uncatalogued celestial body",
+  "skip": false,
+  "nota": "nome dei corpi non catalogati (MAPPA 6/12/2026)"
+ },
+ {
+  "id": 398,
+  "it": "Oggetto astronomico non catalogato",
+  "en": "Uncatalogued astronomical object",
+  "skip": false,
+  "nota": "nome dei corpi non catalogati (MAPPA 6/12/2026)"
  }
 ]

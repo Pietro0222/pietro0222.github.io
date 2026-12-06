@@ -1,0 +1,402 @@
+[
+{
+"id": "r05_000",
+"it": "Uno dei tre pianeti del sistema, tutti inospitali. Non catalogato.",
+"n": 6,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_001",
+"it": "Il sistema Fobaris era un sistema stellare del settore Parmel, nell'Orlo Esterno, nel quadrante O-18 della Griglia Galattica Standard. Comprendeva il pianeta Fobaris e un campo di asteroidi.",
+"n": 2,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_002",
+"it": "Il sistema Tatoo era un sistema stellare binario del settore Arkanis, nell'Orlo Esterno, formato dai soli gemelli Tatoo I e Tatoo II, attorno ai quali orbitava Tatooine, pianeta desertico con tre lune: Ghomrassen, Guermessa e Chenini. Più all'esterno orbitava Maldo Kreis, un ex pianeta errante catturato dal sistema, su un'orbita lunga ed ellittica. Lontano dal cuore della galassia e scarsamente abitato, il pianeta divenne un rifugio di contrabbandieri sotto l'influenza degli Hutt, e qui crebbero Anakin e Luke Skywalker.",
+"n": 2,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_003",
+"it": "Oggetto astronomico non catalogato",
+"n": 2,
+"chiavi": [
+"name"
+]
+},
+{
+"id": "r05_004",
+"it": "Galidraan IV era un pianeta del sistema Galidraan, nel settore Thanium dell'Orlo Esterno, attorno al quale orbitavano almeno due lune.",
+"n": 2,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_005",
+"it": "Pressy's Tumble era un campo di asteroidi artificiale del sistema Pressylla: un tempo era una luna ricca di minerali, ma il minerale era troppo profondo per estrarlo, così un artificiere la fece esplodere. Sul frammento più grande sorse la base mineraria che riforniva il Primo Ordine, con il complesso di raffinerie dove, poco prima dell'attacco a Tuanul, il capitano Phasma represse uno sciopero.",
+"n": 2,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_006",
+"it": "Il sistema Ilum era un sistema stellare del settore 7G, nelle Regioni Ignote, con la nana blu Asar. Comprendeva almeno sei pianeti: il quinto era Ilum, mondo dei cristalli kyber con due lune, che il Primo Ordine trasformò nella Base Starkiller. Il più lontano dal centro del sistema era un pianeta senz'aria.",
+"n": 2,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_007",
+"it": "Behpour, Naboo — 4 lune, Ohma-D'un, Onoam, Veruna, Rori",
+"n": 2,
+"chiavi": [
+"fisiche"
+]
+},
+{
+"id": "r05_008",
+"it": "Posizione e forma stimate.",
+"n": 2,
+"chiavi": [
+"note"
+]
+},
+{
+"id": "r05_009",
+"it": "Corfai era un oggetto astronomico terrestre del sistema omonimo, nel settore Corelliano dei Mondi del Nucleo. Durante la Guerra Civile Galattica gli amici Phrate Dion e Trogus Hox vi trovarono un modo per unirsi all'Alleanza Ribelle e ne divennero piloti di caccia.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_010",
+"it": "Pianeta del sistema Tassio Moon attorno al quale orbitava la Luna di Tassio. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_011",
+"it": "Una delle molte lune del gigante gassoso Galaan; diede il nome all'Operazione Luna Gialla di Leia Organa.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_012",
+"it": "Tilth (con la nona luna di Tilth)",
+"n": 1,
+"chiavi": [
+"astro"
+]
+},
+{
+"id": "r05_013",
+"it": "Pianeta attorno al quale orbitava la nona luna di Tilth.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_014",
+"it": "Luna con un mare, il Mare di Carawak, dove galleggiava un deposito che la Grand'Ammiraglia Rae Sloane usò per rifornire la sua corazzata Dreadstar.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_015",
+"it": "Il più esterno dei tre pianeti nella fascia abitabile della nana rossa, accompagnato da una luna.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_016",
+"it": "Ai'ken Prime (con almeno 2 lune)",
+"n": 1,
+"chiavi": [
+"astro"
+]
+},
+{
+"id": "r05_017",
+"it": "Pianeta attorno al quale orbitavano le lune di Ai'ken Prime.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_018",
+"it": "Gruppo di almeno due lune nell'Orlo Interno; da qui partì Lord Hossferin per visitare la regina di Ktath'atn, che lo fece uccidere dal suo luogotenente Bombinax.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_019",
+"it": "Oggetto astronomico del sistema Sarjenn attorno al quale orbitava la luna Sarjenn 3. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_020",
+"it": "Stella del sistema Lasan.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_021",
+"it": "Zona dello Junkyard",
+"n": 1,
+"chiavi": [
+"kind"
+]
+},
+{
+"id": "r05_022",
+"it": "Zona interna allo Junkyard, un tempo più ricca, svuotata dalle miniere; ogni tanto girava voce di nuovi filoni.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_023",
+"it": "Nana rossa di Pressylla",
+"n": 1,
+"chiavi": [
+"name"
+]
+},
+{
+"id": "r05_024",
+"it": "L'unica stella del sistema, una nana rossa.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_025",
+"it": "Il sistema Relatta era un sistema stellare dell'Orlo Interno, nel quadrante N-8 della Griglia Galattica Standard. Verso il 10 BBY vi sorgeva almeno un casinò: Lando Calrissian lo annotò fra i casinò che non lo avevano ancora bandito, mentre pensava a come finanziare la ricerca dei tesori indicati dalla mappa nascosta nella Smuggler's Guide di Maz Kanata.\n\nCorpi del sistema non catalogati; il casinò è rappresentato come una stazione spaziale (forma e posizione stimate).",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_026",
+"it": "Pianeta madre stimato; aspetto stimato.",
+"n": 1,
+"chiavi": [
+"note"
+]
+},
+{
+"id": "r05_027",
+"it": "4 (Ohma-D'un, Onoam, Veruna, Rori)",
+"n": 1,
+"chiavi": [
+"astro"
+]
+},
+{
+"id": "r05_028",
+"it": "Veruna era una delle lune di Naboo e portava il nome del re Ars Veruna, predecessore di Padmé Amidala.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_029",
+"it": "Rori era una piccola luna in orbita attorno al pianeta Naboo, nel sistema omonimo del settore Chommell, fra l'Orlo Intermedio e i Trailing Sectors. Prima che i coloni di Grizmallt scoprissero Naboo, gli Anziani vi avevano lasciato le loro statue.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_030",
+"it": "Statue degli Anziani",
+"n": 1,
+"chiavi": [
+"fisiche"
+]
+},
+{
+"id": "r05_031",
+"it": "Ohma-D'un, Onoam, Veruna, Rori",
+"n": 1,
+"chiavi": [
+"astro"
+]
+},
+{
+"id": "r05_032",
+"it": "Il sistema Naboo era un sistema solare del settore Chommell, nell'Orlo Intermedio, noto soprattutto per il pianeta pastorale Naboo, patria dei Gungan e degli umani Naboo e luogo natale di Sheev Palpatine. Negli ultimi decenni della Repubblica Galattica fu rappresentato nel Senato Galattico prima da Palpatine e poi da Padmé Amidala. Comprendeva anche il pianeta poco popolato Behpour, mentre attorno a Naboo orbitavano quattro lune: Ohma-D'un, Onoam, Veruna e Rori.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_033",
+"it": "Ubrikkia era un oggetto astronomico del sistema omonimo, nel settore Kastolar, nella Regione di Kashyyyk e nella Slice dell'Orlo Intermedio, nel quadrante Q-10 della Griglia Galattica Standard; l'Ootmian Pabol lo collegava ai sistemi Haidoral Prime e Randon. Condividevano il suo nome le aziende Ubrikkian, Ubrikkian Industries, Ubrikkian Ord Pedrova e Ubrikkian Transports, il landspeeder Ubrikkian 9000 e l'enclave Ubrikkian, un grande impianto industriale imperiale del sistema.\n\nNel 231 BBY, dopo l'attacco dei Nihil ai cantieri di Cyclor, la senatrice Tia Toon sottolineò alla Cancelliera Suprema Lina Soh la gravità dell'accaduto chiedendo se i predoni avrebbero colpito Ubrikkia. Nel 228 BBY, nella guerra contro i Nihil e i loro alleati Hutt, la Coalizione di Difesa della Repubblica riconquistò Ubrikkia sottraendola agli Hutt, come il comandante Velko Jahen riferì al Maestro Jedi Elzar Mann. Nel 3 ABY Ubrikkia era fra le destinazioni dei trasporti dallo spazioporto di Mirogana, sulla luna Toshara, e nel 9 ABY rientrava nei confini della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_034",
+"it": "Il sistema Ubrikkia era un sistema stellare del settore Kastolar, nell'Orlo Intermedio, parte della Regione di Kashyyyk e della Slice, collegato dall'Ootmian Pabol ai sistemi Haidoral Prime e Randon. Comprendeva l'oggetto astronomico Ubrikkia e l'Ubrikkian enclave, un grande impianto industriale dell'Impero Galattico. Nel 228 BBY la Coalizione di Difesa della Repubblica strappò Ubrikkia al Clan Hutt; nel 9 ABY il sistema rientrava nei confini della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_035",
+"it": "La più esterna delle lune di Galidraan IV.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_036",
+"it": "Pianeta senz'aria, il più lontano dal centro del sistema. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_037",
+"it": "Maldo Kreis era un pianeta terrestre coperto di ghiaccio del sistema Tatoo, nel settore Arkanis dell'Orlo Esterno. Un tempo pianeta errante, fu catturato dai soli gemelli del sistema e da allora percorreva, più all'esterno di Tatooine, un'orbita lunga ed ellittica che lo teneva congelato per gran parte del suo lungo anno: la vita si risvegliava solo nel breve periodo in cui i due soli scioglievano parte della superficie. Era solcato da grandi canyon, con caverne di ghiaccio e sorgenti calde sotterranee, abitate da colonie di ragni del ghiaccio bianchi; dallo spazio appariva di un azzurro chiaro. Nel 9 ABY il Mandaloriano Din Djarin, inseguito da due X-wing della Nuova Repubblica mentre portava la Signora Rana verso la luna Trask, vi compì un atterraggio di fortuna; attaccato dai ragni, fu salvato dai piloti Carson Teva e Trapper Wolf, che lo lasciarono ripartire.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_038",
+"it": "La più esterna, lunga ed ellittica (pianeta errante catturato)",
+"n": 1,
+"chiavi": [
+"astro"
+]
+},
+{
+"id": "r05_039",
+"it": "Sorgenti calde di Maldo Kreis",
+"n": 1,
+"chiavi": [
+"fisiche"
+]
+},
+{
+"id": "r05_040",
+"it": "Ragni del ghiaccio bianchi",
+"n": 1,
+"chiavi": [
+"fisiche"
+]
+},
+{
+"id": "r05_041",
+"it": "La stazione arrivò nel sistema per attaccare Yavin 4 e vi fu distrutta nello 0 ABY.",
+"n": 1,
+"chiavi": [
+"note"
+]
+},
+{
+"id": "r05_042",
+"it": "Reerez era un pianeta del sistema Mygeeto, nel settore Albarrio dei New Territories dell'Orlo Esterno, in orbita ravvicinata attorno alla stella Malola: era una roccia senz'aria con diverse lune.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_043",
+"it": "Pergoomi era un pianeta del sistema Mygeeto, nel settore Albarrio dei New Territories dell'Orlo Esterno, in orbita ravvicinata attorno alla stella Malola: era una roccia senz'aria con diverse lune.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_044",
+"it": "Pianeta del sistema Arvala, oltre la settima orbita; Arvala-7 un tempo era una sua luna. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_045",
+"it": "Corpo celeste non catalogato",
+"n": 1,
+"chiavi": [
+"name"
+]
+},
+{
+"id": "r05_046",
+"it": "Campo di asteroidi del sistema Fobaris",
+"n": 1,
+"chiavi": [
+"name"
+]
+},
+{
+"id": "r05_047",
+"it": "Campo di asteroidi del sistema Fobaris, nel settore Parmel dell'Orlo Esterno. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_048",
+"it": "Nana rossa, l'unica stella del sistema.",
+"n": 1,
+"chiavi": [
+"desc"
+]
+},
+{
+"id": "r05_049",
+"it": "Campo di asteroidi artificiale (luna distrutta)",
+"n": 1,
+"chiavi": [
+"fisiche"
+]
+}
+]

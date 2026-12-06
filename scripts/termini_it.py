@@ -224,6 +224,7 @@ _N = [   # (nome inglese o forma da sostituire, nome nuovo, genere)
     ("Wetyin's Way", "Via di Wetyin's", 'f'), ('Xala–Cermau hyperlane', 'Iperrotta Xala–Cermau', 'f'), ('Yavin Bypass', 'Deviazione di Yavin', 'f'),
 ]
 TERMINI += [
+    (r'\b([Ll])a senatrice Tia Toon\b', lambda m: ('I' if m.group(1)=='L' else 'i') + 'l senatore Tia Toon'),   # Tia Toon era un sullustano maschio
     (r'\bparte del più ampio Residuo Imperiale\b', 'parte dei più ampi Resti Imperiali'),
     (r'\bGran Esercito(?: [gG]ungan)?\b', 'Grande Esercito Gungan'),
     (r'\bun motore Path dei Nihil\b', 'un motore dei Sentieri dei Nihil'),
