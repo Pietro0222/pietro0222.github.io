@@ -66,6 +66,9 @@ h1{font-family:var(--f-display);font-weight:600;font-size:clamp(40px,8.4vw,118px
   transition:border-color .25s ease,background-color .25s ease;--accent:var(--holo);--glow:rgba(111,217,255,.5)}
 .door.tl{--accent:var(--amber);--glow:rgba(255,184,92,.45)}
 .door.soon .go span:last-child{border-style:dashed;opacity:.8}
+.door.cr{--accent:#c9a6ff;--glow:rgba(201,166,255,.45)}
+.door.cr .viz{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse 70% 80% at 50% 100%,rgba(201,166,255,.10),transparent)}
+@media (min-width:901px){.door.cr{grid-column:1/-1;flex-direction:row}.door.cr .viz{flex:0 0 calc(50% - 14px);height:auto;min-height:230px;border-bottom:0;border-right:1px solid var(--line)}}
 .door.soon .go span:last-child,.door.soon:hover .go span:last-child{background:none;color:var(--accent)}
 .go a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 .viz{position:relative;height:250px;border-bottom:1px solid var(--line);overflow:hidden}
@@ -343,6 +346,34 @@ footer .wrap{padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))}
       <div class="head"><h2>HOLOMAP</h2></div>
       <p class="desc">L'atlante olografico della galassia.</p>
       <div class="go"><a href="/holomap/">Apri la mappa</a></div>
+    </div>
+  </div>
+  <div class="door soon cr">
+    <div class="viz" aria-hidden="true">
+      <svg viewBox="-230 -105 460 210" preserveAspectRatio="xMidYMid meet">
+        <g fill="none" stroke="#c9a6ff" stroke-linejoin="round" stroke-linecap="round">
+          <ellipse cx="0" cy="78" rx="190" ry="16" stroke-opacity=".18"/>
+          <path d="M0 -58C-46 -74 -108 -76 -166 -60V66C-108 50 -46 52 0 70Z" fill="#c9a6ff" fill-opacity=".06" stroke-opacity=".85" stroke-width="1.4"/>
+          <path d="M0 -58C46 -74 108 -76 166 -60V66C108 50 46 52 0 70Z" fill="#c9a6ff" fill-opacity=".06" stroke-opacity=".85" stroke-width="1.4"/>
+          <path d="M-166 -60L-174 -54V72C-112 56 -46 58 0 76C46 58 112 56 174 72V-54L166 -60" stroke-opacity=".35"/>
+          <line x1="0" y1="-58" x2="0" y2="70" stroke-opacity=".6"/>
+          <g stroke-opacity=".45" stroke-width="2">
+            <path d="M-140 -40C-110 -48 -70 -50 -28 -42"/><path d="M-140 -24C-110 -32 -70 -34 -28 -26"/><path d="M-140 -8C-110 -16 -70 -18 -28 -10"/>
+            <path d="M-140 8C-110 0 -70 -2 -28 6"/><path d="M-140 24C-110 16 -80 14 -60 18"/><path d="M-140 40C-110 32 -70 30 -28 38"/>
+          </g>
+          <g transform="translate(84 2)">
+            <ellipse rx="56" ry="22" stroke-opacity=".5"/><ellipse rx="36" ry="13" stroke-opacity=".4"/><ellipse rx="17" ry="6" stroke-opacity=".55"/>
+            <path d="M-56 0C-30 -30 30 -30 56 0" stroke-opacity=".18"/>
+          </g>
+          <path d="M40 -44H128M40 48H112" stroke-opacity=".35" stroke-width="2"/>
+        </g>
+        <circle cx="84" cy="2" r="2.6" fill="#fff"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="head"><h2>CRONACHE</h2></div>
+      <p class="desc">La storia della galassia raccontata come un libro di storia, volume dopo volume, collegata alla timeline e a HOLOMAP.</p>
+      <div class="go"><span>Prossimamente</span></div>
     </div>
   </div>
 </main>
