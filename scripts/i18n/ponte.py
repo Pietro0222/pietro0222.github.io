@@ -99,10 +99,11 @@ PONTE = [
     ('dove si rifugiarono Lourna Dee e altri Nihil.', 'dove Lourna Dee e alcuni Jedi si recarono in cerca di Muglan Tarantyne.',
      None, 'Tropical jungle planet that Lourna Dee and a number of Jedi visited in search of Muglan Tarantyne.'),
 ]
-# correzioni solo di italiano (fase G): la traduzione inglese resta valida
+# correzioni solo di italiano (fase G): la traduzione inglese resta valida; si applicano dopo i nomi ufficiali, come in correzioni_dati.py
+FATTI = []
 for _e in json.load(open(os.path.join(QUI, '..', 'dati_correzioni', 'fatti_it.json'))):
     if _e['tipo'] == 'lingua' and _e['vecchio']:
-        PONTE.append((termini_it.applica(_e['vecchio']), termini_it.applica(_e['nuovo'] or ''), None, None))
+        FATTI.append((termini_it.applica(_e['vecchio']), termini_it.applica(_e['nuovo'] or ''), None, None))
 mem = {}
 for f in sorted(glob.glob(os.path.join(QUI, 'glossario', '*_en.json'))) + sorted(glob.glob(os.path.join(QUI, 'memoria', '*.json'))):
     if f.endswith('zz_ponte.json'): continue
@@ -118,6 +119,12 @@ for it, en in mem.items():
             if eb is not None and ea is None: nen = eb            # frase intera nuova
             elif ea is not None: nen = nen.replace(ea, eb)        # se il revisore l'ha gia' cambiata, resta com'e'
     nit = termini_it.applica(nit)   # nomi italiani ufficiali: l'inglese non cambia
-    if nit != it and nit not in mem: out.append({'it': nit, 'en': nen})
+    # le correzioni dei fatti valgono per una sola scheda: la stessa frase altrove può restare com'è, quindi servono tutte e due le forme
+    varianti = [nit]
+    for a, b, ea, eb in FATTI:
+        if a in nit: nit = nit.replace(a, b)
+    varianti.append(nit)
+    for v in dict.fromkeys(varianti):
+        if v != it and v not in mem: out.append({'it': v, 'en': nen})
 json.dump(out, open(os.path.join(QUI, 'memoria', 'zz_ponte.json'), 'w'), ensure_ascii=False, indent=0)
 print(len(out), 'frasi corrette collegate alla traduzione')
