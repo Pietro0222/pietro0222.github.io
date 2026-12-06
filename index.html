@@ -67,6 +67,8 @@ h1{font-family:var(--f-display);font-weight:600;font-size:clamp(40px,8.4vw,118px
 .door.tl{--accent:var(--amber);--glow:rgba(255,184,92,.45)}
 .door.soon .go span:last-child{border-style:dashed;opacity:.8}
 .door.cr{--accent:#c9a6ff;--glow:rgba(201,166,255,.45)}
+.door.cr .cr-float{animation:crFloat 6s ease-in-out infinite}.door.cr .cr-core{animation:crPulse 4s ease-in-out infinite}
+@keyframes crFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}@keyframes crPulse{0%,100%{opacity:.85}50%{opacity:1}}
 .door.cr .viz{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse 70% 80% at 50% 100%,rgba(201,166,255,.10),transparent)}
 @media (min-width:901px){.door.cr{grid-column:1/-1;flex-direction:row}.door.cr .viz{flex:0 0 calc(50% - 14px);height:auto;min-height:230px;border-bottom:0;border-right:1px solid var(--line)}}
 .door.soon .go span:last-child,.door.soon:hover .go span:last-child{background:none;color:var(--accent)}
@@ -351,30 +353,44 @@ footer .wrap{padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))}
   <div class="door soon cr">
     <div class="viz" aria-hidden="true">
       <svg viewBox="-230 -105 460 210" preserveAspectRatio="xMidYMid meet">
-        <defs><radialGradient id="crcore"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#c9a6ff" stop-opacity=".55"/><stop offset="1" stop-color="#c9a6ff" stop-opacity="0"/></radialGradient></defs>
-        <ellipse cx="0" cy="86" rx="150" ry="13" fill="none" stroke="#c9a6ff" stroke-opacity=".2"/>
-        <ellipse cx="0" cy="86" rx="90" ry="7" fill="none" stroke="#c9a6ff" stroke-opacity=".14" stroke-dasharray="2 6"/>
-        <g transform="translate(0 6)" stroke="#c9a6ff" stroke-linejoin="round">
-          <path d="M0 -70L61 -35L0 0L-61 -35Z" fill="#c9a6ff" fill-opacity=".14" stroke-opacity=".85" stroke-width="1.3"/>
-          <path d="M-61 -35L0 0V70L-61 35Z" fill="#c9a6ff" fill-opacity=".07" stroke-opacity=".85" stroke-width="1.3"/>
-          <path d="M61 -35L0 0V70L61 35Z" fill="#c9a6ff" fill-opacity=".03" stroke-opacity=".85" stroke-width="1.3"/>
-          <g fill="none" stroke-opacity=".5">
-            <path d="M0 -50L44 -25L0 0L-44 -25Z"/><path d="M-44 -18L-8 3V54L-44 33Z"/><path d="M44 -18L8 3V54L44 33Z"/>
+        <defs>
+          <linearGradient id="crTop" x1="0" y1="-72" x2="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e4d4ff" stop-opacity=".30"/><stop offset="1" stop-color="#c9a6ff" stop-opacity=".12"/></linearGradient>
+          <linearGradient id="crLeft" x1="-62" y1="0" x2="0" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c9a6ff" stop-opacity=".16"/><stop offset="1" stop-color="#8f6fd6" stop-opacity=".07"/></linearGradient>
+          <linearGradient id="crRight" x1="62" y1="0" x2="0" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8f6fd6" stop-opacity=".10"/><stop offset="1" stop-color="#5b3fa8" stop-opacity=".05"/></linearGradient>
+          <radialGradient id="crCore"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".18" stop-color="#f1e6ff" stop-opacity=".85"/><stop offset=".45" stop-color="#c9a6ff" stop-opacity=".35"/><stop offset="1" stop-color="#c9a6ff" stop-opacity="0"/></radialGradient>
+          <radialGradient id="crBase"><stop offset="0" stop-color="#c9a6ff" stop-opacity=".35"/><stop offset="1" stop-color="#c9a6ff" stop-opacity="0"/></radialGradient>
+          <linearGradient id="crBeam" x1="0" y1="96" x2="0" y2="10" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c9a6ff" stop-opacity=".22"/><stop offset="1" stop-color="#c9a6ff" stop-opacity="0"/></linearGradient>
+          <filter id="crGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2"/></filter>
+        </defs>
+        <ellipse cx="0" cy="94" rx="120" ry="12" fill="url(#crBase)"/>
+        <g fill="none" stroke="#c9a6ff">
+          <ellipse cx="0" cy="94" rx="118" ry="11" stroke-opacity=".35"/>
+          <ellipse cx="0" cy="94" rx="80" ry="7.5" stroke-opacity=".22" stroke-dasharray="3 5"/>
+          <ellipse cx="0" cy="94" rx="40" ry="3.8" stroke-opacity=".4"/>
+        </g>
+        <path d="M-40 94L-70 18H70L40 94Z" fill="url(#crBeam)"/>
+        <g class="cr-float">
+          <g transform="translate(0 2)" stroke-linejoin="round">
+            <path d="M0.0 -72.0L61.8 -36.0L61.8 36.0L0.0 72.0L-61.8 36.0L-61.8 -36.0ZM-61.8 -36.0L0 0L61.8 -36.0M0 0L0.0 72.0" fill="none" stroke="#c9a6ff" stroke-width="5" stroke-opacity=".35" filter="url(#crGlow)"/>
+            
+          <path d="M0.0 -72.0L61.8 -36.0L0.0 0.0L-61.8 -36.0Z" fill="url(#crTop)"/>
+          <path d="M-61.8 -36.0L0.0 0.0L0.0 72.0L-61.8 36.0Z" fill="url(#crLeft)"/>
+          <path d="M0.0 0.0L61.8 -36.0L61.8 36.0L0.0 72.0Z" fill="url(#crRight)"/>
+            <g fill="none" stroke="#c9a6ff" stroke-opacity=".38"><path d="M0.0 -62.6L45.7 -36.0L0.0 -9.4L-45.7 -36.0Z"/><path d="M-53.8 -22.0L-8.0 4.7L-8.0 58.0L-53.8 31.3Z"/><path d="M8.0 4.7L53.8 -22.0L53.8 31.3L8.0 58.0Z"/></g>
+            <g fill="none" stroke="#e4d4ff" stroke-opacity=".28"><path d="M0.0 -49.7L23.5 -36.0L0.0 -22.3L-23.5 -36.0ZM0.0 -43.2L12.4 -36.0L0.0 -28.8L-12.4 -36.0Z"/><path d="M-42.6 -2.5L-19.2 11.2L-19.2 38.5L-42.6 24.8ZM-37.1 7.2L-24.7 14.4L-24.7 28.8L-37.1 21.6Z"/><path d="M19.2 11.2L42.6 -2.5L42.6 24.8L19.2 38.5ZM24.7 14.4L37.1 7.2L37.1 21.6L24.7 28.8Z"/></g>
+            <circle class="cr-core" r="46" fill="url(#crCore)"/>
+            <path d="M0.0 -72.0L61.8 -36.0L61.8 36.0L0.0 72.0L-61.8 36.0L-61.8 -36.0ZM-61.8 -36.0L0 0L61.8 -36.0M0 0L0.0 72.0" fill="none" stroke="#d8c2ff" stroke-width="1.3" stroke-opacity=".9"/>
+            <path d="M0.0 -72.0L11.2 -65.5M0.0 -72.0L-11.2 -65.5M61.8 -36.0L50.6 -42.5M61.8 -36.0L61.8 -23.0M61.8 -36.0L50.6 -29.5M61.8 36.0L61.8 23.0M61.8 36.0L50.6 42.5M0.0 72.0L11.2 65.5M0.0 72.0L-11.2 65.5M0.0 72.0L0.0 59.0M-61.8 36.0L-50.6 42.5M-61.8 36.0L-61.8 23.0M-61.8 -36.0L-61.8 -23.0M-61.8 -36.0L-50.6 -42.5M-61.8 -36.0L-50.6 -29.5M0.0 0.0L11.2 -6.5M0.0 0.0L-11.2 -6.5M0.0 0.0L0.0 13.0" fill="none" stroke="#f1e6ff" stroke-width="3" stroke-linecap="square" stroke-opacity=".95"/>
+            <circle r="2.8" fill="#fff"/>
           </g>
-          <g fill="#c9a6ff" fill-opacity=".55" stroke="none">
-            <path d="M0 -70L14 -62L0 -54L-14 -62Z"/><path d="M-61 -35L-61 -19L-47 -27Z"/><path d="M61 -35L61 -19L47 -27Z"/>
-            <path d="M-61 35L-61 19L-47 27Z"/><path d="M61 35L61 19L47 27Z"/><path d="M0 70L0 54L-12 61Z"/><path d="M0 70L0 54L12 61Z"/>
-          </g>
-          <circle cx="0" cy="-4" r="34" fill="url(#crcore)" stroke="none"/>
         </g>
-        <g fill="none" stroke="#c9a6ff" stroke-linecap="round">
-          <path d="M-74 -42L-118 -66H-196" stroke-opacity=".35"/><path d="M74 -42L118 -66H196" stroke-opacity=".35"/>
-          <path d="M-74 30L-110 44H-180" stroke-opacity=".25"/><path d="M74 30L110 44H180" stroke-opacity=".25"/>
+        <g fill="none" stroke="#c9a6ff" stroke-opacity=".3" stroke-dasharray="2 4">
+          <path d="M-68 -30L-118 -48"/><path d="M68 -30L118 -48"/><path d="M-66 30L-120 48"/><path d="M66 30L120 48"/>
         </g>
-        <g fill="#c9a6ff" fill-opacity=".6" font-family="AurebeshCanon" font-size="11" letter-spacing="3">
-          <text x="-196" y="-74">cronache</text><text x="122" y="-74">archivio</text>
-          <text x="-180" y="36" fill-opacity=".4">volume i</text><text x="116" y="36" fill-opacity=".4">volume iv</text>
-        </g>
+        <g transform="translate(-212 -82) skewY(-6)"><rect width="92" height="58" fill="#c9a6ff" fill-opacity=".05" stroke="#c9a6ff" stroke-opacity=".45"/><path d="M0 0h10M0 0v10M92 58h-10M92 58v-10" stroke="#c9a6ff" stroke-opacity=".9" stroke-width="2"/><text x="9" y="17" font-family="AurebeshCanon" font-size="8" letter-spacing="1.4" fill="#e4d4ff" fill-opacity=".85">cronache</text><path d="M9 29h60" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/><path d="M9 38h46" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/><path d="M9 47h64" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/><path d="M9 56h38" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/></g>
+        <g transform="translate(120 -92) skewY(6)"><rect width="92" height="58" fill="#c9a6ff" fill-opacity=".05" stroke="#c9a6ff" stroke-opacity=".45"/><path d="M0 0h10M0 0v10M92 58h-10M92 58v-10" stroke="#c9a6ff" stroke-opacity=".9" stroke-width="2"/><text x="9" y="17" font-family="AurebeshCanon" font-size="8" letter-spacing="1.4" fill="#e4d4ff" fill-opacity=".85">archivio</text><path d="M9 29h56" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/><path d="M9 38h66" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/><path d="M9 47h40" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/><path d="M9 56h52" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/></g>
+        <g transform="translate(-212 30) skewY(6)"><rect width="92" height="46" fill="#c9a6ff" fill-opacity=".05" stroke="#c9a6ff" stroke-opacity=".45"/><path d="M0 0h10M0 0v10M92 46h-10M92 46v-10" stroke="#c9a6ff" stroke-opacity=".9" stroke-width="2"/><text x="9" y="17" font-family="AurebeshCanon" font-size="8" letter-spacing="1.4" fill="#e4d4ff" fill-opacity=".85">volume i</text><path d="M9 29h50" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/><path d="M9 38h62" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/></g>
+        <g transform="translate(120 22) skewY(-6)"><rect width="92" height="46" fill="#c9a6ff" fill-opacity=".05" stroke="#c9a6ff" stroke-opacity=".45"/><path d="M0 0h10M0 0v10M92 46h-10M92 46v-10" stroke="#c9a6ff" stroke-opacity=".9" stroke-width="2"/><text x="9" y="17" font-family="AurebeshCanon" font-size="8" letter-spacing="1.4" fill="#e4d4ff" fill-opacity=".85">volume iv</text><path d="M9 29h64" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/><path d="M9 38h44" stroke="#c9a6ff" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round"/></g>
       </svg>
     </div>
     <div class="body">
