@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Ibaar · HOLOMAP, Star Wars galaxy map</title>
-<meta name="description" content="The Ibaar system was a star system in the Jubilar sector, in the Slice of the Outer Rim, in grid square T-8 of the Standard Galactic Grid. It comprised the…">
+<title>Ibaar: location on the Star Wars galaxy map · HOLOMAP</title>
+<meta name="description" content="Ibaar: Outer Rim, Jubilar sector, grid square T-8. The Ibaar system was a star system in the Jubilar sector, in the Slice of the Outer Rim, in grid square…">
 <link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/ibaar/">
 <link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/ibaar/">
 <link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/ibaar/">
@@ -12,11 +12,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Ibaar · HOLOMAP">
-<meta property="og:description" content="The Ibaar system was a star system in the Jubilar sector, in the Slice of the Outer Rim, in grid square T-8 of the Standard Galactic Grid. It comprised the…">
+<meta property="og:title" content="Ibaar: location on the Star Wars galaxy map · HOLOMAP">
+<meta property="og:description" content="Ibaar: Outer Rim, Jubilar sector, grid square T-8. The Ibaar system was a star system in the Jubilar sector, in the Slice of the Outer Rim, in grid square…">
 <meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/ibaar/">
 <meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-ibaar-ibaar-photo.webp">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Ibaar: location on the Star Wars galaxy map · HOLOMAP", "url": "https://cambusadelfalcon.it/en/holomap/ibaar/", "inLanguage": "en", "description": "Ibaar: Outer Rim, Jubilar sector, grid square T-8. The Ibaar system was a star system in the Jubilar sector, in the Slice of the Outer Rim, in grid square…", "image": "https://cambusadelfalcon.it/holomap/i/n-ibaar-ibaar-photo.webp", "isPartOf": {"@type": "WebSite", "name": "Cambusa del Falcon", "url": "https://cambusadelfalcon.it/"}, "about": {"@type": "Place", "name": "Ibaar", "description": "Ibaar: Outer Rim, Jubilar sector, grid square T-8. The Ibaar system was a star system in the Jubilar sector, in the Slice of the Outer Rim, in grid square…"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "HOLOMAP · Star Wars Galaxy Map", "item": "https://cambusadelfalcon.it/en/holomap/"}, {"@type": "ListItem", "position": 2, "name": "Ibaar", "item": "https://cambusadelfalcon.it/en/holomap/ibaar/"}]}]</script>
 <style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
 /* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
 .porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
@@ -29,10 +31,10 @@
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],meta[name=robots],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"],script[type="application/ld+json"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
      .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+     .replace(/<meta name="robots"[^>]*>/gi,'').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi,'').replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();
