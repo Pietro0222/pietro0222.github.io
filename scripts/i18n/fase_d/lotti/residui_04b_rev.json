@@ -1,0 +1,15 @@
+[
+ {
+  "id": "r40240",
+  "en_proposta": "The Alios system was located in the Rachuk sector, in the area where the Colonies overlapped the Slice, in grid square N-11 of the Standard Galactic Grid. It comprised the Rings of Alios, a set of planetary rings where Eneb Ray, a Rebel Alliance spy, carried out an act that Leia Organa later learned of.",
+  "motivo": "Content matches the corrected Italian (Wookieepedia, Rings of Alios: Ray “carried out an act at the rings, which … Leia Organa eventually learned about”). Style only: past tense in the narrative, as in Dreivus (“where the Expansion Region overlapped the Slice”), and the more natural “a Rebel Alliance spy”.",
+  "gravita": "miglioramento",
+  "it_errore": "«nella zona in cui le Colonie si sovrappongono alla Slice» → «nella zona in cui le Colonie si sovrapponevano alla Slice» (presente isolato in un testo al passato; cfr. Dreivus «si sovrapponeva»)."
+ },
+ {
+  "id": "r40323",
+  "en_proposta": "The Nightsisters of Dathomir claimed to speak its language, Paecian, mixing Paecian words with Galactic Basic.",
+  "motivo": "Meaning correct (Wookieepedia, Paecia: the Nightsisters “claimed to speak the language, mixing words from Paecian with words from Galactic Basic Standard”), but “its words” right after “its language” is ambiguous (planet or language): name the language.",
+  "gravita": "miglioramento"
+ }
+]

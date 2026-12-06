@@ -243,21 +243,24 @@ def _rx(v):
     return re.compile(a + re.escape(v) + b)
 def _sub(t, v, n):
     return _rx(v).sub(lambda m: n, t)
+def _cap(t):
+    t = re.sub(r'  +', ' ', t).strip()
+    return t[:1].upper() + t[1:] if t[:1].islower() else t
 def _cambia(padre, chiave, o, v, n):
     """applica la correzione a un testo o a una riga [etichetta, valore]; vero se ha cambiato qualcosa"""
     if isinstance(o, str):
         if o.strip() == v.strip() and n == '' and isinstance(padre, list): padre[chiave] = None; return True   # elemento da togliere
         if _rx(v).search(o) and not (v in n and n in o):
-            padre[chiave] = _sub(o, v, n); return True
+            padre[chiave] = re.sub(r'  +', ' ', _sub(o, v, n)).strip(); return True
         return False
     if isinstance(o, list) and len(o) == 2 and all(isinstance(x, str) for x in o):
         riga = o[0] + ': ' + o[1]
         if (v == riga or (v.startswith(o[0] + ': ') and _rx(v).search(riga))) and not (v in n and n in riga):
             if n == '': padre[chiave] = None; return True          # riga da togliere (si pulisce dopo)
-            if n.startswith(o[0] + ': '): o[1] = _sub(riga, v, n)[len(o[0]) + 2:]; return True
-            if v == riga and ': ' in n: o[0], o[1] = n.split(': ', 1); return True   # cambia anche l'etichetta
+            if n.startswith(o[0] + ': '): o[1] = _cap(_sub(riga, v, n)[len(o[0]) + 2:]); return True
+            if v == riga and ': ' in n: o[0], o[1] = n.split(': ', 1); o[1] = _cap(o[1]); return True   # cambia anche l'etichetta
         if _rx(v).search(o[1]) and not (v in n and n in o[1]):
-            o[1] = _sub(o[1], v, n).strip(' ,;')
+            o[1] = _cap(_sub(o[1], v, n).strip(' ,;'))
             if not o[1] and isinstance(padre, list): padre[chiave] = None   # riga rimasta vuota
             return True
     return False

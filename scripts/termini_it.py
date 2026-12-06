@@ -97,13 +97,63 @@ TERMINI = [
     (r'\bUnione Tecnocratica\b', 'Tecno Unione'),
     (r'\bVerga delle Stagioni\b', 'Scettro delle Stagioni'),
     (r'\b(dello|lo) Hutt Clan\b', lambda m: {'dello': 'del', 'lo': 'il'}[m.group(1)] + ' Clan Hutt'),
-    (A + r'Royal Imperial Academy\b', _fv('Accademia Imperiale Reale')),
+    (A + r'Royal Imperial Academy\b', _fv('Accademia Reale Imperiale')),
     # 204° Stormo (Alphabet Squadron, Multiplayer Edizioni)
     (r'\b(la|della|nella|alla|dalla|sulla) 204ª Ala Caccia Imperiale\b',
      lambda m: {'la': 'il', 'della': 'del', 'nella': 'nel', 'alla': 'al', 'dalla': 'dal', 'sulla': 'sul'}[m.group(1)] + ' 204° Stormo Caccia Imperiale'),
     (r'\b204ª Ala Caccia Imperiale\b', '204° Stormo Caccia Imperiale'),
     (r'\bAla Caccia Imperiale\b', 'Stormo Caccia Imperiale'),
 ]
+
+# uniformità interna: lo stesso nome scritto in due modi nella mappa → la forma italiana già prevalente (o ufficiale)
+TERMINI += [
+    (A + r'Guavian Death Gang\b', _f('Banda della Morte Guavian')),
+    (r'\bBasic Standard Galattico\b', 'Basic Galattico Standard'),
+    (r'\b(la|La) Death Squadron\b', r'\1 Squadrone della Morte'.replace(r'\1 ', 'lo ') if False else 'lo Squadrone della Morte'),
+    (r'\bDeath Squadron\b', 'Squadrone della Morte'),
+    (r'\bForza Clone 99\b', 'Clone Force 99'),
+    (r'\b(nella|della|alla|la) Occlusion Zone\b', lambda m: m.group(1) + ' Zona di Occlusione'),
+    (r"\bEye dei Nihil\b", 'Occhio dei Nihil'),
+    (A + r'Great Hyperspace Disaster\b', _m('Grande Disastro Iperspaziale')),
+    (A + r'Galactic Frontier\b', _f('Frontiera Galattica')),
+    (r'\bStella Brillante\b', 'Stella Luminosa'),
+    (r'\bTunnel Shaltin\b', 'Tunnel di Shaltin'),
+    (r'\bNebulosa Kijimi\b', 'Nebulosa di Kijimi'),
+    (r'\bMaestri della Tecnologia\b', 'Maestri della Tecnica'),
+    (r'\bIper-Comunicazioni\b', 'Ipercomunicazioni'),
+    (r'\bTorre Adamite\b', 'Torre Adamita'),
+    (r'\bProject Celestial Power\b', 'Progetto Celestial Power'),
+    (r"\bFratellanza del Filo e dell'Osso\b", "Confraternita del Filo e dell'Osso"),
+    (r'\bEmergenze del Grande Disastro\b', 'Emersioni del Grande Disastro'),
+    (r'\bEmergenze seguite\b', 'Emersioni seguite'),
+    (r'\bEmergenze del 232 BBY\b', 'Emersioni del 232 BBY'),
+    (r'\bSpice Runners of Kijimi\b', 'Spice Runners di Kijimi'),
+    (A + r'Llanic Spice Run\b', _f('Rotta delle Spezie di Llanic')),
+    (r'\bYaga Minor Ubiqtorate Base\b', "Base dell'Ubiqtorato di Yaga Minor"),
+    (r'\bdello Space Ministry della Nuova Repubblica\b', 'del Ministero dello Spazio della Nuova Repubblica'),
+    (r'\bIl Risveglio della Forza Novelization\b', 'Il risveglio della Forza (romanzo)'),
+    (r'\bNew Republic Security Bureau\b', 'Ufficio di Sicurezza della Nuova Repubblica'),
+    (r'\b(dei|ai|nei|i) Sith Worlds\b', lambda m: m.group(1) + ' Mondi Sith'),
+    (r"\bNebulosa dell'Uncino\b", 'Nebulosa Hook'),
+    (r'\b(nel|il|del|al) Grande Javin\b', lambda m: m.group(1) + ' Greater Javin'),
+    (r'\bGuglie Specchio di Ivexia\b', 'Mirror-Spires di Ivexia'),
+    (r'\bClan (?:Indomito|Inviolato)\b', 'Unbroken Clan'),
+    (r'\bdegli Adelphi Rangers\b', 'dei Ranger di Adelphi'),
+    (r"\bdall'Hutt Cartel\b", 'dal Clan Hutt'),
+    (r'\b(dal|il|del|al) Cartello Hutt\b', lambda m: m.group(1) + ' Clan Hutt'),
+    (r'\bCartello Hutt\b', 'Clan Hutt'),
+]
+
+# il 204° Stormo è maschile: accordi rimasti dal femminile «Ala»; squadriglie numerate in inglese
+_MASC = {'rimasta': 'rimasto', 'fortificata': 'fortificato', 'inseguita': 'inseguito', 'impegnata': 'impegnato', 'inviata': 'inviato',
+         'ostacolata': 'ostacolato', 'schierata': 'schierato', 'stanziata': 'stanziato', 'costretta': 'costretto', 'sconfitta': 'sconfitto'}
+TERMINI += [
+    (r'(204° Stormo Caccia Imperiale[^.;]{0,60}?)\b(' + '|'.join(_MASC) + r')\b', lambda m: m.group(1) + _MASC[m.group(2)]),
+    (r'\b(' + '|'.join(_MASC) + r')( il 204° Stormo)', lambda m: _MASC[m.group(1)] + m.group(2)),
+    (r'\bLa 204° Stormo\b', 'Il 204° Stormo'), (r'\bla 204° Stormo\b', 'il 204° Stormo'),
+    (A + r'Squadron (Four|Five|One|Two|Three|Six)\b', lambda m: _art(m.group(1), ART_F) + 'Squadriglia ' + {'One': 'Uno', 'Two': 'Due', 'Three': 'Tre', 'Four': 'Quattro', 'Five': 'Cinque', 'Six': 'Sei'}[m.group(2)]),
+]
+
 _C = [(re.compile(a), b) for a, b in TERMINI]
 
 def applica(t):

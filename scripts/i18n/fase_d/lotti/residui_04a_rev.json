@@ -1,0 +1,80 @@
+[
+ {
+  "id": "r40192",
+  "en_proposta": "The Mrlsst system, in the Tapani sector of the Colonies, contained the rocky celestial body of the same name. From Mrlsst hailed the artist who crafted by hand the chassis of the custom speeder of the pirate captain Sidon Ithano, the Crimson Corsair; the chassis was designed after his mask.",
+  "motivo": "“the Crimson Corsair, which was designed after his mask” attaches the clause to the Corsair/speeder; the Italian «ispirato» refers to the chassis (Wookieepedia: a custom chassis designed after his mask).",
+  "gravita": "errore"
+ },
+ {
+  "id": "r40063",
+  "en_proposta": "The Nurasenti system was a star system in the Abrion sector, in the Outer Rim, crossed by the Triellus Trade Route; it contained the terrestrial celestial body Nurasenti. It had a spaceport with a nearby bar, where Karter tended bar: there the Twi'lek mercenary Lourna Dee fought in Mandalorian armor while Sneef placed bets, and it was also there that her former partner Bala Waleen unwittingly hired her.",
+  "motivo": "After “crossed by the Triellus Trade Route”, “which contained” attaches to the route (shared rule: use “; it contained”); “here” → “there” in narration.",
+  "gravita": "errore"
+ },
+ {
+  "id": "r40129",
+  "en_proposta": "The Karnac system was a star system in the Cadma sector, between the Outer Rim and the Slice, which contained the terrestrial celestial body Karnac, whose surface featured ocean dunes. By 9 ABY the Mon Calamari son of a nobleman, who had fled after being released on bail, had hidden among the dunes of Karnac, and a bounty had been placed on his head. That year the bounty hunter Din Djarin accepted the job from Greef Karga, Guild Master of the Bounty Hunters' Guild on Nevarro, but eventually gave it up to try to rescue the young Grogu, whom he had shortly before handed over to an Imperial faction.",
+  "motivo": "«Entro il 9 ABY» → past perfect (shared rule: “By N ABY … had …”).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40180",
+  "en_proposta": "During the High Republic era a Jedi temple stood there; around 161 BBY an unprecedented rain season, followed by a mudslide, left the planet in environmental collapse.",
+  "motivo": "Shared rule: «Nell'Alta Repubblica» → “During the High Republic era”.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40144",
+  "en_proposta": "The Nenyezh system, in the Halori sector of the Mid Rim, contained the Green Ring of Nenyezh, a terrestrial celestial body rich in gardens, controlled by the Galactic Empire during the Imperial era. The rebel pilot Ca Isiora came from there.",
+  "motivo": "“there”, not “here”, in narration (shared rule).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40145",
+  "en_proposta": "A terrestrial celestial body with gardens, controlled by the Empire; the rebel pilot Ca Isiora came from there.",
+  "motivo": "“there”, not “here”, in narration (shared rule).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40193",
+  "en_proposta": "The artist who crafted by hand the chassis of the custom speeder of the pirate Sidon Ithano, the Crimson Corsair, hailed from there.",
+  "motivo": "“From here hailed…” is Italian word order with “here”; natural order and “there” (shared rule).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40206",
+  "en_proposta": "Home to the Ord Canfre Institute for Ethics in Art Criticism, where Cepa Bonshu, creator of the poster “What Will You Do,” taught.",
+  "motivo": "Canonical Wookieepedia name is “Ord Canfre Institute for Ethics in Art Criticism”; American punctuation inside the quotes. (Gender: Wookieepedia gives none, so the Italian «autore» without pronoun is fine.)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40121",
+  "en_proposta": "An icy location. During the evacuation of Yavin 4 the pilot Evaan Verlaine called Leia the “ice princess,” wondering what kind of Vanoorian ammonia she was filled with; Leia replied that she had never been there.",
+  "motivo": "Short card descriptions start with an article (shared rule).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40184",
+  "en_proposta": "A Rebel-allied location, lost in 3 ABY.",
+  "motivo": "Short card descriptions start with an article (shared rule).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40014",
+  "en_proposta": "A nebula in Wild Space.",
+  "motivo": "Short card descriptions start with an article (shared rule).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40093",
+  "en_proposta": "The homeworld of the Sabat, including the resistance fighter Leevan Tenza.",
+  "motivo": "Short card fragments starting with a noun need an article (“The homeworld of…”).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "r40189",
+  "en_proposta": "The Bentora system was a star system in the Samix sector, in the Outer Rim, that contained Bentora, a terrestrial celestial body. When the Nihil pirates created the Occlusion Zone in 230 BBY, Bentora ended up in Nihil space, behind the Stormwall barrier that prevented hyperspace travel.\n\nWhile stranded in the Occlusion Zone, the journalist Rhil Dairo visited Bentora with her cam droid T-9 to interview victims of recent Nihil raids. During her time on Bentora she was captured by the Nihil and separated from T-9, but she later escaped and, at some point after, reunited with her droid.",
+  "motivo": "“became located” is a calque of «venne a trovarsi».",
+  "gravita": "miglioramento"
+ }
+]
