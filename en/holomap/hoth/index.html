@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-sistema="hoth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hoth · HOLOMAP, Star Wars galaxy map</title>
+<meta name="description" content="The Hoth system was a remote star system in the Anoat sector, in the Outer Rim, which included the planets Hoth and Jhas, at least four other worlds and a…">
+<link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/hoth/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/hoth/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/hoth/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/hoth/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Hoth · HOLOMAP">
+<meta property="og:description" content="The Hoth system was a remote star system in the Anoat sector, in the Outer Rim, which included the planets Hoth and Jhas, at least four other worlds and a…">
+<meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/hoth/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-hoth-pianeta-non-catalogato-1-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Powering up the holoprojector…</div>
+<article class="porta"><h1>Hoth</h1><p>Hoth is located in the Outer Rim, in the Javin sector, in grid square K-18 of the Standard Galactic Grid.</p><p>The Hoth system was a remote star system in the Anoat sector, in the Outer Rim, which included the planets Hoth and Jhas, at least four other worlds and a chaotic asteroid field. It was said to be devoid of human life forms, at least until the Alliance to Restore the Republic established its new base there, after the Battle of Yavin.</p><p>The asteroid field</p><p>The Hoth asteroid field, also called the Hoth asteroid belt or the Anoat asteroid belt, straddled the borders of the Hoth and Anoat systems, near the planet Hoth. It contained millions of asteroids, small, large and some as big as tiny moons: about two thirds were large enough to destroy a YT-1300 light freighter on impact, and some could devastate even capital ships. Mynocks lived there, as did the exogorth Sy-O, which dwelt inside the large asteroid called the “Big One”.</p><p>When the Alliance had to abandon Yavin 4 after the Battle of Yavin, it chose Hoth as its new base mainly because of this asteroid field, which formed an effective barrier against outsiders. Shortly after the Battle of Hoth the Millennium Falcon, pursued by TIE/ln fighters and with its hyperdrive damaged, plunged into the belt to shake off its pursuers: although it was almost impossible to cross it without being reduced to dust, the Falcon escaped (all the fighters following it crashed into the asteroids) and hid inside one of the largest asteroids. Darth Vader&#x27;s Death Squadron pursued it, but the field struck it with extremely violent impacts: at least one Star Destroyer lost its command tower, destroyed by a large asteroid, and even the Super Star Destroyer Executor was damaged, until Admiral Piett advised Vader to contact Emperor Palpatine and the ship left the field so that it could transmit clearly.</p><p><a href="../#hoth">Open Hoth in the HOLOMAP galaxy map</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

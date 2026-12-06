@@ -1,0 +1,2774 @@
+[
+ {
+  "id": 1,
+  "it": "#era-menu,#search",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 2,
+  "it": "%;max-height:",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 3,
+  "it": "&amp;",
+  "en": null,
+  "skip": true,
+  "nota": "HTML entity"
+ },
+ {
+  "id": 4,
+  "it": "&gt;",
+  "en": null,
+  "skip": true,
+  "nota": "HTML entity"
+ },
+ {
+  "id": 5,
+  "it": "&lt;",
+  "en": null,
+  "skip": true,
+  "nota": "HTML entity"
+ },
+ {
+  "id": 6,
+  "it": "&quot;",
+  "en": null,
+  "skip": true,
+  "nota": "HTML entity"
+ },
+ {
+  "id": 7,
+  "it": "(Legends)",
+  "en": null,
+  "skip": true,
+  "nota": "identical in English"
+ },
+ {
+  "id": 8,
+  "it": "(max-width:700px)",
+  "en": null,
+  "skip": true,
+  "nota": "media query"
+ },
+ {
+  "id": 9,
+  "it": "(max-width:700px) and (orientation:portrait)",
+  "en": null,
+  "skip": true,
+  "nota": "media query"
+ },
+ {
+  "id": 10,
+  "it": "(max-width:720px)",
+  "en": null,
+  "skip": true,
+  "nota": "media query"
+ },
+ {
+  "id": 11,
+  "it": "(pointer:coarse)",
+  "en": null,
+  "skip": true,
+  "nota": "media query"
+ },
+ {
+  "id": 12,
+  "it": "(prefers-reduced-motion: reduce)",
+  "en": null,
+  "skip": true,
+  "nota": "media query"
+ },
+ {
+  "id": 13,
+  "it": "(riga",
+  "en": "(line",
+  "skip": false,
+  "nota": "error message: ' (riga '+lineno+')' → ' (line 12)'"
+ },
+ {
+  "id": 14,
+  "it": "(rotta Legends)",
+  "en": "(Legends route)",
+  "skip": false,
+  "nota": "appended to a route name in system card"
+ },
+ {
+  "id": 15,
+  "it": "(scalo Legends)",
+  "en": "(Legends stop)",
+  "skip": false,
+  "nota": "appended to a route name in system card"
+ },
+ {
+  "id": 16,
+  "it": ", nubi intere",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 17,
+  "it": ", scalo Legends\"",
+  "en": ", Legends stop\"",
+  "skip": false,
+  "nota": "aria-label: name + ', Legends stop'"
+ },
+ {
+  "id": 18,
+  "it": ", settore",
+  "en": ", sector",
+  "skip": false,
+  "nota": "search result meta: 'Explorable system, sector Seswenna'. English would prefer ', Seswenna sector' (needs code reorder)"
+ },
+ {
+  "id": 19,
+  "it": ", sistema",
+  "en": ", system",
+  "skip": false,
+  "nota": "search meta: 'Moon of Endor, system Endor'. Ideal English ', Endor system' needs code reorder"
+ },
+ {
+  "id": 20,
+  "it": ", tradotti e adattati, con licenza",
+  "en": ", licensed under",
+  "skip": false,
+  "nota": "disclaimer: '…Texts adapted from <a>Wookieepedia</a>, licensed under <a>CC BY-SA 3.0</a>.' (the Italian 'tradotti e adattati' is folded into 'adapted from' in seg 159). License link points to deed.it: consider deed.en"
+ },
+ {
+  "id": 21,
+  "it": ",a=atan(vP.y,vP.x);",
+  "en": null,
+  "skip": true,
+  "nota": "shader code"
+ },
+ {
+  "id": 22,
+  "it": "--hr",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 23,
+  "it": "--hx",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 24,
+  "it": "--hy",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 25,
+  "it": "--pk",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 26,
+  "it": "--ptop",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 27,
+  "it": "--rc",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 28,
+  "it": "--rcol",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 29,
+  "it": "--rs",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 30,
+  "it": "--sc",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 31,
+  "it": "--scb",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 32,
+  "it": "--stars",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 33,
+  "it": "--sw",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 34,
+  "it": "--sx",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 35,
+  "it": "--tb",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 36,
+  "it": "--vis",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 37,
+  "it": "--zs",
+  "en": null,
+  "skip": true,
+  "nota": "CSS custom property"
+ },
+ {
+  "id": 38,
+  "it": "-webkit-touch-callout",
+  "en": null,
+  "skip": true,
+  "nota": "CSS feature query"
+ },
+ {
+  "id": 39,
+  "it": ". Per segnalazioni o rimozioni",
+  "en": ". For reports or removal requests,",
+  "skip": false,
+  "nota": "disclaimer: followed by the link 'scrivici' (NOT in the segment list) → translate as 'contact us'"
+ },
+ {
+  "id": 40,
+  "it": ".hud.top,.era-lg",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 41,
+  "it": ".json?v=",
+  "en": null,
+  "skip": true,
+  "nota": "URL fragment"
+ },
+ {
+  "id": 42,
+  "it": ".welcome.aw:not([data-closing])",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 43,
+  "it": ".welcome:not(.aw)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 44,
+  "it": "/entra",
+  "en": null,
+  "skip": true,
+  "nota": "URL hash route (#coruscant/entra): keep stable so links keep working"
+ },
+ {
+  "id": 45,
+  "it": "/wiki/",
+  "en": null,
+  "skip": true,
+  "nota": "URL path"
+ },
+ {
+  "id": 46,
+  "it": "1 battaglia",
+  "en": "1 battle",
+  "skip": false,
+  "nota": "plural branch ' battaglie' (count prefix) is NOT in the segment list → ' battles'"
+ },
+ {
+  "id": 47,
+  "it": "1 evento",
+  "en": "1 event",
+  "skip": false,
+  "nota": "plural branch ' eventi' NOT in list → ' events'"
+ },
+ {
+  "id": 48,
+  "it": "1 luogo sulla mappa",
+  "en": "1 place on the map",
+  "skip": false,
+  "nota": "plural ' luoghi sulla mappa' NOT in list → ' places on the map'; joined after 'Timeline work · '"
+ },
+ {
+  "id": 49,
+  "it": "1 opera della timeline",
+  "en": "1 work in the timeline",
+  "skip": false,
+  "nota": "plural ' opere della timeline' NOT in list → ' works in the timeline'"
+ },
+ {
+  "id": 50,
+  "it": "100lvh",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 51,
+  "it": "12%,rgba(6,18,28,.86))",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 52,
+  "it": "19 BBY – 5 ABY",
+  "en": null,
+  "skip": true,
+  "nota": "era dates, identical in English"
+ },
+ {
+  "id": 53,
+  "it": "22–19 BBY",
+  "en": null,
+  "skip": true,
+  "nota": "era dates, identical in English"
+ },
+ {
+  "id": 54,
+  "it": "382–132 BBY",
+  "en": null,
+  "skip": true,
+  "nota": "era dates, identical in English"
+ },
+ {
+  "id": 55,
+  "it": "6–35 ABY",
+  "en": null,
+  "skip": true,
+  "nota": "era dates, identical in English"
+ },
+ {
+  "id": 56,
+  "it": "80vw",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 57,
+  "it": ":scope>.n",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 58,
+  "it": ":scope>.pb",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 59,
+  "it": ":scope>.ph",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 60,
+  "it": ";color:",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 61,
+  "it": ";if(r<.98)discard;float a=atan(vP.y,vP.x);",
+  "en": null,
+  "skip": true,
+  "nota": "shader code"
+ },
+ {
+  "id": 62,
+  "it": ";z-index:99;background:rgba(4,10,18,.88);color:#bfe8ff;font:11px/1.45 ui-monospace,Menlo,monospace;padding:8px 10px;border:1px solid #2b4a66;white-space:pre;pointer-events:none",
+  "en": null,
+  "skip": true,
+  "nota": "CSS (debug meter)"
+ },
+ {
+  "id": 63,
+  "it": "<button class=\"chip\" data-ph=\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 64,
+  "it": "<button class=\"chip\" data-v=\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 65,
+  "it": "<button type=\"button\" class=\"chip\" data-rt=\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 66,
+  "it": "<button type=\"button\" data-i=\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 67,
+  "it": "<button type=\"button\" data-k=\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 68,
+  "it": "<button type=\"button\" data-st=\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 69,
+  "it": "<details class=\"apx\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 70,
+  "it": "<div class=\"ob",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 71,
+  "it": "<div class=\"vimg",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 72,
+  "it": "<img class=\"vbg\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 73,
+  "it": "<img class=\"vfg\"",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 74,
+  "it": "<section class=\"eb\" style=\"--ec:",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 75,
+  "it": "<span class=\"orn",
+  "en": null,
+  "skip": true,
+  "nota": "HTML markup"
+ },
+ {
+  "id": 76,
+  "it": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "en": null,
+  "skip": true,
+  "nota": "alphabet for A–Z index"
+ },
+ {
+  "id": 77,
+  "it": "ABY",
+  "en": null,
+  "skip": true,
+  "nota": "era abbreviation, identical"
+ },
+ {
+  "id": 78,
+  "it": "ABY)",
+  "en": null,
+  "skip": true,
+  "nota": "era abbreviation, identical"
+ },
+ {
+  "id": 79,
+  "it": "Accensione del proiettore…",
+  "en": "Powering up the holoprojector…",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 80,
+  "it": "Accensione del proiettore… (ci vuole più del solito)",
+  "en": "Powering up the holoprojector… (taking longer than usual)",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 81,
+  "it": "Alta Repubblica",
+  "en": "High Republic",
+  "skip": false,
+  "nota": "also used as a card row label key"
+ },
+ {
+  "id": 82,
+  "it": "Altri eventi: guerre e disastri",
+  "en": "Other events: wars and disasters",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 83,
+  "it": "Altri luoghi",
+  "en": "Other locations",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 84,
+  "it": "Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attraversarla",
+  "en": "Hyperspace anchors on Pijal and its moon keep a central stretch of the nebula stable, making it possible to cross it",
+  "skip": false,
+  "nota": "Byrnum Maw corridor card"
+ },
+ {
+  "id": 85,
+  "it": "Animazioni",
+  "en": "Animations",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 86,
+  "it": "Annulla",
+  "en": "Cancel",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 87,
+  "it": "Apparizioni",
+  "en": "Appearances",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 88,
+  "it": "Apri la scheda",
+  "en": "Open the info card",
+  "skip": false,
+  "nota": "tooltip on clickable region labels"
+ },
+ {
+  "id": 89,
+  "it": "ArrowDown",
+  "en": null,
+  "skip": true,
+  "nota": "key name"
+ },
+ {
+  "id": 90,
+  "it": "ArrowUp",
+  "en": null,
+  "skip": true,
+  "nota": "key name"
+ },
+ {
+  "id": 91,
+  "it": "Asteroide",
+  "en": null,
+  "skip": true,
+  "nota": "only used as b.kind==='Asteroide' comparison. Also compared in code against Italian data values; change only together with the translated data. | revisore: lasciare in italiano finché non si traducono anche i dati; inglese previsto: Asteroid"
+ },
+ {
+  "id": 92,
+  "it": "Attiva",
+  "en": "Turn on",
+  "skip": false,
+  "nota": "button of the \"Turn on animations?\" dialog"
+ },
+ {
+  "id": 93,
+  "it": "Attivare le animazioni?",
+  "en": "Turn on animations?",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 94,
+  "it": "Attraverso la nebulosa Byrnum Maw, passando per Pijal",
+  "en": "Through the Byrnum Maw nebula, via Pijal",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 95,
+  "it": "Avanti",
+  "en": "Next",
+  "skip": false,
+  "nota": "button label; its title 'Avanti: oggetto successivo (freccia destra)' is NOT in the list → 'Next: next object (right arrow)'"
+ },
+ {
+  "id": 96,
+  "it": "BBY",
+  "en": null,
+  "skip": true,
+  "nota": "era abbreviation, identical"
+ },
+ {
+  "id": 97,
+  "it": "BBY)",
+  "en": null,
+  "skip": true,
+  "nota": "era abbreviation, identical"
+ },
+ {
+  "id": 98,
+  "it": "Basi dell'Alleanza Ribelle (nella fase della guerra civile)",
+  "en": "Rebel Alliance bases (in the selected civil war phase)",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 99,
+  "it": "Basi della Resistenza (34–35 ABY)",
+  "en": "Resistance bases (34–35 ABY)",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 100,
+  "it": "Battaglia,",
+  "en": "Battle,",
+  "skip": false,
+  "nota": "search meta: 'Battle, ' + era name + ' · year · system'"
+ },
+ {
+  "id": 101,
+  "it": "Battaglie dell'era della Nuova Repubblica",
+  "en": "Battles of the New Republic era",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 102,
+  "it": "Battaglie dell'era imperiale",
+  "en": "Battles of the Imperial era",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 103,
+  "it": "Battaglie delle Guerre dei Cloni",
+  "en": "Battles of the Clone Wars",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 104,
+  "it": "Benvenuto al tavolo olografico",
+  "en": "Welcome to the holotable",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 105,
+  "it": "Benvenuto in HOLOMAP",
+  "en": "Welcome to HOLOMAP",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 106,
+  "it": "Buco nero",
+  "en": "Black hole",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 107,
+  "it": "Byrnum Maw",
+  "en": null,
+  "skip": true,
+  "nota": "proper name, identical (also a Wookieepedia article title in CORRSRC)"
+ },
+ {
+  "id": 108,
+  "it": "CC BY-SA 3.0",
+  "en": null,
+  "skip": true,
+  "nota": "licence name, identical"
+ },
+ {
+  "id": 109,
+  "it": "Cambusa del Falcon",
+  "en": null,
+  "skip": true,
+  "nota": "site name, keep in Italian"
+ },
+ {
+  "id": 110,
+  "it": "Celanon Spur",
+  "en": null,
+  "skip": true,
+  "nota": "route name used as code key, already English"
+ },
+ {
+  "id": 111,
+  "it": "Cerca",
+  "en": "Search",
+  "skip": false,
+  "nota": "aria-label and phone placeholder"
+ },
+ {
+  "id": 112,
+  "it": "Cerca nel tavolo",
+  "en": "Search the holotable",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 113,
+  "it": "Cerca sistemi, pianeti, settori, rotte",
+  "en": "Search systems, planets, sectors, routes",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 114,
+  "it": "Cerca un pianeta",
+  "en": "Find a planet",
+  "skip": false,
+  "nota": "welcome dialog button"
+ },
+ {
+  "id": 115,
+  "it": "Chiudi",
+  "en": "Close",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 116,
+  "it": "Chiudi il menu",
+  "en": "Close menu",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 117,
+  "it": "Chiudi la scheda",
+  "en": "Close the info card",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 118,
+  "it": "Clic per aprire l’immagine",
+  "en": "Click to open the image",
+  "skip": false,
+  "nota": "code rewrites /^Clic per/ → 'Tocca per' on touch devices and drops hints matching /^Clic per entrare/: those regexes must become /^Click to/ and /^Click to enter/"
+ },
+ {
+  "id": 119,
+  "it": "Collegamenti del Moddell",
+  "en": null,
+  "skip": true,
+  "nota": "data route name (code compares r.name==='Collegamenti del Moddell'). No canonical English name exists: these are the unnamed links of the Moddell sector (Kuna's Eye/Fist/Horn…, from the Rebel Files map). Wookieepedia has only 'Moddell sector'. Must match translated data name | revisore: lasciare in italiano finché non si traducono anche i dati; inglese previsto: Moddell sector hyperlanes"
+ },
+ {
+  "id": 120,
+  "it": "Collegamenti iperspaziali",
+  "en": "Hyperspace links",
+  "skip": false,
+  "nota": "route card kind for the Moddell links"
+ },
+ {
+  "id": 121,
+  "it": "Collegamento iperspaziale",
+  "en": "Hyperspace link",
+  "skip": false,
+  "nota": "route card kind for routes whose data name starts with 'Iperrotta '"
+ },
+ {
+  "id": 122,
+  "it": "Colonie",
+  "en": "Colonies",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 123,
+  "it": "Com'è nato",
+  "en": "Origin",
+  "skip": false,
+  "nota": "corridor card row 'Com'è nato'"
+ },
+ {
+  "id": 124,
+  "it": "Confederazione dei Sistemi Indipendenti (spazio separatista)",
+  "en": "Confederacy of Independent Systems (Separatist space)",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 125,
+  "it": "Corpi in orbita",
+  "en": "Orbiting bodies",
+  "skip": false,
+  "nota": "card row label. Also compared in code against Italian data values; change only together with the translated data."
+ },
+ {
+  "id": 126,
+  "it": "Corpo",
+  "en": "Body",
+  "skip": false,
+  "nota": "fallback kind: (b.kind||'Body')+' in system '+name"
+ },
+ {
+  "id": 127,
+  "it": "Corpo celeste",
+  "en": "Celestial body",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 128,
+  "it": "Corridoio iperspaziale",
+  "en": "Hyperspace corridor",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 129,
+  "it": "Coruscant",
+  "en": null,
+  "skip": true,
+  "nota": "proper name, identical"
+ },
+ {
+  "id": 130,
+  "it": "DOMContentLoaded",
+  "en": null,
+  "skip": true,
+  "nota": "DOM event name"
+ },
+ {
+  "id": 131,
+  "it": "Disattiva",
+  "en": "Turn off",
+  "skip": false,
+  "nota": "button of the slow-device dialog"
+ },
+ {
+  "id": 132,
+  "it": "Dopo",
+  "en": "After",
+  "skip": false,
+  "nota": "image viewer tab (before/after views)"
+ },
+ {
+  "id": 133,
+  "it": "Dove",
+  "en": "Location",
+  "skip": false,
+  "nota": "corridor card row"
+ },
+ {
+  "id": 134,
+  "it": "EXT_disjoint_timer_query_webgl2",
+  "en": null,
+  "skip": true,
+  "nota": "WebGL extension"
+ },
+ {
+  "id": 135,
+  "it": "EffectComposer.rt1",
+  "en": null,
+  "skip": true,
+  "nota": "debug label"
+ },
+ {
+  "id": 136,
+  "it": "Enter",
+  "en": null,
+  "skip": true,
+  "nota": "key name"
+ },
+ {
+  "id": 137,
+  "it": "Entra in un sistema",
+  "en": "Enter a system",
+  "skip": false,
+  "nota": "welcome dialog button"
+ },
+ {
+  "id": 138,
+  "it": "Entra nel sistema",
+  "en": "Enter system",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 139,
+  "it": "Entralla Route",
+  "en": null,
+  "skip": true,
+  "nota": "route name used as code key, already English"
+ },
+ {
+  "id": 140,
+  "it": "Era imperiale",
+  "en": "Imperial Era",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 141,
+  "it": "Ere",
+  "en": "Eras",
+  "skip": false,
+  "nota": "menu label"
+ },
+ {
+  "id": 142,
+  "it": "Escape",
+  "en": null,
+  "skip": true,
+  "nota": "key name"
+ },
+ {
+  "id": 143,
+  "it": "Esito incerto",
+  "en": "Uncertain outcome",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 144,
+  "it": "Esito incerto o scontri con altre fazioni",
+  "en": "Uncertain outcome or clashes with other factions",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 145,
+  "it": "Evento",
+  "en": "Event",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 146,
+  "it": "Evento,",
+  "en": "Event,",
+  "skip": false,
+  "nota": "search meta: 'Event, ' + era + …"
+ },
+ {
+  "id": 147,
+  "it": "Fase",
+  "en": "Phase",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 148,
+  "it": "Fase della guerra",
+  "en": "War phase",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 149,
+  "it": "Fonte",
+  "en": "Source",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 150,
+  "it": "Frontiera Galattica",
+  "en": "Galactic Frontier",
+  "skip": false,
+  "nota": "also an era-region label key (REGK)"
+ },
+ {
+  "id": 151,
+  "it": "Frontiera Galattica: la parte dell'Orlo Esterno aperta all'esplorazione",
+  "en": "Galactic Frontier: the part of the Outer Rim open to exploration",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 152,
+  "it": "Gigante gassoso",
+  "en": null,
+  "skip": true,
+  "nota": "also compared kind==='Gigante gassoso'. Also compared in code against Italian data values; change only together with the translated data. | revisore: lasciare in italiano finché non si traducono anche i dati; inglese previsto: Gas giant"
+ },
+ {
+  "id": 153,
+  "it": "Grandi eventi dell'Alta Repubblica",
+  "en": "Major events of the High Republic",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 154,
+  "it": "Guerre dei Cloni",
+  "en": "Clone Wars",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 155,
+  "it": "HOLOMAP",
+  "en": null,
+  "skip": true,
+  "nota": "brand name, identical"
+ },
+ {
+  "id": 156,
+  "it": "HOLOMAP · Mappa della galassia di Star Wars",
+  "en": "HOLOMAP · Star Wars Galaxy Map",
+  "skip": false,
+  "nota": "meta content"
+ },
+ {
+  "id": 157,
+  "it": "HOLOMAP · Mappa della galassia di Star Wars · Cambusa del Falcon",
+  "en": "HOLOMAP · Star Wars Galaxy Map · Cambusa del Falcon",
+  "skip": false,
+  "nota": "page title"
+ },
+ {
+  "id": 158,
+  "it": "HOLOMAP · misuratore (tasto P o logo premuto)",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter title (hidden, key P)"
+ },
+ {
+  "id": 159,
+  "it": "HOLOMAP è un progetto amatoriale e senza scopo di lucro della Cambusa del Falcon, non affiliato né approvato da Lucasfilm Ltd. o The Walt Disney Company. Star Wars e i relativi personaggi, luoghi, marchi e immagini ufficiali appartengono ai rispettivi titolari dei diritti. Le immagini di pianeti e sistemi sono generate con l'intelligenza artificiale. Testi da",
+  "en": "HOLOMAP is a non-profit fan project by Cambusa del Falcon. It is not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company. Star Wars and all related characters, places, trademarks and official images belong to their respective rights holders. Planet and system images are AI-generated. Texts adapted from",
+  "skip": false,
+  "nota": "joined: '… Texts adapted from <a>Wookieepedia</a>, licensed under <a>CC BY-SA 3.0</a>. For reports or removal requests, <a>contact us</a>.' | revisore: Disclaimer meaning changed: 'marchi e immagini ufficiali appartengono ai rispettivi titolari dei diritti' became 'names "
+ },
+ {
+  "id": 160,
+  "it": "HOLOMAP, torna alla vista intera",
+  "en": "HOLOMAP, back to full view",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 161,
+  "it": "Il browser ha smesso di disegnare la mappa, di solito per mancanza di memoria grafica.",
+  "en": "The browser stopped rendering the map, usually because it ran out of graphics memory.",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 162,
+  "it": "Il proiettore non si è acceso:",
+  "en": "The holoprojector failed to power up:",
+  "skip": false,
+  "nota": "followed by ' '+error message"
+ },
+ {
+  "id": 163,
+  "it": "Immagine non disponibile",
+  "en": "Image not available",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 164,
+  "it": "Impero Galattico: governava la galassia conosciuta dal Nucleo all'Orlo Esterno (confine stimato)",
+  "en": "Galactic Empire: ruled the known galaxy from the Core to the Outer Rim (estimated border)",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 165,
+  "it": "Incrocio",
+  "en": null,
+  "skip": true,
+  "nota": "data sentinel for unnamed junctions (label hidden when name==='Incrocio'); if data is translated use 'Junction'"
+ },
+ {
+  "id": 166,
+  "it": "Informazioni astrografiche",
+  "en": "Astrographical information",
+  "skip": false,
+  "nota": "Wookieepedia infobox heading"
+ },
+ {
+  "id": 167,
+  "it": "Informazioni fisiche",
+  "en": "Physical information",
+  "skip": false,
+  "nota": "Wookieepedia infobox heading"
+ },
+ {
+  "id": 168,
+  "it": "Informazioni sociali",
+  "en": "Societal information",
+  "skip": false,
+  "nota": "Wookieepedia infobox heading"
+ },
+ {
+  "id": 169,
+  "it": "Inquadratura",
+  "en": "View",
+  "skip": false,
+  "nota": "aria-label of the view-preset chip group"
+ },
+ {
+  "id": 170,
+  "it": "Iperrotta",
+  "en": null,
+  "skip": true,
+  "nota": "data route names use the prefix 'Iperrotta X–Y'; Wookieepedia style is 'X–Y hyperlane' (suffix), so code r.name.startsWith('Iperrotta ') would need to become endsWith(' hyperlane') if data is translated | revisore: lasciare in italiano finché non si traducono anche i dati; inglese previsto: Hyperlane"
+ },
+ {
+  "id": 171,
+  "it": "Koros",
+  "en": null,
+  "skip": true,
+  "nota": "sector name, identical"
+ },
+ {
+  "id": 172,
+  "it": "Koros Trunk Line",
+  "en": null,
+  "skip": true,
+  "nota": "route name used as code key, already English"
+ },
+ {
+  "id": 173,
+  "it": "La Cambusa del Falcon",
+  "en": null,
+  "skip": true,
+  "nota": "site name, keep in Italian"
+ },
+ {
+  "id": 174,
+  "it": "La galassia di Star Wars, regione per regione. Trascina per ruotare la mappa e avvicinati per vedere sistemi, rotte e nebulose.",
+  "en": "The Star Wars galaxy, region by region. Drag to rotate the map and zoom in to see systems, routes and nebulae.",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 175,
+  "it": "La mappa va a scatti",
+  "en": "The map is stuttering",
+  "skip": false,
+  "nota": "slow-device dialog title"
+ },
+ {
+  "id": 176,
+  "it": "Lasciale accese",
+  "en": "Keep them on",
+  "skip": false,
+  "nota": "slow-device dialog button"
+ },
+ {
+  "id": 177,
+  "it": "Le macroregioni al posto di regioni e settori",
+  "en": "Macro-regions instead of regions and sectors",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 178,
+  "it": "Le tappe tratteggiate non sono sistemi catalogati.",
+  "en": "Dashed stops are not catalogued systems.",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 179,
+  "it": "Legends",
+  "en": null,
+  "skip": true,
+  "nota": "identical in English"
+ },
+ {
+  "id": 180,
+  "it": "Luna",
+  "en": "Moon",
+  "skip": false,
+  "nota": "also compared b.kind==='Luna'. Also compared in code against Italian data values; change only together with the translated data."
+ },
+ {
+  "id": 181,
+  "it": "Luna di",
+  "en": "Moon of",
+  "skip": false,
+  "nota": "'Moon of '+planet name (trailing space in code)"
+ },
+ {
+  "id": 182,
+  "it": "Luna non catalogata",
+  "en": "Uncatalogued moon",
+  "skip": false,
+  "nota": "also a key of the PL plural map in code: keys must equal these translations"
+ },
+ {
+  "id": 183,
+  "it": "Lune",
+  "en": "Moons",
+  "skip": false,
+  "nota": "card row label. Also compared in code against Italian data values; change only together with the translated data."
+ },
+ {
+  "id": 184,
+  "it": "Luoghi di battaglia della fase",
+  "en": "Battle sites in this phase",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 185,
+  "it": "Macroregione",
+  "en": "Macro-region",
+  "skip": false,
+  "nota": "card row label. Also compared in code against Italian data values; change only together with the translated data."
+ },
+ {
+  "id": 186,
+  "it": "Macroregioni",
+  "en": "Macro-regions",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 187,
+  "it": "Mappa interattiva della galassia di Star Wars in italiano: oltre 6.500 sistemi, pianeti e lune esplorabili, regioni, settori, rotte iperspaziali e le ere della saga.",
+  "en": "Interactive map of the Star Wars galaxy in English: over 6,500 explorable systems, planets and moons, plus regions, sectors, hyperspace routes and the eras of the saga.",
+  "skip": false,
+  "nota": "meta description; '6.500' → '6,500' (English thousands separator); 'in italiano' → 'in English'"
+ },
+ {
+  "id": 188,
+  "it": "Mappa interrotta",
+  "en": "Map stopped",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 189,
+  "it": "Menu",
+  "en": null,
+  "skip": true,
+  "nota": "identical in English"
+ },
+ {
+  "id": 190,
+  "it": "Mondi del Nucleo",
+  "en": "Core Worlds",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 191,
+  "it": "Mondi del Primo Ordine: prima di Hosnian Prime quelli della guerra fredda, poi tutti quelli noti",
+  "en": "First Order worlds: Cold War worlds before Hosnian Prime, then all known worlds",
+  "skip": false,
+  "nota": " | revisore: 'the cold war ones' / 'all known ones' is clumsy UI English."
+ },
+ {
+  "id": 192,
+  "it": "Mondi dell'Alleanza Ribelle: membri e alleati (nella fase della guerra civile). Nessun settore intero passò ai ribelli",
+  "en": "Rebel Alliance worlds: members and allies (in the selected civil war phase). No entire sector went over to the rebels",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 193,
+  "it": "Mondi della Nuova Repubblica (fino al 33 ABY)",
+  "en": "New Republic worlds (until 33 ABY)",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 194,
+  "it": "Muro Tempesta, la barriera che chiudeva la zona e si spostava con le espansioni",
+  "en": "Stormwall, the barrier that sealed off the zone and moved as it expanded",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 195,
+  "it": "NFD",
+  "en": null,
+  "skip": true,
+  "nota": "Unicode normalisation form"
+ },
+ {
+  "id": 196,
+  "it": "Nella timeline",
+  "en": "In the timeline",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 197,
+  "it": "Nessun risultato: prova con un altro nome",
+  "en": "No results: try another name",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 198,
+  "it": "Nessuna",
+  "en": "None",
+  "skip": false,
+  "nota": "era menu option (no era)"
+ },
+ {
+  "id": 199,
+  "it": "Nessuna storia registrata per questa rotta.",
+  "en": "No history recorded for this route.",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 200,
+  "it": "Nessuno",
+  "en": null,
+  "skip": true,
+  "nota": "internal sentinel for uncatalogued sectors (compared sec!=='Nessuno'), never displayed"
+ },
+ {
+  "id": 201,
+  "it": "Nome originale",
+  "en": "Original name",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 202,
+  "it": "Non catalogate",
+  "en": "Not catalogued",
+  "skip": false,
+  "nota": "empty info section"
+ },
+ {
+  "id": 203,
+  "it": "Note",
+  "en": "Notes",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 204,
+  "it": "Nucleo Profondo",
+  "en": "Deep Core",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 205,
+  "it": "Nuova Repubblica",
+  "en": "New Republic",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 206,
+  "it": "Nuova Repubblica: dal Nucleo all'Orlo Intermedio (confine stimato)",
+  "en": "New Republic: from the Core to the Mid Rim (estimated border)",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 207,
+  "it": "Oggetti in orbita",
+  "en": "Orbiting objects",
+  "skip": false,
+  "nota": "section heading in system card"
+ },
+ {
+  "id": 208,
+  "it": "Oggetto",
+  "en": "Object",
+  "skip": true,
+  "nota": "regex prefix /^Oggetto/ tested on data kinds, never displayed; if data is translated use /^Object/ | revisore: Not only a regex prefix: the template piece `Oggetto ${n} di ${tot}` (stepB.title) is display text and in EN gives the m"
+ },
+ {
+  "id": 209,
+  "it": "Oggetto precedente",
+  "en": "Previous object",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 210,
+  "it": "Oggetto successivo",
+  "en": "Next object",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 211,
+  "it": "Opera della timeline ·",
+  "en": "Timeline work ·",
+  "skip": false,
+  "nota": "search meta: 'Timeline work · 3 places on the map'"
+ },
+ {
+  "id": 212,
+  "it": "Orlo Esterno",
+  "en": "Outer Rim",
+  "skip": false,
+  "nota": "region name in card location line"
+ },
+ {
+  "id": 213,
+  "it": "Orlo Esterno: formalmente della Nuova Repubblica, ma con poca presenza",
+  "en": "Outer Rim: formally New Republic territory, but with little actual presence",
+  "skip": false,
+  "nota": " | revisore: 'formally part of the New Republic, but with little presence' leaves 'presence' without an owner; reads unnaturally."
+ },
+ {
+  "id": 214,
+  "it": "Orlo Intermedio",
+  "en": "Mid Rim",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 215,
+  "it": "Orlo Interno",
+  "en": "Inner Rim",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 216,
+  "it": "Passa sopra un sistema per leggerne la scheda. Clic per fissarla.",
+  "en": "Hover over a system to read its info card. Click to pin it.",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 217,
+  "it": "Pianeta",
+  "en": null,
+  "skip": true,
+  "nota": "only used as comparison a==='Pianeta' on data row keys. Also compared in code against Italian data values; change only together with the translated data. | revisore: lasciare in italiano finché non si traducono anche i dati; inglese previsto: Planet"
+ },
+ {
+  "id": 218,
+  "it": "Pianeta minore non catalogato",
+  "en": "Uncatalogued minor planet",
+  "skip": false,
+  "nota": "also a PL map key in code"
+ },
+ {
+  "id": 219,
+  "it": "Pianeta non catalogato",
+  "en": "Uncatalogued planet",
+  "skip": false,
+  "nota": "also a PL map key in code"
+ },
+ {
+  "id": 220,
+  "it": "Pijal",
+  "en": null,
+  "skip": true,
+  "nota": "proper name, identical (also a Wookieepedia article title)"
+ },
+ {
+  "id": 221,
+  "it": "Prima",
+  "en": "Before",
+  "skip": false,
+  "nota": "image viewer tab"
+ },
+ {
+  "id": 222,
+  "it": "Primo Ordine nella guerra fredda (29–34 ABY): i settori dei mondi che si staccarono dalla Nuova Repubblica per unirsi a lui",
+  "en": "First Order during the Cold War (29–34 ABY): sectors of the worlds that broke away from the New Republic to join it",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 223,
+  "it": "Quadrante",
+  "en": "Grid square",
+  "skip": false,
+  "nota": "'Grid square L-9' in card location line"
+ },
+ {
+  "id": 224,
+  "it": "Regione di Espansione",
+  "en": "Expansion Region",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 225,
+  "it": "Regioni Ignote",
+  "en": "Unknown Regions",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 226,
+  "it": "Repubblica Galattica",
+  "en": "Galactic Republic",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 227,
+  "it": "Repubblica Galattica: dal Nucleo all'Orlo Intermedio",
+  "en": "Galactic Republic: from the Core to the Mid Rim",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 228,
+  "it": "ResizeObserver",
+  "en": null,
+  "skip": true,
+  "nota": "JS API name"
+ },
+ {
+  "id": 229,
+  "it": "Ricarica la mappa",
+  "en": "Reload the map",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 230,
+  "it": "RingGeometry",
+  "en": null,
+  "skip": true,
+  "nota": "three.js class"
+ },
+ {
+  "id": 231,
+  "it": "Risultati",
+  "en": "Results",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 232,
+  "it": "Rotazione",
+  "en": "Rotate",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 233,
+  "it": "Rotta Nexus",
+  "en": null,
+  "skip": true,
+  "nota": "data route name used as code key (rRank.get('Rotta Nexus')); must match translated data | revisore: lasciare in italiano finché non si traducono anche i dati; inglese previsto: Nexus Route"
+ },
+ {
+  "id": 234,
+  "it": "Rotta iperspaziale principale",
+  "en": "Major hyperspace route",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 235,
+  "it": "Rotta iperspaziale secondaria",
+  "en": "Minor hyperspace route",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 236,
+  "it": "Rotte",
+  "en": "Routes",
+  "skip": false,
+  "nota": "legend button / card row label. Also compared in code against Italian data values; change only together with the translated data."
+ },
+ {
+  "id": 237,
+  "it": "Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.",
+  "en": "Flowing routes, planetary orbits, clouds and star flares make the map feel more alive, but keep it constantly in motion: on less powerful phones and computers the page may stutter and use more battery. You can turn them off at any time from the Menu at the top right.",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 238,
+  "it": "Rotte che scorrono, orbite, nubi e lampi delle stelle",
+  "en": "Flowing routes, orbits, clouds and star flares",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 239,
+  "it": "Rotte in questo tratto",
+  "en": "Routes on this stretch",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 240,
+  "it": "Scali",
+  "en": "Stops",
+  "skip": false,
+  "nota": "route/system card row (hyperspace route stops)"
+ },
+ {
+  "id": 241,
+  "it": "Scegli un'era",
+  "en": "Choose an era",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 242,
+  "it": "Scegli una lettera",
+  "en": "Choose a letter",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 243,
+  "it": "Scontro con altre fazioni",
+  "en": "Clash with other factions",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 244,
+  "it": "Settore",
+  "en": "Sector",
+  "skip": false,
+  "nota": "search meta and card location 'Sector '+name; English usually '<name> sector' (needs reorder)"
+ },
+ {
+  "id": 245,
+  "it": "Settori attraversati",
+  "en": "Sectors crossed",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 246,
+  "it": "Settori contesi: membri della Confederazione dentro lo spazio della Repubblica",
+  "en": "Contested sectors: Confederacy members inside Republic space",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 247,
+  "it": "ShapeGeometry",
+  "en": null,
+  "skip": true,
+  "nota": "three.js class"
+ },
+ {
+  "id": 248,
+  "it": "Sistema",
+  "en": "System",
+  "skip": false,
+  "nota": "also used in tour title 'System 3 of 120 — next is Hoth'"
+ },
+ {
+  "id": 249,
+  "it": "Sistema esplorabile",
+  "en": "Explorable system",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 250,
+  "it": "Sistema non catalogato",
+  "en": "Uncatalogued system",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 251,
+  "it": "Sistema successivo",
+  "en": "Next system",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 252,
+  "it": "Sistema successivo:",
+  "en": "Next system:",
+  "skip": false,
+  "nota": "aria-label 'Next system: '+name"
+ },
+ {
+  "id": 253,
+  "it": "Sistemi esplorabili",
+  "en": "Explorable systems",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 254,
+  "it": "Sole di",
+  "en": "Sun of",
+  "skip": false,
+  "nota": "'Sun of '+system name for an unnamed star (trailing space in code)"
+ },
+ {
+  "id": 255,
+  "it": "Soli di",
+  "en": "Suns of",
+  "skip": false,
+  "nota": "'Suns of '+system name"
+ },
+ {
+  "id": 256,
+  "it": "Sottosettore",
+  "en": "Subsector",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 257,
+  "it": "Spazio Hutt",
+  "en": "Hutt Space",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 258,
+  "it": "Spazio Hutt: il Clan Hutt restò fuori dalla guerra",
+  "en": "Hutt Space: the Hutt Clan stayed out of the war",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 259,
+  "it": "Spazio Hutt: regione autonoma del Clan Hutt (stessi confini di oggi)",
+  "en": "Hutt Space: autonomous region of the Hutt Clan (same borders as today)",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 260,
+  "it": "Spazio Hutt: rimase nelle mani dei clan Hutt",
+  "en": "Hutt Space: remained in the hands of the Hutt clans",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 261,
+  "it": "Spazio Selvaggio",
+  "en": "Wild Space",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 262,
+  "it": "Specie native",
+  "en": "Native species",
+  "skip": false,
+  "nota": "card row label, also matched by regex /^Specie native$/. Also compared in code against Italian data values; change only together with the translated data."
+ },
+ {
+  "id": 263,
+  "it": "Stazione ad anello",
+  "en": "Ring station",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 264,
+  "it": "Stazione spaziale",
+  "en": "Space station",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 265,
+  "it": "Stella del sistema",
+  "en": "Star in system",
+  "skip": false,
+  "nota": "search meta 'Star in system '+name; ideal English 'Star of the X system' needs reorder"
+ },
+ {
+  "id": 266,
+  "it": "Stelle",
+  "en": null,
+  "skip": true,
+  "nota": "card row label. Also compared in code against Italian data values; change only together with the translated data. | revisore: lasciare in italiano finché non si traducono anche i dati; inglese previsto: Stars"
+ },
+ {
+  "id": 267,
+  "it": "Stimato",
+  "en": "Estimated",
+  "skip": false,
+  "nota": "corridor card: Course: Estimated"
+ },
+ {
+  "id": 268,
+  "it": "Su questo dispositivo le animazioni sembrano appesantire la pagina. Disattivarle? Potrai riaccenderle dal Menu in alto a destra.",
+  "en": "On this device the animations seem to be slowing the page down. Turn them off? You can turn them back on from the Menu at the top right.",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 269,
+  "it": "Tavolo olografico: un dito per spostarsi, due dita per avvicinare e ruotare",
+  "en": "Holotable: one finger to pan, two fingers to zoom and rotate",
+  "skip": false,
+  "nota": "aria-label"
+ },
+ {
+  "id": 270,
+  "it": "Testo adattato",
+  "en": "Text adapted",
+  "skip": false,
+  "nota": "source block: 'Text adapted ' + ('dalla voce'|'dalle voci') + titles joined with ' e ' + ' on Wookieepedia, licensed under…'. 'dalla voce', 'dalle voci' and ' e ' are NOT in the list → 'from the article', 'from the articles', ' and '"
+ },
+ {
+  "id": 271,
+  "it": "Tocca per",
+  "en": "Tap to",
+  "skip": false,
+  "nota": "replacement for 'Click to' on touch devices (see id 118)"
+ },
+ {
+  "id": 272,
+  "it": "Torna al menu principale",
+  "en": "Back to main menu",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 273,
+  "it": "Torna alla galassia",
+  "en": "Back to galaxy",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 274,
+  "it": "Tracciato",
+  "en": "Course",
+  "skip": false,
+  "nota": "corridor card row (route course)"
+ },
+ {
+  "id": 275,
+  "it": "Tutti i sistemi dalla A alla Z",
+  "en": "All systems from A to Z",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 276,
+  "it": "Tutto",
+  "en": "All",
+  "skip": false,
+  "nota": "view preset chip (hidden)"
+ },
+ {
+  "id": 277,
+  "it": "Vinte dai Separatisti",
+  "en": "Won by the Separatists",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 278,
+  "it": "Vinte dai ribelli: Alleanza, cellule ribelli, partigiani, Jedi, Nuova Repubblica",
+  "en": "Won by the rebels: Alliance, rebel cells, partisans, Jedi, New Republic",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 279,
+  "it": "Vinte dal Primo Ordine o dai resti imperiali",
+  "en": "Won by the First Order or Imperial remnants",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 280,
+  "it": "Vinte dall'Impero",
+  "en": "Won by the Empire",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 281,
+  "it": "Vinte dalla Nuova Repubblica o dalla Resistenza",
+  "en": "Won by the New Republic or the Resistance",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 282,
+  "it": "Vinte dalla Repubblica",
+  "en": "Won by the Republic",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 283,
+  "it": "Vinti dai Nihil",
+  "en": "Won by the Nihil",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 284,
+  "it": "Vinti dalla Repubblica e dai Jedi",
+  "en": "Won by the Republic and the Jedi",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 285,
+  "it": "Vista",
+  "en": "View",
+  "skip": false,
+  "nota": "image viewer tab when there is a single view"
+ },
+ {
+  "id": 286,
+  "it": "Vittoria dei Nihil",
+  "en": "Nihil victory",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 287,
+  "it": "Vittoria dei Separatisti",
+  "en": "Separatist victory",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 288,
+  "it": "Vittoria dei ribelli",
+  "en": "Rebel victory",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 289,
+  "it": "Vittoria del Primo Ordine o dei resti imperiali",
+  "en": "First Order or Imperial remnant victory",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 290,
+  "it": "Vittoria dell'Impero",
+  "en": "Imperial victory",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 291,
+  "it": "Vittoria della Nuova Repubblica o della Resistenza",
+  "en": "New Republic or Resistance victory",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 292,
+  "it": "Vittoria della Repubblica",
+  "en": "Republic victory",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 293,
+  "it": "Vittoria della Repubblica e dei Jedi",
+  "en": "Republic and Jedi victory",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 294,
+  "it": "Vittorie di tutte e due le parti",
+  "en": "Victories for both sides",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 295,
+  "it": "Wookieepedia",
+  "en": null,
+  "skip": true,
+  "nota": "proper name, identical"
+ },
+ {
+  "id": 296,
+  "it": "ZYX",
+  "en": null,
+  "skip": true,
+  "nota": "three.js Euler order"
+ },
+ {
+  "id": 297,
+  "it": "Zona di Occlusione",
+  "en": "Occlusion Zone",
+  "skip": false,
+  "nota": "also an era-region label key (REGK)"
+ },
+ {
+  "id": 298,
+  "it": "Zona di Occlusione dei Nihil: scegli una fase",
+  "en": "Nihil Occlusion Zone: choose a phase",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 299,
+  "it": "[data-era]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 300,
+  "it": "[data-ph]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 301,
+  "it": "[data-rt]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 302,
+  "it": "[data-st]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 303,
+  "it": "[data-v]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 304,
+  "it": "blur(",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 305,
+  "it": "bordo dorato: scalo Legends.",
+  "en": "gold border: Legends stop.",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 306,
+  "it": "button[data-i]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 307,
+  "it": "button[data-k]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 308,
+  "it": "color-mix(in srgb,",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 309,
+  "it": "data/",
+  "en": null,
+  "skip": true,
+  "nota": "file path"
+ },
+ {
+  "id": 310,
+  "it": "deg\"",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 311,
+  "it": "del sistema",
+  "en": "in system",
+  "skip": false,
+  "nota": "'(kind) in system '+name, e.g. 'Planet in system Hoth'; ideal 'in the Hoth system' needs reorder"
+ },
+ {
+  "id": 312,
+  "it": "di",
+  "en": "of",
+  "skip": false,
+  "nota": "used in 'System '+n+' of '+total and ' of '+parent (e.g. 'Moon of Endor'); careful if replacing globally"
+ },
+ {
+  "id": 313,
+  "it": "di Wookieepedia, con licenza <a href=\"",
+  "en": "on Wookieepedia, licensed under <a href=\"",
+  "skip": false,
+  "nota": "joined: 'Text adapted from the article X on Wookieepedia, licensed under CC BY-SA 3.0.'"
+ },
+ {
+  "id": 314,
+  "it": "era:",
+  "en": null,
+  "skip": true,
+  "nota": "internal key prefix"
+ },
+ {
+  "id": 315,
+  "it": "float scan=.9+.1*sin(vP.y*30.+t*2.);",
+  "en": null,
+  "skip": true,
+  "nota": "shader code"
+ },
+ {
+  "id": 316,
+  "it": "float scan=.9+.1*sin(vW.z*9.+t*1.3);",
+  "en": null,
+  "skip": true,
+  "nota": "shader code"
+ },
+ {
+  "id": 317,
+  "it": "float sk=smoothstep(.3,.8,st);float I=pow(1.-x,1.8)*(.3+.9*sk+.25*fine)*smoothstep(0.,.06,x)*(1.-smoothstep(.7,1.,x));float dop=.55+.75*(.5+.5*cos(a-d));",
+  "en": null,
+  "skip": true,
+  "nota": "shader code"
+ },
+ {
+  "id": 318,
+  "it": "float w=abs(vU.y-.5)*2.;float core=exp(-w*w*30.);float halo=exp(-w*w*3.);float ends=smoothstep(0.,fd,vU.x)*smoothstep(1.,1.-fe,vU.x);",
+  "en": null,
+  "skip": true,
+  "nota": "shader code"
+ },
+ {
+  "id": 319,
+  "it": "fotogrammi/s   peggiore",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 320,
+  "it": "giganti gassosi non catalogati",
+  "en": "uncatalogued gas giants",
+  "skip": false,
+  "nota": "count prefix: '3 uncatalogued gas giants'"
+ },
+ {
+  "id": 321,
+  "it": "img/cielo-1.jpg",
+  "en": null,
+  "skip": true,
+  "nota": "file path"
+ },
+ {
+  "id": 322,
+  "it": "img/cielo-2.jpg",
+  "en": null,
+  "skip": true,
+  "nota": "file path"
+ },
+ {
+  "id": 323,
+  "it": "img/cielo-3.jpg",
+  "en": null,
+  "skip": true,
+  "nota": "file path"
+ },
+ {
+  "id": 324,
+  "it": "img/glavis-citta.jpg",
+  "en": null,
+  "skip": true,
+  "nota": "file path"
+ },
+ {
+  "id": 325,
+  "it": "img/glavis-scafo.jpg",
+  "en": null,
+  "skip": true,
+  "nota": "file path"
+ },
+ {
+  "id": 326,
+  "it": "img[data-pk]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 327,
+  "it": "k\nnebulose: strati",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 328,
+  "it": "li[data-i]",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 329,
+  "it": "linear-gradient(180deg,color-mix(in srgb,",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 330,
+  "it": "lune non catalogate",
+  "en": "uncatalogued moons",
+  "skip": false,
+  "nota": "count prefix"
+ },
+ {
+  "id": 331,
+  "it": "mac:",
+  "en": null,
+  "skip": true,
+  "nota": "internal key prefix"
+ },
+ {
+  "id": 332,
+  "it": "ms\naltro",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 333,
+  "it": "ms\nnomi: posti",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 334,
+  "it": "ms\nscena (CPU)",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 335,
+  "it": "ms\nscheda video",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 336,
+  "it": "non-catalogato-14",
+  "en": null,
+  "skip": true,
+  "nota": "internal sector id"
+ },
+ {
+  "id": 337,
+  "it": "pianeti minori non catalogati",
+  "en": "uncatalogued minor planets",
+  "skip": false,
+  "nota": "count prefix"
+ },
+ {
+  "id": 338,
+  "it": "pianeti non catalogati",
+  "en": "uncatalogued planets",
+  "skip": false,
+  "nota": "count prefix"
+ },
+ {
+  "id": 339,
+  "it": "position:absolute;top:0;left:0;width:1px;height:100lvh;visibility:hidden;pointer-events:none",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 340,
+  "it": "position:fixed;left:0;bottom:0;width:1px;height:1px;visibility:hidden;pointer-events:none",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 341,
+  "it": "position:fixed;right:10px;",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 342,
+  "it": "px)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 343,
+  "it": "qualità",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 344,
+  "it": "reg:",
+  "en": null,
+  "skip": true,
+  "nota": "internal key prefix"
+ },
+ {
+  "id": 345,
+  "it": "rgb(0,0,0)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 346,
+  "it": "rgb(112,112,112)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 347,
+  "it": "rgba(0,0,0,0)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 348,
+  "it": "rgba(111,217,255,.035)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 349,
+  "it": "rgba(111,217,255,.075)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 350,
+  "it": "rgba(111,217,255,0)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 351,
+  "it": "rgba(150,160,172,.35)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 352,
+  "it": "rgba(150,160,172,.5)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 353,
+  "it": "rgba(20,80,120,0)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 354,
+  "it": "rgba(255,255,255,",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 355,
+  "it": "rgba(255,255,255,.22)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 356,
+  "it": "rgba(255,255,255,.85)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 357,
+  "it": "rgba(255,255,255,0)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 358,
+  "it": "rgba(255,255,255,1)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 359,
+  "it": "rgba(40,120,180,.04)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 360,
+  "it": "rgba(40,120,180,.05)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 361,
+  "it": "rgba(40,140,200,.05)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 362,
+  "it": "rgba(6,18,28,.78)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 363,
+  "it": "rgba(60,170,230,.05)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 364,
+  "it": "rgba(80,180,240,.09)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 365,
+  "it": "rgba(80,200,255,.08)",
+  "en": null,
+  "skip": true,
+  "nota": "CSS colour"
+ },
+ {
+  "id": 366,
+  "it": "scalo di rotta",
+  "en": "route stop",
+  "skip": false,
+  "nota": "map legend item"
+ },
+ {
+  "id": 367,
+  "it": "sec|",
+  "en": null,
+  "skip": true,
+  "nota": "internal key prefix"
+ },
+ {
+  "id": 368,
+  "it": "selector(:has(a))",
+  "en": null,
+  "skip": true,
+  "nota": "CSS feature query"
+ },
+ {
+  "id": 369,
+  "it": "sistema di",
+  "en": "system of",
+  "skip": false,
+  "nota": "'system of '+alias (e.g. 'Bright Jewel — system of Ord Mantell'); ideal English '<alias> system' needs reorder"
+ },
+ {
+  "id": 370,
+  "it": "sistemi, dalla A alla Z",
+  "en": "systems, from A to Z",
+  "skip": false,
+  "nota": "after a number: '1,234 systems, from A to Z'"
+ },
+ {
+  "id": 371,
+  "it": "small.n",
+  "en": null,
+  "skip": true,
+  "nota": "CSS selector"
+ },
+ {
+  "id": 372,
+  "it": "url(",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 373,
+  "it": "vh\"",
+  "en": null,
+  "skip": true,
+  "nota": "CSS"
+ },
+ {
+  "id": 374,
+  "it": "· Legends",
+  "en": null,
+  "skip": true,
+  "nota": "identical in English"
+ },
+ {
+  "id": 375,
+  "it": "· Posizione stimata",
+  "en": "· Estimated position",
+  "skip": false,
+  "nota": ""
+ },
+ {
+  "id": 376,
+  "it": "×   distanza",
+  "en": null,
+  "skip": true,
+  "nota": "debug performance meter"
+ },
+ {
+  "id": 377,
+  "it": "— il prossimo è",
+  "en": "— next is",
+  "skip": false,
+  "nota": "tour title: 'System 3 of 120 — next is Hoth'"
+ },
+ {
+  "id": 378,
+  "it": "scrivici",
+  "en": "contact us",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 379,
+  "it": "battaglie",
+  "en": "battles",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 380,
+  "it": "eventi",
+  "en": "events",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 381,
+  "it": "luoghi sulla mappa",
+  "en": "places on the map",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 382,
+  "it": "opere della timeline",
+  "en": "works in the timeline",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 383,
+  "it": "dalla voce",
+  "en": "from the article",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 384,
+  "it": "dalle voci",
+  "en": "from the articles",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 385,
+  "it": "Avanti: oggetto successivo (freccia destra)",
+  "en": "Next object (right arrow)",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore | revisore: 'Next: next object' is redundant; the Italian 'Avanti: oggetto successivo' reads as one idea in English (button is not a"
+ },
+ {
+  "id": 386,
+  "it": "Apri",
+  "en": "Open",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 387,
+  "it": "nella timeline di Cambusa del Falcon",
+  "en": "in the Cambusa del Falcon timeline",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 388,
+  "it": "esplorabile",
+  "en": "explorable",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 389,
+  "it": "compare nella timeline",
+  "en": "appears in the timeline",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 390,
+  "it": "altro sistema",
+  "en": "other system",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 391,
+  "it": "stazione",
+  "en": "station",
+  "skip": false,
+  "nota": "aggiunta dopo la segnalazione del traduttore"
+ },
+ {
+  "id": 392,
+  "it": "Annesso: mondi e settori membri, ammessi o allineati alla Repubblica",
+  "en": "Joined: member worlds and sectors admitted to or aligned with the Republic",
+  "skip": false,
+  "nota": "aggiunta dopo la revisione"
+ },
+ {
+  "id": 393,
+  "it": "Presenza: avamposti, basi, laboratori e templi della Repubblica o dei Jedi (cerchio con emblema)",
+  "en": "Presence: Republic or Jedi outposts, bases, laboratories and temples (circle with emblem)",
+  "skip": false,
+  "nota": "aggiunta dopo la revisione"
+ },
+ {
+  "id": 394,
+  "it": "Colonizzato: coloni e insediamenti",
+  "en": "Colonized: colonists and settlements",
+  "skip": false,
+  "nota": "aggiunta dopo la revisione"
+ },
+ {
+  "id": 395,
+  "it": "Neutrali: Mandalore, a capo del Consiglio dei Sistemi Neutrali",
+  "en": "Neutral: Mandalore, leader of the Council of Neutral Systems",
+  "skip": false,
+  "nota": "aggiunta dopo la revisione"
+ },
+ {
+  "id": 396,
+  "it": "Nota: nelle impostazioni del tuo dispositivo è attiva la riduzione del movimento.",
+  "en": "Note: reduced motion is turned on in your device settings.",
+  "skip": false,
+  "nota": "aggiunta dopo la revisione"
+ }
+]

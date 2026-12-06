@@ -1,0 +1,110 @@
+[
+ {
+  "id": "l02765",
+  "en_proposta": "The Byrnum Maw was a nebula of the Inner Rim and the Interior, in grid square L-8 of the Standard Galactic Grid, that enveloped the planet Pijal and its system. It formed centuries before 40 BBY from the explosion of a dying star, and its appearance disrupted the region's hyperspace routes, making them impassable. Galactic Republic scientists long tried, without success, to chart a stable passage through it.\n\nHistory\nThe resulting isolation cut many worlds off from the rest of the galaxy; with the economic decline of the area the Czerka Corporation increased its influence there, while planets such as Pijal maintained occasional contact with the Republic in the hope that sooner or later a route would open.\n\nIn 40 BBY the scientists in the service of Supreme Chancellor Kirames Kaj discovered that by placing hyperspace anchors on Pijal and on its moon a central part of the nebula could be stabilized. Pijal's lord regent, the Jedi Rael Averross, drew up with the Czerka officials the Governance Treaty, which would transfer the powers of the monarchy to a democratic assembly. Kaj approved it and sent Qui-Gon Jinn and his Padawan Obi-Wan Kenobi to ratify it; Queen Fanry refused to sign, and the agreement was signed by her heir, Queen Lamia. The Republic then opened the Pijal Hyperspace Corridor, restoring traffic in the region.",
+  "motivo": "Natural English and source wording (\"formed\") for a nebula's origin",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02792",
+  "en_proposta": "The Ord Gimmel system, in the Ado sector of the Mid Rim, contained the terrestrial celestial body Ord Gimmel, where variable holdout blasters, a type of pocket blaster, were produced.",
+  "motivo": "Unnatural phrasing; Wookieepedia: \"where variable holdout blasters were produced\"",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02795",
+  "en_proposta": "The Taltos system, in the Ado sector of the Mid Rim, contained the astronomical object Taltos and was connected to the Eiattu system by a hyperlane. By 382 BBY the Padawan Silandra Sho got stuck on Taltos while trying to squeeze into the burrow of a saphantine.",
+  "motivo": "Source wording (\"crawl into a saphantine's burrow\")",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02847",
+  "en_proposta": "Falleen was a planet in the system of the same name, in the Doldur sector of the Mid Rim, homeworld of the Falleen, a sentient repto-mammalian species capable of emitting powerful pheromones. The Hocekureem Sea stretched across the planet, and the fleek eel lived there.\n\nHistory\nOn the eve of the Clone Wars Falleen sided with the Confederacy of Independent Systems against the Galactic Republic. Count Dooku, head of the Confederacy, offered Governor Wilhuff Tarkin of Eriadu the chance to route his world's lommite through Falleen and other Separatist areas, such as Ruusan and the Tion Cluster, to persuade him to come over to his side.\n\nDuring the war Falleen later became a Republic world, and the Republic deployed a battle group there to defend it. General Grievous attacked it during the Skytop Station campaign: his fleet won the Battle of Falleen and destroyed the Republic battle group.",
+  "motivo": "\"offered X to route\" is ungrammatical",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l03086",
+  "en_proposta": "The Purcassia system lay in the Colonies and the Interior, in grid square L-13 of the Standard Galactic Grid, and was the place of origin of the Purcassian river eel.",
+  "motivo": "Tautology in English (the Italian gloss «un'anguilla di fiume» only explains the English name)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l03094",
+  "en_proposta": "The Black Nebula was a nebula of the Colonies, located in grid square M-12 of the Standard Galactic Grid.",
+  "motivo": "Italian source error: «la pagina non vi colloca alcun sistema» is an editorial note left in the data; drop it in both languages (fix the Italian at the same time)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l03156",
+  "en_proposta": "Raxus Prime, also known simply as Raxus, was a planet that served as a junk colony, covered almost entirely by expanses of wreckage and rusted metal. During the Republic era the Felshi Kabbney Uppercut grew up there as a child.",
+  "motivo": "Shared rule: \"era\" lowercase in running text",
+  "gravita": "errore"
+ },
+ {
+  "id": "l03172",
+  "en_proposta": "The Chortose system was a star system in the Rseik sector, in the Outer Rim, crossed by the Sanrafsix–Cotellier hyperlane. It included Chortose, a terrestrial celestial body inhabited by the species of the same name.\n\nDuring the High Republic era the Agricultural Hub 42 factory stood on Chortose, which in the time leading up to the Republic Fair was attacked by the Nihil marauders for its sprayer droids. The Jedi Knight Keeve Trennis was sent to defend Chortose; the Jedi Wayseeker Orla Jareni, who had arrived on her own following a distress signal, assisted her when Trennis was overwhelmed by the Nihil.",
+  "motivo": "Official name is the Sanrafsix–Cotellier hyperlane (Wookieepedia; unnamed X–Y link rule); inconsistent with l03176",
+  "gravita": "errore"
+ },
+ {
+  "id": "l03176",
+  "en_proposta": "The Delemede system was a star system in the Rseik sector, in the Outer Rim, that was crossed by the Sanrafsix–Cotellier hyperlane and contained the terrestrial celestial body Delemede. In 229 BBY this area was in the Occlusion Zone, a group of sectors under the control of the Nihil pirates, and the people of Delemede were oppressed by them.",
+  "motivo": "Dangling \"that contained\" after the participial clause",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l03186",
+  "en_proposta": "The Monnoc system was a star system in the Rseik sector, in the Outer Rim, crossed by the Sanrafsix–Cotellier hyperlane and including the astronomical object Monnoc. During the Nihil conflict, refugees fled Monnoc in fear of the raiders.",
+  "motivo": "Official name is the Sanrafsix–Cotellier hyperlane (Wookieepedia); X–Y hyperlane rule",
+  "gravita": "errore"
+ },
+ {
+  "id": "l03192",
+  "en_proposta": "The Valo system was a star system in the Rseik sector, in the Outer Rim, located along the Sanrafsix–Cotellier hyperlane, that contained the planet Valo. A hot, forested world on the edge of the sector, Valo was where the sentient avian Alcedian species originated, and its capital was Lonisa City.\n\nDuring the High Republic era the Galactic Republic hosted the Republic Fair there, which drew dignitaries and visitors from across the galaxy, and Jedi Master Elzar Mann was intended to take up the position of marshal of Valo's Jedi Temple. A Nihil attack, however, destroyed much of Lonisa City, leaving hundreds of thousands dead; after the destruction of Starlight Beacon the planet was again attacked by the Nihil and locked within the Occlusion Zone. In the Imperial era Valo was known for its barbecues, and the former Padawan Reva Sevander, having joined the Inquisitorius, hunted surviving Jedi and Force-sensitives there.",
+  "motivo": "Official name is the Sanrafsix–Cotellier hyperlane (Wookieepedia); X–Y hyperlane rule",
+  "gravita": "errore"
+ },
+ {
+  "id": "l03195",
+  "en_proposta": "Tropical jungle planet that Lourna Dee and a number of Jedi visited in search of Muglan Tarantyne.",
+  "motivo": "Italian source error (translator's dubbio confirmed): Wookieepedia and the long text l03194 say Lourna Dee and a number of Jedi visited Lanjer in search of Muglan Tarantyne; no Nihil took refuge there. Fix the Italian at the same time (e.g. «Pianeta di giungla tropicale dove Lourna Dee e alcuni Jedi cercarono Muglan Tarantyne.»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l03214",
+  "en_proposta": "The Vincorba system, in the Piryn Shar sector of the Expansion Region, contained Vincorba, a rocky planet inhabited by humans and members of a bipedal species and ruled by the pontiff of a religious cult. During the Imperial era the then pontiff allied with the Crimson Dawn criminal syndicate; he was later assassinated by three members of the Assassins Guild on behalf of Darth Vader, who intended to destroy the syndicate and wished to test the assassins.",
+  "motivo": "Shared rule: \"era\" lowercase in running text",
+  "gravita": "errore"
+ },
+ {
+  "id": "l03226",
+  "en_proposta": "The Minashee system was a star system located in the Tadrin sector, a subdivision of the Cassander sector, in the Outer Rim and the New Territories. It was part of the Cassandran Worlds, a historical name for the three Cassander sectors.\n\nIt contained the planet Minashee, homeworld of the human Jedi Master Sifo-Dyas and of his father, who worked as a fisherman. As an initiate, Dooku mentioned it in a holo-letter recorded for his sister Jenza; around 23 BBY Asajj Ventress, who had recently become his Sith assassin, listened to that message while searching for Jenza.",
+  "motivo": "Ungrammatical/unnatural English",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l03229",
+  "en_proposta": "The Ord Canfre system was a star system in the Cassander sector, in the Outer Rim, that contained the astronomical object Ord Canfre. It was home to the Ord Canfre Institute for Ethics in Art Criticism, where Cepa Bonshu, creator of the anti-Imperial propaganda poster What Will You Do, taught after a lengthy career in the communication arts.",
+  "motivo": "Misplaced appositive (\"taught, creator of...\")",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l03244",
+  "en_proposta": "The Lahn system was a star system in the Noonian sector, in the Outer Rim, that contained Lahn, a tropical planet with at least one moon, covered by blue oceans filled with sea life, jungles and beaches. After Order 66 and the end of the Clone Wars the Separatist general Kleeve hid there under the alias of “Jondo”; Janus Kasmir and Caleb Dume traveled there to trade spice for the freighter Farbrooke's Hope, which Dume obtained and named the Escape, but Commander Grey and Captain Styles caught up with them, and Styles took Dume prisoner.\n\nHistory\nThe Galactic Empire later built an outpost on Illmek Island. Around fifteen years later Dume, now Kanan Jarrus, returned to Lahn with Ezra Bridger to free his old friend Morfizo, a prisoner in the facility, and succeeded despite the intervention of Vice Admiral Rae Sloane.",
+  "motivo": "Clumsy passive",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l03245",
+  "en_proposta": "The Mako-Ta system was a star system in the Noonian sector, in the Outer Rim, made up of a binary star, the stars Mako and Ta. Hidden among the asteroids orbiting close to the two stars were the Mako-Ta Space Docks, a space station taller than it was wide, constructed as an auxiliary facility by Botajef Shipyards and then abandoned because of the solar flares; by the time the stars' activity calmed, the trade routes had changed.\n\nHistory\nDuring the Galactic Civil War the Rebel Alliance restarted the shipyards and made them an interim base and a production center for its fleet. In 1 ABY Leia Organa returned there after the mission on Mon Cala, and several months later the docks had completed a dozen MC-series cruisers, the core of an expanded rebel fleet.\n\nQueen Trios of Shu-Torun, secretly working for Darth Vader, however revealed the base's location to the Galactic Empire. Vader arrived aboard the Executor with Death Squadron while the hyperdrives of the rebel ships had been disabled; in the attack Yavin's Hope was destroyed along with General Vanden Willard, and the Rebels suffered major losses, notably to the Alliance High Command, but managed to escape with a number of cruisers.",
+  "motivo": "Tense/structure: \"when ... had changed by that point\"",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l03276",
+  "en_proposta": "The Axxila system was a star system in the D'Astan sector, in the Outer Rim, crossed by the Axxila–Tangrene hyperlane, that contained the planet Axxila, a sparsely populated terrestrial world with cliffs and three moons. Once a prosperous exporter of ores, Axxila eventually fell into obscurity after outside forces like the Galactic Empire engaged in strip mining operations there; it was the homeworld of Imperial Admiral Firmus Piett.",
+  "motivo": "Official name is the Axxila–Tangrene hyperlane (Wookieepedia); X–Y hyperlane rule",
+  "gravita": "errore"
+ }
+]

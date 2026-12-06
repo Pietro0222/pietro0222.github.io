@@ -1,0 +1,128 @@
+[
+ {
+  "id": "l06872",
+  "en_proposta": "The G'wenee system was a star system in the Weneen sector of the Outer Rim, crossed by the Braxant Run.",
+  "motivo": "Shared rule: never add \"hyperspace route\" after a name ending in Run/Route (the Italian «rotta iperspaziale Rotta di X» → \"the X Run\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06896",
+  "en_proposta": "Scoutmaster Raylond Shay claimed to have taken an insurgent blaster bolt to the leg there.",
+  "motivo": "Italian source garbled (confirmed against Wookieepedia \"Tancon\": Shay claimed he took an insurgent blaster bolt to the leg on Tancon). Fix the Italian to «Lo scoutmaster Raylond Shay sosteneva di esservi stato colpito a una gamba da un colpo di blaster degli insorti.» (same wording as the system text l06895); the English follows the corrected Italian.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06899",
+  "en_proposta": "The Virgillia system was a star system in the Koradin sector, in an area where the Outer Rim overlapped the Western Reaches; the Lipsec Run connected it to the Lipsec and Shuraden systems. During the Galactic Civil War the system's government, backed by the Galactic Empire, fought a bitter civil war against the Virgillian Free Alignment, one of the early allies of the Rebel Alliance; the Free Alignment ultimately prevailed.\n\nLater Virgillia became a member of the New Republic and one of the strongest supporters of the Resistance. By 34 ABY its name had been given to the Free Virgillia-class Bunkerbuster, a type of Corellian Engineering Corporation corvette armed with Virgillian-designed heavy plasma bombs, to which the Resistance vessel Ninka belonged.",
+  "motivo": "Shared rule: never add \"hyperspace route\" after a name ending in Run/Route (the Italian «rotta iperspaziale Rotta di X» → \"the X Run\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06914",
+  "en_proposta": "The headquarters of Fabritech, a leading manufacturer of sensor and communications devices.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06925",
+  "en_proposta": "The homeworld of the Veknoid podracer pilot Teemto Pagalies and of the Jedi Knight Wellig Yuns.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06931",
+  "en_proposta": "The homeworld of the Tarsunt, represented in the Galactic Senate of the Republic by Colandrus and in that of the New Republic by Lanever Villecham, later chancellor until the Hosnian Cataclysm.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\"). Also \"the Senate of the Republic\" → the official \"Galactic Senate\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06953",
+  "en_proposta": "The homeworld of Pacer Agoyo, the son of a pilot in the New Republic's Phantom Squadron.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06955",
+  "en_proposta": "The homeworld of the Arthurians, who in 21 BBY were considering an alliance with the Republic, offended by the Separatists.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07002",
+  "en_proposta": "The home of the Keepers of Dytrew: Vernestra Rwoh helped them against a creature that was attacking their villages and received a sunstone in return.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07022",
+  "en_proposta": "The Listehol system was a star system in the Kwymar sector of the Outer Rim that contained the astronomical object Listehol, linked to the Zygerrian Slave Empire. Located on the Hydian Way, Listehol was the head of the Listehol Run, which linked it to Mirial, and was the homeworld of the tyrant Baron Yasto Attsmun, captain of the Undisputed Victor on Cantonica.",
+  "motivo": "Shared rule: never add \"hyperspace route\" after a name ending in Run/Route (the Italian «rotta iperspaziale Rotta di X» → \"the X Run\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07142",
+  "en_proposta": "A planet formerly known as Utavurk, the homeworld of the Vurk, such as Coleman Trebor; its four moons kept it tectonically active.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\"). \"homeworld of the Vurk such as Coleman Trebor\" also reads as if the Vurk were \"such as\" the planet; comma added.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07185",
+  "en_proposta": "The departure point for the Atterra campaign, closer to that system than D'Qar.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l07245",
+  "en_proposta": "The site of Mareti Base; Doctor Aphra went there after freeing herself from the Spark Eternal.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06777",
+  "en_proposta": "The Danzik system was a star system in the Dalonbian sector, part of the Outer Rim and the New Territories, that contained Danzik, a terrestrial astronomical object with a swampy surface, connected to the Birgis and Sernpidal systems by the Veragi Trade Route. Danzik was the homeworld of the Danzikans, a two-headed sentient species who spoke the Danzikan language. The planet was mentioned in an artist's journal dedicated to the Danzikans; the journal was later restored, expanded and displayed at the Graf Archive no earlier than 34 ABY.",
+  "motivo": "\"which\" after \"the Danzikans\" can attach to the species instead of the journal (Italian «che» = il diario).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06839",
+  "en_proposta": "A station hidden in the center of a nebula, created nearly a century before the Empire, whose attention it escaped.",
+  "motivo": "\"kept out of its attention\" is unidiomatic (Italian «rimasta fuori dalla sua attenzione» = escaped its attention).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06877",
+  "en_proposta": "The Veek system was a star system in the Weneen sector of the Outer Rim and the New Territories that contained Veek, a terrestrial celestial body with a Type I atmosphere breathable by multiple species.\n\nDuring the High Republic era, Veek was inhabited by a sentient species with tan hair covering their bodies. Some of their buildings were cylindrical, with conical roofs, and made from a flammable material.\n\nHistory\nNo earlier than 227 BBY a fire struck several buildings, including the home of the child Yesula and her father, who were rescued by Jedi Master Kelnacca and his Padawan Yarzion Vell, who protected them from the flames with the Force. Once outside, Yesula revealed that the droid Zeekay, who held holos of her deceased mother, was still inside, and Vell returned into the flames to rescue him. When the Padawan apologized for his initiative, Kelnacca cut off his braid, knighting him; at the Master's request, Vell then tattooed his own name on Kelnacca's head, following a tradition of the young Jedi's home planet.\n\nAround 149 BBY, as he was dying, Vell recalled those events with his own Padawan, Ordea.",
+  "motivo": "\"their bodies… its buildings\" switches pronoun for the same species within two sentences.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06890",
+  "en_proposta": "The Samovar system was a star system in the Koradin sector, in the Western Reaches of the Outer Rim, that contained the planet Samovar. This wooded world was a Legacy world, and for this reason mining companies could exploit it only within the limits of the law; during the Clone Wars these interests aligned with the Confederacy of Independent Systems.\n\nLater the Galactic Empire paid the smugglers Ranos Yalli and Has Obitt handsomely to transport cargo to Samovar; Obitt later discovered via Molo that the cargo had been old Separatist weapons, left on the planet so that the Empire could “discover” them and revoke its Legacy world status. Thus the once-verdant planet could be mined to exhaustion for doonium and dolovite, materials essential to the construction of the first Death Star. Nari Sable and Lyra Erso witnessed the devastation of the planet from space.",
+  "motivo": "\"it had been … weapons\" is ungrammatical (number); source: \"The Empire's cargo had been old Separatist weapons\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06995",
+  "en_proposta": "A planet on the edge of the Outer Rim, where the Alliance liberated Cawa City from the Empire.",
+  "motivo": "\"liberated its Cawa City\" is unidiomatic and the fragment lacks an article; same content, natural English.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07192",
+  "en_proposta": "A river moon where the droid Arex spent many years with Jedi; at the beginning of the Great Jedi Purge, Master Kirak Infil'a withdrew there.",
+  "motivo": "Italian «Grande Purga» (= Grande Purga Jedi, as in the system text l07189) → \"Great Jedi Purge\"; \"the Purge\" is the rule for «Epurazione».",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07201",
+  "en_proposta": "The Abtin system was a star system in the Danjar sector of the Outer Rim that contained the planet Abtin, a hilly terrestrial world with oceans, a breathable atmosphere and the location of Pak Harbor. When the Nihil expanded the Stormwall, the barrier that surrounded their Occlusion Zone, Abtin fell within the new borders. Kitrep Soh, son of Galactic Republic Chancellor Lina Soh, and his partner Jom Lariin visited the planet and learned there of its annexation by the Nihil.",
+  "motivo": "Title directly before a name is capitalized (Wookieepedia: \"Chancellor Lina Soh\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l07223",
+  "en_proposta": "The site of a battle between the Alliance and the Empire in which Wedge Antilles and Derek Klivian took part.",
+  "motivo": "\"with Wedge Antilles and Derek Klivian\" is ambiguous (fought with/against?); Italian «con» = participants, as the system texts l07222/l07241 say.",
+  "gravita": "miglioramento"
+ }
+]

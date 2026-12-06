@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-sistema="ghorman">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ghorman · HOLOMAP, Star Wars galaxy map</title>
+<meta name="description" content="The Ghorman system was a star system of the Sern sector, along the Rimma Trade Route between Giju and Thyferra, and contained the planet of the same name…">
+<link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/ghorman/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/ghorman/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/ghorman/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/ghorman/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Ghorman · HOLOMAP">
+<meta property="og:description" content="The Ghorman system was a star system of the Sern sector, along the Rimma Trade Route between Giju and Thyferra, and contained the planet of the same name…">
+<meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/ghorman/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/ghorman-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Powering up the holoprojector…</div>
+<article class="porta"><h1>Ghorman</h1><p>Ghorman is located in the Colonies, in the Sern sector, in grid square L-13 of the Standard Galactic Grid.</p><p>The Ghorman system was a star system of the Sern sector, along the Rimma Trade Route between Giju and Thyferra, and contained the planet of the same name, which orbited the Ghorman sun. In 2 BBY an Imperial mining fleet affiliated with the Death Star project arrived in the system and began deploying mining rigs and droids to the planet to extract its kalkite. When the residents of the capital found out, many protested in the main square and were slaughtered by Imperial forces: this was the Ghorman Massacre.</p><p><a href="../#ghorman">Open Ghorman in the HOLOMAP galaxy map</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

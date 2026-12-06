@@ -4,12 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Ghorman · HOLOMAP, mappa della galassia di Star Wars</title>
-<meta name="description" content="Il sistema Ghorman era un sistema stellare del settore Sern, lungo la Rotta Commerciale Rimma fra Giju e Thyferra, e conteneva il pianeta omonimo, in orbita…">
+<meta name="description" content="Il sistema Ghorman era un sistema stellare del settore Sern, lungo la Rotta Commerciale di Rimma fra Giju e Thyferra, e conteneva il pianeta omonimo, in…">
 <link rel="canonical" href="https://cambusadelfalcon.it/holomap/ghorman/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/ghorman/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/ghorman/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/ghorman/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Ghorman · HOLOMAP">
-<meta property="og:description" content="Il sistema Ghorman era un sistema stellare del settore Sern, lungo la Rotta Commerciale Rimma fra Giju e Thyferra, e conteneva il pianeta omonimo, in orbita…">
+<meta property="og:description" content="Il sistema Ghorman era un sistema stellare del settore Sern, lungo la Rotta Commerciale di Rimma fra Giju e Thyferra, e conteneva il pianeta omonimo, in…">
 <meta property="og:url" content="https://cambusadelfalcon.it/holomap/ghorman/">
 <meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/ghorman-photo.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,16 +23,16 @@
 </head>
 <body>
 <div class="carica">Accensione del proiettore…</div>
-<article class="porta"><h1>Ghorman</h1><p>Ghorman si trova nelle Colonie, nel settore Sern, nel quadrante L-13 della Griglia Galattica Standard.</p><p>Il sistema Ghorman era un sistema stellare del settore Sern, lungo la Rotta Commerciale Rimma fra Giju e Thyferra, e conteneva il pianeta omonimo, in orbita attorno al sole di Ghorman. Nel 2 BBY vi giunse una flotta mineraria imperiale legata al progetto della Morte Nera, che cominciò a calare piattaforme e droidi minerari sul pianeta per estrarne la kalkite. Quando gli abitanti della capitale lo scoprirono, molti protestarono nella piazza principale e furono massacrati dalle forze imperiali: fu il Massacro di Ghorman.</p><p><a href="../#ghorman">Apri Ghorman nella mappa di HOLOMAP</a></p></article>
+<article class="porta"><h1>Ghorman</h1><p>Ghorman si trova nelle Colonie, nel settore Sern, nel quadrante L-13 della Griglia Galattica Standard.</p><p>Il sistema Ghorman era un sistema stellare del settore Sern, lungo la Rotta Commerciale di Rimma fra Giju e Thyferra, e conteneva il pianeta omonimo, in orbita attorno al sole di Ghorman. Nel 2 BBY vi giunse una flotta mineraria imperiale legata al progetto della Morte Nera, che cominciò a calare piattaforme e droidi minerari sul pianeta per estrarne la kalkite. Quando gli abitanti della capitale lo scoprirono, molti protestarono nella piazza principale e furono massacrati dalle forze imperiali: fu il Massacro di Ghorman.</p><p><a href="../#ghorman">Apri Ghorman nella mappa di HOLOMAP</a></p></article>
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
-     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l10299",
+  "en_proposta": "Coral, Keelkana, Krakana, Lee romay, Mandelfish, Mon Calamari eel, Mon Cal microplankton",
+  "motivo": "Card row: shortened names must take the full Wookieepedia infobox titles (Mon Cala infobox: «Mon Calamari eel», «Mon Cal microplankton»). Optional Italian alignment: «anguille, microplancton» → «anguille di Mon Calamari, microplancton di Mon Cal».",
+  "gravita": "errore"
+ },
+ {
+  "id": "l10305",
+  "en_proposta": "Black Sun smash-processing lab, Dantooine base, Jedi Temple, Outpost",
+  "motivo": "Card row: map objects keep their Wookieepedia titles (Dantooine infobox: «Black Sun smash-processing lab», «Dantooine base»), even where the Italian is generic («Laboratorio del Sole Nero, base ribelle»).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l10336",
+  "en_proposta": "Carrier butterfly, Eopie, Firefly, Nexu, Nuna, Reek, Saleucami bat, Saleucami buzzard, Starklebird",
+  "motivo": "Card row: the Saleucami infobox lists two separate entries, «Saleucami bat» and «Saleucami buzzard»; copy them as written.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l10366",
+  "en_proposta": "Yarrum was a planet in the Tenoo system, in the Bri'ahl sector of the Outer Rim, in grid square I-17 of the Standard Galactic Grid.",
+  "motivo": "Doubt settled: Wookieepedia's Yarrum infobox itself has system=Tenoo system (so the placement is sourced), and the text calls it «an Outer Rim planet». Italian fix: «Yarrum era un corpo del sistema Tenoo» → «Yarrum era un pianeta del sistema Tenoo».",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l10370",
+  "en_proposta": "Oba Diah was a planet of the Outer Rim, the homeworld of the Pyke species. It was located at the end of the Kessel Run: the distribution of the spice arriving from Kessel throughout the galaxy was managed from the high fortress of the Pyke Syndicate on Oba Diah.\n\nDescription\nThe planet had a breathable atmosphere and a landscape of sheer obsidian peaks. Its main locations included the high fortress of the Pyke Syndicate, the loading docks and the Obsidian Cliffs; the city of Oba Diah was the inhabited center. A desert moon orbited the planet.\n\nHistory\nAround the time of the Invasion of Naboo, Supreme Chancellor Finis Valorum sent Jedi Master Sifo-Dyas and his own aide, Silman, to Oba Diah to settle a dispute within the Pyke Syndicate that threatened to spark a gang war on Coruscant. Shortly after arriving, the two were diverted to Felucia by the Jedi Council; the Pykes, paid by the Sith, shot down their vessel, which crashed on the Oba Diah moon. Sifo-Dyas died, and Silman was captured by the Pykes, who held him as insurance against the Sith.\n\nYears later, during the Clone Wars, Jedi Master Plo Koon found Sifo-Dyas's T-6 shuttle on the moon, and the Jedi Order investigated his disappearance. With the help of former Chancellor Valorum, the Jedi established the link between the Pykes and Sifo-Dyas. Obi-Wan Kenobi and Anakin Skywalker traveled to Oba Diah, where the Pyke leader, Lom Pyke, revealed that a man called Tyranus, secretly the Sith Lord Count Dooku, had hired them to kill the Jedi, and that Silman was still alive. Dooku arrived shortly afterward and killed Silman, then engaged the Jedi in a duel, during which they realized that Dooku and Tyranus were the same person. The intervention of the Pykes forced Dooku to retreat, but not before he killed Lom.\n\nToward the end of the Clone Wars, Marg Krim became the leader of the Pyke Syndicate. When Ziton Moj, the leader of Black Sun, proposed merging the two criminal organizations, Krim refused, and Moj had Krim's wife Tezzka and their children Vram and Laalee kidnapped. Unable to rely on his subordinates, some of whom contested his leadership, Krim hired the independent bounty hunters Asajj Ventress and Quinlan Vos, who rescued the family from the Black Sun fortress on Mustafar; in retaliation, Black Sun attacked the Pykes' stronghold on Oba Diah.\n\nAfter the fall of the Empire, Oba Diah became too embattled for the spice trade to continue safely, and much of the Pykes' business passed to the Spice Runners of Kijimi.",
+  "motivo": "Italian word order kept in English (fronted adverbial + passive with a very long subject, verb at the end); reordered as in the source («managed the distribution of spice from Kessel … from the high fortress of the Pyke Syndicate on Oba Diah»).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l10381",
+  "en_proposta": "Rishi was a planet in the system of the same name, in the Abrion sector of the Outer Rim, along the Manda Merchant Run. It was the homeworld of the Rishii species and exported exonium. A moon, the Rishi Moon, orbited the planet.\n\nHistory\nDuring the Republic era, Jedi Master Lene Kostana and her Padawan, Sifo-Dyas, traveled to Rishi and found the Hand of Skrye there. Later, the pilot Marcus Speedstar encountered the Guavian Death Gang there.\n\nSociety\nThe Rishii were the native species of the planet; the planet belonged to the sphere of the Galactic Republic.",
+  "motivo": "Italian source error (translator's doubt confirmed): Wookieepedia (Rishi) «During the Republic Era, Jedi Master Lene Kostana and her Padawan, Sifo-Dyas, discovered the Hand of Skrye on Rishi». Kostana (she/her) was the Master, Sifo-Dyas her Padawan (c. 80s BBY, not the High Republic era). Italian fix: «Durante l'Alta Repubblica l'esploratrice Lene Kostana e il Maestro Jedi Sifo-Dyas si recarono su Rishi» → «Durante l'era della Repubblica la Maestra Jedi Lene Kostana e il suo padawan Sifo-Dyas si recarono su Rishi».",
+  "gravita": "errore"
+ },
+ {
+  "id": "l10382",
+  "en_proposta": "The Rishi Moon was the moon of the planet Rishi, in the system of the same name in the Outer Rim. It was a rocky, barren world, scarred by craters and frequently barraged by meteor showers, but with a breathable atmosphere. Neebrays and Rishi eels lived there.\n\nHistory\nDuring the Clone Wars, the Galactic Republic maintained the Rishi Station there, an outpost manned by clones that served as a sentinel for Kamino. In 22 BBY, a droid commando unit of the Confederacy of Independent Systems captured it by surprise; the surviving clones, with Commander Cody and Captain Rex, retook it and destroyed it to warn the Republic of the imminent invasion of Kamino (Defense of Rishi Station).",
+  "motivo": "Italian source error (doubt confirmed): Rex was a captain (Defense of Rishi Station: Commander Cody and Captain Rex). Italian fix: «con i comandanti Cody e Rex» → «con il comandante Cody e il capitano Rex».",
+  "gravita": "errore"
+ },
+ {
+  "id": "l10387",
+  "en_proposta": "Caves, Hills, Mountains, Volcanic; destroyed southern hemisphere, with the molten core exposed",
+  "motivo": "Card row: Lola Sayu infobox terrain is «Caves, Hills, Mountains, Volcanic»; infobox values are copied as Wookieepedia writes them.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l10404",
+  "en_proposta": "Concord Dawn was a planet in the system of the same name, in the Mandalore sector of the Outer Rim. It was devastated during one of the hundreds of wars it suffered: roughly a third of its mass was blasted into orbit as asteroid-sized debris. During the Imperial era, it was ruled by Fenn Rau's Mandalorian Protectors. It was famous as the homeworld of elite warriors, such as the bounty hunter Rako Hardeen and the Mandalorian warrior Jango Fett.\n\nHistory\nConcord Dawn, with its three moons, was renowned for its Mandalorian warriors; during one of its many wars, much of the southern hemisphere was wiped out and reduced to fragments. Rako Hardeen, known as the “Marksman of Concord Dawn,” was born there, as was Jango Fett, the bounty hunter who served as the template for the clones. During the Clone Wars, the Republic hired several warriors from Concord Dawn to train the clones; Fenn Rau instructed the pilots.\n\nDuring the Imperial era, the Mandalorian Protectors, led by Fenn Rau and allied with the Empire, ruled the planet and its third moon. In 3 BBY, Phoenix Squadron clashed with them over free passage to the Lothal sector; Kanan Jarrus and Sabine Wren assaulted the Protectors' base and destroyed their fighters, and Rau, remembering that he had saved Jarrus during the Third Battle of Mygeeto, granted passage. Later, the Imperial viceroy Gar Saxon and his Imperial Super Commandos arrived in the system and wiped out the Protectors.",
+  "motivo": "Running text: «durante l'era dell'Impero» → the map's standard “the Imperial era” (shared rule: era lowercase in running text); “Age of the Empire” is kept only as a section heading (accepted translator choice). The source uses “Age of the Empire”, so this is consistency, not a mistranslation.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l10406",
+  "en_proposta": "The third moon of Concord Dawn orbited the planet Concord Dawn, in the Mandalore sector of the Outer Rim. During the Imperial era, Fenn Rau's Mandalorian Protectors kept their camp on the moon; it was there that Sabine Wren, Fenn Rau and Ezra Bridger clashed with Gar Saxon's Imperial Super Commandos.",
+  "motivo": "Same as l10404: running text «durante l'era dell'Impero» → “during the Imperial era”, as everywhere else in the map.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l10420",
+  "en_proposta": "Jabiim Hidden Path safehouse, Separatist prison camp",
+  "motivo": "Card row: full infobox title (Jabiim infobox: «Jabiim Hidden Path safehouse»).",
+  "gravita": "errore"
+ }
+]

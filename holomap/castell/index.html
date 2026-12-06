@@ -6,8 +6,12 @@
 <title>Castell · HOLOMAP, mappa della galassia di Star Wars</title>
 <meta name="description" content="Il sistema Castell era un sistema stellare delle Colonie, nella Slice, situato lungo la Rotta Commerciale Perlemiana nel quadrante M-9 della Griglia…">
 <link rel="canonical" href="https://cambusadelfalcon.it/holomap/castell/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/castell/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/castell/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/castell/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Castell · HOLOMAP">
 <meta property="og:description" content="Il sistema Castell era un sistema stellare delle Colonie, nella Slice, situato lungo la Rotta Commerciale Perlemiana nel quadrante M-9 della Griglia…">
 <meta property="og:url" content="https://cambusadelfalcon.it/holomap/castell/">
@@ -19,16 +23,16 @@
 </head>
 <body>
 <div class="carica">Accensione del proiettore…</div>
-<article class="porta"><h1>Castell</h1><p>Castell si trova nella regione Colonie, The Slice, nel quadrante M-9 della Griglia Galattica Standard.</p><p>Il sistema Castell era un sistema stellare delle Colonie, nella Slice, situato lungo la Rotta Commerciale Perlemiana nel quadrante M-9 della Griglia Galattica Standard. Comprendeva il pianeta Castell, patria dei Gossam e sede di interessi della Gilda del Commercio, attorno al quale orbitava il cantiere orbitale CC-24 della Sienar Fleet Systems.</p><p>Al tempo dell&#x27;Impero Galattico una banda di ladri guidata dal contrabbandiere Lando Calrissian sottrasse dal CC-24 l&#x27;Imperialis, lo yacht personale dell&#x27;Imperatore Sheev Palpatine. Tre Star Destroyer furono inviati a recuperare lo yacht e a distruggere il cantiere come punizione per aver permesso il furto: gli imperiali annientarono il CC-24, ma non riuscirono a impedire la fuga dell&#x27;Imperialis.</p><p><a href="../#castell">Apri Castell nella mappa di HOLOMAP</a></p></article>
+<article class="porta"><h1>Castell</h1><p>Castell si trova nella regione Colonie, The Slice, nel quadrante M-9 della Griglia Galattica Standard.</p><p>Il sistema Castell era un sistema stellare delle Colonie, nella Slice, situato lungo la Rotta Commerciale Perlemiana nel quadrante M-9 della Griglia Galattica Standard. Comprendeva il pianeta Castell, patria dei Gossam e sede di interessi della Gilda Commerciale, attorno al quale orbitava il cantiere orbitale CC-24 della Sienar Fleet Systems.</p><p>Al tempo dell&#x27;Impero Galattico una banda di ladri guidata dal contrabbandiere Lando Calrissian sottrasse dal CC-24 l&#x27;Imperialis, lo yacht personale dell&#x27;Imperatore Sheev Palpatine. Tre Star Destroyer furono inviati a recuperare lo yacht e a distruggere il cantiere come punizione per aver permesso il furto: gli imperiali annientarono il CC-24, ma non riuscirono a impedire la fuga dell&#x27;Imperialis.</p><p><a href="../#castell">Apri Castell nella mappa di HOLOMAP</a></p></article>
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
-     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();

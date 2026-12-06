@@ -6,8 +6,12 @@
 <title>Morlani · HOLOMAP, mappa della galassia di Star Wars</title>
 <meta name="description" content="Il sistema Morlani, noto anche come sistema Morlana, era un sistema stellare del settore Free Trade, nell&#x27;Orlo Esterno, nel quadrante Q-3 della Griglia…">
 <link rel="canonical" href="https://cambusadelfalcon.it/holomap/ferrix/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/ferrix/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/ferrix/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/ferrix/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Morlani · HOLOMAP">
 <meta property="og:description" content="Il sistema Morlani, noto anche come sistema Morlana, era un sistema stellare del settore Free Trade, nell&#x27;Orlo Esterno, nel quadrante Q-3 della Griglia…">
 <meta property="og:url" content="https://cambusadelfalcon.it/holomap/ferrix/">
@@ -19,16 +23,16 @@
 </head>
 <body>
 <div class="carica">Accensione del proiettore…</div>
-<article class="porta"><h1>Morlani</h1><p>Morlani si trova nell&#x27;Orlo Esterno, nel settore Xappyh, nel quadrante Q-3 della Griglia Galattica Standard.</p><p>Il sistema Morlani, noto anche come sistema Morlana, era un sistema stellare del settore Free Trade, nell&#x27;Orlo Esterno, nel quadrante Q-3 della Griglia Galattica Standard, sulla Via Hydiana. Comprendeva i pianeti Ferrix, Morlana One e Morlana Four. In epoca imperiale la Preox-Morlana amministrava Morlana One e controllava in modo blando Ferrix; dopo l&#x27;incidente di Ferrix il sistema passò sotto il controllo dell&#x27;Impero Galattico.</p><p><a href="../#ferrix">Apri Morlani nella mappa di HOLOMAP</a></p></article>
+<article class="porta"><h1>Morlani</h1><p>Morlani si trova nell&#x27;Orlo Esterno, nel settore Xappyh, nel quadrante Q-3 della Griglia Galattica Standard.</p><p>Il sistema Morlani, noto anche come sistema Morlana, era un sistema stellare del settore Free Trade, nell&#x27;Orlo Esterno, nel quadrante Q-3 della Griglia Galattica Standard, sulla Via Hydiana. Comprendeva i pianeti Ferrix e Morlana One e l&#x27;oggetto astronomico Morlana Four. In epoca imperiale la Preox-Morlana amministrava Morlana One e controllava in modo blando Ferrix; dopo l&#x27;incidente di Ferrix il sistema passò sotto il controllo dell&#x27;Impero Galattico.</p><p><a href="../#ferrix">Apri Morlani nella mappa di HOLOMAP</a></p></article>
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
-     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();

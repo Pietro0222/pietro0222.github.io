@@ -1,0 +1,80 @@
+[
+ {
+  "id": "l08278",
+  "en_proposta": "The Midgor system, better known simply as Midgor, was a star system in the Inner Rim, in the Croynar sector, located in grid square M-14 of the Standard Galactic Grid. Its single pale-green star gave off a jade light into space. During the Galactic Civil War, it was one of the three systems of the sector considered to have possible strategic value, as an old electromagnetic siphon was located there.\n\nHistory\nIn 5 ABY, at Midgor, the 204th Imperial Fighter Wing, which had remained loyal to the Galactic Empire, attacked a convoy led by Captain Oultovar Misk and belonging to the Yomo Council, a breakaway Imperial faction, heavily damaging the freighter Diamond Tor and dismantling its escorts. Shortly afterward, a New Republic starfighter wing commanded by Wyl Lark arrived in the system on the trail of the 204th: Misk surrendered and called for assistance, and Lark's pilots aided what was left of the convoy after giving the all-clear for the Star Destroyer Deliverance to move in.",
+  "motivo": "Corrected Italian («un convoglio dello Yomo Council, fazione imperiale scissionista, guidato dal capitano Oultovar Misk»): Misk led the convoy. The current English «…Yomo Council, a breakaway Imperial faction, led by Captain Oultovar Misk» still reads as if Misk led the faction. Also «all-clear» is the Wookieepedia wording (Midgor system: “After giving the all-clear for the … Deliverance to move to the system”).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08347",
+  "en_proposta": "The red dwarf of the Tertiary Usaita system, surrounded almost solely by dust and rock, was marked by a navigational beacon left by a survey team from the Galactic Republic thousands of years before the Galactic Civil War.\n\nEstimated appearance.",
+  "motivo": "Corrected Italian («La nana rossa del sistema Tertiary Usaita, circondata quasi solo da polveri e rocce, …»): the subject is the red dwarf, not the system. Note: the corrected Italian still has «era segnalato» — should be «era segnalata» (agreement with «nana rossa»).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08282",
+  "en_proposta": "Li-Toran was a planet in the system of the same name, in the Inner Rim, in grid square M-13 of the Standard Galactic Grid. An intensely volcanic world, it had a thick, extremely hot, toxic, and stormy atmosphere, with dark clouds that blocked nearly all light. Molten rock rivers carved shifting tunnels and caverns several kilometers in size in the crust, filled with even more poisonous steam, where visitors had to wear environmental suits; it was there that most of the planet's life had evolved, including the bleeding rock, a coral-like organism.\n\nIt was the homeworld of the Melittos, eyeless bipedal insectoids who sensed their surroundings via auditory organs and sensitive cilia and communicated through pheromones. They lived in hives led by a queen, with younger myrmitrices and males known as myrmites, and fed on the sap of the bleeding rock. New queens were determined through deadly combat, and defeated myrmites became ronin, most of whom emigrated; it was rumored that a shadowy organization made up only of ronin operated on the planet.\n\nLong before 19 BBY, the overdevelopment of resources ushered in the Unending Conflict, centuries of fighting over sites for new hives that caused entire tunnel networks to collapse; the largest hives then established a planetary council, which began the colonization of the neighboring systems.\n\nThe Galactic Empire established a garrison there, although the planet had few resources, while the isolationist hives remained indifferent to the civil war. In 9 ABY, Li-Toran fell within the New Republic. Sarco Plank and Grelli Cryko were born there, and the planet was mentioned in an artist's journal displayed at the Graf Archive. By 35 ABY, the chef Strono Tuggs had collected bleeding rock sap there for his Melitto Sap Cakes.",
+  "motivo": "Italian «i myrmiti sconfitti diventavano ronin» = the defeated myrmites became ronin; «the myrmites of the defeated» changes the reference (myrmites belonging to defeated queens).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08272",
+  "en_proposta": "The Fedovoi End system was a star system in the Croynar sector of the Inner Rim, in grid square M-14 of the Standard Galactic Grid. It contained the planet Fedovoi End, a world with three moons that was devastated in 5 ABY.",
+  "motivo": "Ambiguity: «three moons devastated in 5 ABY» reads as if the moons were devastated; the Italian «mondo con tre lune devastato» (masc.) refers to the world.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08338",
+  "en_proposta": "Ubduria was a celestial body in the system of the same name, between the Inner Rim and the New Territories, in grid square N-8, linked to the Obroa-skai system by the Vaathkree Trade Corridor. It was one of the two homeworlds of the Ubdurians, along with Nag Ubdur in the Outer Rim; this sentient species, which spoke the Ubdurian language, was one of the galaxy's earliest spacefaring species and established a commercial empire along the Vaathkree Trade Corridor.\n\nDuring one of their crusades into the inner systems, the Mandalorians, who viewed the Ubdurians as dishonorable cowards, devastated Ubduria, as recorded by the historian Eloc Throno in the document “Mandalorians Through the Ages.” In 9 ABY, the world fell within the borders of the New Republic. It was also mentioned in an entry dedicated to the Ubdurians in an artist's journal, which was later restored, expanded, and displayed at the Graf Archive no earlier than 34 ABY.",
+  "motivo": "Straight ASCII quotes; house style uses curly quotes “…” (Wookieepedia also quotes this document title).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08239",
+  "en_proposta": "The Quellor system was a star system in the Quellor sector of the Colonies, located in grid square N-12 of the Standard Galactic Grid. It lay at the intersection of the Quellor Run and the Nanth'ri Trade Route and contained the celestial body Quellor.",
+  "motivo": "Italian «il corpo celeste Quellor»; elsewhere in the batch «corpo celeste» is consistently “celestial body” (incl. the next entry, l08240) and «oggetto astronomico» “astronomical object”. Keep the two Italian terms distinct.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08463",
+  "en_proposta": "The Lansend system contained Lansend Twenty-Six, an Imperial space station under the command of Colonel Zenoc, where the slaves used in the construction of the Death Star were held. When some freed slaves returned to liberate the other prisoners, a battle broke out, which ended when Commodore Thrawn arrived aboard the Chimaera and destroyed the starships.",
+  "motivo": "«the Chimaera, who destroyed…»: “who” attaches to the ship. Rephrased so Thrawn is the subject.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08464",
+  "en_proposta": "Lansend Twenty-Six was a space station in the Lansend system, in the Inner Rim, used as a staging area first by the Confederacy of Independent Systems and then by the Galactic Empire, which held there slaves destined for the construction of the Death Star. It was commanded by Colonel Zenoc.\n\nWhen some freed slaves returned to liberate the other prisoners, the station was the site of a battle, which ended when Commodore Thrawn arrived aboard the Chimaera and destroyed the starships involved.",
+  "motivo": "Same as l08463: “who” attaches to the Chimaera.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08308",
+  "en_proposta": "The Niraya system was a star system between the Inner Rim and the Slice, in grid square N-9 of the Standard Galactic Grid, that contained the planet Niraya. Inhabited centuries before the Imperial era, the planet was pushed out of its original orbit by a gravitational anomaly and froze over, and its cities ended up beneath kilometers of ice. The Galactic Empire established a garrison and mining droids there; Luke Skywalker and his companions retrieved the Grim Rose there, the weapon hidden by the former Jedi Knight Azlin Rell.",
+  "motivo": "Italianate word order (verb + “there” + object).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08341",
+  "en_proposta": "The Rentaxius system was a star system in the Inner Rim, in grid square O-8 of the Standard Galactic Grid, near the Perlemian Trade Route. Rentaxius VIII was its eighth orbit; the seven inner ones were uncatalogued.\n\nIn 4 ABY, the New Republic's Alphabet Squadron intercepted an Imperial freighter there that was believed to have been resupplied at Pandem Nai: the captain surrendered but was murdered by his own crew, and the ship opened fire. Chass na Chadic and Nath Tensent disabled it, but a shot from the A-wing pilot Wyl Lark accidentally hit the oxygen generator, and the squadron had to tow away the survivors in escape pods. In 9 ABY, the system was part of the New Republic's territories.",
+  "motivo": "Italianate word order (verb + “there” + object).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08342",
+  "en_proposta": "Rentaxius VIII occupied the eighth orbit of the Rentaxius system, in the Inner Rim, near the Perlemian Trade Route, at coordinates O-8. In 4 ABY, at Rentaxius VIII, the New Republic's Alphabet Squadron attempted to capture an Imperial freighter that it believed to have been resupplied at Pandem Nai. After surrounding the ship, Alphabet Leader Yrica Quell demanded its surrender; the captain complied but was murdered by his own crew, and the new commander opened fire.\n\nChass na Chadic and Nath Tensent disabled the freighter, but the A-wing pilot Wyl Lark accidentally shot its oxygen generator, forcing the squadron to evacuate the survivors and tow them away in escape pods. In 9 ABY, Rentaxius VIII was part of the New Republic's territories.",
+  "motivo": "Italianate word order («tentò di catturare qui un cargo…» → verb + “there” + object).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08481",
+  "en_proposta": "The Zaloriis system was a star system in the Askarian sector, in the Expansion Region and the Slice, that contained the terrestrial astronomical object Zaloriis, inhabited by Zalorians. Shortly before the Battle of Hoth, in 3 ABY, Maximilian Veers won a campaign there against the Zalorian revolt for the Galactic Empire, a feat that contributed to his promotion to general.",
+  "motivo": "Italianate word order (verb + “there” + indirect object + object).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08295",
+  "en_proposta": "The Telerath system was a star system in the Nouane sector of the Inner Rim that contained the planet Telerath; the Vaathkree Trade Corridor passed through it. After the Battle of Endor, in this system, the Empire retook an Imperial Star Destroyer that had been captured by the New Republic, and killed its New Republic crew.",
+  "motivo": "Italianate word order (verb + place + object).",
+  "gravita": "miglioramento"
+ }
+]

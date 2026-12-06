@@ -1,0 +1,14402 @@
+[
+{
+"it": "Gibad",
+"en": "Gibad"
+},
+{
+"it": "Hefi",
+"en": "Hefi"
+},
+{
+"it": "Hishyim",
+"en": "Hishyim"
+},
+{
+"it": "Phattro",
+"en": "Phattro"
+},
+{
+"it": "Sheela",
+"en": "Sheela"
+},
+{
+"it": "Tascollan Nebula",
+"en": "Tascollan Nebula"
+},
+{
+"it": "Tieos",
+"en": "Tieos"
+},
+{
+"it": "Varristad",
+"en": "Varristad"
+},
+{
+"it": "Cloak of the Sith",
+"en": "Cloak of the Sith"
+},
+{
+"it": "Aiqin",
+"en": "Aiqin"
+},
+{
+"it": "Bes",
+"en": "Bes"
+},
+{
+"it": "Elbra",
+"en": "Elbra"
+},
+{
+"it": "Essebra",
+"en": "Essebra"
+},
+{
+"it": "Ghalla",
+"en": "Ghalla"
+},
+{
+"it": "Goff",
+"en": "Goff"
+},
+{
+"it": "Klaatu",
+"en": "Klaatu"
+},
+{
+"it": "Mobetta",
+"en": "Mobetta"
+},
+{
+"it": "Nocto",
+"en": "Nocto"
+},
+{
+"it": "Nodgra",
+"en": "Nodgra"
+},
+{
+"it": "Ochotl",
+"en": "Ochotl"
+},
+{
+"it": "Paradise",
+"en": "Paradise"
+},
+{
+"it": "Thelj",
+"en": "Thelj"
+},
+{
+"it": "Tortali",
+"en": "Tortali"
+},
+{
+"it": "Wadi Raffa",
+"en": "Wadi Raffa"
+},
+{
+"it": "Blair Cluster",
+"en": "Blair Cluster"
+},
+{
+"it": "Elliirad",
+"en": "Elliirad"
+},
+{
+"it": "Hinda",
+"en": "Hinda"
+},
+{
+"it": "Mylok",
+"en": "Mylok"
+},
+{
+"it": "The Pangarees",
+"en": "The Pangarees"
+},
+{
+"it": "Swellen",
+"en": "Swellen"
+},
+{
+"it": "Rocrin",
+"en": "Rocrin"
+},
+{
+"it": "Skor",
+"en": "Skor"
+},
+{
+"it": "Udnil",
+"en": "Udnil"
+},
+{
+"it": "Yoberra",
+"en": "Yoberra"
+},
+{
+"it": "Ytha'ac Cluster",
+"en": "Ytha'ac Cluster"
+},
+{
+"it": "Cyrkon",
+"en": "Cyrkon"
+},
+{
+"it": "Ferton",
+"en": "Ferton"
+},
+{
+"it": "Karambola",
+"en": "Karambola"
+},
+{
+"it": "Syvris",
+"en": "Syvris"
+},
+{
+"it": "Unagin",
+"en": "Unagin"
+},
+{
+"it": "Barab",
+"en": "Barab"
+},
+{
+"it": "Clantaano",
+"en": "Clantaano"
+},
+{
+"it": "Daluuj",
+"en": "Daluuj"
+},
+{
+"it": "Dubrava",
+"en": "Dubrava"
+},
+{
+"it": "Hidden Tegoor",
+"en": "Hidden Tegoor"
+},
+{
+"it": "Karalle",
+"en": "Karalle"
+},
+{
+"it": "Omereth",
+"en": "Omereth"
+},
+{
+"it": "Ord Lonesome",
+"en": "Ord Lonesome"
+},
+{
+"it": "Regulan",
+"en": "Regulan"
+},
+{
+"it": "Riddellia",
+"en": "Riddellia"
+},
+{
+"it": "Sim'char'ser",
+"en": "Sim'char'ser"
+},
+{
+"it": "Thassalia",
+"en": "Thassalia"
+},
+{
+"it": "Albarrio",
+"en": "Albarrio"
+},
+{
+"it": "Ancathia",
+"en": "Ancathia"
+},
+{
+"it": "Anemcoro",
+"en": "Anemcoro"
+},
+{
+"it": "Aris",
+"en": "Aris"
+},
+{
+"it": "Bar Neth",
+"en": "Bar Neth"
+},
+{
+"it": "Dibrook",
+"en": "Dibrook"
+},
+{
+"it": "Gheia",
+"en": "Gheia"
+},
+{
+"it": "Haverling",
+"en": "Haverling"
+},
+{
+"it": "Marmoth",
+"en": "Marmoth"
+},
+{
+"it": "Moskk",
+"en": "Moskk"
+},
+{
+"it": "Mygeeto",
+"en": "Mygeeto"
+},
+{
+"it": "Quintus",
+"en": "Quintus"
+},
+{
+"it": "Reynon",
+"en": "Reynon"
+},
+{
+"it": "Scipio",
+"en": "Scipio"
+},
+{
+"it": "Morishim",
+"en": "Morishim"
+},
+{
+"it": "Sinjan",
+"en": "Sinjan"
+},
+{
+"it": "Todola",
+"en": "Todola"
+},
+{
+"it": "Absanz",
+"en": "Absanz"
+},
+{
+"it": "Amarin",
+"en": "Amarin"
+},
+{
+"it": "Barseg",
+"en": "Barseg"
+},
+{
+"it": "Cadinth",
+"en": "Cadinth"
+},
+{
+"it": "Corlax",
+"en": "Corlax"
+},
+{
+"it": "Desargorr",
+"en": "Desargorr"
+},
+{
+"it": "Dravione",
+"en": "Dravione"
+},
+{
+"it": "Embaril",
+"en": "Embaril"
+},
+{
+"it": "Gallus",
+"en": "Gallus"
+},
+{
+"it": "Jaminere",
+"en": "Jaminere"
+},
+{
+"it": "Jhantoria",
+"en": "Jhantoria"
+},
+{
+"it": "Lianna",
+"en": "Lianna"
+},
+{
+"it": "Lorrad",
+"en": "Lorrad"
+},
+{
+"it": "Primus Cabru",
+"en": "Primus Cabru"
+},
+{
+"it": "Xifal",
+"en": "Xifal"
+},
+{
+"it": "Voss",
+"en": "Voss"
+},
+{
+"it": "Spinax",
+"en": "Spinax"
+},
+{
+"it": "Anaxes",
+"en": "Anaxes"
+},
+{
+"it": "Antemeridias",
+"en": "Antemeridias"
+},
+{
+"it": "Aralia",
+"en": "Aralia"
+},
+{
+"it": "Krevas",
+"en": "Krevas"
+},
+{
+"it": "Prishardia",
+"en": "Prishardia"
+},
+{
+"it": "Rydar",
+"en": "Rydar"
+},
+{
+"it": "Septevorres",
+"en": "Septevorres"
+},
+{
+"it": "Temako",
+"en": "Temako"
+},
+{
+"it": "Xxan",
+"en": "Xxan"
+},
+{
+"it": "Yeksom",
+"en": "Yeksom"
+},
+{
+"it": "Beshka",
+"en": "Beshka"
+},
+{
+"it": "Boztrok",
+"en": "Boztrok"
+},
+{
+"it": "Cadomai",
+"en": "Cadomai"
+},
+{
+"it": "Catarlo",
+"en": "Catarlo"
+},
+{
+"it": "Cassidode",
+"en": "Cassidode"
+},
+{
+"it": "Glite-Ven",
+"en": "Glite-Ven"
+},
+{
+"it": "H'relac",
+"en": "H'relac"
+},
+{
+"it": "Hydra",
+"en": "Hydra"
+},
+{
+"it": "Lur",
+"en": "Lur"
+},
+{
+"it": "Mavva",
+"en": "Mavva"
+},
+{
+"it": "Oshetti",
+"en": "Oshetti"
+},
+{
+"it": "Salient",
+"en": "Salient"
+},
+{
+"it": "Thela",
+"en": "Thela"
+},
+{
+"it": "Wenderal",
+"en": "Wenderal"
+},
+{
+"it": "Arbooine",
+"en": "Arbooine"
+},
+{
+"it": "Squan Station",
+"en": "Squan Station"
+},
+{
+"it": "Cirus",
+"en": "Cirus"
+},
+{
+"it": "Geonosis",
+"en": "Geonosis"
+},
+{
+"it": "Heffrin",
+"en": "Heffrin"
+},
+{
+"it": "Huldamun",
+"en": "Huldamun"
+},
+{
+"it": "Issor",
+"en": "Issor"
+},
+{
+"it": "Kemal Station",
+"en": "Kemal Station"
+},
+{
+"it": "Kol Iben",
+"en": "Kol Iben"
+},
+{
+"it": "Melnea's World",
+"en": "Melnea's World"
+},
+{
+"it": "Ooo-temiuk",
+"en": "Ooo-temiuk"
+},
+{
+"it": "Palagosal",
+"en": "Palagosal"
+},
+{
+"it": "Pii",
+"en": "Pii"
+},
+{
+"it": "Tatoo",
+"en": "Tatoo"
+},
+{
+"it": "Vasch",
+"en": "Vasch"
+},
+{
+"it": "Cranan",
+"en": "Cranan"
+},
+{
+"it": "A-Foroon",
+"en": "A-Foroon"
+},
+{
+"it": "Andooweel",
+"en": "Andooweel"
+},
+{
+"it": "Austan",
+"en": "Austan"
+},
+{
+"it": "B-Foroon",
+"en": "B-Foroon"
+},
+{
+"it": "C-Foroon",
+"en": "C-Foroon"
+},
+{
+"it": "D'Anjon Nebula",
+"en": "D'Anjon Nebula"
+},
+{
+"it": "Gedi",
+"en": "Gedi"
+},
+{
+"it": "Gulf of Tatooine",
+"en": "Gulf of Tatooine"
+},
+{
+"it": "Holpern",
+"en": "Holpern"
+},
+{
+"it": "New Ator",
+"en": "New Ator"
+},
+{
+"it": "Obana",
+"en": "Obana"
+},
+{
+"it": "Piroket",
+"en": "Piroket"
+},
+{
+"it": "Utaruun",
+"en": "Utaruun"
+},
+{
+"it": "Vactooine",
+"en": "Vactooine"
+},
+{
+"it": "Vuzsa",
+"en": "Vuzsa"
+},
+{
+"it": "Gorno",
+"en": "Gorno"
+},
+{
+"it": "Khubeaie",
+"en": "Khubeaie"
+},
+{
+"it": "Mika",
+"en": "Mika"
+},
+{
+"it": "Najiba",
+"en": "Najiba"
+},
+{
+"it": "Sirpar",
+"en": "Sirpar"
+},
+{
+"it": "Tarnoonga",
+"en": "Tarnoonga"
+},
+{
+"it": "Vor Deo",
+"en": "Vor Deo"
+},
+{
+"it": "Abyss",
+"en": "Abyss"
+},
+{
+"it": "Chiron",
+"en": "Chiron"
+},
+{
+"it": "Cophrigin",
+"en": "Cophrigin"
+},
+{
+"it": "Denash",
+"en": "Denash"
+},
+{
+"it": "Batonn",
+"en": "Batonn"
+},
+{
+"it": "Distilon",
+"en": "Distilon"
+},
+{
+"it": "Iego",
+"en": "Iego"
+},
+{
+"it": "Immeldia",
+"en": "Immeldia"
+},
+{
+"it": "Kintoni",
+"en": "Kintoni"
+},
+{
+"it": "Mykapo",
+"en": "Mykapo"
+},
+{
+"it": "Sakreen",
+"en": "Sakreen"
+},
+{
+"it": "Sereeda",
+"en": "Sereeda"
+},
+{
+"it": "Sran",
+"en": "Sran"
+},
+{
+"it": "Teralov",
+"en": "Teralov"
+},
+{
+"it": "Uriek",
+"en": "Uriek"
+},
+{
+"it": "Altratonne",
+"en": "Altratonne"
+},
+{
+"it": "Gligger",
+"en": "Gligger"
+},
+{
+"it": "Haashimut",
+"en": "Haashimut"
+},
+{
+"it": "Nummunr",
+"en": "Nummunr"
+},
+{
+"it": "Perimako Major",
+"en": "Perimako Major"
+},
+{
+"it": "Wyndigal",
+"en": "Wyndigal"
+},
+{
+"it": "Xuaquarres",
+"en": "Xuaquarres"
+},
+{
+"it": "Hiorin",
+"en": "Hiorin"
+},
+{
+"it": "New Alderaan",
+"en": "New Alderaan"
+},
+{
+"it": "Agon",
+"en": "Agon"
+},
+{
+"it": "Criigo",
+"en": "Criigo"
+},
+{
+"it": "Extrictarium Nebula",
+"en": "Extrictarium Nebula"
+},
+{
+"it": "Nyny",
+"en": "Nyny"
+},
+{
+"it": "OHS1782-03",
+"en": "OHS1782-03"
+},
+{
+"it": "OHS2132-04",
+"en": "OHS2132-04"
+},
+{
+"it": "OHS3842-03",
+"en": "OHS3842-03"
+},
+{
+"it": "OHS4140-02",
+"en": "OHS4140-02"
+},
+{
+"it": "Sammun",
+"en": "Sammun"
+},
+{
+"it": "Bahalian",
+"en": "Bahalian"
+},
+{
+"it": "Ennth",
+"en": "Ennth"
+},
+{
+"it": "Eredin",
+"en": "Eredin"
+},
+{
+"it": "Hazun",
+"en": "Hazun"
+},
+{
+"it": "Jarvanam",
+"en": "Jarvanam"
+},
+{
+"it": "Phrill",
+"en": "Phrill"
+},
+{
+"it": "Skann",
+"en": "Skann"
+},
+{
+"it": "Slivia",
+"en": "Slivia"
+},
+{
+"it": "Unox",
+"en": "Unox"
+},
+{
+"it": "Y'Dar",
+"en": "Y'Dar"
+},
+{
+"it": "Zyzar",
+"en": "Zyzar"
+},
+{
+"it": "Ather",
+"en": "Ather"
+},
+{
+"it": "Atravis",
+"en": "Atravis"
+},
+{
+"it": "Esyram",
+"en": "Esyram"
+},
+{
+"it": "Gorbah",
+"en": "Gorbah"
+},
+{
+"it": "Heriston",
+"en": "Heriston"
+},
+{
+"it": "Jolynria",
+"en": "Jolynria"
+},
+{
+"it": "Mustafar",
+"en": "Mustafar"
+},
+{
+"it": "Ponolapo",
+"en": "Ponolapo"
+},
+{
+"it": "Rutan",
+"en": "Rutan"
+},
+{
+"it": "Shumavar",
+"en": "Shumavar"
+},
+{
+"it": "Suba",
+"en": "Suba"
+},
+{
+"it": "Tempes",
+"en": "Tempes"
+},
+{
+"it": "Vale",
+"en": "Vale"
+},
+{
+"it": "Vanan",
+"en": "Vanan"
+},
+{
+"it": "ZXK-100346",
+"en": "ZXK-100346"
+},
+{
+"it": "Tosste",
+"en": "Tosste"
+},
+{
+"it": "Atterol",
+"en": "Atterol"
+},
+{
+"it": "Buruunin",
+"en": "Buruunin"
+},
+{
+"it": "Carreras",
+"en": "Carreras"
+},
+{
+"it": "Comantira",
+"en": "Comantira"
+},
+{
+"it": "Dorlo",
+"en": "Dorlo"
+},
+{
+"it": "Ghita",
+"en": "Ghita"
+},
+{
+"it": "Gon Tiek",
+"en": "Gon Tiek"
+},
+{
+"it": "Mhettghar",
+"en": "Mhettghar"
+},
+{
+"it": "Ogoth Tiir",
+"en": "Ogoth Tiir"
+},
+{
+"it": "Pursin",
+"en": "Pursin"
+},
+{
+"it": "Siluria",
+"en": "Siluria"
+},
+{
+"it": "Surd Nebula",
+"en": "Surd Nebula"
+},
+{
+"it": "Tanis",
+"en": "Tanis"
+},
+{
+"it": "Uru",
+"en": "Uru"
+},
+{
+"it": "Vivonah",
+"en": "Vivonah"
+},
+{
+"it": "Yugami",
+"en": "Yugami"
+},
+{
+"it": "Phosphura Belt Nebula",
+"en": "Phosphura Belt Nebula"
+},
+{
+"it": "Truvi",
+"en": "Truvi"
+},
+{
+"it": "Devon",
+"en": "Devon"
+},
+{
+"it": "Fest",
+"en": "Fest"
+},
+{
+"it": "Generis",
+"en": "Generis"
+},
+{
+"it": "Hethar",
+"en": "Hethar"
+},
+{
+"it": "Horuz",
+"en": "Horuz"
+},
+{
+"it": "Iridium",
+"en": "Iridium"
+},
+{
+"it": "Kardoa",
+"en": "Kardoa"
+},
+{
+"it": "Mantooine",
+"en": "Mantooine"
+},
+{
+"it": "Markbee's Star",
+"en": "Markbee's Star"
+},
+{
+"it": "Moltok",
+"en": "Moltok"
+},
+{
+"it": "Nam'ta",
+"en": "Nam'ta"
+},
+{
+"it": "Shar'Ack",
+"en": "Shar'Ack"
+},
+{
+"it": "Spefik",
+"en": "Spefik"
+},
+{
+"it": "Squarr",
+"en": "Squarr"
+},
+{
+"it": "Vuchelle",
+"en": "Vuchelle"
+},
+{
+"it": "Fedje",
+"en": "Fedje"
+},
+{
+"it": "Gibbela",
+"en": "Gibbela"
+},
+{
+"it": "Gree Baaker",
+"en": "Gree Baaker"
+},
+{
+"it": "Auril",
+"en": "Auril"
+},
+{
+"it": "Bal'demnic",
+"en": "Bal'demnic"
+},
+{
+"it": "Chashima",
+"en": "Chashima"
+},
+{
+"it": "Fial",
+"en": "Fial"
+},
+{
+"it": "Forscan",
+"en": "Forscan"
+},
+{
+"it": "Keedad",
+"en": "Keedad"
+},
+{
+"it": "Kronk",
+"en": "Kronk"
+},
+{
+"it": "Murkhana",
+"en": "Murkhana"
+},
+{
+"it": "Adega",
+"en": "Adega"
+},
+{
+"it": "Ossus",
+"en": "Ossus"
+},
+{
+"it": "Phinel's Folly",
+"en": "Phinel's Folly"
+},
+{
+"it": "Repea",
+"en": "Repea"
+},
+{
+"it": "Rocedila",
+"en": "Rocedila"
+},
+{
+"it": "Teedio",
+"en": "Teedio"
+},
+{
+"it": "Urkupp",
+"en": "Urkupp"
+},
+{
+"it": "Weytta",
+"en": "Weytta"
+},
+{
+"it": "Cron Drift",
+"en": "Cron Drift"
+},
+{
+"it": "Bajic",
+"en": "Bajic"
+},
+{
+"it": "Kabaira",
+"en": "Kabaira"
+},
+{
+"it": "Lybeya",
+"en": "Lybeya"
+},
+{
+"it": "Rezi",
+"en": "Rezi"
+},
+{
+"it": "Sperin",
+"en": "Sperin"
+},
+{
+"it": "Staggec",
+"en": "Staggec"
+},
+{
+"it": "Suria",
+"en": "Suria"
+},
+{
+"it": "Talofan",
+"en": "Talofan"
+},
+{
+"it": "Verisin",
+"en": "Verisin"
+},
+{
+"it": "Wranag",
+"en": "Wranag"
+},
+{
+"it": "Yasilor",
+"en": "Yasilor"
+},
+{
+"it": "Cattamascar",
+"en": "Cattamascar"
+},
+{
+"it": "Cermau",
+"en": "Cermau"
+},
+{
+"it": "Gymelo",
+"en": "Gymelo"
+},
+{
+"it": "Pipyyr",
+"en": "Pipyyr"
+},
+{
+"it": "Timora",
+"en": "Timora"
+},
+{
+"it": "Boltrunia",
+"en": "Boltrunia"
+},
+{
+"it": "Dilbana",
+"en": "Dilbana"
+},
+{
+"it": "Glottal",
+"en": "Glottal"
+},
+{
+"it": "Lirra",
+"en": "Lirra"
+},
+{
+"it": "Nadiem",
+"en": "Nadiem"
+},
+{
+"it": "Oosalon",
+"en": "Oosalon"
+},
+{
+"it": "Outland Station",
+"en": "Outland Station"
+},
+{
+"it": "Rampa Minor",
+"en": "Rampa Minor"
+},
+{
+"it": "Rinn",
+"en": "Rinn"
+},
+{
+"it": "Styx",
+"en": "Styx"
+},
+{
+"it": "Teth",
+"en": "Teth"
+},
+{
+"it": "Avery",
+"en": "Avery"
+},
+{
+"it": "Belderone",
+"en": "Belderone"
+},
+{
+"it": "Bragkis",
+"en": "Bragkis"
+},
+{
+"it": "Damanos",
+"en": "Damanos"
+},
+{
+"it": "Dandrian",
+"en": "Dandrian"
+},
+{
+"it": "Galsol",
+"en": "Galsol"
+},
+{
+"it": "Keyorin",
+"en": "Keyorin"
+},
+{
+"it": "Kodai",
+"en": "Kodai"
+},
+{
+"it": "Mek-Sha",
+"en": "Mek-Sha"
+},
+{
+"it": "Ord Marsax",
+"en": "Ord Marsax"
+},
+{
+"it": "Tiems",
+"en": "Tiems"
+},
+{
+"it": "Tranchar",
+"en": "Tranchar"
+},
+{
+"it": "Troglofa",
+"en": "Troglofa"
+},
+{
+"it": "Ychthyton",
+"en": "Ychthyton"
+},
+{
+"it": "Fallex",
+"en": "Fallex"
+},
+{
+"it": "Livorno",
+"en": "Livorno"
+},
+{
+"it": "Randorn",
+"en": "Randorn"
+},
+{
+"it": "Alba",
+"en": "Alba"
+},
+{
+"it": "Botajef",
+"en": "Botajef"
+},
+{
+"it": "Galator",
+"en": "Galator"
+},
+{
+"it": "Harloen",
+"en": "Harloen"
+},
+{
+"it": "Hettsk",
+"en": "Hettsk"
+},
+{
+"it": "Katraasii",
+"en": "Katraasii"
+},
+{
+"it": "Mepha'as Prime",
+"en": "Mepha'as Prime"
+},
+{
+"it": "Narigus",
+"en": "Narigus"
+},
+{
+"it": "New Bornalex",
+"en": "New Bornalex"
+},
+{
+"it": "Portocari",
+"en": "Portocari"
+},
+{
+"it": "Raydonia",
+"en": "Raydonia"
+},
+{
+"it": "Rirsack",
+"en": "Rirsack"
+},
+{
+"it": "Solaest",
+"en": "Solaest"
+},
+{
+"it": "Verroth",
+"en": "Verroth"
+},
+{
+"it": "Belsmuth",
+"en": "Belsmuth"
+},
+{
+"it": "Borkeen",
+"en": "Borkeen"
+},
+{
+"it": "Crombach Nebula",
+"en": "Crombach Nebula"
+},
+{
+"it": "Dermos",
+"en": "Dermos"
+},
+{
+"it": "Irmenu",
+"en": "Irmenu"
+},
+{
+"it": "Qualtrough",
+"en": "Qualtrough"
+},
+{
+"it": "Shadren",
+"en": "Shadren"
+},
+{
+"it": "Sheris",
+"en": "Sheris"
+},
+{
+"it": "Aduba",
+"en": "Aduba"
+},
+{
+"it": "Aramanoo",
+"en": "Aramanoo"
+},
+{
+"it": "Bheriz",
+"en": "Bheriz"
+},
+{
+"it": "Droxu",
+"en": "Droxu"
+},
+{
+"it": "Eadu",
+"en": "Eadu"
+},
+{
+"it": "The Inamorata",
+"en": "The Inamorata"
+},
+{
+"it": "Keshi",
+"en": "Keshi"
+},
+{
+"it": "Klytonia",
+"en": "Klytonia"
+},
+{
+"it": "Minavar",
+"en": "Minavar"
+},
+{
+"it": "P'frorin",
+"en": "P'frorin"
+},
+{
+"it": "Port Lasgo",
+"en": "Port Lasgo"
+},
+{
+"it": "Reesaria",
+"en": "Reesaria"
+},
+{
+"it": "Rigel",
+"en": "Rigel"
+},
+{
+"it": "Turrani",
+"en": "Turrani"
+},
+{
+"it": "Zabba",
+"en": "Zabba"
+},
+{
+"it": "Roost",
+"en": "Roost"
+},
+{
+"it": "Stoga",
+"en": "Stoga"
+},
+{
+"it": "Arbra",
+"en": "Arbra"
+},
+{
+"it": "Cerroban",
+"en": "Cerroban"
+},
+{
+"it": "Destreg",
+"en": "Destreg"
+},
+{
+"it": "Felne",
+"en": "Felne"
+},
+{
+"it": "Gonda",
+"en": "Gonda"
+},
+{
+"it": "Luxiar",
+"en": "Luxiar"
+},
+{
+"it": "Nellac Kram",
+"en": "Nellac Kram"
+},
+{
+"it": "Oanne",
+"en": "Oanne"
+},
+{
+"it": "Oetchi",
+"en": "Oetchi"
+},
+{
+"it": "Sharlissia",
+"en": "Sharlissia"
+},
+{
+"it": "Speco",
+"en": "Speco"
+},
+{
+"it": "Verdanth",
+"en": "Verdanth"
+},
+{
+"it": "Yethra",
+"en": "Yethra"
+},
+{
+"it": "Zairona",
+"en": "Zairona"
+},
+{
+"it": "Beetle Nebula",
+"en": "Beetle Nebula"
+},
+{
+"it": "Bendone",
+"en": "Bendone"
+},
+{
+"it": "Bosph",
+"en": "Bosph"
+},
+{
+"it": "Harrandarr",
+"en": "Harrandarr"
+},
+{
+"it": "Jandolhoon",
+"en": "Jandolhoon"
+},
+{
+"it": "Otunia",
+"en": "Otunia"
+},
+{
+"it": "Belsavis",
+"en": "Belsavis"
+},
+{
+"it": "Brodogon",
+"en": "Brodogon"
+},
+{
+"it": "Garnib",
+"en": "Garnib"
+},
+{
+"it": "Jankok",
+"en": "Jankok"
+},
+{
+"it": "Jereth",
+"en": "Jereth"
+},
+{
+"it": "Ossel",
+"en": "Ossel"
+},
+{
+"it": "Sibilaar",
+"en": "Sibilaar"
+},
+{
+"it": "Greeb-Streebling Cluster",
+"en": "Greeb-Streebling Cluster"
+},
+{
+"it": "The Noopiths",
+"en": "The Noopiths"
+},
+{
+"it": "Anorelga",
+"en": "Anorelga"
+},
+{
+"it": "Anthan",
+"en": "Anthan"
+},
+{
+"it": "Bnar",
+"en": "Bnar"
+},
+{
+"it": "Kindlabethia",
+"en": "Kindlabethia"
+},
+{
+"it": "Lokondo",
+"en": "Lokondo"
+},
+{
+"it": "Rimcee Station",
+"en": "Rimcee Station"
+},
+{
+"it": "Anthus",
+"en": "Anthus"
+},
+{
+"it": "Bortras",
+"en": "Bortras"
+},
+{
+"it": "Reithcas",
+"en": "Reithcas"
+},
+{
+"it": "Callos",
+"en": "Callos"
+},
+{
+"it": "Gad",
+"en": "Gad"
+},
+{
+"it": "Galdi",
+"en": "Galdi"
+},
+{
+"it": "Ganoidi",
+"en": "Ganoidi"
+},
+{
+"it": "Maldovea",
+"en": "Maldovea"
+},
+{
+"it": "Najan-Rovi",
+"en": "Najan-Rovi"
+},
+{
+"it": "Ord Simres",
+"en": "Ord Simres"
+},
+{
+"it": "Tunguray",
+"en": "Tunguray"
+},
+{
+"it": "Ankot Station",
+"en": "Ankot Station"
+},
+{
+"it": "Drilbia",
+"en": "Drilbia"
+},
+{
+"it": "Gevarno Cluster",
+"en": "Gevarno Cluster"
+},
+{
+"it": "Kerig'En",
+"en": "Kerig'En"
+},
+{
+"it": "Ord Hout",
+"en": "Ord Hout"
+},
+{
+"it": "Ord Ibanna",
+"en": "Ord Ibanna"
+},
+{
+"it": "Tuerto",
+"en": "Tuerto"
+},
+{
+"it": "Bri'ahl",
+"en": "Bri'ahl"
+},
+{
+"it": "Deppani",
+"en": "Deppani"
+},
+{
+"it": "Elphrona",
+"en": "Elphrona"
+},
+{
+"it": "Kalzeron",
+"en": "Kalzeron"
+},
+{
+"it": "Lanteeb",
+"en": "Lanteeb"
+},
+{
+"it": "Mearalis",
+"en": "Mearalis"
+},
+{
+"it": "New Valis",
+"en": "New Valis"
+},
+{
+"it": "Tenoo",
+"en": "Tenoo"
+},
+{
+"it": "Vuundalla",
+"en": "Vuundalla"
+},
+{
+"it": "Wasco",
+"en": "Wasco"
+},
+{
+"it": "Breeka",
+"en": "Breeka"
+},
+{
+"it": "Eos",
+"en": "Eos"
+},
+{
+"it": "Fellio",
+"en": "Fellio"
+},
+{
+"it": "Frenos",
+"en": "Frenos"
+},
+{
+"it": "Gall",
+"en": "Gall"
+},
+{
+"it": "Lowik",
+"en": "Lowik"
+},
+{
+"it": "Maill",
+"en": "Maill"
+},
+{
+"it": "Melida/Daan",
+"en": "Melida/Daan"
+},
+{
+"it": "Nooroyo",
+"en": "Nooroyo"
+},
+{
+"it": "Regalia Station",
+"en": "Regalia Station"
+},
+{
+"it": "Ajara",
+"en": "Ajara"
+},
+{
+"it": "Ajan Kloss",
+"en": "Ajan Kloss"
+},
+{
+"it": "Aldhani",
+"en": "Aldhani"
+},
+{
+"it": "Ekuda",
+"en": "Ekuda"
+},
+{
+"it": "Entana",
+"en": "Entana"
+},
+{
+"it": "Escalan",
+"en": "Escalan"
+},
+{
+"it": "Frezno",
+"en": "Frezno"
+},
+{
+"it": "Hitaka",
+"en": "Hitaka"
+},
+{
+"it": "Lenico",
+"en": "Lenico"
+},
+{
+"it": "Lost Souls",
+"en": "Lost Souls"
+},
+{
+"it": "Oznek",
+"en": "Oznek"
+},
+{
+"it": "Paarin Minor",
+"en": "Paarin Minor"
+},
+{
+"it": "Patch",
+"en": "Patch"
+},
+{
+"it": "Smarck",
+"en": "Smarck"
+},
+{
+"it": "Tsevuka",
+"en": "Tsevuka"
+},
+{
+"it": "Burna",
+"en": "Burna"
+},
+{
+"it": "Depatar",
+"en": "Depatar"
+},
+{
+"it": "Phaeda",
+"en": "Phaeda"
+},
+{
+"it": "Whendyll",
+"en": "Whendyll"
+},
+{
+"it": "Bazarre",
+"en": "Bazarre"
+},
+{
+"it": "Cademimu",
+"en": "Cademimu"
+},
+{
+"it": "Wilpiet",
+"en": "Wilpiet"
+},
+{
+"it": "Bresallis",
+"en": "Bresallis"
+},
+{
+"it": "Dagelin Minor",
+"en": "Dagelin Minor"
+},
+{
+"it": "Garn",
+"en": "Garn"
+},
+{
+"it": "Karnac",
+"en": "Karnac"
+},
+{
+"it": "Konkiv",
+"en": "Konkiv"
+},
+{
+"it": "Maphus Tria",
+"en": "Maphus Tria"
+},
+{
+"it": "Metagos",
+"en": "Metagos"
+},
+{
+"it": "Orranana",
+"en": "Orranana"
+},
+{
+"it": "Rullag",
+"en": "Rullag"
+},
+{
+"it": "Simbarc",
+"en": "Simbarc"
+},
+{
+"it": "Skeressa",
+"en": "Skeressa"
+},
+{
+"it": "Toshaal",
+"en": "Toshaal"
+},
+{
+"it": "Toshara",
+"en": "Toshara"
+},
+{
+"it": "Buchich",
+"en": "Buchich"
+},
+{
+"it": "Damendine",
+"en": "Damendine"
+},
+{
+"it": "Enoth",
+"en": "Enoth"
+},
+{
+"it": "Eridicon",
+"en": "Eridicon"
+},
+{
+"it": "Icindra",
+"en": "Icindra"
+},
+{
+"it": "Krinemonen",
+"en": "Krinemonen"
+},
+{
+"it": "Mantan",
+"en": "Mantan"
+},
+{
+"it": "Minntooine",
+"en": "Minntooine"
+},
+{
+"it": "Mon Calamari",
+"en": "Mon Calamari"
+},
+{
+"it": "New Heurkea",
+"en": "New Heurkea"
+},
+{
+"it": "Pammant",
+"en": "Pammant"
+},
+{
+"it": "Pinperu",
+"en": "Pinperu"
+},
+{
+"it": "Ruisto",
+"en": "Ruisto"
+},
+{
+"it": "Strokill Prime",
+"en": "Strokill Prime"
+},
+{
+"it": "Taral",
+"en": "Taral"
+},
+{
+"it": "Hinakuu",
+"en": "Hinakuu"
+},
+{
+"it": "Kamdon",
+"en": "Kamdon"
+},
+{
+"it": "Poseidenna",
+"en": "Poseidenna"
+},
+{
+"it": "Alamass",
+"en": "Alamass"
+},
+{
+"it": "Baroonda",
+"en": "Baroonda"
+},
+{
+"it": "Freliq",
+"en": "Freliq"
+},
+{
+"it": "Fwillsving",
+"en": "Fwillsving"
+},
+{
+"it": "Gestrex",
+"en": "Gestrex"
+},
+{
+"it": "Gotar",
+"en": "Gotar"
+},
+{
+"it": "Kaski",
+"en": "Kaski"
+},
+{
+"it": "Kegan",
+"en": "Kegan"
+},
+{
+"it": "Ku'Bakai",
+"en": "Ku'Bakai"
+},
+{
+"it": "Kubindi",
+"en": "Kubindi"
+},
+{
+"it": "Lowick",
+"en": "Lowick"
+},
+{
+"it": "Nepotis",
+"en": "Nepotis"
+},
+{
+"it": "Norval",
+"en": "Norval"
+},
+{
+"it": "Rangorah",
+"en": "Rangorah"
+},
+{
+"it": "Seregar",
+"en": "Seregar"
+},
+{
+"it": "Sisk",
+"en": "Sisk"
+},
+{
+"it": "Vvaw",
+"en": "Vvaw"
+},
+{
+"it": "Ac'fren",
+"en": "Ac'fren"
+},
+{
+"it": "Akrit'tar",
+"en": "Akrit'tar"
+},
+{
+"it": "Arzid",
+"en": "Arzid"
+},
+{
+"it": "Black Widow Nebula",
+"en": "Black Widow Nebula"
+},
+{
+"it": "Bnach",
+"en": "Bnach"
+},
+{
+"it": "Darvannis",
+"en": "Darvannis"
+},
+{
+"it": "Delacrix",
+"en": "Delacrix"
+},
+{
+"it": "Delassin",
+"en": "Delassin"
+},
+{
+"it": "Dweem",
+"en": "Dweem"
+},
+{
+"it": "F'tral",
+"en": "F'tral"
+},
+{
+"it": "Geran",
+"en": "Geran"
+},
+{
+"it": "Jerijador",
+"en": "Jerijador"
+},
+{
+"it": "Koozebane",
+"en": "Koozebane"
+},
+{
+"it": "Morvogodine",
+"en": "Morvogodine"
+},
+{
+"it": "Neary",
+"en": "Neary"
+},
+{
+"it": "Stieg",
+"en": "Stieg"
+},
+{
+"it": "Vatleria",
+"en": "Vatleria"
+},
+{
+"it": "Xendek",
+"en": "Xendek"
+},
+{
+"it": "Zircon",
+"en": "Zircon"
+},
+{
+"it": "Zimara",
+"en": "Zimara"
+},
+{
+"it": "Aynaboni",
+"en": "Aynaboni"
+},
+{
+"it": "Derosha",
+"en": "Derosha"
+},
+{
+"it": "Poln",
+"en": "Poln"
+},
+{
+"it": "Spillwater",
+"en": "Spillwater"
+},
+{
+"it": "Baramorra",
+"en": "Baramorra"
+},
+{
+"it": "Delephr",
+"en": "Delephr"
+},
+{
+"it": "Gelda",
+"en": "Gelda"
+},
+{
+"it": "Kalee",
+"en": "Kalee"
+},
+{
+"it": "Keptik",
+"en": "Keptik"
+},
+{
+"it": "Sojourn",
+"en": "Sojourn"
+},
+{
+"it": "Vexta",
+"en": "Vexta"
+},
+{
+"it": "Zin Taal",
+"en": "Zin Taal"
+},
+{
+"it": "Arron Prime",
+"en": "Arron Prime"
+},
+{
+"it": "Biitu",
+"en": "Biitu"
+},
+{
+"it": "Tadrin",
+"en": "Tadrin"
+},
+{
+"it": "Caraxl",
+"en": "Caraxl"
+},
+{
+"it": "Cassander",
+"en": "Cassander"
+},
+{
+"it": "Forsen",
+"en": "Forsen"
+},
+{
+"it": "Garqi",
+"en": "Garqi"
+},
+{
+"it": "Isiring",
+"en": "Isiring"
+},
+{
+"it": "Tendrannan",
+"en": "Tendrannan"
+},
+{
+"it": "Kaller",
+"en": "Kaller"
+},
+{
+"it": "Mamkoda",
+"en": "Mamkoda"
+},
+{
+"it": "Minashee",
+"en": "Minashee"
+},
+{
+"it": "Monhudle",
+"en": "Monhudle"
+},
+{
+"it": "New Bakstre",
+"en": "New Bakstre"
+},
+{
+"it": "Ord Canfre",
+"en": "Ord Canfre"
+},
+{
+"it": "Peldon Minor",
+"en": "Peldon Minor"
+},
+{
+"it": "Sason",
+"en": "Sason"
+},
+{
+"it": "Altunna",
+"en": "Altunna"
+},
+{
+"it": "Sheh Soahi",
+"en": "Sheh Soahi"
+},
+{
+"it": "Uvoss",
+"en": "Uvoss"
+},
+{
+"it": "Kalki Nebula",
+"en": "Kalki Nebula"
+},
+{
+"it": "Besberra",
+"en": "Besberra"
+},
+{
+"it": "Cegul",
+"en": "Cegul"
+},
+{
+"it": "Chundu",
+"en": "Chundu"
+},
+{
+"it": "Dubraib",
+"en": "Dubraib"
+},
+{
+"it": "Killof",
+"en": "Killof"
+},
+{
+"it": "Loit",
+"en": "Loit"
+},
+{
+"it": "Makthierse",
+"en": "Makthierse"
+},
+{
+"it": "Miekos",
+"en": "Miekos"
+},
+{
+"it": "Trosh",
+"en": "Trosh"
+},
+{
+"it": "Vizcarra",
+"en": "Vizcarra"
+},
+{
+"it": "Vo Tunbren",
+"en": "Vo Tunbren"
+},
+{
+"it": "Tadra",
+"en": "Tadra"
+},
+{
+"it": "Winsit",
+"en": "Winsit"
+},
+{
+"it": "Talcim Cluster",
+"en": "Talcim Cluster"
+},
+{
+"it": "Antipose",
+"en": "Antipose"
+},
+{
+"it": "Dilonexa",
+"en": "Dilonexa"
+},
+{
+"it": "Douglas",
+"en": "Douglas"
+},
+{
+"it": "Erilnar",
+"en": "Erilnar"
+},
+{
+"it": "Falko",
+"en": "Falko"
+},
+{
+"it": "Hosrel",
+"en": "Hosrel"
+},
+{
+"it": "Lekua",
+"en": "Lekua"
+},
+{
+"it": "Oseon",
+"en": "Oseon"
+},
+{
+"it": "Paulking",
+"en": "Paulking"
+},
+{
+"it": "Rafa",
+"en": "Rafa"
+},
+{
+"it": "Renatasia",
+"en": "Renatasia"
+},
+{
+"it": "Snowdn",
+"en": "Snowdn"
+},
+{
+"it": "Trammis",
+"en": "Trammis"
+},
+{
+"it": "Tund",
+"en": "Tund"
+},
+{
+"it": "Uaua",
+"en": "Uaua"
+},
+{
+"it": "Arleen",
+"en": "Arleen"
+},
+{
+"it": "Cadma",
+"en": "Cadma"
+},
+{
+"it": "Dela",
+"en": "Dela"
+},
+{
+"it": "Ringneldia",
+"en": "Ringneldia"
+},
+{
+"it": "Scillal",
+"en": "Scillal"
+},
+{
+"it": "Zebitrope",
+"en": "Zebitrope"
+},
+{
+"it": "Open Sea",
+"en": "Open Sea"
+},
+{
+"it": "ThonBoka Nebula",
+"en": "ThonBoka Nebula"
+},
+{
+"it": "Aeos",
+"en": "Aeos"
+},
+{
+"it": "Antmuel",
+"en": "Antmuel"
+},
+{
+"it": "Kaldar Trinary",
+"en": "Kaldar Trinary"
+},
+{
+"it": "Ktath'atn",
+"en": "Ktath'atn"
+},
+{
+"it": "Lokud",
+"en": "Lokud"
+},
+{
+"it": "Pabu",
+"en": "Pabu"
+},
+{
+"it": "RZ7-6113-23",
+"en": "RZ7-6113-23"
+},
+{
+"it": "Void of Chopani",
+"en": "Void of Chopani"
+},
+{
+"it": "Baltimn",
+"en": "Baltimn"
+},
+{
+"it": "Kip",
+"en": "Kip"
+},
+{
+"it": "Klathos",
+"en": "Klathos"
+},
+{
+"it": "Malachor",
+"en": "Malachor"
+},
+{
+"it": "Nathema",
+"en": "Nathema"
+},
+{
+"it": "Ordo Eris",
+"en": "Ordo Eris"
+},
+{
+"it": "Rekkiad",
+"en": "Rekkiad"
+},
+{
+"it": "Sevari",
+"en": "Sevari"
+},
+{
+"it": "Sigil",
+"en": "Sigil"
+},
+{
+"it": "Sluudren",
+"en": "Sluudren"
+},
+{
+"it": "Tahina",
+"en": "Tahina"
+},
+{
+"it": "Talivar",
+"en": "Talivar"
+},
+{
+"it": "Vaynai",
+"en": "Vaynai"
+},
+{
+"it": "Vyndal",
+"en": "Vyndal"
+},
+{
+"it": "Zygerria",
+"en": "Zygerria"
+},
+{
+"it": "Varic",
+"en": "Varic"
+},
+{
+"it": "Ammon",
+"en": "Ammon"
+},
+{
+"it": "Binquaros",
+"en": "Binquaros"
+},
+{
+"it": "Ciutric",
+"en": "Ciutric"
+},
+{
+"it": "Corvis Minor",
+"en": "Corvis Minor"
+},
+{
+"it": "Epo",
+"en": "Epo"
+},
+{
+"it": "Huro",
+"en": "Huro"
+},
+{
+"it": "Liinade",
+"en": "Liinade"
+},
+{
+"it": "Liok",
+"en": "Liok"
+},
+{
+"it": "Nefri",
+"en": "Nefri"
+},
+{
+"it": "New Holgha",
+"en": "New Holgha"
+},
+{
+"it": "Sh'ung-tesk",
+"en": "Sh'ung-tesk"
+},
+{
+"it": "Trif",
+"en": "Trif"
+},
+{
+"it": "Bisellia",
+"en": "Bisellia"
+},
+{
+"it": "Cezith",
+"en": "Cezith"
+},
+{
+"it": "Dactruria",
+"en": "Dactruria"
+},
+{
+"it": "Endoraan",
+"en": "Endoraan"
+},
+{
+"it": "Fodro",
+"en": "Fodro"
+},
+{
+"it": "Gwori",
+"en": "Gwori"
+},
+{
+"it": "Karka",
+"en": "Karka"
+},
+{
+"it": "Korrus",
+"en": "Korrus"
+},
+{
+"it": "Kwevron",
+"en": "Kwevron"
+},
+{
+"it": "Ord Sedra",
+"en": "Ord Sedra"
+},
+{
+"it": "Praya",
+"en": "Praya"
+},
+{
+"it": "Shramar",
+"en": "Shramar"
+},
+{
+"it": "Venestria",
+"en": "Venestria"
+},
+{
+"it": "Barton",
+"en": "Barton"
+},
+{
+"it": "Dinutu",
+"en": "Dinutu"
+},
+{
+"it": "Drahgor",
+"en": "Drahgor"
+},
+{
+"it": "Kashoon",
+"en": "Kashoon"
+},
+{
+"it": "Kruskan",
+"en": "Kruskan"
+},
+{
+"it": "Muskree",
+"en": "Muskree"
+},
+{
+"it": "Qotile",
+"en": "Qotile"
+},
+{
+"it": "Sonn Vilmari",
+"en": "Sonn Vilmari"
+},
+{
+"it": "Tooma",
+"en": "Tooma"
+},
+{
+"it": "Troika",
+"en": "Troika"
+},
+{
+"it": "Troiken",
+"en": "Troiken"
+},
+{
+"it": "Andasala",
+"en": "Andasala"
+},
+{
+"it": "Kilner",
+"en": "Kilner"
+},
+{
+"it": "Qiaxx",
+"en": "Qiaxx"
+},
+{
+"it": "Aefao",
+"en": "Aefao"
+},
+{
+"it": "Corosi",
+"en": "Corosi"
+},
+{
+"it": "Kor-Lahvan",
+"en": "Kor-Lahvan"
+},
+{
+"it": "Prolifera",
+"en": "Prolifera"
+},
+{
+"it": "Targarth",
+"en": "Targarth"
+},
+{
+"it": "Vesla",
+"en": "Vesla"
+},
+{
+"it": "Bonadan",
+"en": "Bonadan"
+},
+{
+"it": "Cantonica",
+"en": "Cantonica"
+},
+{
+"it": "Duroon",
+"en": "Duroon"
+},
+{
+"it": "Ession",
+"en": "Ession"
+},
+{
+"it": "Etti",
+"en": "Etti"
+},
+{
+"it": "Iceni",
+"en": "Iceni"
+},
+{
+"it": "Kamar",
+"en": "Kamar"
+},
+{
+"it": "Kir",
+"en": "Kir"
+},
+{
+"it": "Knolstee",
+"en": "Knolstee"
+},
+{
+"it": "Lythos",
+"en": "Lythos"
+},
+{
+"it": "Mall'ordian",
+"en": "Mall'ordian"
+},
+{
+"it": "Maryo",
+"en": "Maryo"
+},
+{
+"it": "Ninn",
+"en": "Ninn"
+},
+{
+"it": "Rampa",
+"en": "Rampa"
+},
+{
+"it": "Reltooine",
+"en": "Reltooine"
+},
+{
+"it": "Sarlucif",
+"en": "Sarlucif"
+},
+{
+"it": "Ulicia",
+"en": "Ulicia"
+},
+{
+"it": "Urdur",
+"en": "Urdur"
+},
+{
+"it": "Davirien",
+"en": "Davirien"
+},
+{
+"it": "Kail",
+"en": "Kail"
+},
+{
+"it": "Craci",
+"en": "Craci"
+},
+{
+"it": "Drog",
+"en": "Drog"
+},
+{
+"it": "Abo Dreth",
+"en": "Abo Dreth"
+},
+{
+"it": "Atchorb",
+"en": "Atchorb"
+},
+{
+"it": "Brosi",
+"en": "Brosi"
+},
+{
+"it": "Daermor",
+"en": "Daermor"
+},
+{
+"it": "Deltooine",
+"en": "Deltooine"
+},
+{
+"it": "D'ian",
+"en": "D'ian"
+},
+{
+"it": "Fether",
+"en": "Fether"
+},
+{
+"it": "Galleefryn",
+"en": "Galleefryn"
+},
+{
+"it": "Hiit",
+"en": "Hiit"
+},
+{
+"it": "Ocsin",
+"en": "Ocsin"
+},
+{
+"it": "R'alla",
+"en": "R'alla"
+},
+{
+"it": "Rinagom",
+"en": "Rinagom"
+},
+{
+"it": "Thandon Nebula",
+"en": "Thandon Nebula"
+},
+{
+"it": "Tothis",
+"en": "Tothis"
+},
+{
+"it": "Ammuud",
+"en": "Ammuud"
+},
+{
+"it": "Ban-Satir",
+"en": "Ban-Satir"
+},
+{
+"it": "Biewa",
+"en": "Biewa"
+},
+{
+"it": "Erysthes",
+"en": "Erysthes"
+},
+{
+"it": "Gaurick",
+"en": "Gaurick"
+},
+{
+"it": "Issagra",
+"en": "Issagra"
+},
+{
+"it": "Jerrist",
+"en": "Jerrist"
+},
+{
+"it": "Kalla",
+"en": "Kalla"
+},
+{
+"it": "Matra",
+"en": "Matra"
+},
+{
+"it": "Media",
+"en": "Media"
+},
+{
+"it": "Orron",
+"en": "Orron"
+},
+{
+"it": "Oslumpex",
+"en": "Oslumpex"
+},
+{
+"it": "Pondut Station",
+"en": "Pondut Station"
+},
+{
+"it": "Saclas",
+"en": "Saclas"
+},
+{
+"it": "Saffalore",
+"en": "Saffalore"
+},
+{
+"it": "Tirsa",
+"en": "Tirsa"
+},
+{
+"it": "Vexar",
+"en": "Vexar"
+},
+{
+"it": "Basteel",
+"en": "Basteel"
+},
+{
+"it": "Drez",
+"en": "Drez"
+},
+{
+"it": "Galaan",
+"en": "Galaan"
+},
+{
+"it": "Hakara",
+"en": "Hakara"
+},
+{
+"it": "Hanod",
+"en": "Hanod"
+},
+{
+"it": "Hintivan",
+"en": "Hintivan"
+},
+{
+"it": "Jaresh",
+"en": "Jaresh"
+},
+{
+"it": "Murninkam",
+"en": "Murninkam"
+},
+{
+"it": "Oricon",
+"en": "Oricon"
+},
+{
+"it": "Pervick",
+"en": "Pervick"
+},
+{
+"it": "Sesid",
+"en": "Sesid"
+},
+{
+"it": "Sormahil",
+"en": "Sormahil"
+},
+{
+"it": "Trascor",
+"en": "Trascor"
+},
+{
+"it": "Triitus",
+"en": "Triitus"
+},
+{
+"it": "Zayron",
+"en": "Zayron"
+},
+{
+"it": "Babali",
+"en": "Babali"
+},
+{
+"it": "Cauldron Nebula",
+"en": "Cauldron Nebula"
+},
+{
+"it": "Eol Sha",
+"en": "Eol Sha"
+},
+{
+"it": "Kaisa",
+"en": "Kaisa"
+},
+{
+"it": "Peppel",
+"en": "Peppel"
+},
+{
+"it": "Sva'leer",
+"en": "Sva'leer"
+},
+{
+"it": "Touksingal",
+"en": "Touksingal"
+},
+{
+"it": "Ventooine",
+"en": "Ventooine"
+},
+{
+"it": "Betha",
+"en": "Betha"
+},
+{
+"it": "Corva",
+"en": "Corva"
+},
+{
+"it": "Delari",
+"en": "Delari"
+},
+{
+"it": "H'ken",
+"en": "H'ken"
+},
+{
+"it": "Jandoon",
+"en": "Jandoon"
+},
+{
+"it": "Jurio",
+"en": "Jurio"
+},
+{
+"it": "Kavith",
+"en": "Kavith"
+},
+{
+"it": "Ligna",
+"en": "Ligna"
+},
+{
+"it": "Spawn Nebula",
+"en": "Spawn Nebula"
+},
+{
+"it": "Stylar Nebula",
+"en": "Stylar Nebula"
+},
+{
+"it": "Xantar",
+"en": "Xantar"
+},
+{
+"it": "Algor",
+"en": "Algor"
+},
+{
+"it": "Arcan",
+"en": "Arcan"
+},
+{
+"it": "Arramanx",
+"en": "Arramanx"
+},
+{
+"it": "Barancar",
+"en": "Barancar"
+},
+{
+"it": "Chandaar",
+"en": "Chandaar"
+},
+{
+"it": "Corlass",
+"en": "Corlass"
+},
+{
+"it": "Corvus",
+"en": "Corvus"
+},
+{
+"it": "Derellium",
+"en": "Derellium"
+},
+{
+"it": "Duinarbulon",
+"en": "Duinarbulon"
+},
+{
+"it": "Foran Tutha",
+"en": "Foran Tutha"
+},
+{
+"it": "Gadon",
+"en": "Gadon"
+},
+{
+"it": "Janilis",
+"en": "Janilis"
+},
+{
+"it": "Panna",
+"en": "Panna"
+},
+{
+"it": "Pasmin",
+"en": "Pasmin"
+},
+{
+"it": "Soruus",
+"en": "Soruus"
+},
+{
+"it": "Argai",
+"en": "Argai"
+},
+{
+"it": "Eibon",
+"en": "Eibon"
+},
+{
+"it": "Galdria",
+"en": "Galdria"
+},
+{
+"it": "Grandak",
+"en": "Grandak"
+},
+{
+"it": "Kismaano",
+"en": "Kismaano"
+},
+{
+"it": "Nuswatta",
+"en": "Nuswatta"
+},
+{
+"it": "Oor",
+"en": "Oor"
+},
+{
+"it": "Axxila",
+"en": "Axxila"
+},
+{
+"it": "Celanon",
+"en": "Celanon"
+},
+{
+"it": "Clysm",
+"en": "Clysm"
+},
+{
+"it": "Ethrani",
+"en": "Ethrani"
+},
+{
+"it": "Valahari",
+"en": "Valahari"
+},
+{
+"it": "Galloa",
+"en": "Galloa"
+},
+{
+"it": "Hexus",
+"en": "Hexus"
+},
+{
+"it": "Jorgan",
+"en": "Jorgan"
+},
+{
+"it": "Mina-Rau",
+"en": "Mina-Rau"
+},
+{
+"it": "Ord Cestus",
+"en": "Ord Cestus"
+},
+{
+"it": "Orra",
+"en": "Orra"
+},
+{
+"it": "Raada",
+"en": "Raada"
+},
+{
+"it": "Rivvidu",
+"en": "Rivvidu"
+},
+{
+"it": "Serenno",
+"en": "Serenno"
+},
+{
+"it": "Tal Pi",
+"en": "Tal Pi"
+},
+{
+"it": "Tassar",
+"en": "Tassar"
+},
+{
+"it": "Harko Station",
+"en": "Harko Station"
+},
+{
+"it": "Isen",
+"en": "Isen"
+},
+{
+"it": "Veil Nebula",
+"en": "Veil Nebula"
+},
+{
+"it": "Rentalles",
+"en": "Rentalles"
+},
+{
+"it": "Crossing Lanes Station",
+"en": "Crossing Lanes Station"
+},
+{
+"it": "Nez Peron",
+"en": "Nez Peron"
+},
+{
+"it": "Samarine",
+"en": "Samarine"
+},
+{
+"it": "Antillion",
+"en": "Antillion"
+},
+{
+"it": "Carruthia",
+"en": "Carruthia"
+},
+{
+"it": "Doli",
+"en": "Doli"
+},
+{
+"it": "Flyntaria",
+"en": "Flyntaria"
+},
+{
+"it": "Hakotei",
+"en": "Hakotei"
+},
+{
+"it": "Lorardia",
+"en": "Lorardia"
+},
+{
+"it": "Pedd",
+"en": "Pedd"
+},
+{
+"it": "Calline",
+"en": "Calline"
+},
+{
+"it": "Danadine",
+"en": "Danadine"
+},
+{
+"it": "Danchian Prime",
+"en": "Danchian Prime"
+},
+{
+"it": "Friijillis",
+"en": "Friijillis"
+},
+{
+"it": "Fryiaa",
+"en": "Fryiaa"
+},
+{
+"it": "Lesu",
+"en": "Lesu"
+},
+{
+"it": "Tollello",
+"en": "Tollello"
+},
+{
+"it": "Arapia",
+"en": "Arapia"
+},
+{
+"it": "Beta Rhama",
+"en": "Beta Rhama"
+},
+{
+"it": "Birjis",
+"en": "Birjis"
+},
+{
+"it": "Dalchon",
+"en": "Dalchon"
+},
+{
+"it": "Iscera",
+"en": "Iscera"
+},
+{
+"it": "Juma",
+"en": "Juma"
+},
+{
+"it": "Kolaador",
+"en": "Kolaador"
+},
+{
+"it": "Lorn",
+"en": "Lorn"
+},
+{
+"it": "Luudria",
+"en": "Luudria"
+},
+{
+"it": "Mirshilan",
+"en": "Mirshilan"
+},
+{
+"it": "Mynos",
+"en": "Mynos"
+},
+{
+"it": "Nysza",
+"en": "Nysza"
+},
+{
+"it": "Omaka",
+"en": "Omaka"
+},
+{
+"it": "Shimia",
+"en": "Shimia"
+},
+{
+"it": "Zequardia",
+"en": "Zequardia"
+},
+{
+"it": "Bryndar",
+"en": "Bryndar"
+},
+{
+"it": "Dalicron",
+"en": "Dalicron"
+},
+{
+"it": "Golatha Nebula",
+"en": "Golatha Nebula"
+},
+{
+"it": "Mydasos",
+"en": "Mydasos"
+},
+{
+"it": "Nevarro",
+"en": "Nevarro"
+},
+{
+"it": "Renforra",
+"en": "Renforra"
+},
+{
+"it": "Sappire",
+"en": "Sappire"
+},
+{
+"it": "Tallek",
+"en": "Tallek"
+},
+{
+"it": "Tarlia",
+"en": "Tarlia"
+},
+{
+"it": "Vryssa",
+"en": "Vryssa"
+},
+{
+"it": "Orrik",
+"en": "Orrik"
+},
+{
+"it": "Arbiflux",
+"en": "Arbiflux"
+},
+{
+"it": "Belkadan",
+"en": "Belkadan"
+},
+{
+"it": "Birgis",
+"en": "Birgis"
+},
+{
+"it": "Carajam",
+"en": "Carajam"
+},
+{
+"it": "Cole-Haddon",
+"en": "Cole-Haddon"
+},
+{
+"it": "Danzik",
+"en": "Danzik"
+},
+{
+"it": "Helska",
+"en": "Helska"
+},
+{
+"it": "Hettitite",
+"en": "Hettitite"
+},
+{
+"it": "Laerdocia",
+"en": "Laerdocia"
+},
+{
+"it": "Rychel",
+"en": "Rychel"
+},
+{
+"it": "Seline",
+"en": "Seline"
+},
+{
+"it": "Sernpidal",
+"en": "Sernpidal"
+},
+{
+"it": "Tantiss Station",
+"en": "Tantiss Station"
+},
+{
+"it": "Vonak",
+"en": "Vonak"
+},
+{
+"it": "Zipthar",
+"en": "Zipthar"
+},
+{
+"it": "Altora",
+"en": "Altora"
+},
+{
+"it": "Abtin",
+"en": "Abtin"
+},
+{
+"it": "Aricho",
+"en": "Aricho"
+},
+{
+"it": "Siannach",
+"en": "Siannach"
+},
+{
+"it": "Chagaria",
+"en": "Chagaria"
+},
+{
+"it": "Engebo",
+"en": "Engebo"
+},
+{
+"it": "Entooine",
+"en": "Entooine"
+},
+{
+"it": "Hurrim",
+"en": "Hurrim"
+},
+{
+"it": "Lonjair Prime",
+"en": "Lonjair Prime"
+},
+{
+"it": "Polordio",
+"en": "Polordio"
+},
+{
+"it": "Qexis",
+"en": "Qexis"
+},
+{
+"it": "Queyta",
+"en": "Queyta"
+},
+{
+"it": "Rhamsis Callo",
+"en": "Rhamsis Callo"
+},
+{
+"it": "Syboona",
+"en": "Syboona"
+},
+{
+"it": "Arah",
+"en": "Arah"
+},
+{
+"it": "Cirrus",
+"en": "Cirrus"
+},
+{
+"it": "Deadon",
+"en": "Deadon"
+},
+{
+"it": "Dontamo",
+"en": "Dontamo"
+},
+{
+"it": "Dreighton Nebula",
+"en": "Dreighton Nebula"
+},
+{
+"it": "Endoviara",
+"en": "Endoviara"
+},
+{
+"it": "Ganlihk",
+"en": "Ganlihk"
+},
+{
+"it": "Herrik",
+"en": "Herrik"
+},
+{
+"it": "Hoogon",
+"en": "Hoogon"
+},
+{
+"it": "Imdaar",
+"en": "Imdaar"
+},
+{
+"it": "Kobbahn",
+"en": "Kobbahn"
+},
+{
+"it": "Poressi",
+"en": "Poressi"
+},
+{
+"it": "Sorl",
+"en": "Sorl"
+},
+{
+"it": "Spalex",
+"en": "Spalex"
+},
+{
+"it": "Harridan",
+"en": "Harridan"
+},
+{
+"it": "Jiran",
+"en": "Jiran"
+},
+{
+"it": "Oracaia",
+"en": "Oracaia"
+},
+{
+"it": "Troska",
+"en": "Troska"
+},
+{
+"it": "Kemla",
+"en": "Kemla"
+},
+{
+"it": "Aestilan",
+"en": "Aestilan"
+},
+{
+"it": "Azna",
+"en": "Azna"
+},
+{
+"it": "Belthu",
+"en": "Belthu"
+},
+{
+"it": "Bompreil",
+"en": "Bompreil"
+},
+{
+"it": "Demigue",
+"en": "Demigue"
+},
+{
+"it": "Fenel",
+"en": "Fenel"
+},
+{
+"it": "Keresia",
+"en": "Keresia"
+},
+{
+"it": "Krake's Planet",
+"en": "Krake's Planet"
+},
+{
+"it": "Kral'to",
+"en": "Kral'to"
+},
+{
+"it": "Liul",
+"en": "Liul"
+},
+{
+"it": "Ubdur",
+"en": "Ubdur"
+},
+{
+"it": "Phindar",
+"en": "Phindar"
+},
+{
+"it": "Reega",
+"en": "Reega"
+},
+{
+"it": "Sigma Station",
+"en": "Sigma Station"
+},
+{
+"it": "Tokuut",
+"en": "Tokuut"
+},
+{
+"it": "Bellis",
+"en": "Bellis"
+},
+{
+"it": "New Canistel",
+"en": "New Canistel"
+},
+{
+"it": "Obinipor",
+"en": "Obinipor"
+},
+{
+"it": "Tlönia",
+"en": "Tlönia"
+},
+{
+"it": "Todirium",
+"en": "Todirium"
+},
+{
+"it": "Ord Thoden",
+"en": "Ord Thoden"
+},
+{
+"it": "Taspir",
+"en": "Taspir"
+},
+{
+"it": "Alluuvia",
+"en": "Alluuvia"
+},
+{
+"it": "Almar",
+"en": "Almar"
+},
+{
+"it": "Bodrin",
+"en": "Bodrin"
+},
+{
+"it": "Derilyn",
+"en": "Derilyn"
+},
+{
+"it": "Elrood",
+"en": "Elrood"
+},
+{
+"it": "Korad",
+"en": "Korad"
+},
+{
+"it": "Kur Nebula",
+"en": "Kur Nebula"
+},
+{
+"it": "Kuras",
+"en": "Kuras"
+},
+{
+"it": "Lanthrym",
+"en": "Lanthrym"
+},
+{
+"it": "Merisee",
+"en": "Merisee"
+},
+{
+"it": "Nelfrus",
+"en": "Nelfrus"
+},
+{
+"it": "Pinett",
+"en": "Pinett"
+},
+{
+"it": "Tifnyl",
+"en": "Tifnyl"
+},
+{
+"it": "Torina",
+"en": "Torina"
+},
+{
+"it": "Worxer",
+"en": "Worxer"
+},
+{
+"it": "Berea",
+"en": "Berea"
+},
+{
+"it": "Caltrop Belt",
+"en": "Caltrop Belt"
+},
+{
+"it": "Coyn",
+"en": "Coyn"
+},
+{
+"it": "Dega",
+"en": "Dega"
+},
+{
+"it": "The Drift",
+"en": "The Drift"
+},
+{
+"it": "Gelgelar",
+"en": "Gelgelar"
+},
+{
+"it": "Halbara",
+"en": "Halbara"
+},
+{
+"it": "Osirrag",
+"en": "Osirrag"
+},
+{
+"it": "Ashas Ree",
+"en": "Ashas Ree"
+},
+{
+"it": "Ch'hodos",
+"en": "Ch'hodos"
+},
+{
+"it": "Critoki",
+"en": "Critoki"
+},
+{
+"it": "Haffrin",
+"en": "Haffrin"
+},
+{
+"it": "Jagomir",
+"en": "Jagomir"
+},
+{
+"it": "Kalsunor",
+"en": "Kalsunor"
+},
+{
+"it": "Marranis",
+"en": "Marranis"
+},
+{
+"it": "Moraband",
+"en": "Moraband"
+},
+{
+"it": "Odacer-Faustin",
+"en": "Odacer-Faustin"
+},
+{
+"it": "Ord Radama",
+"en": "Ord Radama"
+},
+{
+"it": "Saarn",
+"en": "Saarn"
+},
+{
+"it": "Thurra",
+"en": "Thurra"
+},
+{
+"it": "Thule",
+"en": "Thule"
+},
+{
+"it": "Tirn",
+"en": "Tirn"
+},
+{
+"it": "Upekzar",
+"en": "Upekzar"
+},
+{
+"it": "Ziost",
+"en": "Ziost"
+},
+{
+"it": "Daluba",
+"en": "Daluba"
+},
+{
+"it": "Antared",
+"en": "Antared"
+},
+{
+"it": "Asog",
+"en": "Asog"
+},
+{
+"it": "Buamlon Central",
+"en": "Buamlon Central"
+},
+{
+"it": "Melldia",
+"en": "Melldia"
+},
+{
+"it": "Corbos",
+"en": "Corbos"
+},
+{
+"it": "Drezzi",
+"en": "Drezzi"
+},
+{
+"it": "Droxine",
+"en": "Droxine"
+},
+{
+"it": "Jaga's Cluster",
+"en": "Jaga's Cluster"
+},
+{
+"it": "Kursid",
+"en": "Kursid"
+},
+{
+"it": "Lapez",
+"en": "Lapez"
+},
+{
+"it": "Lorattick Nebula",
+"en": "Lorattick Nebula"
+},
+{
+"it": "Radama Void",
+"en": "Radama Void"
+},
+{
+"it": "Ralgos",
+"en": "Ralgos"
+},
+{
+"it": "XV-344H",
+"en": "XV-344H"
+},
+{
+"it": "Athiss",
+"en": "Athiss"
+},
+{
+"it": "Begeren",
+"en": "Begeren"
+},
+{
+"it": "Bhargebba",
+"en": "Bhargebba"
+},
+{
+"it": "Korriz",
+"en": "Korriz"
+},
+{
+"it": "Nfolgai",
+"en": "Nfolgai"
+},
+{
+"it": "Savek",
+"en": "Savek"
+},
+{
+"it": "Svolten",
+"en": "Svolten"
+},
+{
+"it": "Bosthirda",
+"en": "Bosthirda"
+},
+{
+"it": "Dromund Kaas",
+"en": "Dromund Kaas"
+},
+{
+"it": "Hallion",
+"en": "Hallion"
+},
+{
+"it": "Jaguada",
+"en": "Jaguada"
+},
+{
+"it": "Khar Delba",
+"en": "Khar Delba"
+},
+{
+"it": "Krayiss",
+"en": "Krayiss"
+},
+{
+"it": "Nicht Ka",
+"en": "Nicht Ka"
+},
+{
+"it": "Rhelg",
+"en": "Rhelg"
+},
+{
+"it": "Stygian Caldera",
+"en": "Stygian Caldera"
+},
+{
+"it": "Angrallia",
+"en": "Angrallia"
+},
+{
+"it": "Gonmore",
+"en": "Gonmore"
+},
+{
+"it": "JanFathal",
+"en": "JanFathal"
+},
+{
+"it": "Merikon",
+"en": "Merikon"
+},
+{
+"it": "Miro",
+"en": "Miro"
+},
+{
+"it": "Ord Cantrell",
+"en": "Ord Cantrell"
+},
+{
+"it": "Spaceport THX1138",
+"en": "Spaceport THX1138"
+},
+{
+"it": "Tangar",
+"en": "Tangar"
+},
+{
+"it": "Wistril",
+"en": "Wistril"
+},
+{
+"it": "Yarille",
+"en": "Yarille"
+},
+{
+"it": "Bittelari Cluster",
+"en": "Bittelari Cluster"
+},
+{
+"it": "Bundil",
+"en": "Bundil"
+},
+{
+"it": "Hypori",
+"en": "Hypori"
+},
+{
+"it": "Mendavi",
+"en": "Mendavi"
+},
+{
+"it": "Xorrn",
+"en": "Xorrn"
+},
+{
+"it": "Naps Fral Cluster",
+"en": "Naps Fral Cluster"
+},
+{
+"it": "Arami",
+"en": "Arami"
+},
+{
+"it": "Durgeon",
+"en": "Durgeon"
+},
+{
+"it": "Fuacha",
+"en": "Fuacha"
+},
+{
+"it": "Galov",
+"en": "Galov"
+},
+{
+"it": "Gamorr",
+"en": "Gamorr"
+},
+{
+"it": "Romar",
+"en": "Romar"
+},
+{
+"it": "Thorat",
+"en": "Thorat"
+},
+{
+"it": "Birukay",
+"en": "Birukay"
+},
+{
+"it": "Gardaji Rift",
+"en": "Gardaji Rift"
+},
+{
+"it": "Azzameen Station",
+"en": "Azzameen Station"
+},
+{
+"it": "Chal Hudda",
+"en": "Chal Hudda"
+},
+{
+"it": "Font-Alor",
+"en": "Font-Alor"
+},
+{
+"it": "Gaaten",
+"en": "Gaaten"
+},
+{
+"it": "Gazzari Minor",
+"en": "Gazzari Minor"
+},
+{
+"it": "Harlequin Station",
+"en": "Harlequin Station"
+},
+{
+"it": "Malloran",
+"en": "Malloran"
+},
+{
+"it": "Omwat",
+"en": "Omwat"
+},
+{
+"it": "Ronaphaven",
+"en": "Ronaphaven"
+},
+{
+"it": "Twin Sun Station",
+"en": "Twin Sun Station"
+},
+{
+"it": "Aaloth",
+"en": "Aaloth"
+},
+{
+"it": "Alarevi",
+"en": "Alarevi"
+},
+{
+"it": "Freya",
+"en": "Freya"
+},
+{
+"it": "Gaulus",
+"en": "Gaulus"
+},
+{
+"it": "Liintaar",
+"en": "Liintaar"
+},
+{
+"it": "Malus",
+"en": "Malus"
+},
+{
+"it": "Miv'rah",
+"en": "Miv'rah"
+},
+{
+"it": "Naos",
+"en": "Naos"
+},
+{
+"it": "Ralchon",
+"en": "Ralchon"
+},
+{
+"it": "Ryloth",
+"en": "Ryloth"
+},
+{
+"it": "Smuggler's Run",
+"en": "Smuggler's Run"
+},
+{
+"it": "Tellanroaeg",
+"en": "Tellanroaeg"
+},
+{
+"it": "Unavartan",
+"en": "Unavartan"
+},
+{
+"it": "Wrea",
+"en": "Wrea"
+},
+{
+"it": "Wxtm",
+"en": "Wxtm"
+},
+{
+"it": "Arda",
+"en": "Arda"
+},
+{
+"it": "Asusto",
+"en": "Asusto"
+},
+{
+"it": "Elamposnia",
+"en": "Elamposnia"
+},
+{
+"it": "Far Indosa",
+"en": "Far Indosa"
+},
+{
+"it": "Feena",
+"en": "Feena"
+},
+{
+"it": "Jalindi",
+"en": "Jalindi"
+},
+{
+"it": "Kravos",
+"en": "Kravos"
+},
+{
+"it": "Little Capella",
+"en": "Little Capella"
+},
+{
+"it": "Mengal",
+"en": "Mengal"
+},
+{
+"it": "Mogoshyn",
+"en": "Mogoshyn"
+},
+{
+"it": "Quanducial",
+"en": "Quanducial"
+},
+{
+"it": "Troos",
+"en": "Troos"
+},
+{
+"it": "Wetyin's Colony",
+"en": "Wetyin's Colony"
+},
+{
+"it": "Xochtl",
+"en": "Xochtl"
+},
+{
+"it": "Yavin",
+"en": "Yavin"
+},
+{
+"it": "Betshish",
+"en": "Betshish"
+},
+{
+"it": "Feswe Minor",
+"en": "Feswe Minor"
+},
+{
+"it": "Feswe Prime",
+"en": "Feswe Prime"
+},
+{
+"it": "Glade",
+"en": "Glade"
+},
+{
+"it": "Kli'aar",
+"en": "Kli'aar"
+},
+{
+"it": "Krylon",
+"en": "Krylon"
+},
+{
+"it": "Kushibah",
+"en": "Kushibah"
+},
+{
+"it": "Ladarra",
+"en": "Ladarra"
+},
+{
+"it": "Marrovia",
+"en": "Marrovia"
+},
+{
+"it": "Vaal",
+"en": "Vaal"
+},
+{
+"it": "Bronsoon",
+"en": "Bronsoon"
+},
+{
+"it": "Denarii Nebula",
+"en": "Denarii Nebula"
+},
+{
+"it": "Durgen's Star",
+"en": "Durgen's Star"
+},
+{
+"it": "Gesaral Beta",
+"en": "Gesaral Beta"
+},
+{
+"it": "Jovan",
+"en": "Jovan"
+},
+{
+"it": "Near Indosa",
+"en": "Near Indosa"
+},
+{
+"it": "Pinoora",
+"en": "Pinoora"
+},
+{
+"it": "Povanaria",
+"en": "Povanaria"
+},
+{
+"it": "Presbalin",
+"en": "Presbalin"
+},
+{
+"it": "Selitan",
+"en": "Selitan"
+},
+{
+"it": "Tertiary Feswe",
+"en": "Tertiary Feswe"
+},
+{
+"it": "Torque",
+"en": "Torque"
+},
+{
+"it": "Trinovat",
+"en": "Trinovat"
+},
+{
+"it": "Atorra",
+"en": "Atorra"
+},
+{
+"it": "B'trilla",
+"en": "B'trilla"
+},
+{
+"it": "Chenowei",
+"en": "Chenowei"
+},
+{
+"it": "Mannova",
+"en": "Mannova"
+},
+{
+"it": "The Roil",
+"en": "The Roil"
+},
+{
+"it": "Arkuda",
+"en": "Arkuda"
+},
+{
+"it": "Barison",
+"en": "Barison"
+},
+{
+"it": "Capella",
+"en": "Capella"
+},
+{
+"it": "The Cometwash",
+"en": "The Cometwash"
+},
+{
+"it": "Feldwes",
+"en": "Feldwes"
+},
+{
+"it": "Gulvitch",
+"en": "Gulvitch"
+},
+{
+"it": "Kalishik",
+"en": "Kalishik"
+},
+{
+"it": "Karsten's World",
+"en": "Karsten's World"
+},
+{
+"it": "Korphir",
+"en": "Korphir"
+},
+{
+"it": "Pygorix",
+"en": "Pygorix"
+},
+{
+"it": "Tenara",
+"en": "Tenara"
+},
+{
+"it": "Usta",
+"en": "Usta"
+},
+{
+"it": "Vallusk Cluster",
+"en": "Vallusk Cluster"
+},
+{
+"it": "Vnex",
+"en": "Vnex"
+},
+{
+"it": "Calast",
+"en": "Calast"
+},
+{
+"it": "Cosmatanic Steppes",
+"en": "Cosmatanic Steppes"
+},
+{
+"it": "Denudia",
+"en": "Denudia"
+},
+{
+"it": "Felacat",
+"en": "Felacat"
+},
+{
+"it": "Fjor",
+"en": "Fjor"
+},
+{
+"it": "Hikil",
+"en": "Hikil"
+},
+{
+"it": "Hyperkarn",
+"en": "Hyperkarn"
+},
+{
+"it": "Koiogra",
+"en": "Koiogra"
+},
+{
+"it": "Korseg",
+"en": "Korseg"
+},
+{
+"it": "Ostega",
+"en": "Ostega"
+},
+{
+"it": "Porpor",
+"en": "Porpor"
+},
+{
+"it": "Sucharme",
+"en": "Sucharme"
+},
+{
+"it": "Aplooine",
+"en": "Aplooine"
+},
+{
+"it": "Darkknell",
+"en": "Darkknell"
+},
+{
+"it": "Fiviune",
+"en": "Fiviune"
+},
+{
+"it": "Gallion",
+"en": "Gallion"
+},
+{
+"it": "Gazzari",
+"en": "Gazzari"
+},
+{
+"it": "Heptooine",
+"en": "Heptooine"
+},
+{
+"it": "Jutrand",
+"en": "Jutrand"
+},
+{
+"it": "Kessar",
+"en": "Kessar"
+},
+{
+"it": "Sanrafsix",
+"en": "Sanrafsix"
+},
+{
+"it": "Sarrassia",
+"en": "Sarrassia"
+},
+{
+"it": "Syned",
+"en": "Syned"
+},
+{
+"it": "Tanta Aurek",
+"en": "Tanta Aurek"
+},
+{
+"it": "Tramanos",
+"en": "Tramanos"
+},
+{
+"it": "Ventruun",
+"en": "Ventruun"
+},
+{
+"it": "Whinndor",
+"en": "Whinndor"
+},
+{
+"it": "Alphoresis",
+"en": "Alphoresis"
+},
+{
+"it": "Aquilaris Minor",
+"en": "Aquilaris Minor"
+},
+{
+"it": "Chelloa",
+"en": "Chelloa"
+},
+{
+"it": "Kamasto",
+"en": "Kamasto"
+},
+{
+"it": "Nilash",
+"en": "Nilash"
+},
+{
+"it": "Obica",
+"en": "Obica"
+},
+{
+"it": "Oranessan",
+"en": "Oranessan"
+},
+{
+"it": "Qi Lozar",
+"en": "Qi Lozar"
+},
+{
+"it": "Tanta Besh",
+"en": "Tanta Besh"
+},
+{
+"it": "Tergamenion",
+"en": "Tergamenion"
+},
+{
+"it": "Vellas Pavo",
+"en": "Vellas Pavo"
+},
+{
+"it": "Byllura",
+"en": "Byllura"
+},
+{
+"it": "Fostin",
+"en": "Fostin"
+},
+{
+"it": "Greeve",
+"en": "Greeve"
+},
+{
+"it": "Jubalene",
+"en": "Jubalene"
+},
+{
+"it": "Maldroth",
+"en": "Maldroth"
+},
+{
+"it": "Nakrikal Singularity",
+"en": "Nakrikal Singularity"
+},
+{
+"it": "Phaegon",
+"en": "Phaegon"
+},
+{
+"it": "Samhar",
+"en": "Samhar"
+},
+{
+"it": "Skarpos",
+"en": "Skarpos"
+},
+{
+"it": "Vanahame",
+"en": "Vanahame"
+},
+{
+"it": "Doan",
+"en": "Doan"
+},
+{
+"it": "Drada",
+"en": "Drada"
+},
+{
+"it": "Essien",
+"en": "Essien"
+},
+{
+"it": "Feleantor",
+"en": "Feleantor"
+},
+{
+"it": "Halthor",
+"en": "Halthor"
+},
+{
+"it": "Idolia",
+"en": "Idolia"
+},
+{
+"it": "Janguine",
+"en": "Janguine"
+},
+{
+"it": "Magagran",
+"en": "Magagran"
+},
+{
+"it": "Ottethan",
+"en": "Ottethan"
+},
+{
+"it": "Panisia",
+"en": "Panisia"
+},
+{
+"it": "Rimbaux",
+"en": "Rimbaux"
+},
+{
+"it": "Tel",
+"en": "Tel"
+},
+{
+"it": "Trinta",
+"en": "Trinta"
+},
+{
+"it": "Viridia",
+"en": "Viridia"
+},
+{
+"it": "Bazaar",
+"en": "Bazaar"
+},
+{
+"it": "Excarga",
+"en": "Excarga"
+},
+{
+"it": "Herios",
+"en": "Herios"
+},
+{
+"it": "Holador",
+"en": "Holador"
+},
+{
+"it": "Illarreen",
+"en": "Illarreen"
+},
+{
+"it": "Pzob",
+"en": "Pzob"
+},
+{
+"it": "Rokirex",
+"en": "Rokirex"
+},
+{
+"it": "Zybahhod",
+"en": "Zybahhod"
+},
+{
+"it": "Celsor",
+"en": "Celsor"
+},
+{
+"it": "Empartheca",
+"en": "Empartheca"
+},
+{
+"it": "Lan Barell",
+"en": "Lan Barell"
+},
+{
+"it": "Metharg",
+"en": "Metharg"
+},
+{
+"it": "Nulan",
+"en": "Nulan"
+},
+{
+"it": "Santarine",
+"en": "Santarine"
+},
+{
+"it": "U'Dray",
+"en": "U'Dray"
+},
+{
+"it": "Aturi Cluster",
+"en": "Aturi Cluster"
+},
+{
+"it": "Hook Nebula",
+"en": "Hook Nebula"
+},
+{
+"it": "Dothnia",
+"en": "Dothnia"
+},
+{
+"it": "Ferrelia",
+"en": "Ferrelia"
+},
+{
+"it": "Gerzob",
+"en": "Gerzob"
+},
+{
+"it": "Nishr",
+"en": "Nishr"
+},
+{
+"it": "Siskeen",
+"en": "Siskeen"
+},
+{
+"it": "Stellan",
+"en": "Stellan"
+},
+{
+"it": "Tozeer",
+"en": "Tozeer"
+},
+{
+"it": "Trendivar",
+"en": "Trendivar"
+},
+{
+"it": "Zoma",
+"en": "Zoma"
+},
+{
+"it": "Rainbow Nebulae",
+"en": "Rainbow Nebulae"
+},
+{
+"it": "Aldivy",
+"en": "Aldivy"
+},
+{
+"it": "Camus",
+"en": "Camus"
+},
+{
+"it": "CeSai",
+"en": "CeSai"
+},
+{
+"it": "Ferro",
+"en": "Ferro"
+},
+{
+"it": "Grumwall",
+"en": "Grumwall"
+},
+{
+"it": "Lubang Minor",
+"en": "Lubang Minor"
+},
+{
+"it": "Mirial",
+"en": "Mirial"
+},
+{
+"it": "Mordal",
+"en": "Mordal"
+},
+{
+"it": "Notonia",
+"en": "Notonia"
+},
+{
+"it": "Pippip",
+"en": "Pippip"
+},
+{
+"it": "Sagma",
+"en": "Sagma"
+},
+{
+"it": "Sathiemon",
+"en": "Sathiemon"
+},
+{
+"it": "Serpine",
+"en": "Serpine"
+},
+{
+"it": "Sídi",
+"en": "Sídi"
+},
+{
+"it": "Thila",
+"en": "Thila"
+},
+{
+"it": "Bunka",
+"en": "Bunka"
+},
+{
+"it": "Ank Ki'Shor",
+"en": "Ank Ki'Shor"
+},
+{
+"it": "Endregaad",
+"en": "Endregaad"
+},
+{
+"it": "Estaria",
+"en": "Estaria"
+},
+{
+"it": "Janodral Mizar",
+"en": "Janodral Mizar"
+},
+{
+"it": "Kolkur",
+"en": "Kolkur"
+},
+{
+"it": "Martle Station",
+"en": "Martle Station"
+},
+{
+"it": "Rhilithan",
+"en": "Rhilithan"
+},
+{
+"it": "Shalyvane",
+"en": "Shalyvane"
+},
+{
+"it": "Dagu",
+"en": "Dagu"
+},
+{
+"it": "Partold",
+"en": "Partold"
+},
+{
+"it": "Rannon",
+"en": "Rannon"
+},
+{
+"it": "Venedlia",
+"en": "Venedlia"
+},
+{
+"it": "Vlemoth Port",
+"en": "Vlemoth Port"
+},
+{
+"it": "Wick",
+"en": "Wick"
+},
+{
+"it": "Anantapar",
+"en": "Anantapar"
+},
+{
+"it": "Yarith",
+"en": "Yarith"
+},
+{
+"it": "Aztubek",
+"en": "Aztubek"
+},
+{
+"it": "Bendeluum",
+"en": "Bendeluum"
+},
+{
+"it": "Darlyn Boda",
+"en": "Darlyn Boda"
+},
+{
+"it": "Ertegas",
+"en": "Ertegas"
+},
+{
+"it": "Gerrenthum",
+"en": "Gerrenthum"
+},
+{
+"it": "High Chunah",
+"en": "High Chunah"
+},
+{
+"it": "Indellian",
+"en": "Indellian"
+},
+{
+"it": "Ione",
+"en": "Ione"
+},
+{
+"it": "Isde Naha",
+"en": "Isde Naha"
+},
+{
+"it": "Javin",
+"en": "Javin"
+},
+{
+"it": "Kirtarkin",
+"en": "Kirtarkin"
+},
+{
+"it": "Kumru",
+"en": "Kumru"
+},
+{
+"it": "Mataou",
+"en": "Mataou"
+},
+{
+"it": "Mexeluine",
+"en": "Mexeluine"
+},
+{
+"it": "Nothoiin",
+"en": "Nothoiin"
+},
+{
+"it": "Orn Kios",
+"en": "Orn Kios"
+},
+{
+"it": "Ozu",
+"en": "Ozu"
+},
+{
+"it": "Shuxl",
+"en": "Shuxl"
+},
+{
+"it": "Togominda",
+"en": "Togominda"
+},
+{
+"it": "Zhanox",
+"en": "Zhanox"
+},
+{
+"it": "Bavva",
+"en": "Bavva"
+},
+{
+"it": "Bettel",
+"en": "Bettel"
+},
+{
+"it": "Council",
+"en": "Council"
+},
+{
+"it": "Ison",
+"en": "Ison"
+},
+{
+"it": "Shuldene",
+"en": "Shuldene"
+},
+{
+"it": "Lutrillia",
+"en": "Lutrillia"
+},
+{
+"it": "Mev",
+"en": "Mev"
+},
+{
+"it": "Mijos",
+"en": "Mijos"
+},
+{
+"it": "Parlatal",
+"en": "Parlatal"
+},
+{
+"it": "Saila Na",
+"en": "Saila Na"
+},
+{
+"it": "Trionak",
+"en": "Trionak"
+},
+{
+"it": "Allyuen",
+"en": "Allyuen"
+},
+{
+"it": "Burnin Konn",
+"en": "Burnin Konn"
+},
+{
+"it": "Delphon",
+"en": "Delphon"
+},
+{
+"it": "Gutretee",
+"en": "Gutretee"
+},
+{
+"it": "Polmanar",
+"en": "Polmanar"
+},
+{
+"it": "The Ring",
+"en": "The Ring"
+},
+{
+"it": "Tinoon",
+"en": "Tinoon"
+},
+{
+"it": "Tokmia",
+"en": "Tokmia"
+},
+{
+"it": "Twin Nebulae",
+"en": "Twin Nebulae"
+},
+{
+"it": "Varonat",
+"en": "Varonat"
+},
+{
+"it": "Zephry",
+"en": "Zephry"
+},
+{
+"it": "Inugg",
+"en": "Inugg"
+},
+{
+"it": "Banchii",
+"en": "Banchii"
+},
+{
+"it": "Cathis",
+"en": "Cathis"
+},
+{
+"it": "Enthenium",
+"en": "Enthenium"
+},
+{
+"it": "Farfeld",
+"en": "Farfeld"
+},
+{
+"it": "Feenicks",
+"en": "Feenicks"
+},
+{
+"it": "Hiffis",
+"en": "Hiffis"
+},
+{
+"it": "Jjannex",
+"en": "Jjannex"
+},
+{
+"it": "Melasaton",
+"en": "Melasaton"
+},
+{
+"it": "Pendaxa",
+"en": "Pendaxa"
+},
+{
+"it": "Ruathi",
+"en": "Ruathi"
+},
+{
+"it": "Rycep",
+"en": "Rycep"
+},
+{
+"it": "Seezar's Planet",
+"en": "Seezar's Planet"
+},
+{
+"it": "Sellasas",
+"en": "Sellasas"
+},
+{
+"it": "Ta'klah",
+"en": "Ta'klah"
+},
+{
+"it": "Rentean",
+"en": "Rentean"
+},
+{
+"it": "Yunkor",
+"en": "Yunkor"
+},
+{
+"it": "Vavarna",
+"en": "Vavarna"
+},
+{
+"it": "Aldo Spach",
+"en": "Aldo Spach"
+},
+{
+"it": "Chad",
+"en": "Chad"
+},
+{
+"it": "Engira",
+"en": "Engira"
+},
+{
+"it": "Gnithia",
+"en": "Gnithia"
+},
+{
+"it": "Grathus",
+"en": "Grathus"
+},
+{
+"it": "Kile",
+"en": "Kile"
+},
+{
+"it": "Ord Zat",
+"en": "Ord Zat"
+},
+{
+"it": "Parabaw Station",
+"en": "Parabaw Station"
+},
+{
+"it": "Ramsir",
+"en": "Ramsir"
+},
+{
+"it": "Segra Milo",
+"en": "Segra Milo"
+},
+{
+"it": "Sy Myrth",
+"en": "Sy Myrth"
+},
+{
+"it": "Triellus",
+"en": "Triellus"
+},
+{
+"it": "Trogan",
+"en": "Trogan"
+},
+{
+"it": "Waskiro",
+"en": "Waskiro"
+},
+{
+"it": "Yhuli",
+"en": "Yhuli"
+},
+{
+"it": "Cardooine",
+"en": "Cardooine"
+},
+{
+"it": "Cerosha",
+"en": "Cerosha"
+},
+{
+"it": "Colsassa",
+"en": "Colsassa"
+},
+{
+"it": "Dar'Or",
+"en": "Dar'Or"
+},
+{
+"it": "Jomark",
+"en": "Jomark"
+},
+{
+"it": "Moorjhone",
+"en": "Moorjhone"
+},
+{
+"it": "Ash Moon 1",
+"en": "Ash Moon 1"
+},
+{
+"it": "Kartovian",
+"en": "Kartovian"
+},
+{
+"it": "Encrust",
+"en": "Encrust"
+},
+{
+"it": "Hardex",
+"en": "Hardex"
+},
+{
+"it": "Jubilar",
+"en": "Jubilar"
+},
+{
+"it": "Meor Ain",
+"en": "Meor Ain"
+},
+{
+"it": "Oliu",
+"en": "Oliu"
+},
+{
+"it": "Sufezz",
+"en": "Sufezz"
+},
+{
+"it": "Toong'l",
+"en": "Toong'l"
+},
+{
+"it": "Yaled",
+"en": "Yaled"
+},
+{
+"it": "The Orgri",
+"en": "The Orgri"
+},
+{
+"it": "Huvveck",
+"en": "Huvveck"
+},
+{
+"it": "Pastoria",
+"en": "Pastoria"
+},
+{
+"it": "Qeimet",
+"en": "Qeimet"
+},
+{
+"it": "Stend",
+"en": "Stend"
+},
+{
+"it": "Tebru",
+"en": "Tebru"
+},
+{
+"it": "Trigalis",
+"en": "Trigalis"
+},
+{
+"it": "Tu'oon",
+"en": "Tu'oon"
+},
+{
+"it": "Vallt",
+"en": "Vallt"
+},
+{
+"it": "Vorusku",
+"en": "Vorusku"
+},
+{
+"it": "Arrakan",
+"en": "Arrakan"
+},
+{
+"it": "Endymion",
+"en": "Endymion"
+},
+{
+"it": "Gaftikar",
+"en": "Gaftikar"
+},
+{
+"it": "Hadi",
+"en": "Hadi"
+},
+{
+"it": "Hreeshi",
+"en": "Hreeshi"
+},
+{
+"it": "Hynah",
+"en": "Hynah"
+},
+{
+"it": "Kho Nai",
+"en": "Kho Nai"
+},
+{
+"it": "M'Bardi",
+"en": "M'Bardi"
+},
+{
+"it": "Mirrin",
+"en": "Mirrin"
+},
+{
+"it": "Nela-Ray",
+"en": "Nela-Ray"
+},
+{
+"it": "Pho Ph'eah",
+"en": "Pho Ph'eah"
+},
+{
+"it": "Simpla",
+"en": "Simpla"
+},
+{
+"it": "Sorrus",
+"en": "Sorrus"
+},
+{
+"it": "Suraz",
+"en": "Suraz"
+},
+{
+"it": "Toprawa",
+"en": "Toprawa"
+},
+{
+"it": "Athus Klee",
+"en": "Athus Klee"
+},
+{
+"it": "Durollia",
+"en": "Durollia"
+},
+{
+"it": "Shenio",
+"en": "Shenio"
+},
+{
+"it": "Tandun",
+"en": "Tandun"
+},
+{
+"it": "Teevan",
+"en": "Teevan"
+},
+{
+"it": "Tyshapahl",
+"en": "Tyshapahl"
+},
+{
+"it": "Daimla",
+"en": "Daimla"
+},
+{
+"it": "Delrakkin",
+"en": "Delrakkin"
+},
+{
+"it": "Duhma",
+"en": "Duhma"
+},
+{
+"it": "Falaston",
+"en": "Falaston"
+},
+{
+"it": "Grava",
+"en": "Grava"
+},
+{
+"it": "Imynusoph",
+"en": "Imynusoph"
+},
+{
+"it": "Katchan",
+"en": "Katchan"
+},
+{
+"it": "Laecor",
+"en": "Laecor"
+},
+{
+"it": "Long Shadow",
+"en": "Long Shadow"
+},
+{
+"it": "Piu",
+"en": "Piu"
+},
+{
+"it": "Qualai",
+"en": "Qualai"
+},
+{
+"it": "Terminus",
+"en": "Terminus"
+},
+{
+"it": "Zastiga",
+"en": "Zastiga"
+},
+{
+"it": "Zi'Dek",
+"en": "Zi'Dek"
+},
+{
+"it": "Alpinn",
+"en": "Alpinn"
+},
+{
+"it": "Argazda",
+"en": "Argazda"
+},
+{
+"it": "Atterra",
+"en": "Atterra"
+},
+{
+"it": "Ayceezee",
+"en": "Ayceezee"
+},
+{
+"it": "Bimmiel",
+"en": "Bimmiel"
+},
+{
+"it": "Chanceuxi",
+"en": "Chanceuxi"
+},
+{
+"it": "Darnaburny",
+"en": "Darnaburny"
+},
+{
+"it": "Ereesus",
+"en": "Ereesus"
+},
+{
+"it": "Gortus",
+"en": "Gortus"
+},
+{
+"it": "Japeal",
+"en": "Japeal"
+},
+{
+"it": "Jerne",
+"en": "Jerne"
+},
+{
+"it": "Lorrd",
+"en": "Lorrd"
+},
+{
+"it": "Vernid",
+"en": "Vernid"
+},
+{
+"it": "Zeffo",
+"en": "Zeffo"
+},
+{
+"it": "Zhadalene",
+"en": "Zhadalene"
+},
+{
+"it": "Amaltanna",
+"en": "Amaltanna"
+},
+{
+"it": "Kol Atorn",
+"en": "Kol Atorn"
+},
+{
+"it": "Kol Huro",
+"en": "Kol Huro"
+},
+{
+"it": "MZX32905",
+"en": "MZX32905"
+},
+{
+"it": "Nord",
+"en": "Nord"
+},
+{
+"it": "Noremac",
+"en": "Noremac"
+},
+{
+"it": "Sipsk",
+"en": "Sipsk"
+},
+{
+"it": "Thovinack",
+"en": "Thovinack"
+},
+{
+"it": "Daivak",
+"en": "Daivak"
+},
+{
+"it": "Fair Hollis",
+"en": "Fair Hollis"
+},
+{
+"it": "Gorgaria",
+"en": "Gorgaria"
+},
+{
+"it": "Hismaul",
+"en": "Hismaul"
+},
+{
+"it": "Llanic",
+"en": "Llanic"
+},
+{
+"it": "Lokori",
+"en": "Lokori"
+},
+{
+"it": "Magravia",
+"en": "Magravia"
+},
+{
+"it": "Maramere",
+"en": "Maramere"
+},
+{
+"it": "Musson",
+"en": "Musson"
+},
+{
+"it": "Ningoth",
+"en": "Ningoth"
+},
+{
+"it": "Ord Celbus",
+"en": "Ord Celbus"
+},
+{
+"it": "Ragmar",
+"en": "Ragmar"
+},
+{
+"it": "Sorgan",
+"en": "Sorgan"
+},
+{
+"it": "Tarkenia",
+"en": "Tarkenia"
+},
+{
+"it": "Zobbera",
+"en": "Zobbera"
+},
+{
+"it": "Aaris",
+"en": "Aaris"
+},
+{
+"it": "Binaros",
+"en": "Binaros"
+},
+{
+"it": "Demonsgate",
+"en": "Demonsgate"
+},
+{
+"it": "Ehjenla",
+"en": "Ehjenla"
+},
+{
+"it": "Kal'Shebbol",
+"en": "Kal'Shebbol"
+},
+{
+"it": "Kathol",
+"en": "Kathol"
+},
+{
+"it": "Mairne",
+"en": "Mairne"
+},
+{
+"it": "Oon Tien",
+"en": "Oon Tien"
+},
+{
+"it": "Peirs",
+"en": "Peirs"
+},
+{
+"it": "Pembric",
+"en": "Pembric"
+},
+{
+"it": "Qu'mock",
+"en": "Qu'mock"
+},
+{
+"it": "Sebiris",
+"en": "Sebiris"
+},
+{
+"it": "Septra",
+"en": "Septra"
+},
+{
+"it": "Shatuun",
+"en": "Shatuun"
+},
+{
+"it": "Torize",
+"en": "Torize"
+},
+{
+"it": "Bresan",
+"en": "Bresan"
+},
+{
+"it": "Brolsam",
+"en": "Brolsam"
+},
+{
+"it": "Charis",
+"en": "Charis"
+},
+{
+"it": "Corjain",
+"en": "Corjain"
+},
+{
+"it": "Danoor",
+"en": "Danoor"
+},
+{
+"it": "Dayark",
+"en": "Dayark"
+},
+{
+"it": "Dolstan",
+"en": "Dolstan"
+},
+{
+"it": "Exocron",
+"en": "Exocron"
+},
+{
+"it": "Galtea",
+"en": "Galtea"
+},
+{
+"it": "Galtea Binary",
+"en": "Galtea Binary"
+},
+{
+"it": "Gandle Ott",
+"en": "Gandle Ott"
+},
+{
+"it": "Ivatch",
+"en": "Ivatch"
+},
+{
+"it": "Jangelle",
+"en": "Jangelle"
+},
+{
+"it": "Kathol Rift",
+"en": "Kathol Rift"
+},
+{
+"it": "Kolatill",
+"en": "Kolatill"
+},
+{
+"it": "Marcol Void",
+"en": "Marcol Void"
+},
+{
+"it": "Pitann",
+"en": "Pitann"
+},
+{
+"it": "Q'Maere",
+"en": "Q'Maere"
+},
+{
+"it": "Sapella",
+"en": "Sapella"
+},
+{
+"it": "Shintel",
+"en": "Shintel"
+},
+{
+"it": "Swedlan",
+"en": "Swedlan"
+},
+{
+"it": "Tanquilla Beach",
+"en": "Tanquilla Beach"
+},
+{
+"it": "Timbra Ott",
+"en": "Timbra Ott"
+},
+{
+"it": "Uukaablis",
+"en": "Uukaablis"
+},
+{
+"it": "Yvara",
+"en": "Yvara"
+},
+{
+"it": "Escarte",
+"en": "Escarte"
+},
+{
+"it": "Gbu",
+"en": "Gbu"
+},
+{
+"it": "Geillia",
+"en": "Geillia"
+},
+{
+"it": "Junobia",
+"en": "Junobia"
+},
+{
+"it": "Mullan",
+"en": "Mullan"
+},
+{
+"it": "Drualkiin",
+"en": "Drualkiin"
+},
+{
+"it": "Formos",
+"en": "Formos"
+},
+{
+"it": "Gloon",
+"en": "Gloon"
+},
+{
+"it": "Honoghr",
+"en": "Honoghr"
+},
+{
+"it": "Injopan",
+"en": "Injopan"
+},
+{
+"it": "Kessel",
+"en": "Kessel"
+},
+{
+"it": "Little Kessel",
+"en": "Little Kessel"
+},
+{
+"it": "Mandrine",
+"en": "Mandrine"
+},
+{
+"it": "Oba Diah",
+"en": "Oba Diah"
+},
+{
+"it": "Prishella",
+"en": "Prishella"
+},
+{
+"it": "Randa",
+"en": "Randa"
+},
+{
+"it": "Rion",
+"en": "Rion"
+},
+{
+"it": "Tilurus",
+"en": "Tilurus"
+},
+{
+"it": "Zerm",
+"en": "Zerm"
+},
+{
+"it": "Aeneid",
+"en": "Aeneid"
+},
+{
+"it": "Akkadese Maelstrom",
+"en": "Akkadese Maelstrom"
+},
+{
+"it": "Ashteri's Cloud",
+"en": "Ashteri's Cloud"
+},
+{
+"it": "Forome",
+"en": "Forome"
+},
+{
+"it": "Maw Cluster",
+"en": "Maw Cluster"
+},
+{
+"it": "Lexas Prime",
+"en": "Lexas Prime"
+},
+{
+"it": "Rennokk",
+"en": "Rennokk"
+},
+{
+"it": "Breshkall",
+"en": "Breshkall"
+},
+{
+"it": "Chagar",
+"en": "Chagar"
+},
+{
+"it": "Derango",
+"en": "Derango"
+},
+{
+"it": "Drexel Minor",
+"en": "Drexel Minor"
+},
+{
+"it": "Kheedar",
+"en": "Kheedar"
+},
+{
+"it": "Khuiumin",
+"en": "Khuiumin"
+},
+{
+"it": "Ord Grovner",
+"en": "Ord Grovner"
+},
+{
+"it": "Soola",
+"en": "Soola"
+},
+{
+"it": "Tedonia",
+"en": "Tedonia"
+},
+{
+"it": "Duunir",
+"en": "Duunir"
+},
+{
+"it": "Fligger",
+"en": "Fligger"
+},
+{
+"it": "Iyred",
+"en": "Iyred"
+},
+{
+"it": "Jostaar",
+"en": "Jostaar"
+},
+{
+"it": "Korteen",
+"en": "Korteen"
+},
+{
+"it": "Narragader",
+"en": "Narragader"
+},
+{
+"it": "Neelabi",
+"en": "Neelabi"
+},
+{
+"it": "Omman Minor",
+"en": "Omman Minor"
+},
+{
+"it": "Purala",
+"en": "Purala"
+},
+{
+"it": "Rim",
+"en": "Rim"
+},
+{
+"it": "Siveria",
+"en": "Siveria"
+},
+{
+"it": "Socorro",
+"en": "Socorro"
+},
+{
+"it": "Thrugii",
+"en": "Thrugii"
+},
+{
+"it": "Deluvia",
+"en": "Deluvia"
+},
+{
+"it": "Fokask",
+"en": "Fokask"
+},
+{
+"it": "Gravane",
+"en": "Gravane"
+},
+{
+"it": "Klynan",
+"en": "Klynan"
+},
+{
+"it": "Lesser Tontakoh",
+"en": "Lesser Tontakoh"
+},
+{
+"it": "Ord Klina",
+"en": "Ord Klina"
+},
+{
+"it": "Penhalla",
+"en": "Penhalla"
+},
+{
+"it": "Ssori",
+"en": "Ssori"
+},
+{
+"it": "Coveway",
+"en": "Coveway"
+},
+{
+"it": "Keskin",
+"en": "Keskin"
+},
+{
+"it": "Kobal's World",
+"en": "Kobal's World"
+},
+{
+"it": "Kovor",
+"en": "Kovor"
+},
+{
+"it": "Lipsec",
+"en": "Lipsec"
+},
+{
+"it": "Merokia",
+"en": "Merokia"
+},
+{
+"it": "Ostor",
+"en": "Ostor"
+},
+{
+"it": "Pulassas Minor",
+"en": "Pulassas Minor"
+},
+{
+"it": "Samovar",
+"en": "Samovar"
+},
+{
+"it": "Shuraden",
+"en": "Shuraden"
+},
+{
+"it": "Sump",
+"en": "Sump"
+},
+{
+"it": "Talpiddi",
+"en": "Talpiddi"
+},
+{
+"it": "Tancon",
+"en": "Tancon"
+},
+{
+"it": "Tiikae",
+"en": "Tiikae"
+},
+{
+"it": "Virgillia",
+"en": "Virgillia"
+},
+{
+"it": "Brint-wo",
+"en": "Brint-wo"
+},
+{
+"it": "Abridon",
+"en": "Abridon"
+},
+{
+"it": "Echerta",
+"en": "Echerta"
+},
+{
+"it": "Errimin",
+"en": "Errimin"
+},
+{
+"it": "Pelkonen",
+"en": "Pelkonen"
+},
+{
+"it": "Port Jerrell",
+"en": "Port Jerrell"
+},
+{
+"it": "Tegrat",
+"en": "Tegrat"
+},
+{
+"it": "Varlinaar",
+"en": "Varlinaar"
+},
+{
+"it": "Winter's Edge",
+"en": "Winter's Edge"
+},
+{
+"it": "Banvhar Station",
+"en": "Banvhar Station"
+},
+{
+"it": "Barroth",
+"en": "Barroth"
+},
+{
+"it": "Berrol's Donn",
+"en": "Berrol's Donn"
+},
+{
+"it": "The Celestial Wake",
+"en": "The Celestial Wake"
+},
+{
+"it": "Erdo",
+"en": "Erdo"
+},
+{
+"it": "Gunthar",
+"en": "Gunthar"
+},
+{
+"it": "Karthrexia",
+"en": "Karthrexia"
+},
+{
+"it": "Ocktai",
+"en": "Ocktai"
+},
+{
+"it": "Plavonia",
+"en": "Plavonia"
+},
+{
+"it": "R'terleD'er",
+"en": "R'terleD'er"
+},
+{
+"it": "Serolonis",
+"en": "Serolonis"
+},
+{
+"it": "To'hok Neige",
+"en": "To'hok Neige"
+},
+{
+"it": "Trenchenovu",
+"en": "Trenchenovu"
+},
+{
+"it": "Tureen",
+"en": "Tureen"
+},
+{
+"it": "Dhania",
+"en": "Dhania"
+},
+{
+"it": "Black Hole of Quintas",
+"en": "Black Hole of Quintas"
+},
+{
+"it": "Bizikia",
+"en": "Bizikia"
+},
+{
+"it": "Doniphon",
+"en": "Doniphon"
+},
+{
+"it": "Gralack",
+"en": "Gralack"
+},
+{
+"it": "Jelucan",
+"en": "Jelucan"
+},
+{
+"it": "Korlings",
+"en": "Korlings"
+},
+{
+"it": "Listehol",
+"en": "Listehol"
+},
+{
+"it": "Lyjdaa",
+"en": "Lyjdaa"
+},
+{
+"it": "Picutorion",
+"en": "Picutorion"
+},
+{
+"it": "Protazk",
+"en": "Protazk"
+},
+{
+"it": "Rakrir",
+"en": "Rakrir"
+},
+{
+"it": "Seelos",
+"en": "Seelos"
+},
+{
+"it": "Sipo",
+"en": "Sipo"
+},
+{
+"it": "Tantive",
+"en": "Tantive"
+},
+{
+"it": "Telos",
+"en": "Telos"
+},
+{
+"it": "Vendara",
+"en": "Vendara"
+},
+{
+"it": "Haaridin",
+"en": "Haaridin"
+},
+{
+"it": "Rya",
+"en": "Rya"
+},
+{
+"it": "Tandhor",
+"en": "Tandhor"
+},
+{
+"it": "Artus Prime",
+"en": "Artus Prime"
+},
+{
+"it": "Kestos Minor",
+"en": "Kestos Minor"
+},
+{
+"it": "Teagan",
+"en": "Teagan"
+},
+{
+"it": "Werncin",
+"en": "Werncin"
+},
+{
+"it": "Agamar",
+"en": "Agamar"
+},
+{
+"it": "Arcana",
+"en": "Arcana"
+},
+{
+"it": "Begamor",
+"en": "Begamor"
+},
+{
+"it": "Chabosh",
+"en": "Chabosh"
+},
+{
+"it": "Chrellis",
+"en": "Chrellis"
+},
+{
+"it": "Gandolo",
+"en": "Gandolo"
+},
+{
+"it": "Gondagali",
+"en": "Gondagali"
+},
+{
+"it": "Hazzard",
+"en": "Hazzard"
+},
+{
+"it": "Horn Station",
+"en": "Horn Station"
+},
+{
+"it": "Horox",
+"en": "Horox"
+},
+{
+"it": "Huwaw",
+"en": "Huwaw"
+},
+{
+"it": "Kebolar",
+"en": "Kebolar"
+},
+{
+"it": "Khofar",
+"en": "Khofar"
+},
+{
+"it": "Oorn Tchis",
+"en": "Oorn Tchis"
+},
+{
+"it": "OR-Kappa-2722",
+"en": "OR-Kappa-2722"
+},
+{
+"it": "Dom-Bradden",
+"en": "Dom-Bradden"
+},
+{
+"it": "Drexel",
+"en": "Drexel"
+},
+{
+"it": "Kendamar",
+"en": "Kendamar"
+},
+{
+"it": "Kindosorn",
+"en": "Kindosorn"
+},
+{
+"it": "Kiszo",
+"en": "Kiszo"
+},
+{
+"it": "Lol",
+"en": "Lol"
+},
+{
+"it": "Majilop",
+"en": "Majilop"
+},
+{
+"it": "Sil Gohtta",
+"en": "Sil Gohtta"
+},
+{
+"it": "Vianax",
+"en": "Vianax"
+},
+{
+"it": "Baros",
+"en": "Baros"
+},
+{
+"it": "Bri'n",
+"en": "Bri'n"
+},
+{
+"it": "Dizon Fray",
+"en": "Dizon Fray"
+},
+{
+"it": "Dominus",
+"en": "Dominus"
+},
+{
+"it": "Dornea",
+"en": "Dornea"
+},
+{
+"it": "Moldour",
+"en": "Moldour"
+},
+{
+"it": "Oon",
+"en": "Oon"
+},
+{
+"it": "Ruac",
+"en": "Ruac"
+},
+{
+"it": "Solanus",
+"en": "Solanus"
+},
+{
+"it": "Solay",
+"en": "Solay"
+},
+{
+"it": "Synistahg",
+"en": "Synistahg"
+},
+{
+"it": "Trailia",
+"en": "Trailia"
+},
+{
+"it": "Dark Nebula",
+"en": "Dark Nebula"
+},
+{
+"it": "Archeon Pass",
+"en": "Archeon Pass"
+},
+{
+"it": "Breshig",
+"en": "Breshig"
+},
+{
+"it": "Cheravh",
+"en": "Cheravh"
+},
+{
+"it": "Concord Dawn",
+"en": "Concord Dawn"
+},
+{
+"it": "Draboon",
+"en": "Draboon"
+},
+{
+"it": "Gargon",
+"en": "Gargon"
+},
+{
+"it": "Gefthaine",
+"en": "Gefthaine"
+},
+{
+"it": "Harswee",
+"en": "Harswee"
+},
+{
+"it": "Hrthging",
+"en": "Hrthging"
+},
+{
+"it": "Jakelia",
+"en": "Jakelia"
+},
+{
+"it": "New Kleyman",
+"en": "New Kleyman"
+},
+{
+"it": "Krownest",
+"en": "Krownest"
+},
+{
+"it": "Mandalore",
+"en": "Mandalore"
+},
+{
+"it": "Ordo",
+"en": "Ordo"
+},
+{
+"it": "Vorpa'ya",
+"en": "Vorpa'ya"
+},
+{
+"it": "Zanbar",
+"en": "Zanbar"
+},
+{
+"it": "Blarrum",
+"en": "Blarrum"
+},
+{
+"it": "Clak'dor",
+"en": "Clak'dor"
+},
+{
+"it": "Daxam",
+"en": "Daxam"
+},
+{
+"it": "H'nemthe",
+"en": "H'nemthe"
+},
+{
+"it": "Kabal",
+"en": "Kabal"
+},
+{
+"it": "Nezni",
+"en": "Nezni"
+},
+{
+"it": "Pamarthe",
+"en": "Pamarthe"
+},
+{
+"it": "Picadir",
+"en": "Picadir"
+},
+{
+"it": "Reyniu",
+"en": "Reyniu"
+},
+{
+"it": "Rilias",
+"en": "Rilias"
+},
+{
+"it": "Squamat",
+"en": "Squamat"
+},
+{
+"it": "Taborin",
+"en": "Taborin"
+},
+{
+"it": "Triton",
+"en": "Triton"
+},
+{
+"it": "Xagobah",
+"en": "Xagobah"
+},
+{
+"it": "Zhotta",
+"en": "Zhotta"
+},
+{
+"it": "Anchoron",
+"en": "Anchoron"
+},
+{
+"it": "Dorenia",
+"en": "Dorenia"
+},
+{
+"it": "Mayagil",
+"en": "Mayagil"
+},
+{
+"it": "Mynock 7 Station",
+"en": "Mynock 7 Station"
+},
+{
+"it": "Öetrago",
+"en": "Öetrago"
+},
+{
+"it": "Virmeude",
+"en": "Virmeude"
+},
+{
+"it": "Arli",
+"en": "Arli"
+},
+{
+"it": "Athio",
+"en": "Athio"
+},
+{
+"it": "Besn",
+"en": "Besn"
+},
+{
+"it": "Dunari's Rest",
+"en": "Dunari's Rest"
+},
+{
+"it": "Ihopek",
+"en": "Ihopek"
+},
+{
+"it": "Muntro",
+"en": "Muntro"
+},
+{
+"it": "Narth",
+"en": "Narth"
+},
+{
+"it": "Tolig",
+"en": "Tolig"
+},
+{
+"it": "Vedis",
+"en": "Vedis"
+},
+{
+"it": "Bandomeer",
+"en": "Bandomeer"
+},
+{
+"it": "Cardo Minor",
+"en": "Cardo Minor"
+},
+{
+"it": "Flashpoint",
+"en": "Flashpoint"
+},
+{
+"it": "Gorm",
+"en": "Gorm"
+},
+{
+"it": "Lau",
+"en": "Lau"
+},
+{
+"it": "Marca",
+"en": "Marca"
+},
+{
+"it": "Spellhaus",
+"en": "Spellhaus"
+},
+{
+"it": "Thomquizzar",
+"en": "Thomquizzar"
+},
+{
+"it": "Thorsgild",
+"en": "Thorsgild"
+},
+{
+"it": "Vanquo",
+"en": "Vanquo"
+},
+{
+"it": "Wrodi",
+"en": "Wrodi"
+},
+{
+"it": "Cryon",
+"en": "Cryon"
+},
+{
+"it": "Daranc",
+"en": "Daranc"
+},
+{
+"it": "Demesel",
+"en": "Demesel"
+},
+{
+"it": "Gaalt",
+"en": "Gaalt"
+},
+{
+"it": "Kauron",
+"en": "Kauron"
+},
+{
+"it": "Langhesa",
+"en": "Langhesa"
+},
+{
+"it": "Lusaanda",
+"en": "Lusaanda"
+},
+{
+"it": "Misnor",
+"en": "Misnor"
+},
+{
+"it": "Regalia",
+"en": "Regalia"
+},
+{
+"it": "Simento-Threk",
+"en": "Simento-Threk"
+},
+{
+"it": "Thalassia",
+"en": "Thalassia"
+},
+{
+"it": "Tholian",
+"en": "Tholian"
+},
+{
+"it": "Valfin",
+"en": "Valfin"
+},
+{
+"it": "Zorb",
+"en": "Zorb"
+},
+{
+"it": "Hylanth",
+"en": "Hylanth"
+},
+{
+"it": "Guavian Drift",
+"en": "Guavian Drift"
+},
+{
+"it": "Nebula Forso",
+"en": "Nebula Forso"
+},
+{
+"it": "Ragnar",
+"en": "Ragnar"
+},
+{
+"it": "Sarumo",
+"en": "Sarumo"
+},
+{
+"it": "Rekai",
+"en": "Rekai"
+},
+{
+"it": "Temerancé",
+"en": "Temerancé"
+},
+{
+"it": "Ampliquen",
+"en": "Ampliquen"
+},
+{
+"it": "Antamont",
+"en": "Antamont"
+},
+{
+"it": "Caarimon",
+"en": "Caarimon"
+},
+{
+"it": "Calgon",
+"en": "Calgon"
+},
+{
+"it": "Cybloc",
+"en": "Cybloc"
+},
+{
+"it": "Damonite Yors-B",
+"en": "Damonite Yors-B"
+},
+{
+"it": "Exodo",
+"en": "Exodo"
+},
+{
+"it": "Helix",
+"en": "Helix"
+},
+{
+"it": "Mohsenia",
+"en": "Mohsenia"
+},
+{
+"it": "Nam Chorios",
+"en": "Nam Chorios"
+},
+{
+"it": "Nyemari",
+"en": "Nyemari"
+},
+{
+"it": "Ord Adinorr",
+"en": "Ord Adinorr"
+},
+{
+"it": "Ryvester",
+"en": "Ryvester"
+},
+{
+"it": "Solu",
+"en": "Solu"
+},
+{
+"it": "Till Chorios",
+"en": "Till Chorios"
+},
+{
+"it": "Brachnis Chorios",
+"en": "Brachnis Chorios"
+},
+{
+"it": "Budpock",
+"en": "Budpock"
+},
+{
+"it": "Durren",
+"en": "Durren"
+},
+{
+"it": "King's Galquek",
+"en": "King's Galquek"
+},
+{
+"it": "Meridian",
+"en": "Meridian"
+},
+{
+"it": "Nim Drovis",
+"en": "Nim Drovis"
+},
+{
+"it": "Odos",
+"en": "Odos"
+},
+{
+"it": "Pedducis Chorios",
+"en": "Pedducis Chorios"
+},
+{
+"it": "Sorjus",
+"en": "Sorjus"
+},
+{
+"it": "Spangled Veil Nebula",
+"en": "Spangled Veil Nebula"
+},
+{
+"it": "Bogano",
+"en": "Bogano"
+},
+{
+"it": "Breta Yaga",
+"en": "Breta Yaga"
+},
+{
+"it": "Huru",
+"en": "Huru"
+},
+{
+"it": "I'vorcia Prime",
+"en": "I'vorcia Prime"
+},
+{
+"it": "Ibanjji",
+"en": "Ibanjji"
+},
+{
+"it": "Jentares",
+"en": "Jentares"
+},
+{
+"it": "Kellgar",
+"en": "Kellgar"
+},
+{
+"it": "Lobaoc",
+"en": "Lobaoc"
+},
+{
+"it": "Malicar",
+"en": "Malicar"
+},
+{
+"it": "Maltha Obex",
+"en": "Maltha Obex"
+},
+{
+"it": "Pitrillistia",
+"en": "Pitrillistia"
+},
+{
+"it": "Sartoy",
+"en": "Sartoy"
+},
+{
+"it": "Seltaya Major",
+"en": "Seltaya Major"
+},
+{
+"it": "Sorgal",
+"en": "Sorgal"
+},
+{
+"it": "Tiragga",
+"en": "Tiragga"
+},
+{
+"it": "Adarlon",
+"en": "Adarlon"
+},
+{
+"it": "Corlaasi",
+"en": "Corlaasi"
+},
+{
+"it": "Dorcin",
+"en": "Dorcin"
+},
+{
+"it": "Eliad",
+"en": "Eliad"
+},
+{
+"it": "Hasskyn",
+"en": "Hasskyn"
+},
+{
+"it": "Jillsaaria",
+"en": "Jillsaaria"
+},
+{
+"it": "Karideph",
+"en": "Karideph"
+},
+{
+"it": "Kennerla",
+"en": "Kennerla"
+},
+{
+"it": "Mestra",
+"en": "Mestra"
+},
+{
+"it": "Pergitor",
+"en": "Pergitor"
+},
+{
+"it": "Regellia",
+"en": "Regellia"
+},
+{
+"it": "Teh'Jar",
+"en": "Teh'Jar"
+},
+{
+"it": "Travnin",
+"en": "Travnin"
+},
+{
+"it": "Tyrellia",
+"en": "Tyrellia"
+},
+{
+"it": "Yelsain",
+"en": "Yelsain"
+},
+{
+"it": "Delfii",
+"en": "Delfii"
+},
+{
+"it": "Gesaril",
+"en": "Gesaril"
+},
+{
+"it": "Haven",
+"en": "Haven"
+},
+{
+"it": "Hivebase-1",
+"en": "Hivebase-1"
+},
+{
+"it": "Onadax",
+"en": "Onadax"
+},
+{
+"it": "Pernam Minor",
+"en": "Pernam Minor"
+},
+{
+"it": "Prandril",
+"en": "Prandril"
+},
+{
+"it": "Quockra",
+"en": "Quockra"
+},
+{
+"it": "Shesharile",
+"en": "Shesharile"
+},
+{
+"it": "Altyr",
+"en": "Altyr"
+},
+{
+"it": "Camden",
+"en": "Camden"
+},
+{
+"it": "Desinta",
+"en": "Desinta"
+},
+{
+"it": "Dur Sabon",
+"en": "Dur Sabon"
+},
+{
+"it": "Edusa",
+"en": "Edusa"
+},
+{
+"it": "Miglar",
+"en": "Miglar"
+},
+{
+"it": "Nichen",
+"en": "Nichen"
+},
+{
+"it": "Ootoola",
+"en": "Ootoola"
+},
+{
+"it": "Skaross",
+"en": "Skaross"
+},
+{
+"it": "Tangrene",
+"en": "Tangrene"
+},
+{
+"it": "Thabeska",
+"en": "Thabeska"
+},
+{
+"it": "Valnoos",
+"en": "Valnoos"
+},
+{
+"it": "Vandyne",
+"en": "Vandyne"
+},
+{
+"it": "Almania",
+"en": "Almania"
+},
+{
+"it": "Almanian",
+"en": "Almanian"
+},
+{
+"it": "Choah",
+"en": "Choah"
+},
+{
+"it": "Fangol",
+"en": "Fangol"
+},
+{
+"it": "Fromiria",
+"en": "Fromiria"
+},
+{
+"it": "Iliabath",
+"en": "Iliabath"
+},
+{
+"it": "Kharzet",
+"en": "Kharzet"
+},
+{
+"it": "Lotide",
+"en": "Lotide"
+},
+{
+"it": "Lynos",
+"en": "Lynos"
+},
+{
+"it": "Malkii",
+"en": "Malkii"
+},
+{
+"it": "Pal Goral",
+"en": "Pal Goral"
+},
+{
+"it": "Refrax",
+"en": "Refrax"
+},
+{
+"it": "Shallow March",
+"en": "Shallow March"
+},
+{
+"it": "Simoth",
+"en": "Simoth"
+},
+{
+"it": "Vargos",
+"en": "Vargos"
+},
+{
+"it": "Yutusk",
+"en": "Yutusk"
+},
+{
+"it": "Fislan",
+"en": "Fislan"
+},
+{
+"it": "Ashas Rine",
+"en": "Ashas Rine"
+},
+{
+"it": "Dakot",
+"en": "Dakot"
+},
+{
+"it": "Fluwhaka",
+"en": "Fluwhaka"
+},
+{
+"it": "Kestel",
+"en": "Kestel"
+},
+{
+"it": "Mendenbatt",
+"en": "Mendenbatt"
+},
+{
+"it": "Ranroon",
+"en": "Ranroon"
+},
+{
+"it": "Vestral",
+"en": "Vestral"
+},
+{
+"it": "Yalln",
+"en": "Yalln"
+},
+{
+"it": "Ahakista",
+"en": "Ahakista"
+},
+{
+"it": "Angor",
+"en": "Angor"
+},
+{
+"it": "Artorias",
+"en": "Artorias"
+},
+{
+"it": "Belladoon",
+"en": "Belladoon"
+},
+{
+"it": "Criton's Point",
+"en": "Criton's Point"
+},
+{
+"it": "Dubrillion",
+"en": "Dubrillion"
+},
+{
+"it": "Gabredor",
+"en": "Gabredor"
+},
+{
+"it": "Orowat",
+"en": "Orowat"
+},
+{
+"it": "Carosi",
+"en": "Carosi"
+},
+{
+"it": "Chromovon",
+"en": "Chromovon"
+},
+{
+"it": "Direllia",
+"en": "Direllia"
+},
+{
+"it": "Jendar",
+"en": "Jendar"
+},
+{
+"it": "Kirtania",
+"en": "Kirtania"
+},
+{
+"it": "Ontotho",
+"en": "Ontotho"
+},
+{
+"it": "Otranto",
+"en": "Otranto"
+},
+{
+"it": "Praadost",
+"en": "Praadost"
+},
+{
+"it": "Q'nithian",
+"en": "Q'nithian"
+},
+{
+"it": "Rindia",
+"en": "Rindia"
+},
+{
+"it": "Seikosha",
+"en": "Seikosha"
+},
+{
+"it": "Shi'kar Straits",
+"en": "Shi'kar Straits"
+},
+{
+"it": "Targyon",
+"en": "Targyon"
+},
+{
+"it": "Aar",
+"en": "Aar"
+},
+{
+"it": "Gamerong",
+"en": "Gamerong"
+},
+{
+"it": "Kabieroun",
+"en": "Kabieroun"
+},
+{
+"it": "Mentanar Vosk",
+"en": "Mentanar Vosk"
+},
+{
+"it": "Meserian",
+"en": "Meserian"
+},
+{
+"it": "Nijune",
+"en": "Nijune"
+},
+{
+"it": "Vannan",
+"en": "Vannan"
+},
+{
+"it": "Vrosynri",
+"en": "Vrosynri"
+},
+{
+"it": "Yolthani",
+"en": "Yolthani"
+},
+{
+"it": "Zrak",
+"en": "Zrak"
+},
+{
+"it": "Dalos",
+"en": "Dalos"
+},
+{
+"it": "Emmer",
+"en": "Emmer"
+},
+{
+"it": "Gallshebbis Prime",
+"en": "Gallshebbis Prime"
+},
+{
+"it": "Helikoprion",
+"en": "Helikoprion"
+},
+{
+"it": "Karkaris",
+"en": "Karkaris"
+},
+{
+"it": "Makem Te",
+"en": "Makem Te"
+},
+{
+"it": "Minntaa",
+"en": "Minntaa"
+},
+{
+"it": "Nam Priax",
+"en": "Nam Priax"
+},
+{
+"it": "Ord Bueri",
+"en": "Ord Bueri"
+},
+{
+"it": "Quermia",
+"en": "Quermia"
+},
+{
+"it": "Reaper's World",
+"en": "Reaper's World"
+},
+{
+"it": "Toola",
+"en": "Toola"
+},
+{
+"it": "Zandrax",
+"en": "Zandrax"
+},
+{
+"it": "Balanor",
+"en": "Balanor"
+},
+{
+"it": "Delderaan",
+"en": "Delderaan"
+},
+{
+"it": "Er'Kit",
+"en": "Er'Kit"
+},
+{
+"it": "Lahn",
+"en": "Lahn"
+},
+{
+"it": "Mako-Ta",
+"en": "Mako-Ta"
+},
+{
+"it": "Movris",
+"en": "Movris"
+},
+{
+"it": "Noonar",
+"en": "Noonar"
+},
+{
+"it": "Odryn",
+"en": "Odryn"
+},
+{
+"it": "Ord Sigatt",
+"en": "Ord Sigatt"
+},
+{
+"it": "Revery",
+"en": "Revery"
+},
+{
+"it": "Rial Kroon",
+"en": "Rial Kroon"
+},
+{
+"it": "Sintheti",
+"en": "Sintheti"
+},
+{
+"it": "Storinal",
+"en": "Storinal"
+},
+{
+"it": "Takobo",
+"en": "Takobo"
+},
+{
+"it": "Tikath",
+"en": "Tikath"
+},
+{
+"it": "Baskarn",
+"en": "Baskarn"
+},
+{
+"it": "Gobindi",
+"en": "Gobindi"
+},
+{
+"it": "Kaloom",
+"en": "Kaloom"
+},
+{
+"it": "Rol",
+"en": "Rol"
+},
+{
+"it": "Salobea",
+"en": "Salobea"
+},
+{
+"it": "Zongorlu",
+"en": "Zongorlu"
+},
+{
+"it": "Ceriun",
+"en": "Ceriun"
+},
+{
+"it": "Divac",
+"en": "Divac"
+},
+{
+"it": "Gala",
+"en": "Gala"
+},
+{
+"it": "Lucazec",
+"en": "Lucazec"
+},
+{
+"it": "Mandellia",
+"en": "Mandellia"
+},
+{
+"it": "Mazuma",
+"en": "Mazuma"
+},
+{
+"it": "Noryath",
+"en": "Noryath"
+},
+{
+"it": "Paklan",
+"en": "Paklan"
+},
+{
+"it": "Quell",
+"en": "Quell"
+},
+{
+"it": "Resh 9376",
+"en": "Resh 9376"
+},
+{
+"it": "Stygeon",
+"en": "Stygeon"
+},
+{
+"it": "Taw Provode",
+"en": "Taw Provode"
+},
+{
+"it": "Trivar",
+"en": "Trivar"
+},
+{
+"it": "Vandos",
+"en": "Vandos"
+},
+{
+"it": "Vjun",
+"en": "Vjun"
+},
+{
+"it": "Gormen",
+"en": "Gormen"
+},
+{
+"it": "Bescane",
+"en": "Bescane"
+},
+{
+"it": "Dolis",
+"en": "Dolis"
+},
+{
+"it": "Fegorosk",
+"en": "Fegorosk"
+},
+{
+"it": "Jaemus",
+"en": "Jaemus"
+},
+{
+"it": "Karavis",
+"en": "Karavis"
+},
+{
+"it": "Mulvar",
+"en": "Mulvar"
+},
+{
+"it": "Muunilinst",
+"en": "Muunilinst"
+},
+{
+"it": "Quanton",
+"en": "Quanton"
+},
+{
+"it": "The Twins",
+"en": "The Twins"
+},
+{
+"it": "Varvrona",
+"en": "Varvrona"
+},
+{
+"it": "Chandel",
+"en": "Chandel"
+},
+{
+"it": "Daro",
+"en": "Daro"
+},
+{
+"it": "Epikonia",
+"en": "Epikonia"
+},
+{
+"it": "Firrhana",
+"en": "Firrhana"
+},
+{
+"it": "Jebble",
+"en": "Jebble"
+},
+{
+"it": "Jondora",
+"en": "Jondora"
+},
+{
+"it": "Loletia",
+"en": "Loletia"
+},
+{
+"it": "Otor's Hub",
+"en": "Otor's Hub"
+},
+{
+"it": "Sennoa",
+"en": "Sennoa"
+},
+{
+"it": "Talu",
+"en": "Talu"
+},
+{
+"it": "Vur",
+"en": "Vur"
+},
+{
+"it": "Wayland",
+"en": "Wayland"
+},
+{
+"it": "Xartun",
+"en": "Xartun"
+},
+{
+"it": "Bretta",
+"en": "Bretta"
+},
+{
+"it": "Calladus",
+"en": "Calladus"
+},
+{
+"it": "Cardellia",
+"en": "Cardellia"
+},
+{
+"it": "Denova",
+"en": "Denova"
+},
+{
+"it": "Ferros",
+"en": "Ferros"
+},
+{
+"it": "Hebekrr",
+"en": "Hebekrr"
+},
+{
+"it": "Kirkeide Station",
+"en": "Kirkeide Station"
+},
+{
+"it": "Liskan",
+"en": "Liskan"
+},
+{
+"it": "Okyaab",
+"en": "Okyaab"
+},
+{
+"it": "Pallaxides",
+"en": "Pallaxides"
+},
+{
+"it": "Port Lennax",
+"en": "Port Lennax"
+},
+{
+"it": "Surdapan Station",
+"en": "Surdapan Station"
+},
+{
+"it": "Suurja",
+"en": "Suurja"
+},
+{
+"it": "Tarnith",
+"en": "Tarnith"
+},
+{
+"it": "Ord Fanthal",
+"en": "Ord Fanthal"
+},
+{
+"it": "Aakaash",
+"en": "Aakaash"
+},
+{
+"it": "Akuria",
+"en": "Akuria"
+},
+{
+"it": "Harrod's Planet",
+"en": "Harrod's Planet"
+},
+{
+"it": "Ketaris",
+"en": "Ketaris"
+},
+{
+"it": "Oplovis",
+"en": "Oplovis"
+},
+{
+"it": "Sronk",
+"en": "Sronk"
+},
+{
+"it": "Vosteltig",
+"en": "Vosteltig"
+},
+{
+"it": "Yuvern",
+"en": "Yuvern"
+},
+{
+"it": "Azura",
+"en": "Azura"
+},
+{
+"it": "Cardovyte",
+"en": "Cardovyte"
+},
+{
+"it": "Gaddria",
+"en": "Gaddria"
+},
+{
+"it": "Gandan",
+"en": "Gandan"
+},
+{
+"it": "Moraga",
+"en": "Moraga"
+},
+{
+"it": "Noaxson",
+"en": "Noaxson"
+},
+{
+"it": "Oricho",
+"en": "Oricho"
+},
+{
+"it": "Pas'sic",
+"en": "Pas'sic"
+},
+{
+"it": "Pleida",
+"en": "Pleida"
+},
+{
+"it": "Polus",
+"en": "Polus"
+},
+{
+"it": "Pressylla",
+"en": "Pressylla"
+},
+{
+"it": "Sirdar",
+"en": "Sirdar"
+},
+{
+"it": "Spazioporto Borgo",
+"en": "Starport Borgo"
+},
+{
+"it": "Tastiged",
+"en": "Tastiged"
+},
+{
+"it": "Veronia",
+"en": "Veronia"
+},
+{
+"it": "Cowl Crucible",
+"en": "Cowl Crucible"
+},
+{
+"it": "Bunduki",
+"en": "Bunduki"
+},
+{
+"it": "Fornow",
+"en": "Fornow"
+},
+{
+"it": "Mokivj",
+"en": "Mokivj"
+},
+{
+"it": "Ovanis",
+"en": "Ovanis"
+},
+{
+"it": "Panatha",
+"en": "Panatha"
+},
+{
+"it": "Plood",
+"en": "Plood"
+},
+{
+"it": "Ravaath",
+"en": "Ravaath"
+},
+{
+"it": "Sorimow",
+"en": "Sorimow"
+},
+{
+"it": "Yakorki",
+"en": "Yakorki"
+},
+{
+"it": "Crseih",
+"en": "Crseih"
+},
+{
+"it": "Cujicor",
+"en": "Cujicor"
+},
+{
+"it": "Daltarra",
+"en": "Daltarra"
+},
+{
+"it": "Florn",
+"en": "Florn"
+},
+{
+"it": "Munto Codru",
+"en": "Munto Codru"
+},
+{
+"it": "Pakuuni",
+"en": "Pakuuni"
+},
+{
+"it": "Refnar",
+"en": "Refnar"
+},
+{
+"it": "Reginard",
+"en": "Reginard"
+},
+{
+"it": "Shaylin",
+"en": "Shaylin"
+},
+{
+"it": "Syruss",
+"en": "Syruss"
+},
+{
+"it": "Telaris",
+"en": "Telaris"
+},
+{
+"it": "Ton-Falk",
+"en": "Ton-Falk"
+},
+{
+"it": "Turkana",
+"en": "Turkana"
+},
+{
+"it": "Vaenrood",
+"en": "Vaenrood"
+},
+{
+"it": "Aris Minor",
+"en": "Aris Minor"
+},
+{
+"it": "Fobaris",
+"en": "Fobaris"
+},
+{
+"it": "Gosho",
+"en": "Gosho"
+},
+{
+"it": "Hintis",
+"en": "Hintis"
+},
+{
+"it": "Kallistas",
+"en": "Kallistas"
+},
+{
+"it": "Parmel",
+"en": "Parmel"
+},
+{
+"it": "Revkinn",
+"en": "Revkinn"
+},
+{
+"it": "Shumari",
+"en": "Shumari"
+},
+{
+"it": "Tassahondee Station",
+"en": "Tassahondee Station"
+},
+{
+"it": "Turak",
+"en": "Turak"
+},
+{
+"it": "Turcan",
+"en": "Turcan"
+},
+{
+"it": "Vohai",
+"en": "Vohai"
+},
+{
+"it": "Ealor",
+"en": "Ealor"
+},
+{
+"it": "Laramus",
+"en": "Laramus"
+},
+{
+"it": "Nixus",
+"en": "Nixus"
+},
+{
+"it": "Parmic",
+"en": "Parmic"
+},
+{
+"it": "Shownar",
+"en": "Shownar"
+},
+{
+"it": "Spice Terminus",
+"en": "Spice Terminus"
+},
+{
+"it": "Tralgaria",
+"en": "Tralgaria"
+},
+{
+"it": "Vinzen Neela",
+"en": "Vinzen Neela"
+},
+{
+"it": "Dryorkeen Cluster",
+"en": "Dryorkeen Cluster"
+},
+{
+"it": "Daslkehnt",
+"en": "Daslkehnt"
+},
+{
+"it": "Draay",
+"en": "Draay"
+},
+{
+"it": "Kasiol",
+"en": "Kasiol"
+},
+{
+"it": "Kinun Depot",
+"en": "Kinun Depot"
+},
+{
+"it": "Lessuris",
+"en": "Lessuris"
+},
+{
+"it": "Pagodon",
+"en": "Pagodon"
+},
+{
+"it": "Pelgrin",
+"en": "Pelgrin"
+},
+{
+"it": "Perilious",
+"en": "Perilious"
+},
+{
+"it": "Port Yonder",
+"en": "Port Yonder"
+},
+{
+"it": "Rordak",
+"en": "Rordak"
+},
+{
+"it": "Sakuub",
+"en": "Sakuub"
+},
+{
+"it": "Brodo Asogi",
+"en": "Brodo Asogi"
+},
+{
+"it": "Cantras Gola",
+"en": "Cantras Gola"
+},
+{
+"it": "G'haris",
+"en": "G'haris"
+},
+{
+"it": "Gandrossi",
+"en": "Gandrossi"
+},
+{
+"it": "New Parsh",
+"en": "New Parsh"
+},
+{
+"it": "Ottinger",
+"en": "Ottinger"
+},
+{
+"it": "Parshoone",
+"en": "Parshoone"
+},
+{
+"it": "Son-tuul",
+"en": "Son-tuul"
+},
+{
+"it": "Valc",
+"en": "Valc"
+},
+{
+"it": "Daronak",
+"en": "Daronak"
+},
+{
+"it": "Elkkasinn",
+"en": "Elkkasinn"
+},
+{
+"it": "Handooine",
+"en": "Handooine"
+},
+{
+"it": "Harda",
+"en": "Harda"
+},
+{
+"it": "Hologram Fun World",
+"en": "Hologram Fun World"
+},
+{
+"it": "Khoan",
+"en": "Khoan"
+},
+{
+"it": "Klonoid",
+"en": "Klonoid"
+},
+{
+"it": "Maccent",
+"en": "Maccent"
+},
+{
+"it": "Naraka",
+"en": "Naraka"
+},
+{
+"it": "Nightsend",
+"en": "Nightsend"
+},
+{
+"it": "Nyasko",
+"en": "Nyasko"
+},
+{
+"it": "Colunda",
+"en": "Colunda"
+},
+{
+"it": "Po'yin",
+"en": "Po'yin"
+},
+{
+"it": "Tessen",
+"en": "Tessen"
+},
+{
+"it": "Alliga",
+"en": "Alliga"
+},
+{
+"it": "Ayoh",
+"en": "Ayoh"
+},
+{
+"it": "Colunda Prime",
+"en": "Colunda Prime"
+},
+{
+"it": "Naldar",
+"en": "Naldar"
+},
+{
+"it": "Orixon Nebula",
+"en": "Orixon Nebula"
+},
+{
+"it": "The Sundered Veil",
+"en": "The Sundered Veil"
+},
+{
+"it": "Talvaria",
+"en": "Talvaria"
+},
+{
+"it": "Thrad",
+"en": "Thrad"
+},
+{
+"it": "Thumbsnapper's Bridge",
+"en": "Thumbsnapper's Bridge"
+},
+{
+"it": "Trasemene",
+"en": "Trasemene"
+},
+{
+"it": "Vunakia",
+"en": "Vunakia"
+},
+{
+"it": "Zabian",
+"en": "Zabian"
+},
+{
+"it": "Bridin Anchorage",
+"en": "Bridin Anchorage"
+},
+{
+"it": "Carrandar Secundus",
+"en": "Carrandar Secundus"
+},
+{
+"it": "Hyrol Preen Beta",
+"en": "Hyrol Preen Beta"
+},
+{
+"it": "Jermac",
+"en": "Jermac"
+},
+{
+"it": "Octero",
+"en": "Octero"
+},
+{
+"it": "Reuss",
+"en": "Reuss"
+},
+{
+"it": "Bampa'k",
+"en": "Bampa'k"
+},
+{
+"it": "Borosk",
+"en": "Borosk"
+},
+{
+"it": "Carlac",
+"en": "Carlac"
+},
+{
+"it": "Comra",
+"en": "Comra"
+},
+{
+"it": "Drompani",
+"en": "Drompani"
+},
+{
+"it": "Hadros",
+"en": "Hadros"
+},
+{
+"it": "Khonji",
+"en": "Khonji"
+},
+{
+"it": "Marquarra",
+"en": "Marquarra"
+},
+{
+"it": "Ompersan",
+"en": "Ompersan"
+},
+{
+"it": "Ord Mynock",
+"en": "Ord Mynock"
+},
+{
+"it": "Otomok",
+"en": "Otomok"
+},
+{
+"it": "Prefsbelt",
+"en": "Prefsbelt"
+},
+{
+"it": "Yan Korelda",
+"en": "Yan Korelda"
+},
+{
+"it": "Bid'jerma",
+"en": "Bid'jerma"
+},
+{
+"it": "Brunet",
+"en": "Brunet"
+},
+{
+"it": "Nosken",
+"en": "Nosken"
+},
+{
+"it": "Kitaros Nebula",
+"en": "Kitaros Nebula"
+},
+{
+"it": "Yorgraxx",
+"en": "Yorgraxx"
+},
+{
+"it": "Ywllandr",
+"en": "Ywllandr"
+},
+{
+"it": "Domgrin",
+"en": "Domgrin"
+},
+{
+"it": "Kareas",
+"en": "Kareas"
+},
+{
+"it": "Magaveene",
+"en": "Magaveene"
+},
+{
+"it": "Sparth",
+"en": "Sparth"
+},
+{
+"it": "Abafar",
+"en": "Abafar"
+},
+{
+"it": "Amorris",
+"en": "Amorris"
+},
+{
+"it": "At Attin",
+"en": "At Attin"
+},
+{
+"it": "Cathar",
+"en": "Cathar"
+},
+{
+"it": "Dathomir",
+"en": "Dathomir"
+},
+{
+"it": "Fere",
+"en": "Fere"
+},
+{
+"it": "Halmad",
+"en": "Halmad"
+},
+{
+"it": "Pil Diller",
+"en": "Pil Diller"
+},
+{
+"it": "Quelii",
+"en": "Quelii"
+},
+{
+"it": "Romik",
+"en": "Romik"
+},
+{
+"it": "Selaggis",
+"en": "Selaggis"
+},
+{
+"it": "Vahaba",
+"en": "Vahaba"
+},
+{
+"it": "Varn",
+"en": "Varn"
+},
+{
+"it": "Vinsoth",
+"en": "Vinsoth"
+},
+{
+"it": "Cedre",
+"en": "Cedre"
+},
+{
+"it": "Corstris",
+"en": "Corstris"
+},
+{
+"it": "Drackmar",
+"en": "Drackmar"
+},
+{
+"it": "Morseer",
+"en": "Morseer"
+},
+{
+"it": "Orimanther",
+"en": "Orimanther"
+},
+{
+"it": "Ova",
+"en": "Ova"
+},
+{
+"it": "Paecia",
+"en": "Paecia"
+},
+{
+"it": "Praven Prime",
+"en": "Praven Prime"
+},
+{
+"it": "Wol Cabassh",
+"en": "Wol Cabassh"
+},
+{
+"it": "Baes Logia",
+"en": "Baes Logia"
+},
+{
+"it": "Berullia",
+"en": "Berullia"
+},
+{
+"it": "Eirrauus",
+"en": "Eirrauus"
+},
+{
+"it": "Elshandruu Pica",
+"en": "Elshandruu Pica"
+},
+{
+"it": "Eva-T",
+"en": "Eva-T"
+},
+{
+"it": "Godo",
+"en": "Godo"
+},
+{
+"it": "Quence",
+"en": "Quence"
+},
+{
+"it": "Ribento",
+"en": "Ribento"
+},
+{
+"it": "Shogun",
+"en": "Shogun"
+},
+{
+"it": "Suarbi",
+"en": "Suarbi"
+},
+{
+"it": "Suhuurmin",
+"en": "Suhuurmin"
+},
+{
+"it": "Tresidiss",
+"en": "Tresidiss"
+},
+{
+"it": "Twon Ketee",
+"en": "Twon Ketee"
+},
+{
+"it": "Xiunsrus",
+"en": "Xiunsrus"
+},
+{
+"it": "Yityl",
+"en": "Yityl"
+},
+{
+"it": "The Spur",
+"en": "The Spur"
+},
+{
+"it": "Arvina",
+"en": "Arvina"
+},
+{
+"it": "Beznaz",
+"en": "Beznaz"
+},
+{
+"it": "Diophos",
+"en": "Diophos"
+},
+{
+"it": "Dorande",
+"en": "Dorande"
+},
+{
+"it": "Epsom",
+"en": "Epsom"
+},
+{
+"it": "Inat Prime",
+"en": "Inat Prime"
+},
+{
+"it": "Lyran",
+"en": "Lyran"
+},
+{
+"it": "Quiberon",
+"en": "Quiberon"
+},
+{
+"it": "R-Duba",
+"en": "R-Duba"
+},
+{
+"it": "Rothana",
+"en": "Rothana"
+},
+{
+"it": "Xu'hu",
+"en": "Xu'hu"
+},
+{
+"it": "Alurion",
+"en": "Alurion"
+},
+{
+"it": "Anx Minor",
+"en": "Anx Minor"
+},
+{
+"it": "Awalia",
+"en": "Awalia"
+},
+{
+"it": "Gravlex Med",
+"en": "Gravlex Med"
+},
+{
+"it": "Kesmere",
+"en": "Kesmere"
+},
+{
+"it": "Kesmere Minor",
+"en": "Kesmere Minor"
+},
+{
+"it": "Lah'mu",
+"en": "Lah'mu"
+},
+{
+"it": "Neka",
+"en": "Neka"
+},
+{
+"it": "Shusugaunt",
+"en": "Shusugaunt"
+},
+{
+"it": "Sinsang",
+"en": "Sinsang"
+},
+{
+"it": "Tertiary Kesmere",
+"en": "Tertiary Kesmere"
+},
+{
+"it": "Verig",
+"en": "Verig"
+},
+{
+"it": "Amloch",
+"en": "Amloch"
+},
+{
+"it": "Chespea",
+"en": "Chespea"
+},
+{
+"it": "Berenge",
+"en": "Berenge"
+},
+{
+"it": "Dahvil",
+"en": "Dahvil"
+},
+{
+"it": "Gastrula",
+"en": "Gastrula"
+},
+{
+"it": "Karra",
+"en": "Karra"
+},
+{
+"it": "Leoxo",
+"en": "Leoxo"
+},
+{
+"it": "Lissam",
+"en": "Lissam"
+},
+{
+"it": "Najarka",
+"en": "Najarka"
+},
+{
+"it": "Narg",
+"en": "Narg"
+},
+{
+"it": "Nova Garon",
+"en": "Nova Garon"
+},
+{
+"it": "Salteract",
+"en": "Salteract"
+},
+{
+"it": "Shimmer",
+"en": "Shimmer"
+},
+{
+"it": "Solem",
+"en": "Solem"
+},
+{
+"it": "Targusian",
+"en": "Targusian"
+},
+{
+"it": "Verdi",
+"en": "Verdi"
+},
+{
+"it": "Abrihom",
+"en": "Abrihom"
+},
+{
+"it": "Bancar",
+"en": "Bancar"
+},
+{
+"it": "Laim",
+"en": "Laim"
+},
+{
+"it": "Lurr",
+"en": "Lurr"
+},
+{
+"it": "Pako Ramoon",
+"en": "Pako Ramoon"
+},
+{
+"it": "Aq Vetina",
+"en": "Aq Vetina"
+},
+{
+"it": "Gurrisalia",
+"en": "Gurrisalia"
+},
+{
+"it": "Hrel",
+"en": "Hrel"
+},
+{
+"it": "Morturia",
+"en": "Morturia"
+},
+{
+"it": "Noola",
+"en": "Noola"
+},
+{
+"it": "Ord Biniir",
+"en": "Ord Biniir"
+},
+{
+"it": "Ord Trasi",
+"en": "Ord Trasi"
+},
+{
+"it": "Rango Tan",
+"en": "Rango Tan"
+},
+{
+"it": "Rhuvia",
+"en": "Rhuvia"
+},
+{
+"it": "Sestooine",
+"en": "Sestooine"
+},
+{
+"it": "Ushmin",
+"en": "Ushmin"
+},
+{
+"it": "Vykos",
+"en": "Vykos"
+},
+{
+"it": "Maelstrom Nebula",
+"en": "Maelstrom Nebula"
+},
+{
+"it": "Hero Twins",
+"en": "Hero Twins"
+},
+{
+"it": "Althir",
+"en": "Althir"
+},
+{
+"it": "Atraken",
+"en": "Atraken"
+},
+{
+"it": "Bevin",
+"en": "Bevin"
+},
+{
+"it": "Carpastor",
+"en": "Carpastor"
+},
+{
+"it": "Chirrion",
+"en": "Chirrion"
+},
+{
+"it": "Epidimi",
+"en": "Epidimi"
+},
+{
+"it": "Fara's Belt",
+"en": "Fara's Belt"
+},
+{
+"it": "Indu San",
+"en": "Indu San"
+},
+{
+"it": "Jiruus",
+"en": "Jiruus"
+},
+{
+"it": "Joran Station",
+"en": "Joran Station"
+},
+{
+"it": "Llewebum",
+"en": "Llewebum"
+},
+{
+"it": "Maridun",
+"en": "Maridun"
+},
+{
+"it": "Nadhe",
+"en": "Nadhe"
+},
+{
+"it": "Quila",
+"en": "Quila"
+},
+{
+"it": "Yalbec Prime",
+"en": "Yalbec Prime"
+},
+{
+"it": "Fenion",
+"en": "Fenion"
+},
+{
+"it": "Oridol Cluster",
+"en": "Oridol Cluster"
+},
+{
+"it": "Lobaq Station",
+"en": "Lobaq Station"
+},
+{
+"it": "Pinurquia",
+"en": "Pinurquia"
+},
+{
+"it": "Pouffra",
+"en": "Pouffra"
+},
+{
+"it": "Bororn",
+"en": "Bororn"
+},
+{
+"it": "Chortose",
+"en": "Chortose"
+},
+{
+"it": "Corva Yag",
+"en": "Corva Yag"
+},
+{
+"it": "Cotellier",
+"en": "Cotellier"
+},
+{
+"it": "Delemede",
+"en": "Delemede"
+},
+{
+"it": "Iakar",
+"en": "Iakar"
+},
+{
+"it": "Ingae",
+"en": "Ingae"
+},
+{
+"it": "Laria",
+"en": "Laria"
+},
+{
+"it": "Ma'ar Shaddam",
+"en": "Ma'ar Shaddam"
+},
+{
+"it": "Monnoc",
+"en": "Monnoc"
+},
+{
+"it": "Nalrith",
+"en": "Nalrith"
+},
+{
+"it": "Rindoon",
+"en": "Rindoon"
+},
+{
+"it": "Spindrift",
+"en": "Spindrift"
+},
+{
+"it": "Sunshi",
+"en": "Sunshi"
+},
+{
+"it": "Valo",
+"en": "Valo"
+},
+{
+"it": "Lanjer",
+"en": "Lanjer"
+},
+{
+"it": "Norsid",
+"en": "Norsid"
+},
+{
+"it": "Sloogaria",
+"en": "Sloogaria"
+},
+{
+"it": "Rseik",
+"en": "Rseik"
+},
+{
+"it": "Taroon",
+"en": "Taroon"
+},
+{
+"it": "Tyne Albamon",
+"en": "Tyne Albamon"
+},
+{
+"it": "Vanaria",
+"en": "Vanaria"
+},
+{
+"it": "Vestar",
+"en": "Vestar"
+},
+{
+"it": "Anto's Star",
+"en": "Anto's Star"
+},
+{
+"it": "Cantros",
+"en": "Cantros"
+},
+{
+"it": "Chandar's Folly",
+"en": "Chandar's Folly"
+},
+{
+"it": "Dannamore",
+"en": "Dannamore"
+},
+{
+"it": "Drup's Star",
+"en": "Drup's Star"
+},
+{
+"it": "Faldos",
+"en": "Faldos"
+},
+{
+"it": "Kondoraan",
+"en": "Kondoraan"
+},
+{
+"it": "Loreth",
+"en": "Loreth"
+},
+{
+"it": "Relkass",
+"en": "Relkass"
+},
+{
+"it": "Saijo",
+"en": "Saijo"
+},
+{
+"it": "Spee",
+"en": "Spee"
+},
+{
+"it": "Bantoo",
+"en": "Bantoo"
+},
+{
+"it": "Bentora",
+"en": "Bentora"
+},
+{
+"it": "Daedus",
+"en": "Daedus"
+},
+{
+"it": "Nedij",
+"en": "Nedij"
+},
+{
+"it": "Sabrixin",
+"en": "Sabrixin"
+},
+{
+"it": "Aquilaris",
+"en": "Aquilaris"
+},
+{
+"it": "Baarstal",
+"en": "Baarstal"
+},
+{
+"it": "Banas",
+"en": "Banas"
+},
+{
+"it": "Beheboth",
+"en": "Beheboth"
+},
+{
+"it": "Belial",
+"en": "Belial"
+},
+{
+"it": "Ileenium",
+"en": "Ileenium"
+},
+{
+"it": "De'etta",
+"en": "De'etta"
+},
+{
+"it": "Dol'har Hyde",
+"en": "Dol'har Hyde"
+},
+{
+"it": "Golrath",
+"en": "Golrath"
+},
+{
+"it": "Loratus",
+"en": "Loratus"
+},
+{
+"it": "Rugosa",
+"en": "Rugosa"
+},
+{
+"it": "Sanbra",
+"en": "Sanbra"
+},
+{
+"it": "Yuga",
+"en": "Yuga"
+},
+{
+"it": "Ebiwaan",
+"en": "Ebiwaan"
+},
+{
+"it": "Idaflor",
+"en": "Idaflor"
+},
+{
+"it": "Pandori",
+"en": "Pandori"
+},
+{
+"it": "Parein",
+"en": "Parein"
+},
+{
+"it": "Seylott",
+"en": "Seylott"
+},
+{
+"it": "Y'Trella",
+"en": "Y'Trella"
+},
+{
+"it": "Apatros",
+"en": "Apatros"
+},
+{
+"it": "Caliban",
+"en": "Caliban"
+},
+{
+"it": "Chenley Prime",
+"en": "Chenley Prime"
+},
+{
+"it": "Christoph",
+"en": "Christoph"
+},
+{
+"it": "Christophsis",
+"en": "Christophsis"
+},
+{
+"it": "Fordon",
+"en": "Fordon"
+},
+{
+"it": "Hetzal",
+"en": "Hetzal"
+},
+{
+"it": "Nelvaan",
+"en": "Nelvaan"
+},
+{
+"it": "Orvax",
+"en": "Orvax"
+},
+{
+"it": "Redcap",
+"en": "Redcap"
+},
+{
+"it": "Tyrius",
+"en": "Tyrius"
+},
+{
+"it": "Ruhe",
+"en": "Ruhe"
+},
+{
+"it": "Savareen",
+"en": "Savareen"
+},
+{
+"it": "Tythe",
+"en": "Tythe"
+},
+{
+"it": "Yerbana",
+"en": "Yerbana"
+},
+{
+"it": "Zaadja",
+"en": "Zaadja"
+},
+{
+"it": "Gellefon",
+"en": "Gellefon"
+},
+{
+"it": "Barkhesh",
+"en": "Barkhesh"
+},
+{
+"it": "Bendii",
+"en": "Bendii"
+},
+{
+"it": "Calior",
+"en": "Calior"
+},
+{
+"it": "Crothy",
+"en": "Crothy"
+},
+{
+"it": "Doxxen",
+"en": "Doxxen"
+},
+{
+"it": "Fanha",
+"en": "Fanha"
+},
+{
+"it": "Gal Milnor",
+"en": "Gal Milnor"
+},
+{
+"it": "Kellux",
+"en": "Kellux"
+},
+{
+"it": "Manpha",
+"en": "Manpha"
+},
+{
+"it": "Olabria",
+"en": "Olabria"
+},
+{
+"it": "Seitia Prime",
+"en": "Seitia Prime"
+},
+{
+"it": "Sil'Lume",
+"en": "Sil'Lume"
+},
+{
+"it": "Tharnaka",
+"en": "Tharnaka"
+},
+{
+"it": "Tol Ado",
+"en": "Tol Ado"
+},
+{
+"it": "Ishram Nebula",
+"en": "Ishram Nebula"
+},
+{
+"it": "Bavana",
+"en": "Bavana"
+},
+{
+"it": "Draflago",
+"en": "Draflago"
+},
+{
+"it": "Drayberia",
+"en": "Drayberia"
+},
+{
+"it": "Elom",
+"en": "Elom"
+},
+{
+"it": "Ermi",
+"en": "Ermi"
+},
+{
+"it": "Florrum",
+"en": "Florrum"
+},
+{
+"it": "Kazarak",
+"en": "Kazarak"
+},
+{
+"it": "Mahrusha",
+"en": "Mahrusha"
+},
+{
+"it": "Lamus",
+"en": "Lamus"
+},
+{
+"it": "Nightside",
+"en": "Nightside"
+},
+{
+"it": "Qalydon",
+"en": "Qalydon"
+},
+{
+"it": "Sembla",
+"en": "Sembla"
+},
+{
+"it": "Sondarr",
+"en": "Sondarr"
+},
+{
+"it": "Syngia",
+"en": "Syngia"
+},
+{
+"it": "Tervissis",
+"en": "Tervissis"
+},
+{
+"it": "Vanqor",
+"en": "Vanqor"
+},
+{
+"it": "Therezar",
+"en": "Therezar"
+},
+{
+"it": "Arorua",
+"en": "Arorua"
+},
+{
+"it": "Brachi",
+"en": "Brachi"
+},
+{
+"it": "Curreck",
+"en": "Curreck"
+},
+{
+"it": "Kejim",
+"en": "Kejim"
+},
+{
+"it": "Ord Dalet",
+"en": "Ord Dalet"
+},
+{
+"it": "Tandgor",
+"en": "Tandgor"
+},
+{
+"it": "Ord Torrenze",
+"en": "Ord Torrenze"
+},
+{
+"it": "Adras",
+"en": "Adras"
+},
+{
+"it": "Averam",
+"en": "Averam"
+},
+{
+"it": "Belloria",
+"en": "Belloria"
+},
+{
+"it": "Brintooin",
+"en": "Brintooin"
+},
+{
+"it": "Delmaas",
+"en": "Delmaas"
+},
+{
+"it": "Dzass",
+"en": "Dzass"
+},
+{
+"it": "Eczar",
+"en": "Eczar"
+},
+{
+"it": "Eriadu",
+"en": "Eriadu"
+},
+{
+"it": "Parwa",
+"en": "Parwa"
+},
+{
+"it": "Pyolli",
+"en": "Pyolli"
+},
+{
+"it": "Seswenna",
+"en": "Seswenna"
+},
+{
+"it": "Someilk",
+"en": "Someilk"
+},
+{
+"it": "Spuma",
+"en": "Spuma"
+},
+{
+"it": "Todouhar",
+"en": "Todouhar"
+},
+{
+"it": "Uvena",
+"en": "Uvena"
+},
+{
+"it": "Agomar",
+"en": "Agomar"
+},
+{
+"it": "Astenban",
+"en": "Astenban"
+},
+{
+"it": "Chelleya",
+"en": "Chelleya"
+},
+{
+"it": "Dendada",
+"en": "Dendada"
+},
+{
+"it": "Lucrusia",
+"en": "Lucrusia"
+},
+{
+"it": "Luptoom",
+"en": "Luptoom"
+},
+{
+"it": "Mirnic",
+"en": "Mirnic"
+},
+{
+"it": "Moshaw",
+"en": "Moshaw"
+},
+{
+"it": "Orryxia",
+"en": "Orryxia"
+},
+{
+"it": "Patriim",
+"en": "Patriim"
+},
+{
+"it": "Phelarion",
+"en": "Phelarion"
+},
+{
+"it": "Reventine",
+"en": "Reventine"
+},
+{
+"it": "Arvala",
+"en": "Arvala"
+},
+{
+"it": "Dozoisia",
+"en": "Dozoisia"
+},
+{
+"it": "Greater Marianas",
+"en": "Greater Marianas"
+},
+{
+"it": "Heva",
+"en": "Heva"
+},
+{
+"it": "Kowak",
+"en": "Kowak"
+},
+{
+"it": "Sevetta",
+"en": "Sevetta"
+},
+{
+"it": "Vint",
+"en": "Vint"
+},
+{
+"it": "Woldona",
+"en": "Woldona"
+},
+{
+"it": "Baummu",
+"en": "Baummu"
+},
+{
+"it": "Benwabula",
+"en": "Benwabula"
+},
+{
+"it": "Yost",
+"en": "Yost"
+},
+{
+"it": "Berzite",
+"en": "Berzite"
+},
+{
+"it": "Danos",
+"en": "Danos"
+},
+{
+"it": "Eufornis Minor",
+"en": "Eufornis Minor"
+},
+{
+"it": "Fekunda",
+"en": "Fekunda"
+},
+{
+"it": "Gand",
+"en": "Gand"
+},
+{
+"it": "Karoon",
+"en": "Karoon"
+},
+{
+"it": "Krozurbia",
+"en": "Krozurbia"
+},
+{
+"it": "Maldra",
+"en": "Maldra"
+},
+{
+"it": "Skeebo",
+"en": "Skeebo"
+},
+{
+"it": "Solubria",
+"en": "Solubria"
+},
+{
+"it": "Tais Brabbo",
+"en": "Tais Brabbo"
+},
+{
+"it": "Lucrenn",
+"en": "Lucrenn"
+},
+{
+"it": "Moraysi",
+"en": "Moraysi"
+},
+{
+"it": "Moraysian",
+"en": "Moraysian"
+},
+{
+"it": "Skine",
+"en": "Skine"
+},
+{
+"it": "Skynara",
+"en": "Skynara"
+},
+{
+"it": "Wodenstam",
+"en": "Wodenstam"
+},
+{
+"it": "Agora",
+"en": "Agora"
+},
+{
+"it": "Bpfassh",
+"en": "Bpfassh"
+},
+{
+"it": "Canoliss",
+"en": "Canoliss"
+},
+{
+"it": "Dagobah",
+"en": "Dagobah"
+},
+{
+"it": "Derf",
+"en": "Derf"
+},
+{
+"it": "Hysalria",
+"en": "Hysalria"
+},
+{
+"it": "Innton",
+"en": "Innton"
+},
+{
+"it": "Kalab",
+"en": "Kalab"
+},
+{
+"it": "Kerest",
+"en": "Kerest"
+},
+{
+"it": "Malo",
+"en": "Malo"
+},
+{
+"it": "Orto",
+"en": "Orto"
+},
+{
+"it": "Praesitlyn",
+"en": "Praesitlyn"
+},
+{
+"it": "Denab",
+"en": "Denab"
+},
+{
+"it": "Seatos",
+"en": "Seatos"
+},
+{
+"it": "Sluis Van",
+"en": "Sluis Van"
+},
+{
+"it": "Arcopola",
+"en": "Arcopola"
+},
+{
+"it": "Bravis",
+"en": "Bravis"
+},
+{
+"it": "Graal'diin",
+"en": "Graal'diin"
+},
+{
+"it": "Hermos",
+"en": "Hermos"
+},
+{
+"it": "Hissrich",
+"en": "Hissrich"
+},
+{
+"it": "Mazhar",
+"en": "Mazhar"
+},
+{
+"it": "N'dian",
+"en": "N'dian"
+},
+{
+"it": "Skuhl",
+"en": "Skuhl"
+},
+{
+"it": "Spintir",
+"en": "Spintir"
+},
+{
+"it": "Stenos",
+"en": "Stenos"
+},
+{
+"it": "Tandankin",
+"en": "Tandankin"
+},
+{
+"it": "Torrenoteer",
+"en": "Torrenoteer"
+},
+{
+"it": "Ezaraa",
+"en": "Ezaraa"
+},
+{
+"it": "Felin",
+"en": "Felin"
+},
+{
+"it": "Ord Janon",
+"en": "Ord Janon"
+},
+{
+"it": "Plazir",
+"en": "Plazir"
+},
+{
+"it": "Puloorn",
+"en": "Puloorn"
+},
+{
+"it": "Vadnay",
+"en": "Vadnay"
+},
+{
+"it": "Wrosdi",
+"en": "Wrosdi"
+},
+{
+"it": "Xo",
+"en": "Xo"
+},
+{
+"it": "Asher",
+"en": "Asher"
+},
+{
+"it": "Esooma",
+"en": "Esooma"
+},
+{
+"it": "Jargridia",
+"en": "Jargridia"
+},
+{
+"it": "New Agamar",
+"en": "New Agamar"
+},
+{
+"it": "Portminia",
+"en": "Portminia"
+},
+{
+"it": "Priole Danna",
+"en": "Priole Danna"
+},
+{
+"it": "Ramoa",
+"en": "Ramoa"
+},
+{
+"it": "Refnu",
+"en": "Refnu"
+},
+{
+"it": "Salin",
+"en": "Salin"
+},
+{
+"it": "Sprizen",
+"en": "Sprizen"
+},
+{
+"it": "Thaylia",
+"en": "Thaylia"
+},
+{
+"it": "Aybaria",
+"en": "Aybaria"
+},
+{
+"it": "Black Stall Station",
+"en": "Black Stall Station"
+},
+{
+"it": "Bofa",
+"en": "Bofa"
+},
+{
+"it": "Drong",
+"en": "Drong"
+},
+{
+"it": "Dwor",
+"en": "Dwor"
+},
+{
+"it": "Ena",
+"en": "Ena"
+},
+{
+"it": "Garrthinius",
+"en": "Garrthinius"
+},
+{
+"it": "Kelrodo-Ai",
+"en": "Kelrodo-Ai"
+},
+{
+"it": "Kundu Minor",
+"en": "Kundu Minor"
+},
+{
+"it": "Letaki",
+"en": "Letaki"
+},
+{
+"it": "Prexiar",
+"en": "Prexiar"
+},
+{
+"it": "Relik",
+"en": "Relik"
+},
+{
+"it": "Rikmania",
+"en": "Rikmania"
+},
+{
+"it": "Rogue Antar",
+"en": "Rogue Antar"
+},
+{
+"it": "Tarawa",
+"en": "Tarawa"
+},
+{
+"it": "Malaga Cluster",
+"en": "Malaga Cluster"
+},
+{
+"it": "Caaraz",
+"en": "Caaraz"
+},
+{
+"it": "Chibbier",
+"en": "Chibbier"
+},
+{
+"it": "Elatha",
+"en": "Elatha"
+},
+{
+"it": "Federian",
+"en": "Federian"
+},
+{
+"it": "Ghothia",
+"en": "Ghothia"
+},
+{
+"it": "Hudalla",
+"en": "Hudalla"
+},
+{
+"it": "Magar's World",
+"en": "Magar's World"
+},
+{
+"it": "Perlandia",
+"en": "Perlandia"
+},
+{
+"it": "Rina Major",
+"en": "Rina Major"
+},
+{
+"it": "Sareet",
+"en": "Sareet"
+},
+{
+"it": "Stensen's Colony",
+"en": "Stensen's Colony"
+},
+{
+"it": "Trenwyth",
+"en": "Trenwyth"
+},
+{
+"it": "Verkuyl",
+"en": "Verkuyl"
+},
+{
+"it": "Dravin",
+"en": "Dravin"
+},
+{
+"it": "Fwatna",
+"en": "Fwatna"
+},
+{
+"it": "Ibbe",
+"en": "Ibbe"
+},
+{
+"it": "Jalucaz",
+"en": "Jalucaz"
+},
+{
+"it": "Kallidah",
+"en": "Kallidah"
+},
+{
+"it": "Orax",
+"en": "Orax"
+},
+{
+"it": "Subterrel",
+"en": "Subterrel"
+},
+{
+"it": "Trymant",
+"en": "Trymant"
+},
+{
+"it": "Ab'Bshingh",
+"en": "Ab'Bshingh"
+},
+{
+"it": "Alzoc",
+"en": "Alzoc"
+},
+{
+"it": "Fallowan",
+"en": "Fallowan"
+},
+{
+"it": "Isolt",
+"en": "Isolt"
+},
+{
+"it": "Karazak",
+"en": "Karazak"
+},
+{
+"it": "Maryx Minor",
+"en": "Maryx Minor"
+},
+{
+"it": "Pantora",
+"en": "Pantora"
+},
+{
+"it": "Pinara",
+"en": "Pinara"
+},
+{
+"it": "Alaspin",
+"en": "Alaspin"
+},
+{
+"it": "Boonta",
+"en": "Boonta"
+},
+{
+"it": "Desix",
+"en": "Desix"
+},
+{
+"it": "Domancion",
+"en": "Domancion"
+},
+{
+"it": "Iotra",
+"en": "Iotra"
+},
+{
+"it": "Iotran Expanse",
+"en": "Iotran Expanse"
+},
+{
+"it": "Jurzuu",
+"en": "Jurzuu"
+},
+{
+"it": "Kazlin",
+"en": "Kazlin"
+},
+{
+"it": "Komnor",
+"en": "Komnor"
+},
+{
+"it": "Nar Kanji",
+"en": "Nar Kanji"
+},
+{
+"it": "Saleucami",
+"en": "Saleucami"
+},
+{
+"it": "Solarine",
+"en": "Solarine"
+},
+{
+"it": "Sulorine",
+"en": "Sulorine"
+},
+{
+"it": "Tefau",
+"en": "Tefau"
+},
+{
+"it": "Vespaara",
+"en": "Vespaara"
+},
+{
+"it": "Zarkis",
+"en": "Zarkis"
+},
+{
+"it": "Mantilorr",
+"en": "Mantilorr"
+},
+{
+"it": "Selavia",
+"en": "Selavia"
+},
+{
+"it": "Yurb",
+"en": "Yurb"
+},
+{
+"it": "Laboi",
+"en": "Laboi"
+},
+{
+"it": "Lythia",
+"en": "Lythia"
+},
+{
+"it": "Nomaria",
+"en": "Nomaria"
+},
+{
+"it": "Ord Tellarom",
+"en": "Ord Tellarom"
+},
+{
+"it": "Port Ferrule",
+"en": "Port Ferrule"
+},
+{
+"it": "Reibrin",
+"en": "Reibrin"
+},
+{
+"it": "Ansuroer",
+"en": "Ansuroer"
+},
+{
+"it": "Suolriep",
+"en": "Suolriep"
+},
+{
+"it": "Timja",
+"en": "Timja"
+},
+{
+"it": "Vanzeist",
+"en": "Vanzeist"
+},
+{
+"it": "Neree",
+"en": "Neree"
+},
+{
+"it": "Nerria",
+"en": "Nerria"
+},
+{
+"it": "Sorderia",
+"en": "Sorderia"
+},
+{
+"it": "Allard",
+"en": "Allard"
+},
+{
+"it": "Andelm",
+"en": "Andelm"
+},
+{
+"it": "Bront",
+"en": "Bront"
+},
+{
+"it": "Carz",
+"en": "Carz"
+},
+{
+"it": "Egaria",
+"en": "Egaria"
+},
+{
+"it": "Kiilimaar",
+"en": "Kiilimaar"
+},
+{
+"it": "Norisyn",
+"en": "Norisyn"
+},
+{
+"it": "Quintil",
+"en": "Quintil"
+},
+{
+"it": "Selvernis",
+"en": "Selvernis"
+},
+{
+"it": "Sulloria",
+"en": "Sulloria"
+},
+{
+"it": "Svivren",
+"en": "Svivren"
+},
+{
+"it": "Telanka",
+"en": "Telanka"
+},
+{
+"it": "Asternin",
+"en": "Asternin"
+},
+{
+"it": "Baffop",
+"en": "Baffop"
+},
+{
+"it": "Bartokan",
+"en": "Bartokan"
+},
+{
+"it": "Bengely",
+"en": "Bengely"
+},
+{
+"it": "DeGerrillion",
+"en": "DeGerrillion"
+},
+{
+"it": "Kirdo",
+"en": "Kirdo"
+},
+{
+"it": "Langsha-Raang",
+"en": "Langsha-Raang"
+},
+{
+"it": "Luj",
+"en": "Luj"
+},
+{
+"it": "Ringlite",
+"en": "Ringlite"
+},
+{
+"it": "Rior",
+"en": "Rior"
+},
+{
+"it": "Sag Kemper",
+"en": "Sag Kemper"
+},
+{
+"it": "Sevarcos",
+"en": "Sevarcos"
+},
+{
+"it": "Tertiary Fujar",
+"en": "Tertiary Fujar"
+},
+{
+"it": "Turrak",
+"en": "Turrak"
+},
+{
+"it": "Zallo",
+"en": "Zallo"
+},
+{
+"it": "Alis Point",
+"en": "Alis Point"
+},
+{
+"it": "Camen",
+"en": "Camen"
+},
+{
+"it": "Denbo",
+"en": "Denbo"
+},
+{
+"it": "Dravian Starport",
+"en": "Dravian Starport"
+},
+{
+"it": "Garis",
+"en": "Garis"
+},
+{
+"it": "Paucris Major",
+"en": "Paucris Major"
+},
+{
+"it": "Saruwen Station",
+"en": "Saruwen Station"
+},
+{
+"it": "Z'trop",
+"en": "Z'trop"
+},
+{
+"it": "Rantine Space Station",
+"en": "Rantine Space Station"
+},
+{
+"it": "Utrica",
+"en": "Utrica"
+},
+{
+"it": "Yrrna",
+"en": "Yrrna"
+},
+{
+"it": "Chuzalla",
+"en": "Chuzalla"
+},
+{
+"it": "Dandelo",
+"en": "Dandelo"
+},
+{
+"it": "Deralia",
+"en": "Deralia"
+},
+{
+"it": "Dersonn",
+"en": "Dersonn"
+},
+{
+"it": "Endrias Minor",
+"en": "Endrias Minor"
+},
+{
+"it": "Fyodos",
+"en": "Fyodos"
+},
+{
+"it": "Gansevor",
+"en": "Gansevor"
+},
+{
+"it": "Iti",
+"en": "Iti"
+},
+{
+"it": "Kaddak",
+"en": "Kaddak"
+},
+{
+"it": "Shiffrin",
+"en": "Shiffrin"
+},
+{
+"it": "Shola",
+"en": "Shola"
+},
+{
+"it": "Tammuz-an",
+"en": "Tammuz-an"
+},
+{
+"it": "Eedoq",
+"en": "Eedoq"
+},
+{
+"it": "Methall'has",
+"en": "Methall'has"
+},
+{
+"it": "Farboon",
+"en": "Farboon"
+},
+{
+"it": "Farhava Beta",
+"en": "Farhava Beta"
+},
+{
+"it": "Regor-Mada",
+"en": "Regor-Mada"
+},
+{
+"it": "Tantra",
+"en": "Tantra"
+},
+{
+"it": "Vixoseph",
+"en": "Vixoseph"
+},
+{
+"it": "Crushank Nebulae",
+"en": "Crushank Nebulae"
+},
+{
+"it": "Metharian Nebula",
+"en": "Metharian Nebula"
+},
+{
+"it": "Ak-Hurst",
+"en": "Ak-Hurst"
+},
+{
+"it": "Arkonne",
+"en": "Arkonne"
+},
+{
+"it": "Bracront",
+"en": "Bracront"
+},
+{
+"it": "Camaria",
+"en": "Camaria"
+},
+{
+"it": "Deretta",
+"en": "Deretta"
+},
+{
+"it": "Glova",
+"en": "Glova"
+},
+{
+"it": "Hyder",
+"en": "Hyder"
+},
+{
+"it": "Saltear",
+"en": "Saltear"
+},
+{
+"it": "Stygmarn",
+"en": "Stygmarn"
+},
+{
+"it": "Tarabba Prime",
+"en": "Tarabba Prime"
+},
+{
+"it": "Utapau",
+"en": "Utapau"
+},
+{
+"it": "Skustell Cluster",
+"en": "Skustell Cluster"
+},
+{
+"it": "Alzar",
+"en": "Alzar"
+},
+{
+"it": "Elerion",
+"en": "Elerion"
+},
+{
+"it": "Falang Minor",
+"en": "Falang Minor"
+},
+{
+"it": "Felucia",
+"en": "Felucia"
+},
+{
+"it": "Fikari",
+"en": "Fikari"
+},
+{
+"it": "Five Points",
+"en": "Five Points"
+},
+{
+"it": "Galidraan",
+"en": "Galidraan"
+},
+{
+"it": "Khuteb",
+"en": "Khuteb"
+},
+{
+"it": "Mossak",
+"en": "Mossak"
+},
+{
+"it": "Phoebus",
+"en": "Phoebus"
+},
+{
+"it": "Shaltin",
+"en": "Shaltin"
+},
+{
+"it": "Sikkem",
+"en": "Sikkem"
+},
+{
+"it": "Tahlboor",
+"en": "Tahlboor"
+},
+{
+"it": "Tamsye Prime",
+"en": "Tamsye Prime"
+},
+{
+"it": "Thanium",
+"en": "Thanium"
+},
+{
+"it": "Benetage",
+"en": "Benetage"
+},
+{
+"it": "Draukyze",
+"en": "Draukyze"
+},
+{
+"it": "Kadril",
+"en": "Kadril"
+},
+{
+"it": "Rhen Var",
+"en": "Rhen Var"
+},
+{
+"it": "Sooma",
+"en": "Sooma"
+},
+{
+"it": "Tharkos",
+"en": "Tharkos"
+},
+{
+"it": "Barundi",
+"en": "Barundi"
+},
+{
+"it": "Promencius",
+"en": "Promencius"
+},
+{
+"it": "Vornax",
+"en": "Vornax"
+},
+{
+"it": "Annoo",
+"en": "Annoo"
+},
+{
+"it": "Junkfort Station",
+"en": "Junkfort Station"
+},
+{
+"it": "Kara-bin",
+"en": "Kara-bin"
+},
+{
+"it": "Marleyvane",
+"en": "Marleyvane"
+},
+{
+"it": "Nalyd",
+"en": "Nalyd"
+},
+{
+"it": "Novor",
+"en": "Novor"
+},
+{
+"it": "Periphery",
+"en": "Periphery"
+},
+{
+"it": "Nwarcol",
+"en": "Nwarcol"
+},
+{
+"it": "Qhulosk",
+"en": "Qhulosk"
+},
+{
+"it": "Sespe",
+"en": "Sespe"
+},
+{
+"it": "Sienar TF73",
+"en": "Sienar TF73"
+},
+{
+"it": "Sriluur",
+"en": "Sriluur"
+},
+{
+"it": "Sunin",
+"en": "Sunin"
+},
+{
+"it": "Tammar",
+"en": "Tammar"
+},
+{
+"it": "Taskeed",
+"en": "Taskeed"
+},
+{
+"it": "Yarma",
+"en": "Yarma"
+},
+{
+"it": "Dennogra",
+"en": "Dennogra"
+},
+{
+"it": "Keldimar",
+"en": "Keldimar"
+},
+{
+"it": "Oro Sankeria",
+"en": "Oro Sankeria"
+},
+{
+"it": "Aaron",
+"en": "Aaron"
+},
+{
+"it": "B'nish",
+"en": "B'nish"
+},
+{
+"it": "Bolad",
+"en": "Bolad"
+},
+{
+"it": "Carlix's Folly",
+"en": "Carlix's Folly"
+},
+{
+"it": "Cog Hive Seven",
+"en": "Cog Hive Seven"
+},
+{
+"it": "Corson Prime",
+"en": "Corson Prime"
+},
+{
+"it": "Dles",
+"en": "Dles"
+},
+{
+"it": "Egips",
+"en": "Egips"
+},
+{
+"it": "Forlonis Minor",
+"en": "Forlonis Minor"
+},
+{
+"it": "Genhu",
+"en": "Genhu"
+},
+{
+"it": "Ghorn",
+"en": "Ghorn"
+},
+{
+"it": "Karstaxon",
+"en": "Karstaxon"
+},
+{
+"it": "Heterkus",
+"en": "Heterkus"
+},
+{
+"it": "Jofoger",
+"en": "Jofoger"
+},
+{
+"it": "Ka'Dedus",
+"en": "Ka'Dedus"
+},
+{
+"it": "Karnst",
+"en": "Karnst"
+},
+{
+"it": "Kuthic",
+"en": "Kuthic"
+},
+{
+"it": "Lant",
+"en": "Lant"
+},
+{
+"it": "Moog Mot",
+"en": "Moog Mot"
+},
+{
+"it": "Novolek Beacon",
+"en": "Novolek Beacon"
+},
+{
+"it": "Oovo",
+"en": "Oovo"
+},
+{
+"it": "Ord Namurt",
+"en": "Ord Namurt"
+},
+{
+"it": "Pirik",
+"en": "Pirik"
+},
+{
+"it": "Divis Arm",
+"en": "Divis Arm"
+},
+{
+"it": "Ponton",
+"en": "Ponton"
+},
+{
+"it": "Raddan",
+"en": "Raddan"
+},
+{
+"it": "Sargesso",
+"en": "Sargesso"
+},
+{
+"it": "Sechar",
+"en": "Sechar"
+},
+{
+"it": "Sedri",
+"en": "Sedri"
+},
+{
+"it": "Solacton",
+"en": "Solacton"
+},
+{
+"it": "Somavva",
+"en": "Somavva"
+},
+{
+"it": "Taka Shier",
+"en": "Taka Shier"
+},
+{
+"it": "Talir",
+"en": "Talir"
+},
+{
+"it": "Terman",
+"en": "Terman"
+},
+{
+"it": "Tragrud",
+"en": "Tragrud"
+},
+{
+"it": "Ulkantha",
+"en": "Ulkantha"
+},
+{
+"it": "Vaathkree",
+"en": "Vaathkree"
+},
+{
+"it": "Vandin",
+"en": "Vandin"
+},
+{
+"it": "Vartos",
+"en": "Vartos"
+},
+{
+"it": "Verde",
+"en": "Verde"
+},
+{
+"it": "Vir Aphshire",
+"en": "Vir Aphshire"
+},
+{
+"it": "Yoribuunt",
+"en": "Yoribuunt"
+},
+{
+"it": "Jexeria",
+"en": "Jexeria"
+},
+{
+"it": "Nimat",
+"en": "Nimat"
+},
+{
+"it": "Bahlah",
+"en": "Bahlah"
+},
+{
+"it": "Hijado",
+"en": "Hijado"
+},
+{
+"it": "Hinari",
+"en": "Hinari"
+},
+{
+"it": "Katalia",
+"en": "Katalia"
+},
+{
+"it": "Landor",
+"en": "Landor"
+},
+{
+"it": "Merj",
+"en": "Merj"
+},
+{
+"it": "Moseum",
+"en": "Moseum"
+},
+{
+"it": "New Drev'starn",
+"en": "New Drev'starn"
+},
+{
+"it": "Quyste",
+"en": "Quyste"
+},
+{
+"it": "Sawaya",
+"en": "Sawaya"
+},
+{
+"it": "Thesme",
+"en": "Thesme"
+},
+{
+"it": "Tierell",
+"en": "Tierell"
+},
+{
+"it": "Ventrux",
+"en": "Ventrux"
+},
+{
+"it": "Daxan Beta",
+"en": "Daxan Beta"
+},
+{
+"it": "Druulgotha",
+"en": "Druulgotha"
+},
+{
+"it": "Ferrous Aurora Nebula",
+"en": "Ferrous Aurora Nebula"
+},
+{
+"it": "Galltine",
+"en": "Galltine"
+},
+{
+"it": "Algarra",
+"en": "Algarra"
+},
+{
+"it": "Altair",
+"en": "Altair"
+},
+{
+"it": "Bakkah",
+"en": "Bakkah"
+},
+{
+"it": "Dronseen",
+"en": "Dronseen"
+},
+{
+"it": "Edonaaris",
+"en": "Edonaaris"
+},
+{
+"it": "Hei",
+"en": "Hei"
+},
+{
+"it": "Janaus",
+"en": "Janaus"
+},
+{
+"it": "Keros",
+"en": "Keros"
+},
+{
+"it": "Lexus",
+"en": "Lexus"
+},
+{
+"it": "Malrev",
+"en": "Malrev"
+},
+{
+"it": "Mestun",
+"en": "Mestun"
+},
+{
+"it": "Pandem Nai",
+"en": "Pandem Nai"
+},
+{
+"it": "Phatrong",
+"en": "Phatrong"
+},
+{
+"it": "Traptoforia",
+"en": "Traptoforia"
+},
+{
+"it": "Uhltenden",
+"en": "Uhltenden"
+},
+{
+"it": "H'Grathi Nebulae",
+"en": "H'Grathi Nebulae"
+},
+{
+"it": "Syndaar",
+"en": "Syndaar"
+},
+{
+"it": "Vispil",
+"en": "Vispil"
+},
+{
+"it": "Gallimere",
+"en": "Gallimere"
+},
+{
+"it": "Ifron",
+"en": "Ifron"
+},
+{
+"it": "Midani",
+"en": "Midani"
+},
+{
+"it": "Sixela",
+"en": "Sixela"
+},
+{
+"it": "Vorlag",
+"en": "Vorlag"
+},
+{
+"it": "Abraxin",
+"en": "Abraxin"
+},
+{
+"it": "Argoon",
+"en": "Argoon"
+},
+{
+"it": "Brigia",
+"en": "Brigia"
+},
+{
+"it": "Caluula",
+"en": "Caluula"
+},
+{
+"it": "Crucival",
+"en": "Crucival"
+},
+{
+"it": "Dellalt",
+"en": "Dellalt"
+},
+{
+"it": "Desevro",
+"en": "Desevro"
+},
+{
+"it": "Eredenn",
+"en": "Eredenn"
+},
+{
+"it": "Golus Pheyar",
+"en": "Golus Pheyar"
+},
+{
+"it": "Kanaver",
+"en": "Kanaver"
+},
+{
+"it": "Kaon",
+"en": "Kaon"
+},
+{
+"it": "Livien",
+"en": "Livien"
+},
+{
+"it": "Omman",
+"en": "Omman"
+},
+{
+"it": "Raxus",
+"en": "Raxus"
+},
+{
+"it": "Raxus Prime",
+"en": "Raxus Prime"
+},
+{
+"it": "Tion",
+"en": "Tion"
+},
+{
+"it": "Folende",
+"en": "Folende"
+},
+{
+"it": "Risban",
+"en": "Risban"
+},
+{
+"it": "Clariv",
+"en": "Clariv"
+},
+{
+"it": "Rudrig",
+"en": "Rudrig"
+},
+{
+"it": "Saheelindeel",
+"en": "Saheelindeel"
+},
+{
+"it": "Stalimur",
+"en": "Stalimur"
+},
+{
+"it": "Orion",
+"en": "Orion"
+},
+{
+"it": "Altikar",
+"en": "Altikar"
+},
+{
+"it": "Quesna",
+"en": "Quesna"
+},
+{
+"it": "Shadda Nebula",
+"en": "Shadda Nebula"
+},
+{
+"it": "Shafr",
+"en": "Shafr"
+},
+{
+"it": "Warchigade",
+"en": "Warchigade"
+},
+{
+"it": "Yarnil",
+"en": "Yarnil"
+},
+{
+"it": "The Boneworld",
+"en": "The Boneworld"
+},
+{
+"it": "Branteez",
+"en": "Branteez"
+},
+{
+"it": "Changa",
+"en": "Changa"
+},
+{
+"it": "Exu Prime",
+"en": "Exu Prime"
+},
+{
+"it": "Goshyn",
+"en": "Goshyn"
+},
+{
+"it": "Julsujod",
+"en": "Julsujod"
+},
+{
+"it": "Krmar",
+"en": "Krmar"
+},
+{
+"it": "Odona",
+"en": "Odona"
+},
+{
+"it": "Oshora",
+"en": "Oshora"
+},
+{
+"it": "Pontus",
+"en": "Pontus"
+},
+{
+"it": "Tamra",
+"en": "Tamra"
+},
+{
+"it": "Guat'a",
+"en": "Guat'a"
+},
+{
+"it": "Judakann",
+"en": "Judakann"
+},
+{
+"it": "Piluvia",
+"en": "Piluvia"
+},
+{
+"it": "Torch Nebula",
+"en": "Torch Nebula"
+},
+{
+"it": "Abar",
+"en": "Abar"
+},
+{
+"it": "Argo",
+"en": "Argo"
+},
+{
+"it": "Gallios",
+"en": "Gallios"
+},
+{
+"it": "Ja-bess",
+"en": "Ja-bess"
+},
+{
+"it": "M2934738",
+"en": "M2934738"
+},
+{
+"it": "Maxet",
+"en": "Maxet"
+},
+{
+"it": "Mistar",
+"en": "Mistar"
+},
+{
+"it": "Ord Traga",
+"en": "Ord Traga"
+},
+{
+"it": "Raspar",
+"en": "Raspar"
+},
+{
+"it": "Sarjenn",
+"en": "Sarjenn"
+},
+{
+"it": "Shaum Hii",
+"en": "Shaum Hii"
+},
+{
+"it": "Tinuvia",
+"en": "Tinuvia"
+},
+{
+"it": "Bakisian Drift",
+"en": "Bakisian Drift"
+},
+{
+"it": "Aludia",
+"en": "Aludia"
+},
+{
+"it": "Argoba",
+"en": "Argoba"
+},
+{
+"it": "At Aytuu",
+"en": "At Aytuu"
+},
+{
+"it": "Chardis",
+"en": "Chardis"
+},
+{
+"it": "Gannaria",
+"en": "Gannaria"
+},
+{
+"it": "GUHL-J03870",
+"en": "GUHL-J03870"
+},
+{
+"it": "Umme",
+"en": "Umme"
+},
+{
+"it": "Zaddja",
+"en": "Zaddja"
+},
+{
+"it": "Zav Alox",
+"en": "Zav Alox"
+},
+{
+"it": "Cataract of Moons",
+"en": "Cataract of Moons"
+},
+{
+"it": "Fand",
+"en": "Fand"
+},
+{
+"it": "Chateuse",
+"en": "Chateuse"
+},
+{
+"it": "Galjaero",
+"en": "Galjaero"
+},
+{
+"it": "Gam Tim'nisi",
+"en": "Gam Tim'nisi"
+},
+{
+"it": "Ootoo Prime",
+"en": "Ootoo Prime"
+},
+{
+"it": "Oovri",
+"en": "Oovri"
+},
+{
+"it": "Sontor",
+"en": "Sontor"
+},
+{
+"it": "Tamboon",
+"en": "Tamboon"
+},
+{
+"it": "Tawl",
+"en": "Tawl"
+},
+{
+"it": "Tungra",
+"en": "Tungra"
+},
+{
+"it": "Yerej",
+"en": "Yerej"
+},
+{
+"it": "Bowane Nebula",
+"en": "Bowane Nebula"
+},
+{
+"it": "Absit",
+"en": "Absit"
+},
+{
+"it": "Amaxine Station",
+"en": "Amaxine Station"
+},
+{
+"it": "Arath",
+"en": "Arath"
+},
+{
+"it": "Aubadas",
+"en": "Aubadas"
+},
+{
+"it": "Borlov",
+"en": "Borlov"
+},
+{
+"it": "Dalnan",
+"en": "Dalnan"
+},
+{
+"it": "Dalna",
+"en": "Dalna"
+},
+{
+"it": "Eiram",
+"en": "Eiram"
+},
+{
+"it": "Haileap",
+"en": "Haileap"
+},
+{
+"it": "Lafete",
+"en": "Lafete"
+},
+{
+"it": "Niran",
+"en": "Niran"
+},
+{
+"it": "Orinca",
+"en": "Orinca"
+},
+{
+"it": "Rivoria",
+"en": "Rivoria"
+},
+{
+"it": "Thakwaa",
+"en": "Thakwaa"
+},
+{
+"it": "Usean",
+"en": "Usean"
+},
+{
+"it": "Veccacopia",
+"en": "Veccacopia"
+},
+{
+"it": "Hesperys Station",
+"en": "Hesperys Station"
+},
+{
+"it": "Gathus",
+"en": "Gathus"
+},
+{
+"it": "Gigor",
+"en": "Gigor"
+},
+{
+"it": "Javarica",
+"en": "Javarica"
+},
+{
+"it": "Lorpfan",
+"en": "Lorpfan"
+},
+{
+"it": "N'ildwab",
+"en": "N'ildwab"
+},
+{
+"it": "Naplousea",
+"en": "Naplousea"
+},
+{
+"it": "Pegg",
+"en": "Pegg"
+},
+{
+"it": "Rokaria",
+"en": "Rokaria"
+},
+{
+"it": "Sikurd",
+"en": "Sikurd"
+},
+{
+"it": "Thurhanna Minor",
+"en": "Thurhanna Minor"
+},
+{
+"it": "Atalia",
+"en": "Atalia"
+},
+{
+"it": "Baralou",
+"en": "Baralou"
+},
+{
+"it": "Barraken",
+"en": "Barraken"
+},
+{
+"it": "Bestal",
+"en": "Bestal"
+},
+{
+"it": "Cerifisis",
+"en": "Cerifisis"
+},
+{
+"it": "Delantine",
+"en": "Delantine"
+},
+{
+"it": "Dyspeth",
+"en": "Dyspeth"
+},
+{
+"it": "Farj",
+"en": "Farj"
+},
+{
+"it": "Imena",
+"en": "Imena"
+},
+{
+"it": "Koboh",
+"en": "Koboh"
+},
+{
+"it": "Rhamalai",
+"en": "Rhamalai"
+},
+{
+"it": "Marat",
+"en": "Marat"
+},
+{
+"it": "Skye",
+"en": "Skye"
+},
+{
+"it": "Talor",
+"en": "Talor"
+},
+{
+"it": "Varada",
+"en": "Varada"
+},
+{
+"it": "Yamradi",
+"en": "Yamradi"
+},
+{
+"it": "Dentamma Nebula",
+"en": "Dentamma Nebula"
+},
+{
+"it": "Stradtofen Cluster",
+"en": "Stradtofen Cluster"
+},
+{
+"it": "Bettok",
+"en": "Bettok"
+},
+{
+"it": "Bextar",
+"en": "Bextar"
+},
+{
+"it": "Capza",
+"en": "Capza"
+},
+{
+"it": "Churruma",
+"en": "Churruma"
+},
+{
+"it": "Endex",
+"en": "Endex"
+},
+{
+"it": "Entralla",
+"en": "Entralla"
+},
+{
+"it": "Lenahra",
+"en": "Lenahra"
+},
+{
+"it": "Routh",
+"en": "Routh"
+},
+{
+"it": "Ryloon",
+"en": "Ryloon"
+},
+{
+"it": "Agoliba-Tu",
+"en": "Agoliba-Tu"
+},
+{
+"it": "Asation",
+"en": "Asation"
+},
+{
+"it": "Gree Enclave",
+"en": "Gree Enclave"
+},
+{
+"it": "Cilare",
+"en": "Cilare"
+},
+{
+"it": "Equanus",
+"en": "Equanus"
+},
+{
+"it": "Gree",
+"en": "Gree"
+},
+{
+"it": "Licha In",
+"en": "Licha In"
+},
+{
+"it": "Malanose",
+"en": "Malanose"
+},
+{
+"it": "Nharqis'l",
+"en": "Nharqis'l"
+},
+{
+"it": "Plesstil",
+"en": "Plesstil"
+},
+{
+"it": "Revyia",
+"en": "Revyia"
+},
+{
+"it": "Te Hasa",
+"en": "Te Hasa"
+},
+{
+"it": "Tulatharri Junction",
+"en": "Tulatharri Junction"
+},
+{
+"it": "Veragi",
+"en": "Veragi"
+},
+{
+"it": "Kogan",
+"en": "Kogan"
+},
+{
+"it": "Lonatro",
+"en": "Lonatro"
+},
+{
+"it": "Pits of Plooma",
+"en": "Pits of Plooma"
+},
+{
+"it": "Trassitan",
+"en": "Trassitan"
+},
+{
+"it": "Boden",
+"en": "Boden"
+},
+{
+"it": "Dolla",
+"en": "Dolla"
+},
+{
+"it": "Dorvalla",
+"en": "Dorvalla"
+},
+{
+"it": "Goibniu",
+"en": "Goibniu"
+},
+{
+"it": "Golh",
+"en": "Golh"
+},
+{
+"it": "Orko",
+"en": "Orko"
+},
+{
+"it": "Pipada",
+"en": "Pipada"
+},
+{
+"it": "Safrifa",
+"en": "Safrifa"
+},
+{
+"it": "Sauwecer",
+"en": "Sauwecer"
+},
+{
+"it": "Sunaj",
+"en": "Sunaj"
+},
+{
+"it": "Swarquen",
+"en": "Swarquen"
+},
+{
+"it": "Urber",
+"en": "Urber"
+},
+{
+"it": "Velanaria",
+"en": "Velanaria"
+},
+{
+"it": "Wretch of Tayron",
+"en": "Wretch of Tayron"
+},
+{
+"it": "Mooshie Cluster",
+"en": "Mooshie Cluster"
+},
+{
+"it": "Obran Cluster",
+"en": "Obran Cluster"
+},
+{
+"it": "Vendrak",
+"en": "Vendrak"
+},
+{
+"it": "Auratera",
+"en": "Auratera"
+},
+{
+"it": "Columex",
+"en": "Columex"
+},
+{
+"it": "Farbog",
+"en": "Farbog"
+},
+{
+"it": "Hraki",
+"en": "Hraki"
+},
+{
+"it": "Kilmauls",
+"en": "Kilmauls"
+},
+{
+"it": "Niamos",
+"en": "Niamos"
+},
+{
+"it": "Paigu",
+"en": "Paigu"
+},
+{
+"it": "Seftek",
+"en": "Seftek"
+},
+{
+"it": "Veelo",
+"en": "Veelo"
+},
+{
+"it": "Verinti",
+"en": "Verinti"
+},
+{
+"it": "Vorzyd",
+"en": "Vorzyd"
+},
+{
+"it": "Yablari",
+"en": "Yablari"
+},
+{
+"it": "Andraven",
+"en": "Andraven"
+},
+{
+"it": "Caranthanax",
+"en": "Caranthanax"
+},
+{
+"it": "Greyman's Planet",
+"en": "Greyman's Planet"
+},
+{
+"it": "Kaderin",
+"en": "Kaderin"
+},
+{
+"it": "Koda",
+"en": "Koda"
+},
+{
+"it": "Koda Space Station",
+"en": "Koda Space Station"
+},
+{
+"it": "Lotho Minor",
+"en": "Lotho Minor"
+},
+{
+"it": "Nefitifi",
+"en": "Nefitifi"
+},
+{
+"it": "Remitik",
+"en": "Remitik"
+},
+{
+"it": "Rex Strata",
+"en": "Rex Strata"
+},
+{
+"it": "Ryoone",
+"en": "Ryoone"
+},
+{
+"it": "Slotern",
+"en": "Slotern"
+},
+{
+"it": "Thune",
+"en": "Thune"
+},
+{
+"it": "Urn-Aram",
+"en": "Urn-Aram"
+},
+{
+"it": "Vassek",
+"en": "Vassek"
+},
+{
+"it": "Wazta",
+"en": "Wazta"
+},
+{
+"it": "Bitmus Cloud",
+"en": "Bitmus Cloud"
+},
+{
+"it": "Dorriella",
+"en": "Dorriella"
+},
+{
+"it": "Hassaria",
+"en": "Hassaria"
+},
+{
+"it": "Malpaz",
+"en": "Malpaz"
+},
+{
+"it": "Uro",
+"en": "Uro"
+},
+{
+"it": "Cuthbern",
+"en": "Cuthbern"
+},
+{
+"it": "Fermic",
+"en": "Fermic"
+},
+{
+"it": "Karinda",
+"en": "Karinda"
+},
+{
+"it": "Shard",
+"en": "Shard"
+},
+{
+"it": "Zoph",
+"en": "Zoph"
+},
+{
+"it": "Barpine",
+"en": "Barpine"
+},
+{
+"it": "Borcorash",
+"en": "Borcorash"
+},
+{
+"it": "Exigar",
+"en": "Exigar"
+},
+{
+"it": "G'wenee",
+"en": "G'wenee"
+},
+{
+"it": "Guuko",
+"en": "Guuko"
+},
+{
+"it": "Jeosyn",
+"en": "Jeosyn"
+},
+{
+"it": "Jussafet",
+"en": "Jussafet"
+},
+{
+"it": "Kurluvion",
+"en": "Kurluvion"
+},
+{
+"it": "Veek",
+"en": "Veek"
+},
+{
+"it": "Anarak",
+"en": "Anarak"
+},
+{
+"it": "Basta Core",
+"en": "Basta Core"
+},
+{
+"it": "Beta Olikark",
+"en": "Beta Olikark"
+},
+{
+"it": "Corus",
+"en": "Corus"
+},
+{
+"it": "Dra",
+"en": "Dra"
+},
+{
+"it": "Glakka",
+"en": "Glakka"
+},
+{
+"it": "Irudiru",
+"en": "Irudiru"
+},
+{
+"it": "Kormoran",
+"en": "Kormoran"
+},
+{
+"it": "Lafra",
+"en": "Lafra"
+},
+{
+"it": "Melm",
+"en": "Melm"
+},
+{
+"it": "Thosa",
+"en": "Thosa"
+},
+{
+"it": "Xanlanner",
+"en": "Xanlanner"
+},
+{
+"it": "Cerilia",
+"en": "Cerilia"
+},
+{
+"it": "Morlani",
+"en": "Morlani"
+},
+{
+"it": "Morlana",
+"en": "Morlana"
+},
+{
+"it": "Ferrix",
+"en": "Ferrix"
+},
+{
+"it": "Kyoloria",
+"en": "Kyoloria"
+},
+{
+"it": "Neelgaimon",
+"en": "Neelgaimon"
+},
+{
+"it": "Peragus",
+"en": "Peragus"
+},
+{
+"it": "Ruuria",
+"en": "Ruuria"
+},
+{
+"it": "Soco-Jarel",
+"en": "Soco-Jarel"
+},
+{
+"it": "Sortuvia",
+"en": "Sortuvia"
+},
+{
+"it": "Stic",
+"en": "Stic"
+},
+{
+"it": "Thanta Zilbra",
+"en": "Thanta Zilbra"
+},
+{
+"it": "Tiss'sharl",
+"en": "Tiss'sharl"
+},
+{
+"it": "Tralfin",
+"en": "Tralfin"
+},
+{
+"it": "Ueda",
+"en": "Ueda"
+},
+{
+"it": "Werma",
+"en": "Werma"
+},
+{
+"it": "Alvorine",
+"en": "Alvorine"
+},
+{
+"it": "Barnahof",
+"en": "Barnahof"
+},
+{
+"it": "Borga",
+"en": "Borga"
+},
+{
+"it": "Croce",
+"en": "Croce"
+},
+{
+"it": "Dene Gois Cluster",
+"en": "Dene Gois Cluster"
+},
+{
+"it": "Derso",
+"en": "Derso"
+},
+{
+"it": "Drash-So",
+"en": "Drash-So"
+},
+{
+"it": "Kemix",
+"en": "Kemix"
+},
+{
+"it": "Kolanda Station",
+"en": "Kolanda Station"
+},
+{
+"it": "Nimgorrhea",
+"en": "Nimgorrhea"
+},
+{
+"it": "Noomis Riga",
+"en": "Noomis Riga"
+},
+{
+"it": "Rotas",
+"en": "Rotas"
+},
+{
+"it": "RTK111",
+"en": "RTK111"
+},
+{
+"it": "Threndria",
+"en": "Threndria"
+},
+{
+"it": "Xilxash",
+"en": "Xilxash"
+},
+{
+"it": "Morgania",
+"en": "Morgania"
+},
+{
+"it": "Rocun Cluster",
+"en": "Rocun Cluster"
+},
+{
+"it": "Xais",
+"en": "Xais"
+},
+{
+"it": "Zznza",
+"en": "Zznza"
+},
+{
+"it": "Hrill",
+"en": "Hrill"
+},
+{
+"it": "Altor",
+"en": "Altor"
+},
+{
+"it": "Dodz",
+"en": "Dodz"
+},
+{
+"it": "Zoraster",
+"en": "Zoraster"
+},
+{
+"it": "Abbaji",
+"en": "Abbaji"
+},
+{
+"it": "Spar",
+"en": "Spar"
+},
+{
+"it": "Annaj",
+"en": "Annaj"
+},
+{
+"it": "Moddell",
+"en": "Moddell"
+},
+{
+"it": "Ast Kikorie",
+"en": "Ast Kikorie"
+},
+{
+"it": "Din Nebula",
+"en": "Din Nebula"
+},
+{
+"it": "Din Pulsar",
+"en": "Din Pulsar"
+},
+{
+"it": "Endor Gate",
+"en": "Endor Gate"
+},
+{
+"it": "Sugai",
+"en": "Sugai"
+},
+{
+"it": "Fusai",
+"en": "Fusai"
+},
+{
+"it": "Houche",
+"en": "Houche"
+},
+{
+"it": "Karthon",
+"en": "Karthon"
+},
+{
+"it": "Kuna's Eye",
+"en": "Kuna's Eye"
+},
+{
+"it": "Kuna's Fist",
+"en": "Kuna's Fist"
+},
+{
+"it": "Kuna's Horn",
+"en": "Kuna's Horn"
+},
+{
+"it": "Kuna's Tail",
+"en": "Kuna's Tail"
+},
+{
+"it": "Kuna's Tooth",
+"en": "Kuna's Tooth"
+},
+{
+"it": "Maya Kovel",
+"en": "Maya Kovel"
+},
+{
+"it": "Monsua Nebula",
+"en": "Monsua Nebula"
+},
+{
+"it": "Murk",
+"en": "Murk"
+},
+{
+"it": "Necropolis",
+"en": "Necropolis"
+},
+{
+"it": "Nibiru",
+"en": "Nibiru"
+},
+{
+"it": "Kakani",
+"en": "Kakani"
+},
+{
+"it": "Ovise",
+"en": "Ovise"
+},
+{
+"it": "Ponemah",
+"en": "Ponemah"
+},
+{
+"it": "Qina",
+"en": "Qina"
+},
+{
+"it": "Rodis",
+"en": "Rodis"
+},
+{
+"it": "Sanyassa",
+"en": "Sanyassa"
+},
+{
+"it": "Shalm",
+"en": "Shalm"
+},
+{
+"it": "Ikenomin",
+"en": "Ikenomin"
+},
+{
+"it": "Tharl",
+"en": "Tharl"
+},
+{
+"it": "Thonner",
+"en": "Thonner"
+},
+{
+"it": "Trindello",
+"en": "Trindello"
+},
+{
+"it": "UR-1060",
+"en": "UR-1060"
+},
+{
+"it": "UR-2650",
+"en": "UR-2650"
+},
+{
+"it": "UR-3741",
+"en": "UR-3741"
+},
+{
+"it": "UR-8827",
+"en": "UR-8827"
+},
+{
+"it": "UR-9353",
+"en": "UR-9353"
+},
+{
+"it": "Vasha",
+"en": "Vasha"
+},
+{
+"it": "Vex",
+"en": "Vex"
+},
+{
+"it": "Xal",
+"en": "Xal"
+},
+{
+"it": "Ablajeck",
+"en": "Ablajeck"
+},
+{
+"it": "Zorbia",
+"en": "Zorbia"
+},
+{
+"it": "Avidich",
+"en": "Avidich"
+},
+{
+"it": "Catlia",
+"en": "Catlia"
+},
+{
+"it": "Cioral",
+"en": "Cioral"
+},
+{
+"it": "Colonial Station Camco",
+"en": "Colonial Station Camco"
+},
+{
+"it": "Colonial Station Chaf",
+"en": "Colonial Station Chaf"
+},
+{
+"it": "Copero",
+"en": "Copero"
+},
+{
+"it": "Cormit",
+"en": "Cormit"
+},
+{
+"it": "Csaus",
+"en": "Csaus"
+},
+{
+"it": "Csilla",
+"en": "Csilla"
+},
+{
+"it": "Glastis",
+"en": "Glastis"
+},
+{
+"it": "Jamiron",
+"en": "Jamiron"
+},
+{
+"it": "Kinoss",
+"en": "Kinoss"
+},
+{
+"it": "Naporar",
+"en": "Naporar"
+},
+{
+"it": "Noris",
+"en": "Noris"
+},
+{
+"it": "Ool",
+"en": "Ool"
+},
+{
+"it": "Ornfra",
+"en": "Ornfra"
+},
+{
+"it": "Oyokal",
+"en": "Oyokal"
+},
+{
+"it": "Rentor",
+"en": "Rentor"
+},
+{
+"it": "Rhigal",
+"en": "Rhigal"
+},
+{
+"it": "Rhigar",
+"en": "Rhigar"
+},
+{
+"it": "Sarvchi",
+"en": "Sarvchi"
+},
+{
+"it": "Schesa",
+"en": "Schesa"
+},
+{
+"it": "Sharb",
+"en": "Sharb"
+},
+{
+"it": "Shihon",
+"en": "Shihon"
+},
+{
+"it": "Sposia",
+"en": "Sposia"
+},
+{
+"it": "Thearterra",
+"en": "Thearterra"
+},
+{
+"it": "Thrago",
+"en": "Thrago"
+},
+{
+"it": "Ethav Major",
+"en": "Ethav Major"
+},
+{
+"it": "Edis",
+"en": "Edis"
+},
+{
+"it": "Farana",
+"en": "Farana"
+},
+{
+"it": "Hull's Star",
+"en": "Hull's Star"
+},
+{
+"it": "Solitair",
+"en": "Solitair"
+},
+{
+"it": "Stivic",
+"en": "Stivic"
+},
+{
+"it": "Guiteica",
+"en": "Guiteica"
+},
+{
+"it": "Lioaoi",
+"en": "Lioaoi"
+},
+{
+"it": "Mephout",
+"en": "Mephout"
+},
+{
+"it": "Artiod",
+"en": "Artiod"
+},
+{
+"it": "Artiod Minor",
+"en": "Artiod Minor"
+},
+{
+"it": "Morellia",
+"en": "Morellia"
+},
+{
+"it": "Nettehi",
+"en": "Nettehi"
+},
+{
+"it": "Rapacc",
+"en": "Rapacc"
+},
+{
+"it": "Lwhekk",
+"en": "Lwhekk"
+},
+{
+"it": "Urch",
+"en": "Urch"
+},
+{
+"it": "Brochiib",
+"en": "Brochiib"
+},
+{
+"it": "Ekibo",
+"en": "Ekibo"
+},
+{
+"it": "Fibuli",
+"en": "Fibuli"
+},
+{
+"it": "Monic",
+"en": "Monic"
+},
+{
+"it": "Perin",
+"en": "Perin"
+},
+{
+"it": "Pypin",
+"en": "Pypin"
+},
+{
+"it": "Trian",
+"en": "Trian"
+},
+{
+"it": "Primea",
+"en": "Primea"
+},
+{
+"it": "Adrathorpe",
+"en": "Adrathorpe"
+},
+{
+"it": "Ianane",
+"en": "Ianane"
+},
+{
+"it": "Selvaris",
+"en": "Selvaris"
+},
+{
+"it": "Gradilis Rift",
+"en": "Gradilis Rift"
+},
+{
+"it": "Nirauan",
+"en": "Nirauan"
+},
+{
+"it": "Pashvi",
+"en": "Pashvi"
+},
+{
+"it": "Alashan",
+"en": "Alashan"
+},
+{
+"it": "Betal",
+"en": "Betal"
+},
+{
+"it": "Carnelion",
+"en": "Carnelion"
+},
+{
+"it": "Didyma",
+"en": "Didyma"
+},
+{
+"it": "Kuratooine",
+"en": "Kuratooine"
+},
+{
+"it": "Kynachi",
+"en": "Kynachi"
+},
+{
+"it": "Marcelan Prime",
+"en": "Marcelan Prime"
+},
+{
+"it": "Adumar",
+"en": "Adumar"
+},
+{
+"it": "Aeten",
+"en": "Aeten"
+},
+{
+"it": "Diab",
+"en": "Diab"
+},
+{
+"it": "Agaris",
+"en": "Agaris"
+},
+{
+"it": "Bormter",
+"en": "Bormter"
+},
+{
+"it": "Freerock",
+"en": "Freerock"
+},
+{
+"it": "Ikari",
+"en": "Ikari"
+},
+{
+"it": "Iskallon",
+"en": "Iskallon"
+},
+{
+"it": "Luminous Magnificence",
+"en": "Luminous Magnificence"
+},
+{
+"it": "Magna",
+"en": "Magna"
+},
+{
+"it": "Pion",
+"en": "Pion"
+},
+{
+"it": "Quellus",
+"en": "Quellus"
+},
+{
+"it": "Seeratter",
+"en": "Seeratter"
+},
+{
+"it": "Vexos",
+"en": "Vexos"
+},
+{
+"it": "The Clar",
+"en": "The Clar"
+},
+{
+"it": "Anoth",
+"en": "Anoth"
+},
+{
+"it": "Lust",
+"en": "Lust"
+},
+{
+"it": "Faarlsun",
+"en": "Faarlsun"
+},
+{
+"it": "Parthovian Cluster",
+"en": "Parthovian Cluster"
+},
+{
+"it": "Apiliria",
+"en": "Apiliria"
+},
+{
+"it": "Dianth",
+"en": "Dianth"
+},
+{
+"it": "Seidhkona",
+"en": "Seidhkona"
+},
+{
+"it": "Yaronn",
+"en": "Yaronn"
+},
+{
+"it": "Bilzen",
+"en": "Bilzen"
+},
+{
+"it": "Clear View",
+"en": "Clear View"
+},
+{
+"it": "Brendok",
+"en": "Brendok"
+},
+{
+"it": "Chestrashus",
+"en": "Chestrashus"
+},
+{
+"it": "Proxima Dibal",
+"en": "Proxima Dibal"
+},
+{
+"it": "Kwapi",
+"en": "Kwapi"
+},
+{
+"it": "Brink Station",
+"en": "Brink Station"
+},
+{
+"it": "Bubble of the Lost",
+"en": "Bubble of the Lost"
+},
+{
+"it": "Gorsh",
+"en": "Gorsh"
+},
+{
+"it": "Nagoa",
+"en": "Nagoa"
+},
+{
+"it": "Ramook",
+"en": "Ramook"
+},
+{
+"it": "Yntrann",
+"en": "Yntrann"
+},
+{
+"it": "Chrelythiumn",
+"en": "Chrelythiumn"
+},
+{
+"it": "Zeta 0-9",
+"en": "Zeta 0-9"
+},
+{
+"it": "Vatta",
+"en": "Vatta"
+},
+{
+"it": "DNX-N1",
+"en": "DNX-N1"
+},
+{
+"it": "Ertrax",
+"en": "Ertrax"
+},
+{
+"it": "Elkeenar",
+"en": "Elkeenar"
+},
+{
+"it": "Jahilid",
+"en": "Jahilid"
+},
+{
+"it": "Koltine",
+"en": "Koltine"
+},
+{
+"it": "Pral",
+"en": "Pral"
+},
+{
+"it": "Shiva",
+"en": "Shiva"
+},
+{
+"it": "Er'stacia",
+"en": "Er'stacia"
+},
+{
+"it": "Hurikane",
+"en": "Hurikane"
+},
+{
+"it": "Yoon Cloud",
+"en": "Yoon Cloud"
+},
+{
+"it": "Foxar",
+"en": "Foxar"
+},
+{
+"it": "Giryulan",
+"en": "Giryulan"
+},
+{
+"it": "Hast",
+"en": "Hast"
+},
+{
+"it": "Pyrr",
+"en": "Pyrr"
+},
+{
+"it": "Zigoola",
+"en": "Zigoola"
+},
+{
+"it": "Chiloon Rift",
+"en": "Chiloon Rift"
+},
+{
+"it": "Sarnus",
+"en": "Sarnus"
+},
+{
+"it": "Serianan",
+"en": "Serianan"
+},
+{
+"it": "Gulma",
+"en": "Gulma"
+},
+{
+"it": "Insk",
+"en": "Insk"
+},
+{
+"it": "Soullex",
+"en": "Soullex"
+},
+{
+"it": "Guudria",
+"en": "Guudria"
+},
+{
+"it": "Yanibar",
+"en": "Yanibar"
+},
+{
+"it": "Kadavo",
+"en": "Kadavo"
+},
+{
+"it": "Crispin",
+"en": "Crispin"
+},
+{
+"it": "Joodrudda",
+"en": "Joodrudda"
+},
+{
+"it": "Loce",
+"en": "Loce"
+},
+{
+"it": "Natinati",
+"en": "Natinati"
+},
+{
+"it": "Th'irus",
+"en": "Th'irus"
+},
+{
+"it": "Valtha Divide",
+"en": "Valtha Divide"
+},
+{
+"it": "X3-299-11",
+"en": "X3-299-11"
+},
+{
+"it": "Kamino",
+"en": "Kamino"
+},
+{
+"it": "V'shar",
+"en": "V'shar"
+},
+{
+"it": "Moonflower Nebula",
+"en": "Moonflower Nebula"
+},
+{
+"it": "Kesh",
+"en": "Kesh"
+},
+{
+"it": "Thraisai",
+"en": "Thraisai"
+},
+{
+"it": "Kinooine",
+"en": "Kinooine"
+},
+{
+"it": "Livno",
+"en": "Livno"
+},
+{
+"it": "Zonju",
+"en": "Zonju"
+},
+{
+"it": "Koke Frost",
+"en": "Koke Frost"
+},
+{
+"it": "The Redoubt",
+"en": "The Redoubt"
+},
+{
+"it": "The Red Twins",
+"en": "The Red Twins"
+},
+{
+"it": "Celdaru",
+"en": "Celdaru"
+},
+{
+"it": "Gargolyn",
+"en": "Gargolyn"
+},
+{
+"it": "Kilia",
+"en": "Kilia"
+},
+{
+"it": "Kur Minor",
+"en": "Kur Minor"
+},
+{
+"it": "Lysatra",
+"en": "Lysatra"
+},
+{
+"it": "Mendicat",
+"en": "Mendicat"
+},
+{
+"it": "Sarm",
+"en": "Sarm"
+},
+{
+"it": "Tenupe",
+"en": "Tenupe"
+},
+{
+"it": "Tusken's Eye",
+"en": "Tusken's Eye"
+},
+{
+"it": "Utegetu Nebula",
+"en": "Utegetu Nebula"
+},
+{
+"it": "Valtos",
+"en": "Valtos"
+},
+{
+"it": "Wizar",
+"en": "Wizar"
+},
+{
+"it": "Woteba",
+"en": "Woteba"
+},
+{
+"it": "Lamaredd",
+"en": "Lamaredd"
+},
+{
+"it": "Tyaonon",
+"en": "Tyaonon"
+},
+{
+"it": "Derenzil",
+"en": "Derenzil"
+},
+{
+"it": "Gertafuu",
+"en": "Gertafuu"
+},
+{
+"it": "Indoumodo",
+"en": "Indoumodo"
+},
+{
+"it": "Askkto-Fen",
+"en": "Askkto-Fen"
+},
+{
+"it": "Syni",
+"en": "Syni"
+},
+{
+"it": "Lasan",
+"en": "Lasan"
+},
+{
+"it": "Culroon",
+"en": "Culroon"
+},
+{
+"it": "Lew'el",
+"en": "Lew'el"
+},
+{
+"it": "Obus",
+"en": "Obus"
+},
+{
+"it": "Eckless",
+"en": "Eckless"
+},
+{
+"it": "Orinackra",
+"en": "Orinackra"
+},
+{
+"it": "Qonto",
+"en": "Qonto"
+},
+{
+"it": "Xerton",
+"en": "Xerton"
+},
+{
+"it": "Huk",
+"en": "Huk"
+},
+{
+"it": "Oben",
+"en": "Oben"
+},
+{
+"it": "Tovarskl",
+"en": "Tovarskl"
+},
+{
+"it": "Corg",
+"en": "Corg"
+},
+{
+"it": "Gottlegoob",
+"en": "Gottlegoob"
+},
+{
+"it": "Kalidorn",
+"en": "Kalidorn"
+},
+{
+"it": "Neoli",
+"en": "Neoli"
+},
+{
+"it": "Silken",
+"en": "Silken"
+},
+{
+"it": "StarStation 12",
+"en": "StarStation 12"
+},
+{
+"it": "Xirl",
+"en": "Xirl"
+},
+{
+"it": "Fhost",
+"en": "Fhost"
+},
+{
+"it": "Flacharia",
+"en": "Flacharia"
+},
+{
+"it": "Lost Murvey",
+"en": "Lost Murvey"
+},
+{
+"it": "UR-5292-FH",
+"en": "UR-5292-FH"
+},
+{
+"it": "Asteph'skaff",
+"en": "Asteph'skaff"
+},
+{
+"it": "Esfandia",
+"en": "Esfandia"
+},
+{
+"it": "Frunchettan",
+"en": "Frunchettan"
+},
+{
+"it": "Kariek",
+"en": "Kariek"
+},
+{
+"it": "Lakra",
+"en": "Lakra"
+},
+{
+"it": "Taloron",
+"en": "Taloron"
+},
+{
+"it": "Thuna",
+"en": "Thuna"
+},
+{
+"it": "Bloxia",
+"en": "Bloxia"
+},
+{
+"it": "Koshaga",
+"en": "Koshaga"
+},
+{
+"it": "Murgo",
+"en": "Murgo"
+},
+{
+"it": "Rago",
+"en": "Rago"
+},
+{
+"it": "Regel",
+"en": "Regel"
+},
+{
+"it": "Malagarr",
+"en": "Malagarr"
+},
+{
+"it": "Pluthan",
+"en": "Pluthan"
+},
+{
+"it": "Retta",
+"en": "Retta"
+},
+{
+"it": "Lost Clusters",
+"en": "Lost Clusters"
+},
+{
+"it": "Mareg",
+"en": "Mareg"
+},
+{
+"it": "Needan",
+"en": "Needan"
+},
+{
+"it": "Unguule Nebula",
+"en": "Unguule Nebula"
+},
+{
+"it": "Yalara",
+"en": "Yalara"
+},
+{
+"it": "Mircapala",
+"en": "Mircapala"
+},
+{
+"it": "Toria-vic Nebula",
+"en": "Toria-vic Nebula"
+},
+{
+"it": "Vinnax",
+"en": "Vinnax"
+},
+{
+"it": "Morak",
+"en": "Morak"
+},
+{
+"it": "Mulita",
+"en": "Mulita"
+},
+{
+"it": "NCW-781",
+"en": "NCW-781"
+},
+{
+"it": "The Quintarad",
+"en": "The Quintarad"
+},
+{
+"it": "Vengler",
+"en": "Vengler"
+},
+{
+"it": "Void of Aogros",
+"en": "Void of Aogros"
+},
+{
+"it": "Radhii",
+"en": "Radhii"
+},
+{
+"it": "Mytus",
+"en": "Mytus"
+},
+{
+"it": "Nimba",
+"en": "Nimba"
+},
+{
+"it": "Shinbone",
+"en": "Shinbone"
+},
+{
+"it": "B'Knos",
+"en": "B'Knos"
+},
+{
+"it": "Bakura",
+"en": "Bakura"
+},
+{
+"it": "Faket",
+"en": "Faket"
+},
+{
+"it": "G'rho",
+"en": "G'rho"
+},
+{
+"it": "Kammia",
+"en": "Kammia"
+},
+{
+"it": "Nishmar",
+"en": "Nishmar"
+},
+{
+"it": "Odessen",
+"en": "Odessen"
+},
+{
+"it": "Ruhnuk",
+"en": "Ruhnuk"
+},
+{
+"it": "Aostai",
+"en": "Aostai"
+},
+{
+"it": "Jedd",
+"en": "Jedd"
+},
+{
+"it": "Kakra",
+"en": "Kakra"
+},
+{
+"it": "Mannius",
+"en": "Mannius"
+},
+{
+"it": "Orroman",
+"en": "Orroman"
+},
+{
+"it": "Vesla Minor",
+"en": "Vesla Minor"
+},
+{
+"it": "Aesolian",
+"en": "Aesolian"
+},
+{
+"it": "Gangxi Station",
+"en": "Gangxi Station"
+},
+{
+"it": "Aurimaus",
+"en": "Aurimaus"
+},
+{
+"it": "Rutal",
+"en": "Rutal"
+},
+{
+"it": "Kriekaal",
+"en": "Kriekaal"
+},
+{
+"it": "Palliduva",
+"en": "Palliduva"
+},
+{
+"it": "Crandel",
+"en": "Crandel"
+},
+{
+"it": "Rystan",
+"en": "Rystan"
+},
+{
+"it": "Benkal",
+"en": "Benkal"
+},
+{
+"it": "Bursoll",
+"en": "Bursoll"
+},
+{
+"it": "Salaniss",
+"en": "Salaniss"
+},
+{
+"it": "Spunchina",
+"en": "Spunchina"
+},
+{
+"it": "Tholon",
+"en": "Tholon"
+},
+{
+"it": "Smarteel",
+"en": "Smarteel"
+},
+{
+"it": "Trigaskian Blur",
+"en": "Trigaskian Blur"
+},
+{
+"it": "Crytal Nest",
+"en": "Crytal Nest"
+},
+{
+"it": "Dosuun",
+"en": "Dosuun"
+},
+{
+"it": "Lupal",
+"en": "Lupal"
+},
+{
+"it": "Port Nowhere",
+"en": "Port Nowhere"
+},
+{
+"it": "Red Nebula",
+"en": "Red Nebula"
+},
+{
+"it": "Seoul",
+"en": "Seoul"
+},
+{
+"it": "Unnipar",
+"en": "Unnipar"
+},
+{
+"it": "Weik",
+"en": "Weik"
+},
+{
+"it": "Klytus",
+"en": "Klytus"
+},
+{
+"it": "Xala",
+"en": "Xala"
+},
+{
+"it": "Ahch-To",
+"en": "Ahch-To"
+},
+{
+"it": "Ardis",
+"en": "Ardis"
+},
+{
+"it": "Avernio",
+"en": "Avernio"
+},
+{
+"it": "Bardram Scoft",
+"en": "Bardram Scoft"
+},
+{
+"it": "Bogo Rai",
+"en": "Bogo Rai"
+},
+{
+"it": "Brask Oto",
+"en": "Brask Oto"
+},
+{
+"it": "Carrivar",
+"en": "Carrivar"
+},
+{
+"it": "Celwis",
+"en": "Celwis"
+},
+{
+"it": "Crakull",
+"en": "Crakull"
+},
+{
+"it": "Crustai",
+"en": "Crustai"
+},
+{
+"it": "CZ-198",
+"en": "CZ-198"
+},
+{
+"it": "Dassal",
+"en": "Dassal"
+},
+{
+"it": "Dioya",
+"en": "Dioya"
+},
+{
+"it": "Dromondar Beta",
+"en": "Dromondar Beta"
+},
+{
+"it": "Durace",
+"en": "Durace"
+},
+{
+"it": "Exegol",
+"en": "Exegol"
+},
+{
+"it": "Forbelea",
+"en": "Forbelea"
+},
+{
+"it": "Griq",
+"en": "Griq"
+},
+{
+"it": "Gyndorath",
+"en": "Gyndorath"
+},
+{
+"it": "Hibrath",
+"en": "Hibrath"
+},
+{
+"it": "Hoxim",
+"en": "Hoxim"
+},
+{
+"it": "Iokath",
+"en": "Iokath"
+},
+{
+"it": "Irkalla",
+"en": "Irkalla"
+},
+{
+"it": "Kharmort's Miasma",
+"en": "Kharmort's Miasma"
+},
+{
+"it": "Klasse Ephemora",
+"en": "Klasse Ephemora"
+},
+{
+"it": "Kro Var",
+"en": "Kro Var"
+},
+{
+"it": "Luprora",
+"en": "Luprora"
+},
+{
+"it": "Maher",
+"en": "Maher"
+},
+{
+"it": "Massoss",
+"en": "Massoss"
+},
+{
+"it": "Munlali Mafir",
+"en": "Munlali Mafir"
+},
+{
+"it": "O'reen",
+"en": "O'reen"
+},
+{
+"it": "Obsidia",
+"en": "Obsidia"
+},
+{
+"it": "Osseriton",
+"en": "Osseriton"
+},
+{
+"it": "Parnassos",
+"en": "Parnassos"
+},
+{
+"it": "Pesfavri",
+"en": "Pesfavri"
+},
+{
+"it": "Pleknok",
+"en": "Pleknok"
+},
+{
+"it": "Qoribu",
+"en": "Qoribu"
+},
+{
+"it": "Rakata Prime",
+"en": "Rakata Prime"
+},
+{
+"it": "Rarlech",
+"en": "Rarlech"
+},
+{
+"it": "Shikitari",
+"en": "Shikitari"
+},
+{
+"it": "Snevu",
+"en": "Snevu"
+},
+{
+"it": "Sunrise",
+"en": "Sunrise"
+},
+{
+"it": "The Gem",
+"en": "The Gem"
+},
+{
+"it": "Twilight Void",
+"en": "Twilight Void"
+},
+{
+"it": "Umaren'k",
+"en": "Umaren'k"
+},
+{
+"it": "Uokara",
+"en": "Uokara"
+},
+{
+"it": "UR-2212-GR",
+"en": "UR-2212-GR"
+},
+{
+"it": "UR-6572-AK",
+"en": "UR-6572-AK"
+},
+{
+"it": "UR41-284",
+"en": "UR41-284"
+},
+{
+"it": "Vagar Praxut",
+"en": "Vagar Praxut"
+},
+{
+"it": "Volik",
+"en": "Volik"
+},
+{
+"it": "Vondoru",
+"en": "Vondoru"
+},
+{
+"it": "Vun'Hanna",
+"en": "Vun'Hanna"
+},
+{
+"it": "Yashuvhu",
+"en": "Yashuvhu"
+},
+{
+"it": "Yoggoy",
+"en": "Yoggoy"
+},
+{
+"it": "Zakuul",
+"en": "Zakuul"
+},
+{
+"it": "Zosha",
+"en": "Zosha"
+},
+{
+"it": "Zyzek",
+"en": "Zyzek"
+},
+{
+"it": "Teptixii",
+"en": "Teptixii"
+},
+{
+"it": "Oristrom",
+"en": "Oristrom"
+},
+{
+"it": "Quethold",
+"en": "Quethold"
+},
+{
+"it": "Tantsor",
+"en": "Tantsor"
+},
+{
+"it": "Veroleem",
+"en": "Veroleem"
+},
+{
+"it": "Iol",
+"en": "Iol"
+},
+{
+"it": "Geroon",
+"en": "Geroon"
+},
+{
+"it": "Centro Galattico",
+"en": "Galactic Centre"
+},
+{
+"it": "Filata",
+"en": "Filata"
+},
+{
+"it": "Ankus",
+"en": "Ankus"
+},
+{
+"it": "Burska",
+"en": "Burska"
+},
+{
+"it": "Voniss",
+"en": "Voniss"
+},
+{
+"it": "Yoturba",
+"en": "Yoturba"
+},
+{
+"it": "Keldooine",
+"en": "Keldooine"
+},
+{
+"it": "Nar Bo Sholla",
+"en": "Nar Bo Sholla"
+},
+{
+"it": "Adratharpe",
+"en": "Adratharpe"
+},
+{
+"it": "Beixander",
+"en": "Beixander"
+},
+{
+"it": "Codia",
+"en": "Codia"
+},
+{
+"it": "Delphidian Cluster",
+"en": "Delphidian Cluster"
+},
+{
+"it": "Descopose Farmark",
+"en": "Descopose Farmark"
+},
+{
+"it": "Gwar",
+"en": "Gwar"
+},
+{
+"it": "Meria",
+"en": "Meria"
+},
+{
+"it": "Pam'ba",
+"en": "Pam'ba"
+},
+{
+"it": "Critonia",
+"en": "Critonia"
+},
+{
+"it": "Nopsin",
+"en": "Nopsin"
+},
+{
+"it": "Sahbrontee",
+"en": "Sahbrontee"
+},
+{
+"it": "Sarq",
+"en": "Sarq"
+},
+{
+"it": "Jaymir",
+"en": "Jaymir"
+},
+{
+"it": "Mhatma",
+"en": "Mhatma"
+},
+{
+"it": "Barabaras",
+"en": "Barabaras"
+},
+{
+"it": "Opitha Tren",
+"en": "Opitha Tren"
+},
+{
+"it": "Theal",
+"en": "Theal"
+},
+{
+"it": "Devil's Asteroid",
+"en": "Devil's Asteroid"
+},
+{
+"it": "Cholganna",
+"en": "Cholganna"
+},
+{
+"it": "Chol Nebula",
+"en": "Chol Nebula"
+},
+{
+"it": "Drongar",
+"en": "Drongar"
+},
+{
+"it": "Salissia",
+"en": "Salissia"
+},
+{
+"it": "Pkori",
+"en": "Pkori"
+},
+{
+"it": "Ilos",
+"en": "Ilos"
+},
+{
+"it": "Ilos Minor",
+"en": "Ilos Minor"
+},
+{
+"it": "Ziugen",
+"en": "Ziugen"
+},
+{
+"it": "Tsyk",
+"en": "Tsyk"
+},
+{
+"it": "Antine",
+"en": "Antine"
+},
+{
+"it": "Sakavi Tar",
+"en": "Sakavi Tar"
+},
+{
+"it": "Genosha",
+"en": "Genosha"
+},
+{
+"it": "Kalastar",
+"en": "Kalastar"
+},
+{
+"it": "Sedapard Cluster",
+"en": "Sedapard Cluster"
+},
+{
+"it": "Sebaddon",
+"en": "Sebaddon"
+},
+{
+"it": "Koboth",
+"en": "Koboth"
+},
+{
+"it": "Targonn",
+"en": "Targonn"
+},
+{
+"it": "Velabri",
+"en": "Velabri"
+},
+{
+"it": "Zonama Sekot",
+"en": "Zonama Sekot"
+},
+{
+"it": "Indrexu Spiral",
+"en": "Indrexu Spiral"
+},
+{
+"it": "Transitory Mists",
+"en": "Transitory Mists"
+},
+{
+"it": "Pilot's End",
+"en": "Pilot's End"
+},
+{
+"it": "Red Honeycomb Zone",
+"en": "Red Honeycomb Zone"
+},
+{
+"it": "Red Zone, Ship Eater, Blood Net",
+"en": "Red Zone, Ship Eater, Blood Net"
+},
+{
+"it": "Ivax Nebula",
+"en": "Ivax Nebula"
+},
+{
+"it": "Kiax Nebula",
+"en": "Kiax Nebula"
+},
+{
+"it": "Ryndellia",
+"en": "Ryndellia"
+},
+{
+"it": "Itani Nebula",
+"en": "Itani Nebula"
+},
+{
+"it": "Durkteel Loop",
+"en": "Durkteel Loop"
+},
+{
+"it": "Vaathkree Trade Corridor",
+"en": "Vaathkree Trade Corridor"
+},
+{
+"it": "Biox Detour",
+"en": "Biox Detour"
+},
+{
+"it": "Celanon Spur",
+"en": "Celanon Spur"
+},
+{
+"it": "Iperrotta Fedalle–Kuat",
+"en": "Fedalle–Kuat hyperlane"
+},
+{
+"it": "Harrin–Milagro hyperlane",
+"en": "Harrin–Milagro hyperlane"
+},
+{
+"it": "Metellos-Ilum hyperspace route",
+"en": "Metellos-Ilum hyperspace route"
+},
+{
+"it": "Koros Trunk Line",
+"en": "Koros Trunk Line"
+},
+{
+"it": "Ootmian Pabol",
+"en": "Ootmian Pabol"
+},
+{
+"it": "Gamor Run",
+"en": "Gamor Run"
+},
+{
+"it": "Entralla Route",
+"en": "Entralla Route"
+},
+{
+"it": "Lesser Lantillian Route",
+"en": "Lesser Lantillian Route"
+},
+{
+"it": "Shwuy Exchange",
+"en": "Shwuy Exchange"
+},
+{
+"it": "Burke's Trailing",
+"en": "Burke's Trailing"
+},
+{
+"it": "Shipwrights' Trace",
+"en": "Shipwrights' Trace"
+},
+{
+"it": "Herglic Alley",
+"en": "Herglic Alley"
+},
+{
+"it": "Carbonite Run",
+"en": "Carbonite Run"
+},
+{
+"it": "Darkknell–New Cov hyperlane",
+"en": "Darkknell–New Cov hyperlane"
+},
+{
+"it": "Karfeddion–Kriselist hyperlane",
+"en": "Karfeddion–Kriselist hyperlane"
+},
+{
+"it": "Enarc Run",
+"en": "Enarc Run"
+},
+{
+"it": "Trax Tube",
+"en": "Trax Tube"
+},
+{
+"it": "Collegamento Shuldene–Mijos–Gerrenthum",
+"en": "Shuldene–Mijos–Gerrenthum hyperlane"
+},
+{
+"it": "Incisor Sidestep",
+"en": "Incisor Sidestep"
+},
+{
+"it": "Iperrotta Batuu–Ponemah",
+"en": "Batuu–Ponemah hyperlane"
+},
+{
+"it": "Iperrotta Bothawui–Druckenwell",
+"en": "Bothawui–Druckenwell hyperlane"
+},
+{
+"it": "Iperrotta Eiattu–Taltos",
+"en": "Eiattu–Taltos hyperlane"
+},
+{
+"it": "Iperrotta Gerrenthum–Eriadu",
+"en": "Gerrenthum–Eriadu hyperlane"
+},
+{
+"it": "Iperrotta Karfeddion–Belsavis",
+"en": "Karfeddion–Belsavis hyperlane"
+},
+{
+"it": "Iperrotta Karfeddion–Dolla",
+"en": "Karfeddion–Dolla hyperlane"
+},
+{
+"it": "Iperrotta Karfeddion–Eriadu",
+"en": "Karfeddion–Eriadu hyperlane"
+},
+{
+"it": "Iperrotta Lannik–Leritor",
+"en": "Lannik–Leritor hyperlane"
+},
+{
+"it": "Iperrotta Manda–Mon Gazza",
+"en": "Manda–Mon Gazza hyperlane"
+},
+{
+"it": "Iperrotta Sanrafsix–Cotellier",
+"en": "Sanrafsix–Cotellier hyperlane"
+},
+{
+"it": "Xala–Cermau hyperlane",
+"en": "Xala–Cermau hyperlane"
+},
+{
+"it": "Mumble's Turnaround",
+"en": "Mumble's Turnaround"
+},
+{
+"it": "Pabol Hutta",
+"en": "Pabol Hutta"
+},
+{
+"it": "Pabol Kreeta",
+"en": "Pabol Kreeta"
+},
+{
+"it": "Pabol Sleheyron",
+"en": "Pabol Sleheyron"
+},
+{
+"it": "Shag Pabol",
+"en": "Shag Pabol"
+},
+{
+"it": "Cerean Reach",
+"en": "Cerean Reach"
+},
+{
+"it": "Iperrotta regionale Skangravi–Mestun",
+"en": "Skangravi-Mestun Regional Hyperlane"
+},
+{
+"it": "Bubble Wink",
+"en": "Bubble Wink"
+},
+{
+"it": "Iperrotta Axxila–Tangrene",
+"en": "Axxila–Tangrene hyperlane"
+},
+{
+"it": "Iperrotta Dalna—Sump",
+"en": "Dalna–Sump hyperlane"
+},
+{
+"it": "Iperrotta Lianna–Jaminere",
+"en": "Lianna–Jaminere hyperlane"
+},
+{
+"it": "Iperrotta Oseon–Junkfort Station",
+"en": "Oseon–Junkfort Station hyperlane"
+},
+{
+"it": "Iperrotta Sharlissia–Triton",
+"en": "Sharlissia–Triton hyperlane"
+},
+{
+"it": "Overic Griplink",
+"en": "Overic Griplink"
+},
+{
+"it": "Sanity Skip",
+"en": "Sanity Skip"
+},
+{
+"it": "Iperrotta Rago–Keitum",
+"en": "Rago–Keitum hyperlane"
+},
+{
+"it": "Iperrotta Rago–Murgo",
+"en": "Rago–Murgo hyperlane"
+},
+{
+"it": "Iperrotta Bescane–Dubrillion",
+"en": "Bescane–Dubrillion hyperlane"
+},
+{
+"it": "Iperrotta Garqi–Borosk",
+"en": "Garqi–Borosk hyperlane"
+},
+{
+"it": "Junction-Tierell Loop",
+"en": "Junction-Tierell Loop"
+},
+{
+"it": "Pinooran Spur",
+"en": "Pinooran Spur"
+},
+{
+"it": "Yavin Bypass",
+"en": "Yavin Bypass"
+},
+{
+"it": "Pando Spur",
+"en": "Pando Spur"
+},
+{
+"it": "Iperrotta Sleheyron–Kintan",
+"en": "Sleheyron–Kintan hyperlane"
+},
+{
+"it": "Rampa Rapids",
+"en": "Rampa Rapids"
+},
+{
+"it": "Solenbaran Merchant Route",
+"en": "Solenbaran Merchant Route"
+},
+{
+"it": "Intra-Sector Spur",
+"en": "Intra-Sector Spur"
+},
+{
+"it": "Lucaya Cross",
+"en": "Lucaya Cross"
+},
+{
+"it": "Tertiary Solenbaran",
+"en": "Tertiary Solenbaran"
+},
+{
+"it": "Authority Guardian Corridor",
+"en": "Authority Guardian Corridor"
+},
+{
+"it": "Tingel Route",
+"en": "Tingel Route"
+},
+{
+"it": "Trianii Shunt",
+"en": "Trianii Shunt"
+},
+{
+"it": "Etti Route Major",
+"en": "Etti Route Major"
+},
+{
+"it": "Tertiary Etti Route",
+"en": "Tertiary Etti Route"
+},
+{
+"it": "Authority Arc",
+"en": "Authority Arc"
+},
+{
+"it": "Nache Bhelfia",
+"en": "Nache Bhelfia"
+},
+{
+"it": "Kamat Krote",
+"en": "Kamat Krote"
+},
+{
+"it": "Kamat Aegit",
+"en": "Kamat Aegit"
+},
+{
+"it": "Zorfe Trete",
+"en": "Zorfe Trete"
+},
+{
+"it": "Descri Wris",
+"en": "Descri Wris"
+},
+{
+"it": "Desevran Trace",
+"en": "Desevran Trace"
+},
+{
+"it": "Kismaano Bypass",
+"en": "Kismaano Bypass"
+},
+{
+"it": "Indrexu Route",
+"en": "Indrexu Route"
+},
+{
+"it": "Lesser Cronese Arc",
+"en": "Lesser Cronese Arc"
+},
+{
+"it": "Greater Cronese Arc",
+"en": "Greater Cronese Arc"
+},
+{
+"it": "Tion Trade Route",
+"en": "Tion Trade Route"
+},
+{
+"it": "Pakuuni Drift",
+"en": "Pakuuni Drift"
+},
+{
+"it": "Rudrig-Gbu Way",
+"en": "Rudrig-Gbu Way"
+},
+{
+"it": "Giblim Route",
+"en": "Giblim Route"
+},
+{
+"it": "Iperrotta Lianna–Jaminere (tratto Legends)",
+"en": "Lianna–Jaminere hyperlane (Legends segment)"
+},
+{
+"it": "Tidal Circuit",
+"en": "Tidal Circuit"
+},
+{
+"it": "Prously's Rim Run",
+"en": "Prously's Rim Run"
+},
+{
+"it": "Minntooine Spur",
+"en": "Minntooine Spur"
+},
+{
+"it": "Iperrotta Minntooine–Eridicon",
+"en": "Minntooine–Eridicon hyperlane"
+},
+{
+"it": "Iperrotta Minntooine–Poseidenna",
+"en": "Minntooine–Poseidenna hyperlane"
+},
+{
+"it": "Iperrotta Buchich–Krinemonen",
+"en": "Buchich–Krinemonen hyperlane"
+},
+{
+"it": "Iperrotta Perin–Brosi",
+"en": "Perin–Brosi hyperlane"
+},
+{
+"it": "Nightroad",
+"en": "Nightroad"
+},
+{
+"it": "Dauntless Run",
+"en": "Dauntless Run"
+},
+{
+"it": "Terr'skiar Pass",
+"en": "Terr'skiar Pass"
+},
+{
+"it": "Durkteel Loop (tratto Legends)",
+"en": "Durkteel Loop (Legends segment)"
+},
+{
+"it": "Korphir Trace",
+"en": "Korphir Trace"
+},
+{
+"it": "Feena Run",
+"en": "Feena Run"
+},
+{
+"it": "Ardan Cross",
+"en": "Ardan Cross"
+},
+{
+"it": "Wetyin's Way",
+"en": "Wetyin's Way"
+},
+{
+"it": "Bronsoon–Maridun",
+"en": "Bronsoon–Maridun"
+},
+{
+"it": "Iperrotta Far Indosa–Near Indosa",
+"en": "Far Indosa–Near Indosa hyperlane"
+},
+{
+"it": "Iperrotta Elamposnia–Chenowei",
+"en": "Elamposnia–Chenowei hyperlane"
+},
+{
+"it": "Iperrotta Xochtl–Bronsoon",
+"en": "Xochtl–Bronsoon hyperlane"
+},
+{
+"it": "Iperrotta Capella–Arda",
+"en": "Capella–Arda hyperlane"
+},
+{
+"it": "Iperrotta Capella–Little Capella",
+"en": "Capella–Little Capella hyperlane"
+},
+{
+"it": "Iperrotta Mannova–Betshish",
+"en": "Mannova–Betshish hyperlane"
+},
+{
+"it": "Iperrotta Tenara–Korphir",
+"en": "Tenara–Korphir hyperlane"
+},
+{
+"it": "Iperrotta Karsten's World–Pygorix",
+"en": "Karsten's World–Pygorix hyperlane"
+},
+{
+"it": "Oktos Route",
+"en": "Oktos Route"
+},
+{
+"it": "Dead Road",
+"en": "Dead Road"
+},
+{
+"it": "Elgit–M'Hanna Corridor",
+"en": "Elgit–M'Hanna Corridor"
+},
+{
+"it": "Sy-Y",
+"en": "Sy-Y"
+},
+{
+"it": "Iperrotta Kor Nasirii–Kor Vosadii",
+"en": "Kor Nasirii–Kor Vosadii hyperlane"
+},
+{
+"it": "Iperrotta Kor Besadii–Kor Hestilic",
+"en": "Kor Besadii–Kor Hestilic hyperlane"
+},
+{
+"it": "Iperrotta Kor Hestilic–Kor Nijiladii",
+"en": "Kor Hestilic–Kor Nijiladii hyperlane"
+},
+{
+"it": "Iperrotta Kor Hestilic–Kor Vosadii",
+"en": "Kor Hestilic–Kor Vosadii hyperlane"
+},
+{
+"it": "Iperrotta Kor Hestilic–Mulatan",
+"en": "Kor Hestilic–Mulatan hyperlane"
+},
+{
+"it": "Iperrotta Kor Hestilic–Nar Chunna",
+"en": "Kor Hestilic–Nar Chunna hyperlane"
+},
+{
+"it": "Iperrotta Nar Chunna–Kor Utoradii",
+"en": "Nar Chunna–Kor Utoradii hyperlane"
+},
+{
+"it": "Iperrotta Bootana Shagplan–Elgit",
+"en": "Bootana Shagplan–Elgit hyperlane"
+},
+{
+"it": "Iperrotta Bootana Shagplan–Langoona",
+"en": "Bootana Shagplan–Langoona hyperlane"
+},
+{
+"it": "Iperrotta Gos Hutta–Kor Desilijic",
+"en": "Gos Hutta–Kor Desilijic hyperlane"
+},
+{
+"it": "Iperrotta Gos Hutta–Kor Oktanivii",
+"en": "Gos Hutta–Kor Oktanivii hyperlane"
+},
+{
+"it": "Iperrotta Gos Hutta–Kor Usilic",
+"en": "Gos Hutta–Kor Usilic hyperlane"
+},
+{
+"it": "Iperrotta Kor Hunamma–Kor Usilic",
+"en": "Kor Hunamma–Kor Usilic hyperlane"
+},
+{
+"it": "Iperrotta Kor Hunamma–Kor Utoradii",
+"en": "Kor Hunamma–Kor Utoradii hyperlane"
+},
+{
+"it": "Iperrotta Kor Oktanivii–Pybus",
+"en": "Kor Oktanivii–Pybus hyperlane"
+},
+{
+"it": "Iperrotta Kor Desilijic–Groth",
+"en": "Kor Desilijic–Groth hyperlane"
+},
+{
+"it": "Iperrotta Kor Desilijic–Huloon",
+"en": "Kor Desilijic–Huloon hyperlane"
+},
+{
+"it": "Iperrotta Kor Anjiliac–Huloon",
+"en": "Kor Anjiliac–Huloon hyperlane"
+},
+{
+"it": "Iperrotta Kor Anjiliac–Langoona",
+"en": "Kor Anjiliac–Langoona hyperlane"
+},
+{
+"it": "Iperrotta Groth–Kor Gejalli",
+"en": "Groth–Kor Gejalli hyperlane"
+},
+{
+"it": "Iperrotta Groth–Saki",
+"en": "Groth–Saki hyperlane"
+},
+{
+"it": "Iperrotta Kor Jiramma–Huloon",
+"en": "Kor Jiramma–Huloon hyperlane"
+},
+{
+"it": "Iperrotta Kor Gejalli–Kor Trinivii",
+"en": "Kor Gejalli–Kor Trinivii hyperlane"
+},
+{
+"it": "Iperrotta Ziugen–Poytta",
+"en": "Ziugen–Poytta hyperlane"
+},
+{
+"it": "Iperrotta Sakidopa–Saki",
+"en": "Sakidopa–Saki hyperlane"
+},
+{
+"it": "Iperrotta Sakiduba–Saki",
+"en": "Sakiduba–Saki hyperlane"
+},
+{
+"it": "Iperrotta Sakifwanna–Cyax",
+"en": "Sakifwanna–Cyax hyperlane"
+},
+{
+"it": "Iperrotta Sakifwanna–Saki",
+"en": "Sakifwanna–Saki hyperlane"
+},
+{
+"it": "Iperrotta Moralan–Usk",
+"en": "Moralan–Usk hyperlane"
+},
+{
+"it": "Iperrotta Nar Haaska–Saqqar",
+"en": "Nar Haaska–Saqqar hyperlane"
+},
+{
+"it": "Iperrotta Nar Haaska–Droxu",
+"en": "Nar Haaska–Droxu hyperlane"
+},
+{
+"it": "Ac'fren Spur",
+"en": "Ac'fren Spur"
+},
+{
+"it": "Iperrotta Unagin–Riileb",
+"en": "Unagin–Riileb hyperlane"
+},
+{
+"it": "The Crystal Passage",
+"en": "The Crystal Passage"
+},
+{
+"it": "Old Corellian Run",
+"en": "Old Corellian Run"
+},
+{
+"it": "Vaschean Way",
+"en": "Vaschean Way"
+},
+{
+"it": "Najiba Loop",
+"en": "Najiba Loop"
+},
+{
+"it": "Trans Gulf Route",
+"en": "Trans Gulf Route"
+},
+{
+"it": "Nothoiin Route",
+"en": "Nothoiin Route"
+},
+{
+"it": "Iperrotta Lutrillia–Darlyn Boda",
+"en": "Lutrillia–Darlyn Boda hyperlane"
+},
+{
+"it": "Iperrotta Burnin Konn–Allyuen",
+"en": "Burnin Konn–Allyuen hyperlane"
+},
+{
+"it": "Iperrotta Burnin Konn–Ione",
+"en": "Burnin Konn–Ione hyperlane"
+},
+{
+"it": "Iperrotta Burnin Konn–Tokmia",
+"en": "Burnin Konn–Tokmia hyperlane"
+},
+{
+"it": "The Loop",
+"en": "The Loop"
+},
+{
+"it": "Iperrotta Burnin Konn–Gutretee",
+"en": "Burnin Konn–Gutretee hyperlane"
+},
+{
+"it": "Iperrotta Kir–Kamar",
+"en": "Kir–Kamar hyperlane"
+},
+{
+"it": "Trindello-Endor Route",
+"en": "Trindello-Endor Route"
+},
+{
+"it": "Iperrotta Vex–Firrerre",
+"en": "Vex–Firrerre hyperlane"
+},
+{
+"it": "Senex-Juvex Loop",
+"en": "Senex-Juvex Loop"
+},
+{
+"it": "Kassido Bypass",
+"en": "Kassido Bypass"
+},
+{
+"it": "Veron Route",
+"en": "Veron Route"
+},
+{
+"it": "Velga Route",
+"en": "Velga Route"
+},
+{
+"it": "Agarix Trade Route",
+"en": "Agarix Trade Route"
+},
+{
+"it": "Iperrotta Cyimarra–Skärtis",
+"en": "Cyimarra–Skärtis hyperlane"
+},
+{
+"it": "Iperrotta Paramatan–Aquella",
+"en": "Paramatan–Aquella hyperlane"
+},
+{
+"it": "Iperrotta Nantama–Senex",
+"en": "Nantama–Senex hyperlane"
+},
+{
+"it": "Iperrotta Knores–Nars",
+"en": "Knores–Nars hyperlane"
+},
+{
+"it": "Iperrotta Neelanon–Asmeru",
+"en": "Neelanon–Asmeru hyperlane"
+},
+{
+"it": "Iperrotta Crovna–Simoom",
+"en": "Crovna–Simoom hyperlane"
+},
+{
+"it": "Iperrotta Hestria–Kedorzha",
+"en": "Hestria–Kedorzha hyperlane"
+},
+{
+"it": "Iperrotta Valorsi–Malador",
+"en": "Valorsi–Malador hyperlane"
+},
+{
+"it": "Iperrotta Carsanza–Zyluria",
+"en": "Carsanza–Zyluria hyperlane"
+},
+{
+"it": "Iperrotta Little Talhovi–Arporatal-Lanin",
+"en": "Little Talhovi–Arporatal-Lanin hyperlane"
+},
+{
+"it": "Iperrotta Talhovi–Pirralor",
+"en": "Talhovi–Pirralor hyperlane"
+},
+{
+"it": "Iperrotta Umthyg–Farstone",
+"en": "Umthyg–Farstone hyperlane"
+},
+{
+"it": "Iperrotta Tyluun–Tinallis",
+"en": "Tyluun–Tinallis hyperlane"
+},
+{
+"it": "Iperrotta Kalgo–Kamur",
+"en": "Kalgo–Kamur hyperlane"
+},
+{
+"it": "Iperrotta Kalgo–Suliana",
+"en": "Kalgo–Suliana hyperlane"
+},
+{
+"it": "Iperrotta Denebia–Suliana",
+"en": "Denebia–Suliana hyperlane"
+},
+{
+"it": "Iperrotta Suliana–Anturus",
+"en": "Suliana–Anturus hyperlane"
+},
+{
+"it": "Iperrotta Suliana–Port Evokk",
+"en": "Suliana–Port Evokk hyperlane"
+},
+{
+"it": "Iperrotta Suliana–Shoon",
+"en": "Suliana–Shoon hyperlane"
+},
+{
+"it": "Iperrotta Usnia–Tekurr'k",
+"en": "Usnia–Tekurr'k hyperlane"
+},
+{
+"it": "Iperrotta Atron–Hovan",
+"en": "Atron–Hovan hyperlane"
+},
+{
+"it": "Iperrotta Ogem–Tarsa",
+"en": "Ogem–Tarsa hyperlane"
+},
+{
+"it": "Iperrotta Belsavis–Garnib",
+"en": "Belsavis–Garnib hyperlane"
+},
+{
+"it": "Path of the Houses",
+"en": "Path of the Houses"
+},
+{
+"it": "Vagaari Corridor",
+"en": "Vagaari Corridor"
+},
+{
+"it": "Cressus Route",
+"en": "Cressus Route"
+},
+{
+"it": "Chasdemonus Route",
+"en": "Chasdemonus Route"
+},
+{
+"it": "Phalanx Route",
+"en": "Phalanx Route"
+},
+{
+"it": "Way of Schesa",
+"en": "Way of Schesa"
+},
+{
+"it": "Iperrotta Kinoss–Csilla",
+"en": "Kinoss–Csilla hyperlane"
+},
+{
+"it": "Iperrotta Thearterra–Avidich",
+"en": "Thearterra–Avidich hyperlane"
+},
+{
+"it": "Iperrotta Avidich–Oyokal",
+"en": "Avidich–Oyokal hyperlane"
+},
+{
+"it": "Iperrotta Csilla–Rentor",
+"en": "Csilla–Rentor hyperlane"
+},
+{
+"it": "Iperrotta Csilla–Rhigal",
+"en": "Csilla–Rhigal hyperlane"
+},
+{
+"it": "Iperrotta Rhigal–Colonial Station Chaf",
+"en": "Rhigal–Colonial Station Chaf hyperlane"
+},
+{
+"it": "Iperrotta Noris–Ornfra",
+"en": "Noris–Ornfra hyperlane"
+},
+{
+"it": "Iperrotta Csilla–Cormit",
+"en": "Csilla–Cormit hyperlane"
+},
+{
+"it": "Cor Lane",
+"en": "Cor Lane"
+},
+{
+"it": "Shapani Bypass",
+"en": "Shapani Bypass"
+},
+{
+"it": "Iperrotta Tumus–Blyte",
+"en": "Tumus–Blyte hyperlane"
+},
+{
+"it": "Iperrotta Tumus–Javis",
+"en": "Tumus–Javis hyperlane"
+},
+{
+"it": "Iperrotta Riesa–Calipsa",
+"en": "Riesa–Calipsa hyperlane"
+},
+{
+"it": "Iperrotta Shifa–Calipsa",
+"en": "Shifa–Calipsa hyperlane"
+},
+{
+"it": "Iperrotta Calipsa–Aleron",
+"en": "Calipsa–Aleron hyperlane"
+},
+{
+"it": "Iperrotta Kamper–Netolio",
+"en": "Kamper–Netolio hyperlane"
+},
+{
+"it": "Iperrotta Nyssa–Lastelle",
+"en": "Nyssa–Lastelle hyperlane"
+},
+{
+"it": "Iperrotta Obelia–Neona",
+"en": "Obelia–Neona hyperlane"
+},
+{
+"it": "Iperrotta Gilliana–Achillea",
+"en": "Gilliana–Achillea hyperlane"
+},
+{
+"it": "Iperrotta Doris–Dorella",
+"en": "Doris–Dorella hyperlane"
+},
+{
+"it": "Iperrotta Tavya–Jappe",
+"en": "Tavya–Jappe hyperlane"
+},
+{
+"it": "Iperrotta Gania–Mrlsst",
+"en": "Gania–Mrlsst hyperlane"
+},
+{
+"it": "Iperrotta Bilios–Lupani",
+"en": "Bilios–Lupani hyperlane"
+},
+{
+"it": "Iperrotta Rellio–Soterios",
+"en": "Rellio–Soterios hyperlane"
+},
+{
+"it": "Iperrotta Shella–Procopia",
+"en": "Shella–Procopia hyperlane"
+},
+{
+"it": "Iperrotta Vycinyth–Crella",
+"en": "Vycinyth–Crella hyperlane"
+},
+{
+"it": "Iperrotta Procopia–Lynx",
+"en": "Procopia–Lynx hyperlane"
+},
+{
+"it": "Iperrotta Mrlsst–Don II",
+"en": "Mrlsst–Don II hyperlane"
+},
+{
+"it": "Iperrotta Lusk–Don I",
+"en": "Lusk–Don I hyperlane"
+},
+{
+"it": "Cadma Conduit",
+"en": "Cadma Conduit"
+},
+{
+"it": "Falko Run",
+"en": "Falko Run"
+},
+{
+"it": "Arleen Loop",
+"en": "Arleen Loop"
+},
+{
+"it": "Relgim Run",
+"en": "Relgim Run"
+},
+{
+"it": "Iperrotta Dolis–Jaemus",
+"en": "Dolis–Jaemus hyperlane"
+},
+{
+"it": "Iperrotta Parshoone–Entralla",
+"en": "Parshoone–Entralla hyperlane"
+},
+{
+"it": "Iperrotta Marquarra–Borosk",
+"en": "Marquarra–Borosk hyperlane"
+},
+{
+"it": "Iperrotta Cezith–Venestria",
+"en": "Cezith–Venestria hyperlane"
+},
+{
+"it": "Iperrotta Anx Minor–Gravlex Med",
+"en": "Anx Minor–Gravlex Med hyperlane"
+},
+{
+"it": "Iperrotta Plesstil–Veragi",
+"en": "Plesstil–Veragi hyperlane"
+},
+{
+"it": "Great Rim Route",
+"en": "Great Rim Route"
+},
+{
+"it": "Gallinore Reach",
+"en": "Gallinore Reach"
+},
+{
+"it": "Hapan Spine",
+"en": "Hapan Spine"
+},
+{
+"it": "Lorell Route",
+"en": "Lorell Route"
+},
+{
+"it": "Rynmar Trail",
+"en": "Rynmar Trail"
+},
+{
+"it": "The Throat",
+"en": "The Throat"
+},
+{
+"it": "Iperrotta Febrini–Gallinore",
+"en": "Febrini–Gallinore hyperlane"
+},
+{
+"it": "Iperrotta Ediorung–Rbollea",
+"en": "Ediorung–Rbollea hyperlane"
+},
+{
+"it": "Iperrotta Selab–Thrakia",
+"en": "Selab–Thrakia hyperlane"
+},
+{
+"it": "Iperrotta Jovaria–Lemmi",
+"en": "Jovaria–Lemmi hyperlane"
+},
+{
+"it": "Iperrotta Gallinore–Talcharaim",
+"en": "Gallinore–Talcharaim hyperlane"
+},
+{
+"it": "Iperrotta Rainboh–Rynmar",
+"en": "Rainboh–Rynmar hyperlane"
+},
+{
+"it": "Iperrotta Telkur Station–Andalia",
+"en": "Telkur Station–Andalia hyperlane"
+},
+{
+"it": "Iperrotta Telkur Station–Chosper",
+"en": "Telkur Station–Chosper hyperlane"
+},
+{
+"it": "Mandalorian Road",
+"en": "Mandalorian Road"
+},
+{
+"it": "Trition Trade Route",
+"en": "Trition Trade Route"
+},
+{
+"it": "Sebiris Run",
+"en": "Sebiris Run"
+},
+{
+"it": "Galtea Run",
+"en": "Galtea Run"
+},
+{
+"it": "Iperrotta Brolsam–Torize",
+"en": "Brolsam–Torize hyperlane"
+},
+{
+"it": "Iperrotta Torize–Oon Tien",
+"en": "Torize–Oon Tien hyperlane"
+},
+{
+"it": "Iperrotta Oon Tien–Kolatill",
+"en": "Oon Tien–Kolatill hyperlane"
+},
+{
+"it": "Iperrotta Oon Tien–Mairne",
+"en": "Oon Tien–Mairne hyperlane"
+},
+{
+"it": "Iperrotta Aaris–Mairne",
+"en": "Aaris–Mairne hyperlane"
+},
+{
+"it": "Iperrotta Kolatill–Aaris",
+"en": "Kolatill–Aaris hyperlane"
+},
+{
+"it": "Iperrotta Mairne–Gandle Ott",
+"en": "Mairne–Gandle Ott hyperlane"
+},
+{
+"it": "Iperrotta Peirs–Ivatch",
+"en": "Peirs–Ivatch hyperlane"
+},
+{
+"it": "Iperrotta Shintel–Pembric",
+"en": "Shintel–Pembric hyperlane"
+},
+{
+"it": "Iperrotta Sebiris–Galtea",
+"en": "Sebiris–Galtea hyperlane"
+},
+{
+"it": "Iperrotta Timbra Ott–Jangelle",
+"en": "Timbra Ott–Jangelle hyperlane"
+},
+{
+"it": "Iperrotta Uukaablis–Qu'mock",
+"en": "Uukaablis–Qu'mock hyperlane"
+},
+{
+"it": "Iperrotta Shatuun–Danoor",
+"en": "Shatuun–Danoor hyperlane"
+},
+{
+"it": "Iperrotta Danoor–Demonsgate",
+"en": "Danoor–Demonsgate hyperlane"
+},
+{
+"it": "Incrocio",
+"en": "Incrocio"
+},
+{
+"it": "Alsaka",
+"en": "Alsaka"
+},
+{
+"it": "Atrisian CW",
+"en": "Atrisian CW"
+},
+{
+"it": "Botor Enclave",
+"en": "Botor Enclave"
+},
+{
+"it": "Corridan",
+"en": "Corridan"
+},
+{
+"it": "Corusca",
+"en": "Corusca"
+},
+{
+"it": "Darpa",
+"en": "Darpa"
+},
+{
+"it": "Daupherm States",
+"en": "Daupherm States"
+},
+{
+"it": "Emmo",
+"en": "Emmo"
+},
+{
+"it": "Farlax",
+"en": "Farlax"
+},
+{
+"it": "Hatawa",
+"en": "Hatawa"
+},
+{
+"it": "Kanchen",
+"en": "Kanchen"
+},
+{
+"it": "Krenher",
+"en": "Krenher"
+},
+{
+"it": "Lytton",
+"en": "Lytton"
+},
+{
+"it": "Parmorak",
+"en": "Parmorak"
+},
+{
+"it": "Quanta",
+"en": "Quanta"
+},
+{
+"it": "Tagge Space",
+"en": "Tagge Space"
+},
+{
+"it": "Testarr",
+"en": "Testarr"
+},
+{
+"it": "Torranix",
+"en": "Torranix"
+},
+{
+"it": "Uoti",
+"en": "Uoti"
+},
+{
+"it": "Vannell",
+"en": "Vannell"
+},
+{
+"it": "Weemell",
+"en": "Weemell"
+},
+{
+"it": "Barma",
+"en": "Barma"
+},
+{
+"it": "Baronos",
+"en": "Baronos"
+},
+{
+"it": "Binarran Cloud",
+"en": "Binarran Cloud"
+},
+{
+"it": "Duluur",
+"en": "Duluur"
+},
+{
+"it": "Herglic Space",
+"en": "Herglic Space"
+},
+{
+"it": "Hynestian",
+"en": "Hynestian"
+},
+{
+"it": "Kilbanis",
+"en": "Kilbanis"
+},
+{
+"it": "Kliap",
+"en": "Kliap"
+},
+{
+"it": "Morobe",
+"en": "Morobe"
+},
+{
+"it": "Ollonir Boundaries",
+"en": "Ollonir Boundaries"
+},
+{
+"it": "Sern",
+"en": "Sern"
+},
+{
+"it": "Shasos",
+"en": "Shasos"
+},
+{
+"it": "Shelsha",
+"en": "Shelsha"
+},
+{
+"it": "Shwuy",
+"en": "Shwuy"
+},
+{
+"it": "Tapani",
+"en": "Tapani"
+},
+{
+"it": "Varvenna",
+"en": "Varvenna"
+},
+{
+"it": "Airon",
+"en": "Airon"
+},
+{
+"it": "Anthos",
+"en": "Anthos"
+},
+{
+"it": "Ara Dyelle",
+"en": "Ara Dyelle"
+},
+{
+"it": "Bamula",
+"en": "Bamula"
+},
+{
+"it": "Bartahn",
+"en": "Bartahn"
+},
+{
+"it": "Callia",
+"en": "Callia"
+},
+{
+"it": "Chrenthoa",
+"en": "Chrenthoa"
+}
+]

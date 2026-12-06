@@ -1,0 +1,176 @@
+[
+ {
+  "id": "l09675",
+  "en_proposta": "Kerev Doi was a spice-producing planet known for its lawless history and its corrupt banking system; its once-pink skies turned dark after the Imperial occupation. Following the Battle of Yavin, Thane Kyrell was stationed there and decided to desert; shortly prior to the Battle of Jakku, it was still dominated by an Imperial remnant or by criminal gangs.",
+  "motivo": "“…its corrupt banking system, whose once-pink skies…” – “whose” attaches to the banking system; the skies are the planet's («il cui cielo» refers to Kerev Doi).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09678",
+  "en_proposta": "Dorin was the homeworld of the Kel Dor; its atmosphere of Dorin gas and helium forced them to wear breath masks off-world, as oxygen was deadly to them. Its native plants, such as kand trees and zand nuts, were edible; during the Clone Wars the planet fell under a Separatist blockade.",
+  "motivo": "“the Kel Dor, whose atmosphere…” – “whose” attaches to the Kel Dor; the atmosphere is Dorin's («la cui atmosfera» = the planet's).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09692",
+  "en_proposta": "Umbara's outermost moon hosted a ground-based transmitter, which Commander Alfren Cheno, convinced by Captain Thrawn, bombarded on his own initiative during the uprising instigated by Nightswan.",
+  "motivo": "“the uprising instigated by Nightswan on the initiative of Commander Alfren Cheno” reads as if Nightswan acted on Cheno's initiative; in the Italian (and Wookieepedia) the bombardment was Cheno's initiative, after Thrawn convinced him.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09704",
+  "en_proposta": "The Daiyu system, in the Hocatar sector of the Expansion Region and along the Nanth'ri Trade Route, contained Daiyu, a temperate, rainy world, almost entirely urbanized and mostly lawless, where illicit goods and spice were sold openly. In 9 BBY, on Daiyu, Obi-Wan Kenobi tracked down and rescued the young Leia Organa, who had been kidnapped on the orders of the Third Sister of the Inquisitorius.",
+  "motivo": "Relative clause cut off from its noun by “there” (“rescued the young Leia Organa there, who had been kidnapped…”), against the shared rule.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09730",
+  "en_proposta": "Jarbanov's moon orbited the planet Jarbanov; in 5 ABY the Imperial cruiser-carrier Allegiance hid behind it to collect Squadron Four.",
+  "motivo": "The object is “Jarbanov's moon” (Wookieepedia title; pattern «Luna di X» → X's moon); “The moon” alone reads like a fragment of a longer text.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09731",
+  "en_proposta": "Jarbanov, on the outskirts of the junker systems, was surrounded by rings of junk; a civilian outpost processed them to extract materials. In 5 ABY the cruiser-carrier Aerie of the 204th Imperial Fighter Wing recovered TIE fighter wrecks from its orbital rings.",
+  "motivo": "Translator's doubt confirmed: Wookieepedia (Jarbanov's moon/Jarbanov) says the Quasar Fire-class cruiser-carrier Aerie of the 204th collected the wreckage of nine TIE fighters from the rings; the TIE fighters did not recover anything (Squadron Four attacked the colony). Italian fix: «Nel 5 ABY i caccia TIE della 204ª Ala Caccia Imperiale vi recuperarono relitti dagli anelli orbitali.» → «Nel 5 ABY l'incrociatore portacaccia Aerie della 204ª Ala Caccia Imperiale vi recuperò relitti di caccia TIE dagli anelli orbitali.»",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09732",
+  "en_proposta": "The Jarbanov system was located in the Expansion Region, on the outskirts of the junker systems, in the Serathrace sector; in its inner section orbited the barren planet Jarbanov, surrounded by rings of junk, and its moon. In 5 ABY Squadron Four of the 204th Imperial Fighter Wing attacked the colony on Jarbanov while the cruiser-carrier Aerie collected TIE fighter wreckage from the orbital rings; the squadron then rendezvoused with the Allegiance behind the moon.",
+  "motivo": "“…while the cruiser-carrier Aerie collected…, and then rendezvoused” makes the Aerie the subject of the rendezvous; per Italian («per poi ricongiungersi», subject: the squadron) and Wookieepedia, it was Squadron Four that rendezvoused with the Allegiance.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09733",
+  "en_proposta": "Isobe was a lush planet in the Thustra system, in the Sumitra sector of the Expansion Region, lit by two suns. It had a breathable, cloudy atmosphere, mountains and lakes; the valleys beneath the mountains were covered in jungle inhabited by birds, from which three large towers rose.\n\nHistory\nIt was one of the few locations where tynzo crystals could be found, used to strengthen glass for use in hyperspace: their scarcity made the Isobe royal family very wealthy, and the planet became the home of a renowned crystal-cutting school. During the Imperial era the young Jun Sato was accepted there as an apprentice, but it was just a ruse: he had joined a smuggling ring that stole the crystals and exported them at cheaper prices, undercutting the planet's earnings. Caught, he was banished; between 4 and 2 BBY he returned to Isobe and revealed to Lord Hallux that Hallux's own son, Captain Thelan, was behind the smuggling.",
+  "motivo": "Two males (Jun Sato, Lord Hallux): “his son” is unclear; it is Hallux's son (shared rule: replace unclear his/her with the name).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09740",
+  "en_proposta": "Garen IV was a terrestrial prison world that operated during the Imperial and New Republic eras. The Gamorrean criminal Chargutt Lo served a 15-year sentence there for aggravated assault; the criminal's profile was seen in 9 ABY by Marshal Carasynthia Dune.",
+  "motivo": "Chargutt Lo's gender is unspecified on Wookieepedia (infobox gender/pronouns empty; the article says “the criminal's profile”): no his/her.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09747",
+  "en_proposta": "Steergard was a terrestrial astronomical object with oceans, in the system of the same name in the Woostri sector, where the Expansion Region overlapped the Trailing Sectors, at coordinates M-16 of the Standard Galactic Grid, along the Rimma Trade Route between Woostri and Vondarc. Numerous workers and Imperial personnel, humans and Blutopians, worked there; it included Port Steergard, a maritime industrial wasteland.\n\nInformation gathering\nUnder the Galactic Empire an Imperial naval base operated there, holding valuable technology and training fleet personnel. By 5 BBY there had been multiple thefts there, including three targeting deflectors that ended up with Luthen Rael; around 6 BBY Cassian Andor, dressed in an Imperial uniform, stole an N-S9 Starpath Unit there without difficulty. The officers attempted to cover up the theft, but the ISB supervisor Dedra Meero, who had jurisdiction over the sector, learned of it and, when the unit was recovered in 5 BBY, linked it to other thefts in order to investigate Rael's network. The same year a captured pilot of Anto Kreegyr's cell was interrogated aboard a destroyer off Steergard by Doctor Gorst on behalf of Meero, who extracted from him the plans for a raid. In 4 BBY, at Leida Mothma's wedding, a cadet trained on Steergard spoke about it to the undercover Rael; in 3 BBY Rael collected Andor, returning from Ghorman, at Port Steergard. In 9 ABY Steergard fell within the borders of the New Republic.",
+  "motivo": "«Vi lavoravano numerosi operai e militari imperiali» = they worked there; “It was inhabited by” (Wookieepedia's wording) says more than the Italian.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09757",
+  "en_proposta": "Uba IV was a terrestrial planet occupying the fourth orbital position in the Uba system, in the Barsa sector, between the Mid Rim and the New Territories, in grid square J-6 of the Standard Galactic Grid, with at least one grassland. It was the homeworld of the Ubese, a notoriously isolationist society that rarely conducted trade with off-worlders; those who were exiled lost all traces of their identity in the public record and could never return. The Tagge Corporation spent generations opening trade routes with the planet and afterward maintained a connection with it.\n\nThe five Ubese Boushh, Ilini, Hareck, Brene and Tans committed crimes on the planet: Boushh's crime led to a settlement being attacked and razed, and Ilini and Hareck were involved in the murder of Ilini's father. Exiled, they became bounty hunters; in 3 ABY Crimson Dawn tasked them with eliminating the most powerful members of the Tagge Corporation and, after attacking the company's ship Acquisitor, they came to terms with Domina Tagge.",
+  "motivo": "“For generations … opened trade routes …, later maintaining a connection” is awkward; Wookieepedia: “the Tagge Corporation spent generations opening trade routes with Uba IV and continued to maintain a connection with the planet” (matches the Italian).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09759",
+  "en_proposta": "Coyerti was a terrestrial planet in the system of the same name, in the Bortele sector of the Slice, at the edge of the Mid Rim, at coordinates S-8 of the Standard Galactic Grid, with one moon. Hills and valleys covered in jungle, thick-leaved trees and red ferns made it rich in plant and animal life; the humid air had a heavy vegetal smell that turned pungent with blaster bolts. It was the homeworld of the sentient Coyerti species.\n\nIn the years prior to the Clone Wars, the Senate debated opening a shipping lane for permacrete between Coyerti and Malastare. Under the Galactic Empire the planet became a research outpost for biological weapons: the poisons, manufactured at the Imperial Distillery in the hills, were tested on the ecosystem, leaving behind bogs of rotting trees, while the natives fought the occupiers for over a decade. Before 1 BBY, Jyn Erso also passed through Coyerti during her wanderings in the Mid Rim.\n\nIn 3 ABY, while the Coyerti were defenseless during their reproductive season, the rebel High Command sent the 61st Mobile Infantry, Twilight Company, to protect them, to provide cover for the withdrawal of rebel forces from the Mid Rim and to test the information on the Distillery provided by the former Imperial Governor Everi Chalis. On the fourth and fifth days of the campaign, First Sergeant Hazram Namir's squad reached the Distillery through the highland jungle: the soldier Brand planted a microdetonator in a barrel of toxic chemicals inside, and during the evacuation the squad entered through a back entrance and mined the facility. In 4 ABY, on Dagobah, the spirit of Obi-Wan Kenobi told Luke Skywalker that the fate of Coyerti and many other worlds depended on his final confrontation with Darth Vader.",
+  "motivo": "“to test the information of the former Imperial Governor Everi Chalis on the Distillery” is unidiomatic; reorder (Wookieepedia: “to test knowledge provided by the defecting Imperial Governor Everi Chalis on the Distillery”).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09769",
+  "en_proposta": "Bothawui was an asteroid field–ringed gas giant, considered strategically important during the Clone Wars: it was the site of a battle in which Anakin Skywalker halted General Grievous's Separatist advance and, later in the war, of a second engagement that ended with many Republic losses. Several of Wilhuff Tarkin's flight instructors came from this world.",
+  "motivo": "“a second engagement that cost the Republic many losses” is unidiomatic (losses are not “cost”); Wookieepedia: “this engagement ended with many Republic losses”.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09776",
+  "en_proposta": "Dual: Type I (breathable) on the surface; non-oxygen in the Underworld",
+  "motivo": "Translator choice «sottosuolo» → “underground” is faithful but the infobox (and entry l09773 of this batch) call the subterranean biome the Underworld (“Underworld: Non-oxygen”); using the infobox term keeps the card consistent with the description.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09777",
+  "en_proposta": "Surface: rocky mesas and buttes, desert plains, isolated forests; Underworld: geological and arboreal root caverns, luminescent vegetation groves",
+  "motivo": "Infobox wording: “Surface: … / Underworld: Geological and arboreal root caverns, Luminescent vegetation groves”; «sottosuolo» here is the Underworld (see l09773).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09779",
+  "en_proposta": "At least 18,000,000 on the surface (99% Aleena, 1% Other); Underworld unknown",
+  "motivo": "Infobox: “Underworld: Unknown”; «sottosuolo» = the Underworld (see l09773).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09781",
+  "en_proposta": "Balnab was a temperate planet in the system of the same name, in the Bright Jewel sector of the Mid Rim, near Patitite Pattuna. Formed from a stellar remnant, at the time of the Clone Wars it was still in its early stages of development, covered in swamps and rocky canyons; hesten, small four-armed primates, lived in troops in its umbrella trees.\n\nPrior to the Clone Wars an alien cruiser crashed there, and the survivors became the only intelligent presence on the planet, tricked by a group of pit droids posing as the hologram “Albee Dewaw”; during the war C-3PO and R2-D2, who had arrived there by chance, exposed the fake dictator. In 10 BBY the Hidden Path was rumored to have a base on Balnab, owing to a transmission intercepted by the Empire. Following the Battle of Yavin and the Cyrkon Extraction, Han Solo and Chewbacca camped out on Balnab aboard the Millennium Falcon; convinced by Luke Skywalker to deliver crates to Calumdarian, at Balnab Spaceport Han became embroiled in a fight between rebels and the smuggler Akko and his gang, helped his old friends ship spice off the planet and departed for Troiken that same night.",
+  "motivo": "«Formatosi da un residuo stellare» = “Formed from a stellar remnant”; “Made by” (copied from Wookieepedia's odd wording) reads as if the remnant built it.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09787",
+  "en_proposta": "Ord Mantell was the capital planet of the Bright Jewel system, in grid square L-7 of the Standard Galactic Grid, the second planet to orbit the blue star Bright Jewel, with at least fifteen moons, including Quantxi, and a diameter of 14,050 kilometers. Capital of the Bright Jewel sector and of the Oversector of the same name, it was situated in the northern New Territories portion of the Mid Rim, near the gas giant Wynkahthu. Its cities included Worlport, Ord Mantell City, Freelonn and Savroia; the open markets sold everything, the governors turned a blind eye to illicit activities and the courts respected the rights of bounty hunters. On the southern coast of Worlport a gambling and entertainment industry thrived for billions of tourists, from the Lady Fate Casino to the alley casinos of Savroia, while the outskirts were littered with junkyards, mountains and mines.\n\nAround 12,000 BBY Corellian settlers made it a Regional Depot outpost, then isolated in northern Wild Space; as the Republic grew, it lost its strategic significance, but the shipyard and drydocks attracted trade. The inhabitants, known as Mantellians, were of many species, none representing more than five percent; the planet was also the homeworld of the Mantellian Savrip. During Chancellor Valorum's tenure, the Jedi Qui-Gon Jinn and Shaak Ti captured the thief Phaedra there, and in 23 BBY Jango Fett brought his son Boba there for a hunt with other bounty hunters.\n\nDuring the Clone Wars, Ord Mantell was home to a large Black Sun base, but also to Republic storage facilities, barracks and bases and to the headquarters of its 8th Sector Army; Black Sun joined Maul's Shadow Collective hoping to reclaim the planet, and after the battle on Ord Mantell Maul captured Dooku and Grievous. In the early days of the Empire, on Ord Mantell Clone Force 99 found Cid, the Trandoshan owner of Cid's Parlor, rescued Muchi from Zygerrian enslavers in the ruins of Old Ord Mantell City and for a time worked out of the planet. The Empire later built a deepdock there.",
+  "motivo": "Apposition cut off from its noun by “there” (“found Cid there, the Trandoshan owner…”), against the shared rule.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09789",
+  "en_proposta": "Quantxi, also known as the Junk Moon of Ord Mantell, was one of at least three moons of the planet Ord Mantell, in the Bright Jewel system of the Mid Rim: a terrestrial moon that appeared red from above, covered in a vast junkyard.\n\nDuring the High Republic era it was inhabited by the Junk Mavens, a group with members of an avian species who wished to stay out of galactic affairs, and a communications tower stood there. The Eye of the Nihil, Marchion Ro, brought some of his forces there to lure the Jedi and the Republic into a trap; the Mavens confronted him, and when one of them made a break for the tower, Ro sent the young Krix Kamerat to stop her in order to test his loyalty, but the Maven managed to send out a distress signal, which was picked up by Grand Master Yoda's starfighters, fresh from a skirmish with the pirates Ro had sent out as a diversion.\n\nThe wreckage of the Imperialis, the Emperor's yacht, stolen and destroyed, ended up on Quantxi, together with several excavator droids that had been sent along with the ship to Jakku as early as three years prior to the Clone Wars. After the Battle of Endor, Grand Admiral Rae Sloane, who was investigating the past of Fleet Admiral Gallius Rax, learned from Grand Vizier Mas Amedda where the ship and droids were located and sent the bounty hunter Mercurial Swift to Quantxi: a slicer examined the droids and uncovered Rax's homeworld, Jakku.",
+  "motivo": "Chained “which … which” makes the second clause attach ambiguously (Yoda / the starfighters); simpler order as in «dai caccia del Gran Maestro Yoda appena usciti da uno scontro».",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09839",
+  "en_proposta": "The Valashar system was a star system in the Churnis sector of the Mid Rim that included the celestial body Valashar, home to a mining colony. In 34 ABY Flix and Orka, the proprietors of the Office of Acquisitions on Castilon's Colossus, sold the colony a phase connector, which Kazuda Xiono destroyed rather than let the First Order operative Teroj Kee have it.",
+  "motivo": "“sold a phase connector to the colony, which Kazuda Xiono destroyed” – “which” attaches to “the colony” (Xiono destroyed the connector, not the colony).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09848",
+  "en_proposta": "Eroudac was a small terrestrial planet in the system of the same name, in the Doldur sector, between the Mid Rim and the Slice, in grid square P-15 of the Standard Galactic Grid, lit by a pink moon and at least one other moon. Multicolored crystal mountains, warm seas and highlands were home to trees, colorful insects and the healing quiraawa flower, which centuries of natural disasters had driven nearly to extinction; one legend said that the last flower was preserved by a priestess at the top of a mountain, another that it bloomed once a decade under the light of the waning moons. The natives, the Heart of Eroudac, were the very heart of the planet, and if one of them left, the world's life weakened; Eroudan was spoken there.\n\nDuring the High Republic era a Jedi temple stood on the side of a mountain, evacuated in 230 BBY when the Council recalled all Jedi to Coruscant, much to the dismay of the young Jamil Sollis. In 228 BBY the Hutt scientist Churo, seeking a cure for Drengir-infested Nal Hutta, came to Eroudac aboard his ship Glowworm; with Jedi Knight Sul-Nath-Rune, who had been wounded during a Republic Defense Coalition rescue mission, he opened a cavern and reached a hidden oasis, where the Heart of Eroudac explained to him that taking a quiraawa would harm the planet, and Churo gave up.\n\nIn 21 ABY the Garsea family, having left Batuu, settled at the Eroudac Citadel; their daughter Izal attended a local academy but spent her days flying the Meridian. In 34 ABY, back on Batuu, Izal told all this to her old friend Julen Rakab and invited him on a date on Eroudac, among ancient ruins and under the pink moon; the date, however, never took place.",
+  "motivo": "“among ancient ruins and the pink moon, which, however, never took place” – “which” attaches to the moon; it is the date that never took place.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09853",
+  "en_proposta": "Bormus was under the jurisdiction of the Galactic Republic during the Clone Wars. In orbit, Koensayr Manufacturing conducted the first tests of the BTL-B Y-wing as part of Senator Ask Aak's project.",
+  "motivo": "“under the project of Senator Ask Aak” is unidiomatic; «nell'ambito del progetto del senatore» = “as part of Senator Ask Aak's project” (Wookieepedia: “under the Y-wing project helmed by Republic Senator Ask Aak”).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09854",
+  "en_proposta": "At the orbital facility Koensayr Manufacturing tested the BTL-B Y-wing bombers. After Senator Ask Aak rejected Anakin Skywalker's request, the Jedi seized the craft he needed directly from the facility.",
+  "motivo": "Two males (Ask Aak, Anakin): the cataphoric “his request” before Anakin's name can be read as Aak's (shared rule: replace unclear his/her with the name).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09859",
+  "en_proposta": "Malastare was a forested planet in the system of the same name, in the Dustig sector of the Mid Rim, at the junction of the Hydian Way, which connected it to ZeHeth and Darkknell, and the Biox Detour toward the Ring of Kafrene. Its core held large reserves of Malastarian fuel, toxic and found only there; to extract it, the Dugs, natives of the planet, cleared large areas and built refineries. Podracing was extremely popular: Sebulba was born in the city of Pixelito.\n\nIn ancient times Zillo Beasts preyed on the Dugs, until the latter discovered that the fuel was lethal to them and drove them nearly to extinction; a prophecy, handed down in a manuscript, said that one would return to destroy their civilization. Centuries before the Empire, the Gran attempted to colonize the planet, unleashing a brutal war with the Dugs that forced the Republic to intervene. From then on, the government reflected the divide: internal affairs belonged to the five-member Dug Council led by the Doge, while in the Senate Malastare was represented by the Gran. At the time of the Invasion of Naboo, the Gran senator Ainlee Teem was nominated for Supreme Chancellor, but Palpatine was elected. Later a Corporate Alliance fleet under Admiral Trench blockaded Malastare Narrows and was engaged by a Republic task force under Wullf Yularen.\n\nIn the Clone Wars a battle was fought over the fuel reserves: Palpatine authorized an experimental electro-proton bomb, which deactivated the droid army but opened a sinkhole and awoke the last Zillo Beast. Mace Windu rescued the surviving soldiers, the beast was neutralized and taken to Coruscant, and Doge Nakha Urus's Dug Council signed the treaty granting the Republic access to the fuel. Under the Empire Malastare housed an important communications station and Sorbee Manufacturing; it was intended to be a target of the 61st Mobile Infantry's Operation Ringbreaker, which was later called off, and after Endor it was struck by Blade Squadron, but the Imperial presence remained there for a long time.",
+  "motivo": "“…, to extract which the Dugs, natives of the planet, cleared…” is a stilted relative construction; split the sentence (meaning unchanged).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09889",
+  "en_proposta": "Nacronis was a terrestrial marshland planet in the system of the same name, in the Hollan sector, between the Mid Rim and the New Territories, in grid square M-7 of the Standard Galactic Grid, with a Type I atmosphere. Its unique meteorology ravaged it with high winds and siltstorms that threw colorful mud into the air, turning the surface into a marshland. Several million humans lived in ancient citadels of domed duracrete buildings, with apartments, houses, schools and workshops; “Silt Sea Threnody” was a burial song from the planet.\n\nIn 19 BBY Saw Gerrera claimed that the Separatist Soujen Vak-Nhalis, known as “Hress,” was responsible for a series of assassinations, including on Nacronis, accusations that were in fact fiction. In 4 ABY, after the Battle of Endor, Operation: Cinder ordered the pilots of the 204th Imperial Fighter Wing to intensify the storms with explosives: the planet was devastated and its population exterminated. When the storms diminished, the pilot Yrica Quell landed and witnessed what she had helped to cause; Major Soran Keize, who had lost faith in the operation, convinced her to defect by faking her death.\n\nAbout a month later Quell, hiding her role, joined the New Republic's Alphabet Squadron, which regarded Nacronis as one of the Empire's worst massacres; the agent Caern Adan discovered the truth and entrusted it to an automated message, which was sent when he was kidnapped in the Cerberon system in 5 ABY. Quell later told the whole story to General Hera Syndulla; with the war over, the New Republic allowed her to remain free, and six years later, at Senator Wyl Lark's request, she met a survivor who had been offworld during the attack. In 9 ABY Nacronis was part of the territory of the New Republic, and in 35 ABY the historian Beaumont Kin documented its destruction.",
+  "motivo": "“hiding her role” at the end, after the relative clause about the squadron, attaches ambiguously (the squadron / the massacre); move it next to Quell.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09895",
+  "en_proposta": "The Sinta Glacier was a massive chunk of ice, billions of years old, which had once been the core of a mega-comet and had been caught in the orbit of the star Sinta. It was home to the Sinta Glacier Colony, which extracted ice cores containing traces of malsarr.",
+  "motivo": "“a mega-comet, which had been caught in the orbit…” makes the comet the subject; per Italian («catturato», the block) and Wookieepedia it is the glacier that was caught in Sinta's orbit.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09898",
+  "en_proposta": "Orinda was a terrestrial world in the system of the same name, in the Irishi sector, between the Mid Rim and the New Territories, in grid square K-6 of the Standard Galactic Grid, on the Entralla Route, which connected it to Ord Mantell and Ardennia. It had a breathable Type I atmosphere and a mountainous region swept by wind, rain and storms, where the Orinda Dockyards were carved into a cliff face, with platforms suspended over the precipice; a fueling depot also stood there.\n\nIn the Clone Wars it was a Separatist outpost: in 19 BBY the Lucrehulk-class battleship Ossic Hand was undergoing maintenance there while carrying the complete list of Republic spies, and four members of the mercenary Zero Company, led by Tesh Keff Hawks, infiltrated on behalf of Republic Intelligence and recovered the list, fighting the Separatist cult of the Infinite Coil. By 10 BBY the Cloud-Riders had raided the fueling depot, and the guard Batcha Hunaris had joined them. Under the Empire the 204th Imperial Fighter Wing took part in the event it called the “Red Insurgency” and others called the Orinda Massacre, from which its motto “Where shadows fall, all things die” derived.\n\nIn 9 ABY Orinda was part of the New Republic; in 28 ABY it was represented by the Centrist senator Fatil, whose praise for Ransolm Casterfo's collection of Imperial memorabilia made him think that she wanted the Empire to return. When the First Order emerged from the Unknown Regions, in 29 ABY, Orinda left the New Republic to join it, until the First Order's defeat in 35 ABY.",
+  "motivo": "“undergoing maintenance there carrying the complete list” – “there carrying” garbles the clause; add “while”.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09903",
+  "en_proposta": "Onod was a planet in the system of the same name; its position was noted by the historian Eloc Throno on the map in his Traveler's Guide to Batuu of 34 ABY.",
+  "motivo": "“in the system of the same name, whose position…” – “whose” attaches to the system; the Italian «la cui posizione» refers to the planet.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09916",
+  "en_proposta": "Durkteel was an agricultural planet of the Mid Rim, homeworld of the reptilian Saurin species, with the cities of Lund Gourley and Lund Berlo. It was also the birthplace of Mattis Banz, a Force-sensitive human who grew up on an orphan farm and later joined the Resistance.\n\nThe Rebel Alliance liberated the planet in the Mid Rim Offensive but abandoned it in the subsequent retreat; in 4 ABY the Empire had not yet reoccupied it. That year the Alliance circulated rumors that Mon Mothma would visit the former rebel base in the Tak-Beam complex, among the diversionary operations that preceded the attack on Endor; Mothma decided to actually go, but her aide Hendri Underholt convinced her to send Underholt in her place. Shortly after Underholt's arrival, three Imperial Star Destroyers arrived, but their commander simply bombarded the area from orbit. Around 34 ABY a crew digging for a new communications tower found a sealed room with relics from the war, including an armored case that held The Rebel Files.",
+  "motivo": "“three Imperial Star Destroyers arrived, whose commander…” – relative clause after the verb reads loosely; plainer coordination.",
+  "gravita": "miglioramento"
+ }
+]

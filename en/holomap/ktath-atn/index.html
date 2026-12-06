@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-sistema="ktath-atn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ktath&#x27;atn · HOLOMAP, Star Wars galaxy map</title>
+<meta name="description" content="The Ktath&#x27;atn system was a star system in the Chopani sector of the Outer Rim that contained the planet of the same name, a dark forest world ruled by the…">
+<link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/ktath-atn/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/ktath-atn/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/ktath-atn/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/ktath-atn/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Ktath&#x27;atn · HOLOMAP">
+<meta property="og:description" content="The Ktath&#x27;atn system was a star system in the Chopani sector of the Outer Rim that contained the planet of the same name, a dark forest world ruled by the…">
+<meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/ktath-atn/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-ktath-atn-ktath-atn-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Powering up the holoprojector…</div>
+<article class="porta"><h1>Ktath&#x27;atn</h1><p>Ktath&#x27;atn is located in the Outer Rim, in the Chopani sector, in grid square M-4 of the Standard Galactic Grid.</p><p>The Ktath&#x27;atn system was a star system in the Chopani sector of the Outer Rim that contained the planet of the same name, a dark forest world ruled by the Queen of Ktath&#x27;atn, whose hive fed on the human inhabitants. The Citadel of Ktath&#x27;atn stood on the planet, over a village; Doctor Chelli Aphra traveled there with Luke Skywalker to visit the queen, hoping that she could activate the Rur crystal.</p><p><a href="../#ktath-atn">Open Ktath&#x27;atn in the HOLOMAP galaxy map</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

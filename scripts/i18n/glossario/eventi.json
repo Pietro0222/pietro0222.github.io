@@ -1,0 +1,4784 @@
+[
+ {
+  "it": "Battaglia di Kashyyyk",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Kashyyyk"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Felucia",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Felucia_(Outer_Rim_Sieges)"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Malastare",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Malastare"
+   },
+   {
+    "articolo_wookieepedia": "Battle_of_Malastare_(Galactic_Civil_War)"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Utapau",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Utapau"
+   }
+  ]
+ },
+ {
+  "it": "Quarta battaglia di Mygeeto",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Fourth_Battle_of_Mygeeto"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Kaller",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Kaller"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Castilon",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_Castilon"
+   },
+   {
+    "articolo_wookieepedia": "Battle_of_Castilon"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Kashyyyk",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_on_Kashyyyk"
+   },
+   {
+    "articolo_wookieepedia": "Liberation_of_Kashyyyk"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia contro i Benathy",
+  "n": 2,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_against_the_Benathy"
+   },
+   {
+    "articolo_wookieepedia": "Battle_against_the_Benathy_(First_Order)"
+   }
+  ]
+ },
+ {
+  "it": "Guerra fra Eiram ed E'ronoh",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Eiram_and_E'ronoh_War"
+   }
+  ]
+ },
+ {
+  "it": "Distruzione dello Starlight Beacon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Destruction_of_Starlight_Beacon"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Jedha",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Jedha"
+   }
+  ]
+ },
+ {
+  "it": "Notte del Dolore",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Night_of_Sorrow"
+   }
+  ]
+ },
+ {
+  "it": "Grande Disastro Iperspaziale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Great_Hyperspace_Disaster"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Kur",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Kur"
+   }
+  ]
+ },
+ {
+  "it": "Atrocità di Valo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Valo_Atrocity"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Eriadu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Eriadu"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla raffineria di Storm Basin",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Storm_Basin_refinery"
+   }
+  ]
+ },
+ {
+  "it": "Attacchi a Kachirho",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attacks_on_Kachirho"
+   }
+  ]
+ },
+ {
+  "it": "Incursione nel laboratorio di Nuvo Vindi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Nuvo_Vindi's_laboratory"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Naboo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Naboo"
+   }
+  ]
+ },
+ {
+  "it": "Incursione al palazzo di Ziro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Ziro's_Palace"
+   }
+  ]
+ },
+ {
+  "it": "Attentato alla rete elettrica centrale di Coruscant",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_of_Coruscant's_central_power_distribution_grid"
+   }
+  ]
+ },
+ {
+  "it": "Attentato al Tempio Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_at_the_Jedi_Temple"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Coruscant",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Coruscant"
+   }
+  ]
+ },
+ {
+  "it": "Attacco ad Aargonar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Aargonar"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Akiva",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Akiva"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Agamar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Agamar_(Clone_Wars)"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia della stazione Arkax",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Arkax_Station"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia del ponte di Abrion",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Abrion_Bridge"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Alamass",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Alamass"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Antine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Antine"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Amaltanna",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Amaltanna"
+   }
+  ]
+ },
+ {
+  "it": "Attacco ad Atraken",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Atraken"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata su Orinda",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_Orinda"
+   }
+  ]
+ },
+ {
+  "it": "Conquista di Cato Neimoidia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Conquest_of_Cato_Neimoidia"
+   }
+  ]
+ },
+ {
+  "it": "Difesa di Cato Neimoidia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Defense_of_Cato_Neimoidia"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Cato Neimoidia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Cato_Neimoidia"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Cato Neimoidia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Cato_Neimoidia"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Devaron",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Devaron"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Christophsis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Christophsis"
+   }
+  ]
+ },
+ {
+  "it": "Seconda battaglia di Christophsis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Second_battle_of_Christophsis"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a bordo della Coronet",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_aboard_the_Coronet"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Mimban",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Mimban"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia della Nebulosa Crombach",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Crombach_Nebula"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Caliban",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Caliban"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Bracca",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Strike_on_Bracca"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Celes IV",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Celes_IV"
+   }
+  ]
+ },
+ {
+  "it": "Difesa di Dantooine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Defense_of_Dantooine"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Falleen",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Falleen"
+   }
+  ]
+ },
+ {
+  "it": "Invasione di Florrum",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Invasion_of_Florrum"
+   }
+  ]
+ },
+ {
+  "it": "Scontro presso Dorin",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Engagement_near_Dorin"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Saleucami",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Saleucami"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Saleucami",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Saleucami"
+   }
+  ]
+ },
+ {
+  "it": "Prima battaglia di Felucia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "First_Battle_of_Felucia"
+   }
+  ]
+ },
+ {
+  "it": "Distruzione della stazione medica di Felucia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Destruction_of_the_Felucia_medical_station"
+   }
+  ]
+ },
+ {
+  "it": "Seconda battaglia di Felucia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Second_Battle_of_Felucia"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Devalok",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Devalok"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata su Ilum",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_at_Ilum"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Kamino",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Kamino"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Kamino (Kit Fisto)",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Kamino_(Kit_Fisto)"
+   }
+  ]
+ },
+ {
+  "it": "Prima battaglia di Geonosis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "First_Battle_of_Geonosis"
+   }
+  ]
+ },
+ {
+  "it": "Seconda battaglia di Geonosis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Second_Battle_of_Geonosis"
+   }
+  ]
+ },
+ {
+  "it": "Terza battaglia di Geonosis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Third_Battle_of_Geonosis"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Geonosis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Geonosis"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Kadavo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Kadavo"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Haruun Kal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Haruun_Kal"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Kardoa",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Kardoa"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Grange",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Grange"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Hypori",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Hypori"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Horain",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Horain"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Hisseen",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Hisseen"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Hebekrr Minor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_on_Hebekrr_Minor"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Humbarine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombardment_of_Humbarine"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Hanna City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Hanna_City"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Sullust",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Sullust"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Mon Cala",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Mon_Cala"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Metalorn",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Metalorn"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Kiros",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Kiros"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Murkhana",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Murkhana"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Murkhana",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_of_Murkhana"
+   }
+  ]
+ },
+ {
+  "it": "Difesa di Murkhana City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Defense_of_Murkhana_City"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Lola Sayu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Lola_Sayu"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Khorm",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Khorm"
+   }
+  ]
+ },
+ {
+  "it": "Difesa di Maridun",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Defense_of_Maridun"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Mrinzebon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Mrinzebon"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Muunilinst",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Muunilinst"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Langston",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Langston"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Vizsla Keep 09",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Vizsla_Keep_09"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Orto Plutonia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Orto_Plutonia"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al settore S-29",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_sector_S-29"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Onderon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_at_Onderon"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Nal Kapok",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Nal_Kapok"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Oktaro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Oktaro"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Parein II 4",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Parein_II_4"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Olkrastrus IV",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Olkrastrus_IV"
+   }
+  ]
+ },
+ {
+  "it": "Incursione su Noomis Riga",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Incursion_on_Noomis_Riga"
+   }
+  ]
+ },
+ {
+  "it": "Invasione di Ryloth",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Invasion_of_Ryloth"
+   }
+  ]
+ },
+ {
+  "it": "Caduta del blocco di Ryloth",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Fall_of_the_Ryloth_blockade"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Nabat",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Nabat"
+   }
+  ]
+ },
+ {
+  "it": "Conquista del deserto di Jixuan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Capture_of_the_Jixuan_desert"
+   }
+  ]
+ },
+ {
+  "it": "Scontro alle porte di Lessu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_outside_Lessu_City"
+   }
+  ]
+ },
+ {
+  "it": "Campagna di bombardamenti incendiari su Ryloth",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Firebombing_campaign_on_Ryloth"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Lessu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Lessu"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Quell",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Quell"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Ringo Vinda",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Ringo_Vinda"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Sedratis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Sedratis"
+   }
+  ]
+ },
+ {
+  "it": "Difesa della stazione Rishi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Defense_of_Rishi_Station"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Rishi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Rishi_(Clone_Wars)"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Patitite Pattuna",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Patitite_Pattuna"
+   }
+  ]
+ },
+ {
+  "it": "Invasione di Scipio",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Invasion_of_Scipio"
+   }
+  ]
+ },
+ {
+  "it": "Incursione sulla stazione Skytop",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Skytop_Station"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Ruusan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Ruusan_system"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Umbara",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Umbara"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Teth",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Teth"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla Sentinel Flare",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Sentinel_Flare"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Serolonis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Serolonis"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Vanqor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_at_Vanqor"
+   }
+  ]
+ },
+ {
+  "it": "Distruzione della base d'ascolto di Vanqor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Destruction_of_the_Vanqor_listening_station"
+   }
+  ]
+ },
+ {
+  "it": "Battaglie di Xorrn",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Xorrn_(Clone_Wars)"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Xorrn",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombardment_of_Xorrn"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Wrea",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_on_Wrea"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Abregado",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Abregado"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia della Nebulosa Kaliida",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_the_Kaliida_Nebula"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia presso la Nebulosa Kaliida",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_near_the_Kaliida_Nebula"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia del sistema Phu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_the_Phu_system"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata sulla luna di Staggec",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_the_moon_of_Staggec"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata su Bursant",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_Bursant"
+   }
+  ]
+ },
+ {
+  "it": "Terza battaglia di Mygeeto",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Third_Battle_of_Mygeeto"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Boz Pity",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Boz_Pity"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Anaxes",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Anaxes"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Lokori",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Lokori"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Yerbana",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Yerbana"
+   }
+  ]
+ },
+ {
+  "it": "Attacchi a Serenno",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attacks_on_Serenno"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Bothawui",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Bothawui"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata alla Vulture's Claw",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_the_Vulture's_Claw"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Arantara",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Arantara"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Rugosa",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Rugosa"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a un deposito d'armi separatista",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_a_Separatist_weapons_depot"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a bordo dell'Halcyon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_the_Halcyon"
+   }
+  ]
+ },
+ {
+  "it": "Attacco all'avamposto Kassina",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Kassina_Outpost"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia del Revelator",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_the_Revelator"
+   }
+  ]
+ },
+ {
+  "it": "Ribellione su Akiva",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Rebellion_on_Akiva"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Arkanis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Arkanis"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Allst Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Allst_Prime"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a bordo della prigione Accresker",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_aboard_Accresker_Jail"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Argai Minor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Argai_Minor"
+   }
+  ]
+ },
+ {
+  "it": "Ribellione di Andelm IV",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Rebellion_on_Andelm_IV"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Altyr",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Altyr_system"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Cloud City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_of_Cloud_City"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Cawa City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Cawa_City"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel cimitero di navi della Nebulosa Ringali",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Ringali_Nebula_junkyard"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Chandrila",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Chandrila"
+   }
+  ]
+ },
+ {
+  "it": "Attacco degli Accoliti dell'Oltre a Chandrila",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Chandrila_(Acolytes_of_the_Beyond)"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Blacktar Cyst",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Blacktar_Cyst"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia a Central City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_Central_City"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla stazione Calderos",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Calderos"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nei cieli di Cianap",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_above_Cianap"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia contro l'esercito di droidi di Jul",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_against_Jul's_droid_army"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Kantiema",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_of_Kantiema"
+   }
+  ]
+ },
+ {
+  "it": "Incursione nel settore Bormea",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Incursion_in_the_Bormea_sector"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Cymoon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Cymoon"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Scarif",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Scarif"
+   }
+  ]
+ },
+ {
+  "it": "Battaglie navali sopra Desevro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Fleet_battles_over_Desevro"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia sopra Desevro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_above_Desevro"
+   }
+  ]
+ },
+ {
+  "it": "Operazione Knightfall",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Operation:_Knightfall"
+   }
+  ]
+ },
+ {
+  "it": "Sparatoria alla taverna di BG-RT",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Shootout_at_BG-RT's_Tavern_and_Spirits"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Coruscant",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Coruscant"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al Distretto Verity di Coruscant",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Coruscant's_Verity_District"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Distilon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Distilon"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nel sistema Daalang",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Daalang_system"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata a un convoglio ribelle presso Derra",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_of_a_rebel_convoy_at_Derra"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Endor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Endor"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a un avamposto imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_an_Imperial_outpost"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Jyn Erso",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_of_Erso"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Durkteel",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombardment_of_Durkteel"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Fondor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Fondor"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia dei cantieri navali di Fondor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Fondor_Shipyards"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Fostar Haven",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_Fostar_Haven"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Esseles",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Strike_on_Esseles"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Elessia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_Elessia"
+   }
+  ]
+ },
+ {
+  "it": "Attacco all'Executor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Executor"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Folor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Folor"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Commenor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Commenor"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nello spazioporto di Garel City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Garel_City_Spaceport"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Garel",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Garel"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Garel",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Garel"
+   }
+  ]
+ },
+ {
+  "it": "Scontro sulla Ghost Moon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_the_Ghost_Moon"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata a Govneh Ridge",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_at_Govneh_Ridge"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla Hellion's Dare",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Hellion's_Dare"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Grumwall",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Grumwall"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Gorse",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Strike_at_Gorse"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Galitan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Galitan"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Hoth",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Hoth"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento della base di rifornimento di Imdaar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_of_the_Imdaar_supply_base"
+   }
+  ]
+ },
+ {
+  "it": "Scontro tra caccia nel sistema Hudalla",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Dogfight_in_the_Hudalla_system"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla luna di Hyborea",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Hyborean_Moon"
+   }
+  ]
+ },
+ {
+  "it": "Incursione alla base imperiale di Viggen",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Viggen's_Imperial_base"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Imvur",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Imvur"
+   }
+  ]
+ },
+ {
+  "it": "Incursione di Ja-bess",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ja-bess_Incursion"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Hradreek",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Hradreek"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Hubin",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Hubin"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un deposito imperiale di veicoli sequestrati",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_an_Imperial_Impound_Yard"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla fattoria degli Starros",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Starros_family_homestead"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Hosnian",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Hosnian_system"
+   }
+  ]
+ },
+ {
+  "it": "Invasione di Ison",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Invasion_of_Ison"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Jakku",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Jakku"
+   }
+  ]
+ },
+ {
+  "it": "Attentato ai cantieri di Kuat",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_at_the_Kuat_shipyards"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento dei cantieri di Kuat",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_of_the_Kuat_shipyards"
+   }
+  ]
+ },
+ {
+  "it": "Difesa di Kuat",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Defense_of_Kuat"
+   }
+  ]
+ },
+ {
+  "it": "Pacificazione di Kashyyyk",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Pacification_of_Kashyyyk"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un avamposto imperiale su Kashyyyk",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_an_Imperial_outpost_(Choyyssyk)"
+   }
+  ]
+ },
+ {
+  "it": "Attentato nella Città Santa",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_in_the_Holy_City"
+   }
+  ]
+ },
+ {
+  "it": "Incursione sull'Archivio",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_the_Archive"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Jedha City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Jedha_City"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Jedha",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Jedha"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia per Jedha",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_for_Jedha"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Jiruus",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_at_Jiruus"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nel sistema Jendorn",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Jendorn_system"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nei cieli di Llanic",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_over_Llanic"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia presso Malastare",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_near_Malastare"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Dac City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Dac_City"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla base volante di Bergon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Bergon's_sky-base"
+   }
+  ]
+ },
+ {
+  "it": "Difesa delle regioni polari meridionali",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Defense_of_the_southern_polar_regions"
+   }
+  ]
+ },
+ {
+  "it": "Ammutinamento su Mon Cala",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Mutiny_on_Mon_Cala"
+   }
+  ]
+ },
+ {
+  "it": "Devastazione di Mon Cala",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Scouring_of_Mon_Cala"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Mako-Ta",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Mako-Ta"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Mek'tradi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombardment_of_Mek'tradi"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Mordal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Mordal"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Mon Gazza",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Mon_Gazza"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Ord Biniir",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Ord_Biniir"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Nevarro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Nevarro"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Parozha VII",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Parozha_VII"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Onderon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Strike_at_Onderon"
+   }
+  ]
+ },
+ {
+  "it": "Attacco ai cantieri di Nadiri",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_at_Nadiri_Dockyards"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Perimako Major",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Perimako_Major"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Portocari",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Portocari"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Rekkana",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_of_Rekkana"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Remitik",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Remitik_system"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Polis Massa",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombardment_on_Polis_Massa"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Polis Massa",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Polis_Massa"
+   }
+  ]
+ },
+ {
+  "it": "Scontro presso Polaar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_near_Polaar"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Ponolapo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Ponolapo"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Seelos",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Seelos"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Sevarcos",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Sevarcos"
+   }
+  ]
+ },
+ {
+  "it": "Attacco all'impianto di lavorazione dei minerali di Inyusu Tor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Inyusu_Tor_mineral_processing_facility"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Inyusu Tor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Inyusu_Tor"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Sullust",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_of_Sullust"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Shard",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Shard"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nel Tempio di Eedit",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Temple_of_Eedit"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un avamposto della Nuova Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_a_New_Republic_outpost"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Tureen VII",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_on_Tureen_VII"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia della Torre",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_the_Tower"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata su Taanab",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_Taanab"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Taanab",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Taanab"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Thrad",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Thrad"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Takodana",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Takodana"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Trenchenovu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_Trenchenovu"
+   }
+  ]
+ },
+ {
+  "it": "Distruzione dei cantieri navali di Taris",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Destruction_of_the_Taris_shipyards"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata su Taris",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_Taris"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia sopra Trydara",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_over_Trydara"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Yavin Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Yavin_Prime"
+   }
+  ]
+ },
+ {
+  "it": "Difesa del Victorum",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Defense_of_the_Victorum"
+   }
+  ]
+ },
+ {
+  "it": "Incursione al Wretch of Tayron",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_at_the_Wretch_of_Tayron"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Vrogas Vas",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Vrogas_Vas"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Var-Shaa",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Var-Shaa"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Xorrn",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Xorrn"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata nell'Abisso Zavian",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_at_the_Zavian_Abyss"
+   }
+  ]
+ },
+ {
+  "it": "Attacco del Giorno dell'Unità",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Unity_Day_attack"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Verzan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombardment_of_Verzan"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Cerberon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Cerberon"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia sopra Catadra",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_above_Catadra"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Troithe",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Troithe"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Pandem Nai",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Pandem_Nai"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Chadawa",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Chadawa"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Red Yars",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Red_Yars_system"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nel sistema Ciaox Verith",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Ciaox_Verith_system"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nel sistema G'Tep'Noi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_G'Tep'Noi_system"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Ghonoath",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Ghonoath_system"
+   }
+  ]
+ },
+ {
+  "it": "Scontro presso Rentaxius VIII",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_at_Rentaxius_VIII"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Anoat (Blocco di Ferro)",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Anoat_(Iron_Blockade)"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Haidoral Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Haidoral_Prime"
+   }
+  ]
+ },
+ {
+  "it": "Incursione a Lessu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_in_Lessu"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Phorsa Gedd",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Phorsa_Gedd"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Chonsetta",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Chonsetta_system"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a un mercantile pesante imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_an_Imperial_heavy_freighter"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nei cieli di Mykapo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_over_Mykapo"
+   }
+  ]
+ },
+ {
+  "it": "Insurrezione su Lothal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Insurgency_on_Lothal"
+   }
+  ]
+ },
+ {
+  "it": "Tentato attentato a Westhills",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Westhills_bombing_attempt"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nelle Westhills",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Westhills_skirmish"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un campo d'aviazione di Lothal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_a_Lothal_airfield"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nei cieli di Lothal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_over_Lothal"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un convoglio imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_an_Imperial_convoy"
+   }
+  ]
+ },
+ {
+  "it": "Attacco ai trasporti truppe imperiali",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Imperial_Troop_Transports"
+   }
+  ]
+ },
+ {
+  "it": "Attentato alla parata del Giorno dell'Impero",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_at_the_Empire_Day_parade"
+   }
+  ]
+ },
+ {
+  "it": "Assalto al Sindacato Grigio",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_the_Gray_Syndicate"
+   }
+  ]
+ },
+ {
+  "it": "Incursione presso Jalath",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_near_Jalath"
+   }
+  ]
+ },
+ {
+  "it": "Incursione alla torre di comunicazione",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_the_communications_tower"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a Tarkintown",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_Tarkintown"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta in una prigione imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Revolt_in_an_Imperial_prison"
+   }
+  ]
+ },
+ {
+  "it": "Incursione contro una presunta cellula ribelle",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_a_suspected_rebel_cell"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Lothal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Lothal"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Lothal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_of_Lothal"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Atollon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Atollon"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Enrivi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Enrivi_system"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Bamayar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Bamayar"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un posto di ricognizione imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_an_Imperial_scout_post"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un forte imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_an_Imperial_fort"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla Distilleria",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Distillery"
+   }
+  ]
+ },
+ {
+  "it": "Distruzione della guarnigione imperiale di Coyerti",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Destruction_of_the_Coyerti_Imperial_garrison"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Fort Sunfire",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Fort_Sunfire"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Ord Tiddell",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Ord_Tiddell"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Naator",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Naator"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Mardona III",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Mardona_III"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Nakadia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Nakadia"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Obumubo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Obumubo"
+   }
+  ]
+ },
+ {
+  "it": "Attacco ai cantieri di Najan-Rovi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_dockyards_of_Najan-Rovi"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alle miniere asteroidali della fascia di Kuliquo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Kuliquo_belt_asteroid_mines"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Xagobah",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Xagobah"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Vir Aphshire",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Vir_Aphshire"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Ab Dalis",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Ab_Dalis"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata presso Felucia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_near_Felucia"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Panisia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Panisia"
+   }
+  ]
+ },
+ {
+  "it": "Assalto alla villa di Commodex Tahn",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Commodex_Tahn's_villa"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia alla tomba di Padmé",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_Padmé's_tomb"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Theed",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Theed"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Vardos",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Vardos"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla fattoria di Saponza",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Saponza's_homestead"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un accampamento dei Predoni Tusken",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_a_Tusken_Raider_camp"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a sorpresa alla fattoria di Saponza",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Sneak_attack_on_Saponza's_homestead"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia per Tatooine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_for_Tatooine"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento della stazione d'ascolto imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_of_the_Imperial_Listening_Station"
+   }
+  ]
+ },
+ {
+  "it": "Attacco all'impianto imperiale di lavorazione delle leghe",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Imperial_Alloy_Processing_Facility"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un secondo impianto imperiale di lavorazione delle leghe",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_a_second_Imperial_Alloy_Processing_Facility"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al cantiere navette dell'Impero",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Empire_Shuttle_Yard"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un avamposto d'ascolto imperiale (Fort Sunfire)",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_an_Imperial_Listening_Post_(Fort_Sunfire)"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al quartier generale della cellula ribelle di Tatooine (68ª Legione)",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Tatooine_rebel_cell's_headquarters_(68th_Legion)"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla guarnigione imperiale di Tatooine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Imperial_Garrison"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Fort Ironhand",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Fort_Ironhand"
+   }
+  ]
+ },
+ {
+  "it": "Operazioni contro i mercenari di Tatooine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Operations_against_Tatooine_mercenaries"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nel Mare di Dune",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Dune_Sea"
+   }
+  ]
+ },
+ {
+  "it": "Incursione su un treno a repulsione dei Pyke",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_a_Pyke_repulsortrain"
+   }
+  ]
+ },
+ {
+  "it": "Attacco ad Abednedo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Abednedo"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Candovant",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Candovant"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata su Burnin Konn",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_Burnin_Konn"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Dybbron III",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Dybbron_III"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Kortatka",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Kortatka"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla Diamond Tor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Diamond_Tor"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Arbiflux",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Arbiflux"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Halbara",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Halbara"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Gelgelar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Gelgelar_system"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Nocto",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Nocto"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Beltire",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Beltire_Liberation"
+   }
+  ]
+ },
+ {
+  "it": "Duello aereo sopra Concord Dawn",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Dogfight_over_Concord_Dawn"
+   }
+  ]
+ },
+ {
+  "it": "Rivoluzione di Coronet City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Coronet_City_revolution"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia per Botajef",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_for_Botajef"
+   }
+  ]
+ },
+ {
+  "it": "Incursione su Beauchen",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Beauchen"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Bakura",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Bakura"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Cartao",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Cartao"
+   }
+  ]
+ },
+ {
+  "it": "Attacco nel sistema Cilpar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_in_the_Cilpar_system"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Comantira",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Comantira"
+   }
+  ]
+ },
+ {
+  "it": "Scontro al molo merci",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Cargo_Dock_Clash"
+   }
+  ]
+ },
+ {
+  "it": "Scontro alla stazione Arveesh",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_at_Arveesh_Station"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a Bakerstown",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_at_Bakerstown"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Bosph",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombardment_of_Bosph"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nel tumulo Korakanni",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Korakanni_Mound"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Ferrok Pax",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Ferrok_Pax"
+   }
+  ]
+ },
+ {
+  "it": "Ultima resistenza dei Jedi sopravvissuti",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Jedi_survivors'_last_stand"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Dathomir",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Dathomir"
+   }
+  ]
+ },
+ {
+  "it": "Sabotaggio su Foerost",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Demolitions_job_on_Foerost"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a un insediamento imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_an_Imperial_settlement"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al complesso imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Imperial_compound"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Fedalle",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Fedalle"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Hynestia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Hynestia"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia contro la rivolta dei droidi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_with_the_droid_uprising"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Exegol",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Exegol"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Lasan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_Lasan"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nello snodo Nixus 218",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_Nixus_Hub_218"
+   }
+  ]
+ },
+ {
+  "it": "Primo scontro nella Cintura dei Resti di Mesulan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "First_skirmish_in_the_Mesulan_Remnants_Belt"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Ontotho",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Ontotho"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Kamino",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Kamino"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al sindacato Mourner's Wail",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Mourner's_Wail_Syndicate"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alle basi Nikardun",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Nikardun_bases"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di una scuola di combattimento di Nar Kanji",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_of_a_Nar_Kanji_fight_school"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Lowik",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Lowik"
+   }
+  ]
+ },
+ {
+  "it": "Primo attacco al Branco Son-tuul",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "First_attack_on_the_Son-tuul_Pride"
+   }
+  ]
+ },
+ {
+  "it": "Secondo attacco al Branco Son-tuul",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Second_attack_on_the_Son-tuul_Pride"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a bordo del Sorca Retreat",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_aboard_the_Sorca_Retreat"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nella Nebulosa del Recluso",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Recluse's_Nebula"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Pothor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Pothor"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata su Ferrix",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_Ferrix"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla nave trasporto prigionieri",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_prisoner_transport_ship"
+   }
+  ]
+ },
+ {
+  "it": "Scontro sulla luna di Rishi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_the_Rishi_Moon"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Wayland",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Wayland"
+   }
+  ]
+ },
+ {
+  "it": "Incursione su Pabu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Pabu"
+   }
+  ]
+ },
+ {
+  "it": "Attacco incendiario al terminal navale imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Firebombing_at_the_Imperial_Naval_Terminal"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla stazione di Galidraan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Galidraan_Station"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia presso il Golfo di Tatooine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_near_the_Gulf_of_Tatooine"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Lucazec",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Lucazec"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Phindar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Phindar_system"
+   }
+  ]
+ },
+ {
+  "it": "Scontro di Nouane",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Nouane_engagement"
+   }
+  ]
+ },
+ {
+  "it": "Incursione su Gargon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Gargon"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Dooma 4",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Dooma_4"
+   }
+  ]
+ },
+ {
+  "it": "Incursione in un magazzino Incom",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_an_Incom_warehouse"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia del monastero dell'Ordine B'omarr",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_the_B'omarr_Order_Monastery"
+   }
+  ]
+ },
+ {
+  "it": "Assedio di Yinchorr",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_at_Yinchorr"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Eyo-Dajuritz",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Eyo-Dajuritz"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata alla squadra di Baker",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_Baker's_squad"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia sopra Umbara",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_over_Umbara"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta di Raada",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raada_Uprising"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Mantooine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Mantooine"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nei cieli di Segra Milo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_above_Segra_Milo"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Mina-Rau",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Mina-Rau"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata su Dantooine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_on_Dantooine"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al laboratorio di smash del Sole Nero",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Black_Sun_smash-processing_lab"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Vyndal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Vyndal"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a bordo dell'Albedo Brave",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_aboard_the_Albedo_Brave"
+   }
+  ]
+ },
+ {
+  "it": "Conquista di Regis Kor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Conquest_of_Regis_Kor"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nell'Anello di Kafrene",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_the_Ring_of_Kafrene"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Mustafar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Mustafar"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia della Fortezza Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Fortress_Vader"
+   }
+  ]
+ },
+ {
+  "it": "Incursione nella Fortezza Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Fortress_Vader"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla Fortezza Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Fortress_Vader"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Mustafar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Mustafar"
+   }
+  ]
+ },
+ {
+  "it": "Attacco del Flagello alla Fortezza Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Scourge_attack_on_Fortress_Vader"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Darth Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Vader"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Zeffo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Zeffo"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Mapuzo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Mapuzo"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Jabiim",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Jabiim"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Krownest",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Krownest"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Sammun",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Sammun"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Denash",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Denash"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia dell'isola di Scrim",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Scrim_Island"
+   }
+  ]
+ },
+ {
+  "it": "Assedio del complesso minerario Creekpath",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Siege_of_the_Creekpath_Mining_and_Refining_complex"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia a Lansend Ventisei",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_Lansend_Twenty-Six"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Mimban",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Mimban"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Mokivj",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Mokivj"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento su Chorgad",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_on_Chorgad"
+   }
+  ]
+ },
+ {
+  "it": "Scontro sopra Nettehi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_above_Nettehi"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Chorin City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_of_Chorin_City"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento su Caviness IV",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombing_on_Caviness_IV"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata a Depatar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_at_Depatar"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Phelzepham",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Phelzepham"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia all'Osservatorio di Koboh",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_the_Koboh_Observatory"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Epikonia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Epikonia"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia presso una cittadella mineraria",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_a_delving_citadel"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla residenza ancestrale di Shu-Torun",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_ancestral_retreat"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia alla cittadella di Rubix",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_Rubix's_citadel"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al quartier generale secondario di Alba Cremisi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Crimson_Dawn_Sub-Headquarters"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Calior",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Calior"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Oro Sankeria",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Oro_Sankeria"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla colonia scientifica",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_science_colony"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia alla stazione Amaxine",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_at_Amaxine_Station"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Pressy's Tumble",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Strike_at_Pressy's_Tumble"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Batuu",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Batuu"
+   }
+  ]
+ },
+ {
+  "it": "Scontro alla fattoria di Kat Saka",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_at_Kat_Saka's_farm"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nello spazio guaviano",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_Guavian_Death_Space"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia dell'isola di Ansett",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Ansett_Island"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al Colossus",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Colossus"
+   }
+  ]
+ },
+ {
+  "it": "Incursione sul Colossus",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_the_Colossus"
+   }
+  ]
+ },
+ {
+  "it": "Ammutinamento sul Colossus",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Mutiny_on_the_Colossus"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Barabesh",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Barabesh"
+   }
+  ]
+ },
+ {
+  "it": "Attacco ad Aeos Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Aeos_Prime"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Aeos Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Aeos_Prime"
+   }
+  ]
+ },
+ {
+  "it": "Repressione del sistema Aeos",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Suppression_of_the_Aeos_system"
+   }
+  ]
+ },
+ {
+  "it": "Scontro presso la stazione Ankot",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_at_Ankot_Station"
+   }
+  ]
+ },
+ {
+  "it": "Attacco alla Tribù",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Tribe"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Nevarro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Clash_on_Nevarro"
+   }
+  ]
+ },
+ {
+  "it": "Secondo scontro su Nevarro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Second_skirmish_on_Nevarro"
+   }
+  ]
+ },
+ {
+  "it": "Combattimento spaziale nel sistema di Nevarro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Dogfight_in_the_Nevarro_system"
+   }
+  ]
+ },
+ {
+  "it": "Assedio pirata di Nevarro",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Pirate_siege_on_Nevarro"
+   }
+  ]
+ },
+ {
+  "it": "Attacco ai Kintan Striders",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Kintan_Striders"
+   }
+  ]
+ },
+ {
+  "it": "Attacco al palazzo di Jabba",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Jabba's_Palace_(Boba_Fett)"
+   }
+  ]
+ },
+ {
+  "it": "Imboscata fuori dal Santuario",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Ambush_outside_of_the_Sanctuary"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Mos Espa",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Mos_Espa"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Mandalore",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_of_Mandalore"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a Calodan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_Calodan"
+   }
+  ]
+ },
+ {
+  "it": "Liberazione di Calodan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Liberation_of_Calodan"
+   }
+  ]
+ },
+ {
+  "it": "Assalto a Naboo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Assault_on_Naboo_(First_Order)"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Naboo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Naboo_(First_Order)"
+   }
+  ]
+ },
+ {
+  "it": "Conquista di Corellia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Conquest_of_Corellia"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Corellia",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Corellia"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Nal Hutta",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Nal_Hutta_(Din_Djarin)"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Coruscant",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Coruscant"
+   }
+  ]
+ },
+ {
+  "it": "Prima battaglia di Hetzal Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "First_Battle_of_Hetzal_Prime"
+   }
+  ]
+ },
+ {
+  "it": "Seconda battaglia di Hetzal Prime",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Second_Battle_of_Hetzal_Prime"
+   }
+  ]
+ },
+ {
+  "it": "Attacco allo Steadfast",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_the_Steadfast"
+   }
+  ]
+ },
+ {
+  "it": "Bombardamento di Didyma V",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Bombardment_of_Didyma_V"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Tuanul",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Tuanul"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Jakku",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Jakku"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia della Base Starkiller",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Starkiller_Base"
+   }
+  ]
+ },
+ {
+  "it": "Attentato del tovagliolo",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Napkin_Bombing"
+   }
+  ]
+ },
+ {
+  "it": "Scontro presso OR-Kappa-2722",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_in_OR-Kappa-2722"
+   }
+  ]
+ },
+ {
+  "it": "Scontro di Suraz",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Suraz_engagement"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Pheryon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Pheryon"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia nel sistema Fjor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_in_the_Fjor_system"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Kestro City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Kestro_City"
+   }
+  ]
+ },
+ {
+  "it": "Scontro a bordo della Retribution",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_the_Retribution"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Mamkoda",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Mamkoda"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Sheh Soahi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Sheh_Soahi"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Tehar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Tehar"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Sorgan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Sorgan"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Yungbrii",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Yungbrii"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Takodana",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Takodana"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di D'Qar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_D'Qar"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nei cieli di D'Qar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_over_D'Qar"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Crait",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Crait"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Oetchi",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Oetchi"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia su Pastoria",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_on_Pastoria"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Ikkrukk",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Ikkrukk"
+   }
+  ]
+ },
+ {
+  "it": "Scontro nel Giorno della Vita",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Life_Day"
+   }
+  ]
+ },
+ {
+  "it": "Attacco a Ryloth",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Attack_on_Ryloth"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Exegol",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Exegol"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia per la Base Horizon",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_for_Horizon_Base"
+   }
+  ]
+ },
+ {
+  "it": "Battaglia di Tython",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Battle_of_Tython_(9_ABY)"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Taw Provode",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Taw_Provode"
+   }
+  ]
+ },
+ {
+  "it": "Incursione su Nightside",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Nightside"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Polaar",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Polaar"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Torrenoteer Minor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Torrenoteer_Minor"
+   }
+  ]
+ },
+ {
+  "it": "Invasione di At Attin",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Invasion_of_At_Attin"
+   }
+  ]
+ },
+ {
+  "it": "Incursione contro i rifornimenti della Nuova Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_New_Republic_supplies"
+   }
+  ]
+ },
+ {
+  "it": "Scontro su Guat'a",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Skirmish_on_Guat'a"
+   }
+  ]
+ },
+ {
+  "it": "Secondo scontro nella Cintura dei Resti di Mesulan",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Second_skirmish_in_the_Mesulan_Remnants_Belt"
+   }
+  ]
+ },
+ {
+  "it": "Combattimento tra caccia nel sistema Denab",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Dogfight_in_the_Denab_system"
+   }
+  ]
+ },
+ {
+  "it": "Campagna di Atterra",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Atterra_campaign"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Endor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Endor"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Cloud City",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Cloud_City"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Lothal",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Lothal"
+   }
+  ]
+ },
+ {
+  "it": "Incursione su Vandor",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Raid_on_Vandor"
+   }
+  ]
+ },
+ {
+  "it": "Rivolta su Thyferra",
+  "n": 1,
+  "contesto": [
+   {
+    "articolo_wookieepedia": "Uprising_on_Thyferra"
+   }
+  ]
+ }
+]

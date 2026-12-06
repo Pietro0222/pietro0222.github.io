@@ -1,0 +1,508 @@
+[
+{
+"id": "q00000",
+"it": "Il Nucleo Profondo, detto a volte anche Nucleo della Galassia, era la regione luminosissima al cuore della galassia. Nonostante vi sorgessero importanti mondi-città come Troithe, Byss ed Empress Teta, era per lo più una massa fitta e poco popolata di stelle e pianeti, pericolosa da attraversare e in gran parte evitata dagli esploratori. Al centro si trovava il Centro Galattico, un antico buco nero supermassiccio che teneva unita la galassia; muoversi verso il Nucleo, lontano dall'orlo, si diceva andare «verso il nucleo».",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00001",
+"it": "Troithe, ecumenopoli del sistema Cerberon, fu un tempo considerata rivale di Coruscant come gioiello cosmopolita della Repubblica, ma la sua posizione la tagliò fuori dall'espansione verso le Colonie e l'Orlo Interno e ne causò il declino industriale. Alcuni studiosi Jedi sostenevano che il primo tempio dell'Ordine fosse sorto su Tython, nel Nucleo Profondo. Nelle Guerre dei Cloni la roccaforte della Gilda Mineraria di Empress Teta si schierò con la Confederazione, i nobili fedeli alla Repubblica fuggirono su Coruscant e Troithe subì incursioni separatiste; con la nascita dell'Impero Empress Teta passò sotto il controllo imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00002",
+"it": "I Mondi del Nucleo, detti anche Nucleo Galattico, Territori del Nucleo, Nucleo di Coruscant o semplicemente il Nucleo, erano l'anello di sistemi attorno al Nucleo Profondo, circondato a sua volta dalle Colonie. Comprendevano alcuni dei pianeti più ricchi e prestigiosi della galassia, fra cui Coruscant, capitale della Repubblica Galattica e poi dell'Impero; grazie alle grandi rotte iperspaziali erano centri di moda, istruzione, finanza e tecnologia. I loro abitanti avevano fama di snob ricchi dall'accento secco e studiato, e le disuguaglianze con l'Orlo Esterno alimentarono conflitti come le Guerre dei Cloni e la Guerra Civile Galattica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00003",
+"it": "Coruscant, considerato di solito il mondo d'origine degli umani, fu per millenni la sede del potere galattico. Con la nascita della Repubblica, circa mille anni prima delle Guerre dei Cloni, i Mondi del Nucleo ottennero il diritto di colonizzare nuovi pianeti e fondare colonie commerciali, con accordi o con la forza. Durante le Guerre dei Cloni i cantieri della Kuat Drive Yards sfornavano navi per la Marina della Repubblica, e la regione fu in gran parte risparmiata dagli orrori della guerra, pur con la lotta per la Nexus Route. L'Impero tenne il Nucleo comodo e prospero; dopo Endor la Nuova Repubblica pose la capitale su Chandrila, e nel 34 ABY il Primo Ordine distrusse con la base Starkiller il sistema Hosnian, capitale della Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00004",
+"it": "Le Colonie erano la regione ad anello fra i Mondi del Nucleo e l'Orlo Interno, considerata parte dei «pianeti interni». Situate lungo grandi rotte commerciali, alcune erano ricchissime e i loro mondi erano centri di istruzione, moda, finanza e tecnologia; vi si trovavano pianeti come Abednedo, Carida e Uquine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00005",
+"it": "Esploratori delle Colonie e del Nucleo colonizzarono l'Orlo Interno; nell'Alta Repubblica le Colonie erano sovrappopolate e i più poveri partivano per l'Orlo Esterno in cerca di una vita nuova. Dieci anni prima delle Guerre dei Cloni alcuni usurpatori presero il governo di Halcyon per protestare contro la Repubblica; Castell era la patria di Gossam Shu Mai, poi presidente della Gilda del Commercio, e nella regione sorgevano diversi Mondi Borsa dei Neimoidiani. Durante la guerra Cad Bane attaccò l'avamposto repubblicano di Devaron e uccise il Maestro Bolla Ropal, e Padmé Amidala spiò Rush Clovis su Cato Neimoidia. Sotto l'Impero Carida ospitava un'Accademia Imperiale; dopo Yavin Luke Skywalker combatté il suo primo duello con la spada laser al Tempio di Eedit su Devaron. Nel 35 ABY tutte le rotte verso le Colonie erano bloccate dal Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00006",
+"it": "I Territori dell'Orlo Interno, detti anche Orlo Interno e in origine semplicemente «l'Orlo», erano l'anello fra le Colonie e la Regione di Espansione, considerato parte dei «pianeti interni». Vi si trovavano Onderon, Riosa, Birren, Bastatha, Arreyel, Li-Toran, Denon, Pasher, Gorse con la sua luna Cynda e Jakku; i senatori che ne rappresentavano gli interessi formavano la Coalizione dell'Orlo Interno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00007",
+"it": "Per secoli fu la frontiera della civiltà galattica, colonizzata da coloni del Nucleo e delle Colonie, finché la corsa alle risorse spinse l'espansione verso l'Orlo Intermedio e l'Orlo Esterno. Nelle Guerre dei Cloni ebbe valore strategico per la Confederazione: il Malevolence precipitò sulla Luna Morta di Antar e Onderon si unì a Dooku. Sotto l'Impero il Moff Tarkin guidò nel 18 BBY la repressione su Antar 4, l'Atrocità di Antar. Su Jakku, dove Rey era stata abbandonata da bambina, nel 34 ABY il Primo Ordine massacrò il villaggio di Tuanul cercando la mappa per Luke Skywalker.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00008",
+"it": "La Regione di Espansione si trovava fra l'Orlo Interno e l'Orlo Intermedio. Comprendeva fra l'altro il settore Ghost Nebula con il sistema Umbara, i sistemi Cvetaen e Sumitra e i pianeti Aquaris, Kerkoidia, Thustra e Sibensko.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00009",
+"it": "Nell'Alta Repubblica lo spazio togruta, attorno a Shili, entrò in conflitto con la Repubblica in espansione, e i Jedi furono chiamati al fronte; le tensioni durarono oltre un secolo, finché la risposta comune ai Nihil nel 231 BBY aprì la possibilità di un'alleanza. Nelle Guerre dei Cloni, per la sua posizione fra l'Orlo Interno e l'Orlo Intermedio, la regione fu un campo di battaglia: i Mud Jumpers della 224ª Divisione combatterono su Mimban, e nel 20 BBY su Umbara la 501ª Legione affrontò gli Umbarani sotto il traditore Pong Krell. Sotto l'Impero nel 10 BBY Diles Anevi era governatore della regione e il Moff Bin Essada guidava il settore Circarpous da Gyndine. Nel 28 ABY Sibensko era noto come covo di criminali e base degli Amaxine; nel 35 ABY Rey e i compagni cercarono su Pasaana il pugnale di Ochi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00010",
+"it": "I Territori dell'Orlo Intermedio, detti anche Orlo Medio o semplicemente Orlo Intermedio, formavano l'anello fra la Regione di Espansione e l'Orlo Esterno, il più lontano dal Nucleo Profondo fra i «pianeti interni». Pieno di mondi diversi, molti con governi solidi ed economie fiorenti, mancava però della fama dei Mondi del Nucleo; vi si trovavano fra gli altri Naboo, Kashyyyk e Trandosha, Malastare, Ithor, Bothawui, Takodana, Shu-Torun e la luna Jedha.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00011",
+"it": "Mille anni prima della Guerra Fredda Jedi e Sith si scontrarono su Takodana; Jedha era sacra a molte religioni della Forza, e nel 382 BBY vi esplose la battaglia fomentata dal Sentiero della Mano Aperta. Prima delle Guerre dei Cloni la Repubblica ruppe il blocco di Malastare dell'ammiraglio Trench, e nel 32 BBY la Federazione dei Mercanti invase Naboo. Fino alle Guerre dei Cloni l'Orlo Intermedio era tranquillo, ma vi si combatté a lungo; il trattato con gli Hutt diede loro accesso alle sue rotte. Sotto l'Impero una serie di rivolte di monarchie fu soffocata dai caccia imperiali. Dopo Endor Naboo entrò nella Nuova Repubblica e fu colpito dall'Operazione Cenere; nella Guerra Fredda il Primo Ordine occupò la Colossus su Castilon, e nella guerra con la Resistenza Kijimi fu distrutto.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00012",
+"it": "Lo Spazio Hutt era una regione autonoma al confine fra l'Orlo Intermedio e l'Orlo Esterno, a est dei Mondi del Nucleo, sotto il controllo del Clan Hutt. Noto rifugio di malviventi, evitò il controllo diretto dell'Impero collaborando con Coruscant. Vi si trovavano i sistemi Doran e Toydaria e pianeti come Nal Hutta, Toydaria, Cyrkon e Dandoran.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00013",
+"it": "Nel 22 BBY, dopo che Anakin Skywalker e Ahsoka Tano ebbero salvato suo figlio Rotta, Jabba permise alla Repubblica di attraversare lo Spazio Hutt durante le Guerre dei Cloni; il re toydariano Katuunko si schierò con la Repubblica, e Cad Bane portò Ziro l'Hutt su Nal Hutta davanti al Gran Consiglio Hutt. Dopo la battaglia di Yavin l'Impero cercò sempre più di intaccarne i commerci e l'indipendenza; Han Solo e Chewbacca salvarono il tenente ribelle Caluan Ematt su Cyrkon, e su Dandoran sorgeva un laboratorio imperiale segreto. Morto Jabba, lo Spazio Hutt precipitò nel conflitto per spartirne il territorio.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00014",
+"it": "I Territori dell'Orlo Esterno, detti anche Orlo Esterno, Sistemi Esterni o semplicemente l'Orlo, erano la regione più vasta e meno popolata della galassia, confinante con l'Orlo Intermedio, lo Spazio Selvaggio e le Regioni Ignote: mondi diversissimi e pianeti di frontiera isolati e primitivi. Spesso senza una grande potenza che lo controllasse, fu sempre terra di pirati, contrabbandieri, schiavisti e sindacati criminali, e le disuguaglianze con il Nucleo alimentarono le Guerre dei Cloni e la Guerra Civile Galattica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00015",
+"it": "La Repubblica vi si espanse soprattutto nell'Alta Repubblica, frenata però dai Nihil e dai Drengir. Prima delle Guerre dei Cloni molti mondi si sentirono vittime di ingiustizie, e Eriadu formò la Outland Regional Security Force; durante la guerra la regione fu teatro degli Assedi dell'Orlo Esterno. L'Impero cercò di controllarla, ma molti mondi restarono in mano a Hutt, Pyke, Sole Nero o schiavisti zygerriani, e vi nacquero cellule ribelli come gli Spettri. Dopo Endor Akiva fu il primo mondo dell'Orlo Esterno a unirsi alla Nuova Repubblica; dopo Jakku la regione divenne senza legge e rifugio dei resti imperiali, e nella guerra fra Primo Ordine e Resistenza fu un fronte principale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00016",
+"it": "Lo Spazio Selvaggio era una regione di pianeti e ammassi stellari inesplorati, «oltre il bordo della mappa», quasi del tutto sconosciuta in tutta la storia galattica; a differenza delle Regioni Ignote, i cui confini erano tracciati ma l'interno inesplorato, era davvero fuori dalle carte. Vi si trovavano il misterioso regno di Mortis e pianeti come Teth, Mulita, Kalee, Huk, Pion, Agaris, Lysatra e Lira San, patria originaria dei Lasat. Gli umani del Nucleo disprezzavano spesso chi veniva da lì, come Eli Vanto di Lysatra.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00017",
+"it": "Con le Guerre dei Cloni l'esplorazione rallentò: nel 22 BBY Asajj Ventress nascose Rotta, figlio di Jabba, nel monastero B'omarr di Teth, dove Anakin e Ahsoka lo salvarono, e un anno dopo Ziro l'Hutt vi fu ucciso da Sy Snootles. Sotto l'Impero i viaggi ripresero, il Corpo d'Esplorazione si interessò alla regione e i cartografi Auric e Rhyssa Graf la mapparono per quindici anni; nel 3 BBY gli Spettri e i Lasat raggiunsero Lira San. Dopo Endor la pirata Eleodie Maracavanya, con il Super Star Destroyer Annihilator, divenne la «regina pirata dello Spazio Selvaggio».",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00018",
+"it": "Le Regioni Ignote, dette anche Spazio Ignoto, Territori Ignoti, Outer Reaches o, da chi vi abitava, il Caos, erano una vasta regione a ovest della galassia rimasta quasi inesplorata: un groviglio di anomalie iperspaziali, supernove, buchi neri, pozzi gravitazionali e rotte mutevoli rendeva inaffidabili i computer di navigazione. Le specie locali usavano navigatori sensibili alla Forza con doti di precognizione, o in mancanza viaggiavano a piccoli salti.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00019",
+"it": "Secondo le leggende dei Chiss, un tempo viaggiare nella regione era facile, finché migliaia di anni prima del 19 BBY una catena di supernove la sconvolse. All'epoca delle Guerre dei Cloni l'impero dei Nikardun si espandeva sottomettendo altri popoli, e dopo la nascita dell'Impero l'agente grysk Jixtus tramò per distruggere l'Ascendenza Chiss. Dopo la battaglia di Jakku un grande resto dell'Impero si ritirò nelle Regioni Ignote, già segretamente mappate, e vi divenne il Primo Ordine, che ne uscì nel 34 ABY distruggendo il sistema Hosnian con la base Starkiller. Vi si trovavano anche Ahch-To, sede del primo tempio Jedi, ed Exegol, mondo dei Sith Eterni.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00020",
+"it": "L'Interior era la regione più centrale della galassia. Confinava con altre cinque regioni: le Regioni Ignote a ovest, i New Territories a nord, la Slice a est, e i Western Reaches e i Trailing Sectors a sud.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00021",
+"it": "La Slice era una regione orientale della galassia: un colossale ventaglio di sistemi a forma di cuneo che si allungava dai Mondi del Nucleo all'Orlo Esterno, compreso fra le super-iperrotte Rotta Commerciale Perlemiana e Rotta Corelliana. Confinava con l'Interior a ovest, i New Territories a nord e i Trailing Sectors a sud.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00022",
+"it": "All'epoca della Repubblica la pirateria vi era dilagante e spinse le aziende ad andarsene; la chiusura di diversi avamposti Jedi la rese ancora meno sicura. Nel 33 BBY vi operavano cinque grandi bande di pirati: i Filthy Credits, i Poisoned Blades, i Riftwalkers, gli Staved Skulls e i Vile.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00023",
+"it": "I Trailing Sectors erano una regione meridionale della galassia, confinante con i Western Reaches a ovest, l'Interior a nord e la Slice a est. Comprendevano i pianeti Naboo, Crait e D'Qar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00024",
+"it": "I Western Reaches, detti anche Western Regions, erano una zona della galassia che si sovrapponeva a diverse altre regioni, fra cui l'Orlo Esterno e l'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00025",
+"it": "Dopo la fine delle Guerre dei Cloni l'Impero Galattico lanciò nei Western Reaches una campagna contro gli ultimi Separatisti, durata fino al quarto anno del suo regno, a cui prese parte il Moff Wilhuff Tarkin, lontano dalle polemiche sull'Atrocità di Antar; quando fu trasferito alla remota Sentinel Base, si diffuse la falsa voce che fosse stato punito per un fallimento in un'operazione nei Western Reaches. Più tardi Han Solo e Chewbacca cercarono nella regione il Millennium Falcon, che Han aveva perso.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00026",
+"it": "I New Territories erano la regione più settentrionale della galassia, confinante con le Regioni Ignote a ovest, l'Interior a sud e la Slice a est. Durante le Guerre dei Cloni parte del territorio della Confederazione dei Sistemi Indipendenti si estendeva dai New Territories fino allo Spazio Hutt.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00027",
+"it": "La Repubblica Galattica, detta anche Grande Repubblica o semplicemente Repubblica, era un'unione federale democratica estesa dai Mondi del Nucleo all'Orlo Esterno, fondata fra il 25.000 e il 20.000 BBY. La governava il Senato Galattico secondo la Costituzione Galattica, con migliaia di senatori dei mondi membri; a capo c'era il Cancelliere Supremo, eletto dal Senato, con sede su Coruscant. L'Ordine Jedi, al servizio del Senato, ne era il custode della pace e della giustizia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00028",
+"it": "Dopo secoli di guerre contro Mandaloriani, Zygerriani e Sith, la caduta della Vecchia Repubblica e la vittoria sui Sith nel 1032 BBY aprirono mille anni di pace. Fra il 500 e il 100 BBY circa, nell'Alta Repubblica, raggiunse l'apice della sua potenza, espandendosi nella Frontiera Galattica con il programma Starlight sotto la Cancelliera Lina Soh e combattendo il Sentiero della Mano Aperta e i Nihil; seguì un lungo periodo di stagnazione. Con l'invasione di Naboo, la Crisi Separatista e le Guerre dei Cloni contro la Confederazione, il Cancelliere Palpatine accumulò poteri d'emergenza e nel 19 BBY trasformò la Repubblica nell'Impero Galattico.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00029",
+"it": "La Frontiera Galattica, detta anche Frontiera della Repubblica, era la zona dell'Orlo Esterno che la Repubblica, nell'Alta Repubblica, considerava tanto lontana dal Nucleo da richiedere esploratori, cercatori, Pathfinder e Jedi per tracciare rotte iperspaziali, costruire una rete di comunicazioni e unire la galassia sotto la Repubblica. La vita sulla frontiera era dura e povera di risorse.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00030",
+"it": "Sotto la Cancelliera Lina Soh la Repubblica avanzò molto nella frontiera, e vi sorse la stazione Starlight Beacon, faro e ripetitore delle comunicazioni dell'Orlo Esterno; i Jedi vi cercarono anche il pianeta Tanalorr come futuro bastione. Vi nacque la Galactic Society of Creature Enthusiasts per catalogare le specie scoperte. Il nome sopravvisse anche nell'epoca dell'Impero e della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00031",
+"it": "La Zona di Occlusione, detta anche Zona di Esclusione, Settori Liberi, Mondi Liberati o spazio nihil, era un'area di dieci settori della Frontiera Galattica, nell'Orlo Esterno, che i Nihil rivendicarono e sigillarono nel 230 BBY dietro la barriera dello Stormwall.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00032",
+"it": "Nel 228 BBY, in risposta all'attacco di Jedi e Repubblica allo Stormwall, l'Occhio dei Nihil Marchion Ro la allargò inghiottendo due settori interi e vari sistemi e tagliando in due il settore Seswenna poco prima di Eriadu; dopo la fuga di Avar Kriss la ampliò più volte in modo imprevedibile, fino a includere gran parte del settore Chommell con Naboo. Al suo massimo comprendeva quasi il dieci per cento dello spazio repubblicano. Con la resa dei Nihil nella battaglia di Eriadu, nel 228 BBY, la Zona di Occlusione cessò di esistere.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00033",
+"it": "La Confederazione dei Sistemi Indipendenti, o Separatisti, era l'unione dei sistemi che avevano dichiarato l'indipendenza dalla Repubblica, con capitale su Raxus Secundus nell'Orlo Esterno. La secessione nacque dal Discorso di Raxus del conte Dooku di Serenno, contro le tasse eccessive, la corruzione del Senato e l'abbandono da parte del Nucleo; dietro c'erano le grandi corporazioni del Consiglio Esecutivo Separatista, mentre un Senato Separatista ne era il legislativo civile.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00034",
+"it": "Migliaia di sistemi aderirono, e nel 24 BBY la secessione era già una crisi politica. Con il sostegno della Federazione dei Mercanti di Nute Gunray e di altre corporazioni, la Confederazione costruì su Geonosis il suo esercito di droidi; le Guerre dei Cloni scoppiarono proprio lì nel 22 BBY e durarono tre anni su più fronti. Alla fine della guerra Darth Vader uccise i capi separatisti su Mustafar e i droidi furono disattivati.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00035",
+"it": "Sulla mappa sono i settori di sistemi che durante le Guerre dei Cloni aderirono alla Confederazione dei Sistemi Indipendenti pur trovandosi dentro lo spazio della Repubblica Galattica, e che per questo furono contesi fra le due parti. Non è una regione canon con un nome proprio: la zona segue i mondi che nel canon risultano separatisti in territorio repubblicano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00036",
+"it": "La Confederazione nacque dalla secessione di migliaia di sistemi guidata dal conte Dooku; molti di quei mondi erano sparsi fra quelli rimasti fedeli alla Repubblica, e la guerra si combatté su più fronti in tutta la galassia dal 22 al 19 BBY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00037",
+"it": "Il Consiglio dei Sistemi Neutrali era un'organizzazione del Senato Galattico formata da oltre 1500 sistemi che volevano restare neutrali nelle Guerre dei Cloni. Nato nel 22 BBY e guidato dalla duchessa Satine Kryze di Mandalore, ne facevano parte fra gli altri il principe Tal Merrik di Kalevala e i senatori Onaconda Farr di Rodia e Kin Robb di Taris.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00038",
+"it": "Ala estrema dei Pacifisti, si asteneva dalla maggior parte dei voti di guerra e si opponeva alle sanzioni contro i sistemi neutrali; molti membri avevano bisogno di commerciare sia con la Repubblica sia con la Confederazione. Fu Satine, dichiarando Mandalore neutrale dopo la guerra civile mandaloriana, a ispirare gli altri sistemi e ad avviare i negoziati da cui nacque il Consiglio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00039",
+"it": "L'Impero Galattico, poi detto Vecchio Impero, era una dittatura totalitaria e militare che sostituì la Repubblica alla fine delle Guerre dei Cloni. Segretamente guidato dai Sith, era retto dall'Imperatore Palpatine, in realtà Darth Sidious, con il suo apprendista Darth Vader; nato promettendo ordine e sicurezza, sfruttò i sentimenti contro Jedi e droidi e l'umanocentrismo alimentati dalla guerra e fece sterminare i Jedi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00040",
+"it": "In teoria all'inizio una monarchia costituzionale, divenne un regime militare con il declino del Senato Imperiale, si espanse con una potentissima forza armata e conquistò gran parte dei sistemi delle regioni note. Contro di esso nacquero cellule ribelli che nel 2 BBY formarono l'Alleanza Ribelle: dopo il furto dei piani della Morte Nera su Scarif e la sua distruzione a Yavin, la vittoria imperiale su Hoth nel 3 ABY e la morte dell'Imperatore a Endor nel 4 ABY, l'Impero crollò. L'era imperiale durò appena due decenni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00041",
+"it": "La Nuova Repubblica (4–34 ABY) era una repubblica democratica rappresentativa guidata da un Cancelliere eletto e dal Senato della Nuova Repubblica, secondo la Carta della Nuova Repubblica. Coruscant conservò il suo ruolo amministrativo, ma il Senato si spostava a rotazione da un mondo all'altro; la Repubblica non raggiunse mai l'estensione delle precedenti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00042",
+"it": "Nacque dall'Alleanza Ribelle dopo la morte di Palpatine a Endor: il Senato si riunì su Chandrila e Mon Mothma fu la prima Cancelliera. Dopo la battaglia di Jakku l'Impero firmò la Concordanza Galattica e la guerra finì; la Repubblica si smilitarizzò in parte, lasciando ai mondi le difese planetarie. Anni dopo lo stallo fra Populisti e Centristi la paralizzò; i Centristi uscirono per formare il Primo Ordine, che nel 34 ABY distrusse la capitale Hosnian Prime e il Senato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00043",
+"it": "Sulla mappa, la parte dell'Orlo Esterno che la Nuova Repubblica controllava poco. Dopo la battaglia di Jakku la Repubblica fece poco per governare la regione, che divenne senza legge e rifugio per i resti imperiali, come quello del Moff Gideon con basi su pianeti come Nevarro; Tatooine restò un covo di criminali. Più tardi la Repubblica cercò di combattere il crimine organizzato con nuove regole finanziarie e pattuglie sulle grandi rotte, ma i sindacati tornarono, come il cartello di Rinnrivin Di.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00044",
+"it": "Il Primo Ordine (21–35 ABY) era uno stato neoimperiale e fascista nato nelle Regioni Ignote: una giunta militare guidata da un Leader Supremo da un quartier generale mobile, che voleva riportare in vita l'Impero. Dopo Endor parte delle forze imperiali, guidate da Gallius Rax, fuggì nelle Regioni Ignote che l'Impero aveva mappato in segreto, dove la Grand'ammiraglia Rae Sloane e il comandante Brendol Hux costruirono un esercito tecnologicamente superiore, rapendo migliaia di bambini per farne assaltatori.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+},
+{
+"id": "q00045",
+"it": "Il Leader Supremo Snoke era in realtà una creatura artificiale con cui Darth Sidious, tornato su Exegol, controllava il Primo Ordine per farne il modello di un nuovo Impero Sith. Pubblicamente nacque dai sistemi centristi usciti dalla Nuova Repubblica; dopo la Guerra Fredda, nel 34 ABY distrusse il sistema Hosnian con la base Starkiller e invase la galassia, finché fu sconfitto dalla Resistenza nella battaglia di Exegol nel 35 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [],
+"file": "core"
+}
+]

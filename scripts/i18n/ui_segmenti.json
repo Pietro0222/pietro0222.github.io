@@ -1,0 +1,3252 @@
+[
+ {
+  "id": 1,
+  "it": "#era-menu,#search",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 2,
+  "it": "%;max-height:",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 3,
+  "it": "&amp;",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 4,
+  "it": "&gt;",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 5,
+  "it": "&lt;",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 6,
+  "it": "&quot;",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 7,
+  "it": "(Legends)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   " <small>(Legends)</small>"
+  ]
+ },
+ {
+  "id": 8,
+  "it": "(max-width:700px)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "(max-width:700px) and (orientation:portrait)"
+  ]
+ },
+ {
+  "id": 9,
+  "it": "(max-width:700px) and (orientation:portrait)",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 10,
+  "it": "(max-width:720px)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 11,
+  "it": "(pointer:coarse)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 12,
+  "it": "(prefers-reduced-motion: reduce)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 13,
+  "it": "(riga",
+  "dove": [
+   "js:js_94345"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 14,
+  "it": "(rotta Legends)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 15,
+  "it": "(scalo Legends)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 16,
+  "it": ", nubi intere",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 17,
+  "it": ", scalo Legends\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 18,
+  "it": ", settore",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 19,
+  "it": ", sistema",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 20,
+  "it": ", tradotti e adattati, con licenza",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 21,
+  "it": ",a=atan(vP.y,vP.x);",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 22,
+  "it": "--hr",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 23,
+  "it": "--hx",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 24,
+  "it": "--hy",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 25,
+  "it": "--pk",
+  "dove": [
+   "js:js_120"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 26,
+  "it": "--ptop",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 27,
+  "it": "--rc",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "--rcol",
+   "--rcol"
+  ]
+ },
+ {
+  "id": 28,
+  "it": "--rcol",
+  "dove": [
+   "js:js_325",
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 29,
+  "it": "--rs",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 30,
+  "it": "--sc",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "--scb",
+   "--scb"
+  ]
+ },
+ {
+  "id": 31,
+  "it": "--scb",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 32,
+  "it": "--stars",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 33,
+  "it": "--sw",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 34,
+  "it": "--sx",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 35,
+  "it": "--tb",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 36,
+  "it": "--vis",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 37,
+  "it": "--zs",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 38,
+  "it": "-webkit-touch-callout",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 39,
+  "it": ". Per segnalazioni o rimozioni",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 40,
+  "it": ".hud.top,.era-lg",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 41,
+  "it": ".json?v=",
+  "dove": [
+   "js:js_95135"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 42,
+  "it": ".welcome.aw:not([data-closing])",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 43,
+  "it": ".welcome:not(.aw)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 44,
+  "it": "/entra",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 45,
+  "it": "/wiki/",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "https://starwars.fandom.com/wiki/"
+  ]
+ },
+ {
+  "id": 46,
+  "it": "1 battaglia",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 47,
+  "it": "1 evento",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 48,
+  "it": "1 luogo sulla mappa",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 49,
+  "it": "1 opera della timeline",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 50,
+  "it": "100lvh",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": [
+   "position:absolute;top:0;left:0;width:1px;height:100lvh;visibility:hidden;pointer-events:none"
+  ]
+ },
+ {
+  "id": 51,
+  "it": "12%,rgba(6,18,28,.86))",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 52,
+  "it": "19 BBY – 5 ABY",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 53,
+  "it": "22–19 BBY",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 54,
+  "it": "382–132 BBY",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 55,
+  "it": "6–35 ABY",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 56,
+  "it": "80vw",
+  "dove": [
+   "js:js_94345"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 57,
+  "it": ":scope>.n",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 58,
+  "it": ":scope>.pb",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 59,
+  "it": ":scope>.ph",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 60,
+  "it": ";color:",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   ";z-index:99;background:rgba(4,10,18,.88);color:#bfe8ff;font:11px/1.45 ui-monospace,Menlo,monospace;padding:8px 10px;border:1px solid #2b4a66;white-space:pre;pointer-events:none"
+  ]
+ },
+ {
+  "id": 61,
+  "it": ";if(r<.98)discard;float a=atan(vP.y,vP.x);",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 62,
+  "it": ";z-index:99;background:rgba(4,10,18,.88);color:#bfe8ff;font:11px/1.45 ui-monospace,Menlo,monospace;padding:8px 10px;border:1px solid #2b4a66;white-space:pre;pointer-events:none",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 63,
+  "it": "<button class=\"chip\" data-ph=\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 64,
+  "it": "<button class=\"chip\" data-v=\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 65,
+  "it": "<button type=\"button\" class=\"chip\" data-rt=\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 66,
+  "it": "<button type=\"button\" data-i=\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 67,
+  "it": "<button type=\"button\" data-k=\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 68,
+  "it": "<button type=\"button\" data-st=\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 69,
+  "it": "<details class=\"apx\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 70,
+  "it": "<div class=\"ob",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "\"><div class=\"obn\">",
+   "\"><div class=\"obn\">"
+  ]
+ },
+ {
+  "id": 71,
+  "it": "<div class=\"vimg",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"vbox\"><button class=\"chip vclose\" aria-label=\"Chiudi\">Chiudi</button><div class=\"vimg"
+  ]
+ },
+ {
+  "id": 72,
+  "it": "<img class=\"vbg\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 73,
+  "it": "<img class=\"vfg\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 74,
+  "it": "<section class=\"eb\" style=\"--ec:",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 75,
+  "it": "<span class=\"orn",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<li><span class=\"orn"
+  ]
+ },
+ {
+  "id": 76,
+  "it": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 77,
+  "it": "ABY",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   " ABY)</span><br><span>"
+  ]
+ },
+ {
+  "id": 78,
+  "it": "ABY)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   " ABY)</span><br><span>"
+  ]
+ },
+ {
+  "id": 79,
+  "it": "Accensione del proiettore…",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": [
+   "Accensione del proiettore… (ci vuole più del solito)"
+  ]
+ },
+ {
+  "id": 80,
+  "it": "Accensione del proiettore… (ci vuole più del solito)",
+  "dove": [
+   "js:js_94345"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 81,
+  "it": "Alta Repubblica",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 82,
+  "it": "Altri eventi: guerre e disastri",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 83,
+  "it": "Altri luoghi",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"k sub\">Altri luoghi</div><dl>"
+  ]
+ },
+ {
+  "id": 84,
+  "it": "Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attraversarla",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attravers"
+  ]
+ },
+ {
+  "id": 85,
+  "it": "Animazioni",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 86,
+  "it": "Annulla",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 87,
+  "it": "Apparizioni",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "><summary><span class=\"k sub\">Apparizioni</span><span class=\"apn\">"
+  ]
+ },
+ {
+  "id": 88,
+  "it": "Apri la scheda",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 89,
+  "it": "ArrowDown",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 90,
+  "it": "ArrowUp",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 91,
+  "it": "Asteroide",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 92,
+  "it": "Attiva",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Attivare le animazioni?"
+  ]
+ },
+ {
+  "id": 93,
+  "it": "Attivare le animazioni?",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 94,
+  "it": "Attraverso la nebulosa Byrnum Maw, passando per Pijal",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attravers"
+  ]
+ },
+ {
+  "id": 95,
+  "it": "Avanti",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<span class=\"tx\">Avanti</span><span class=\"ico\" aria-hidden=\"true\"> »</span>",
+   "Avanti: oggetto successivo (freccia destra)"
+  ]
+ },
+ {
+  "id": 96,
+  "it": "BBY",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   " BBY)</span>"
+  ]
+ },
+ {
+  "id": 97,
+  "it": "BBY)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   " BBY)</span>"
+  ]
+ },
+ {
+  "id": 98,
+  "it": "Basi dell'Alleanza Ribelle (nella fase della guerra civile)",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 99,
+  "it": "Basi della Resistenza (34–35 ABY)",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 100,
+  "it": "Battaglia,",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 101,
+  "it": "Battaglie dell'era della Nuova Repubblica",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<ul class=\"cwb\" aria-label=\"Battaglie dell'era della Nuova Repubblica\">"
+  ]
+ },
+ {
+  "id": 102,
+  "it": "Battaglie dell'era imperiale",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<ul class=\"cwb\" aria-label=\"Battaglie dell'era imperiale\">"
+  ]
+ },
+ {
+  "id": 103,
+  "it": "Battaglie delle Guerre dei Cloni",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<ul class=\"cwb\" aria-label=\"Battaglie delle Guerre dei Cloni\">"
+  ]
+ },
+ {
+  "id": 104,
+  "it": "Benvenuto al tavolo olografico",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button type=\"button\" class=\"wx\" aria-label=\"Chiudi\">×</button><p class=\"wt\">Benvenuto al tavolo olografico</p><p class=\"wd\">La galassia di Star Wars, regione per regione. Trascina per ruotare la mappa e avvicinati per v"
+  ]
+ },
+ {
+  "id": 105,
+  "it": "Benvenuto in HOLOMAP",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 106,
+  "it": "Buco nero",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 107,
+  "it": "Byrnum Maw",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attravers"
+  ]
+ },
+ {
+  "id": 108,
+  "it": "CC BY-SA 3.0",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>.</div>"
+  ]
+ },
+ {
+  "id": 109,
+  "it": "Cambusa del Falcon",
+  "dove": [
+   "html:content"
+  ],
+  "contesto": [
+   " nella timeline di Cambusa del Falcon\">",
+   " nella timeline di Cambusa del Falcon\">"
+  ]
+ },
+ {
+  "id": 110,
+  "it": "Celanon Spur",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 111,
+  "it": "Cerca",
+  "dove": [
+   "html:aria-label",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Cerca sistemi, pianeti, settori, rotte",
+   "<button type=\"button\" class=\"wx\" aria-label=\"Chiudi\">×</button><p class=\"wt\">Benvenuto al tavolo olografico</p><p class=\"wd\">La galassia di Star Wars, regione per regione. Trascina per ruotare la mappa e avvicinati per v"
+  ]
+ },
+ {
+  "id": 112,
+  "it": "Cerca nel tavolo",
+  "dove": [
+   "html:aria-label"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 113,
+  "it": "Cerca sistemi, pianeti, settori, rotte",
+  "dove": [
+   "html:placeholder",
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 114,
+  "it": "Cerca un pianeta",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button type=\"button\" class=\"wx\" aria-label=\"Chiudi\">×</button><p class=\"wt\">Benvenuto al tavolo olografico</p><p class=\"wd\">La galassia di Star Wars, regione per regione. Trascina per ruotare la mappa e avvicinati per v"
+  ]
+ },
+ {
+  "id": 115,
+  "it": "Chiudi",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Chiudi la scheda",
+   "<div class=\"vbox\"><button class=\"chip vclose\" aria-label=\"Chiudi\">Chiudi</button><div class=\"vimg"
+  ]
+ },
+ {
+  "id": 116,
+  "it": "Chiudi il menu",
+  "dove": [
+   "html:aria-label",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"sh\"><button type=\"button\" class=\"ind\"><svg viewBox=\"0 0 8 12\" width=\"8\" height=\"12\" aria-hidden=\"true\"><path d=\"M6.5 1 1.5 6l5 5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" st"
+  ]
+ },
+ {
+  "id": 117,
+  "it": "Chiudi la scheda",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 118,
+  "it": "Clic per aprire l’immagine",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"hint\">Clic per aprire l’immagine</div>"
+  ]
+ },
+ {
+  "id": 119,
+  "it": "Collegamenti del Moddell",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 120,
+  "it": "Collegamenti iperspaziali",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 121,
+  "it": "Collegamento iperspaziale",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 122,
+  "it": "Colonie",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 123,
+  "it": "Com'è nato",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attravers"
+  ]
+ },
+ {
+  "id": 124,
+  "it": "Confederazione dei Sistemi Indipendenti (spazio separatista)",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 125,
+  "it": "Corpi in orbita",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 126,
+  "it": "Corpo",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Corpo celeste"
+  ]
+ },
+ {
+  "id": 127,
+  "it": "Corpo celeste",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 128,
+  "it": "Corridoio iperspaziale",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"k\">Corridoio iperspaziale</div><div class=\"n\">"
+  ]
+ },
+ {
+  "id": 129,
+  "it": "Coruscant",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 130,
+  "it": "DOMContentLoaded",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 131,
+  "it": "Disattiva",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Su questo dispositivo le animazioni sembrano appesantire la pagina. Disattivarle? Potrai riaccenderle dal Menu in alto a destra."
+  ]
+ },
+ {
+  "id": 132,
+  "it": "Dopo",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 133,
+  "it": "Dove",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attravers"
+  ]
+ },
+ {
+  "id": 134,
+  "it": "EXT_disjoint_timer_query_webgl2",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 135,
+  "it": "EffectComposer.rt1",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 136,
+  "it": "Enter",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 137,
+  "it": "Entra in un sistema",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button type=\"button\" class=\"wx\" aria-label=\"Chiudi\">×</button><p class=\"wt\">Benvenuto al tavolo olografico</p><p class=\"wd\">La galassia di Star Wars, regione per regione. Trascina per ruotare la mappa e avvicinati per v"
+  ]
+ },
+ {
+  "id": 138,
+  "it": "Entra nel sistema",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button class=\"chip enter\">Entra nel sistema</button>"
+  ]
+ },
+ {
+  "id": 139,
+  "it": "Entralla Route",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 140,
+  "it": "Era imperiale",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 141,
+  "it": "Ere",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 142,
+  "it": "Escape",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 143,
+  "it": "Esito incerto",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 144,
+  "it": "Esito incerto o scontri con altre fazioni",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 145,
+  "it": "Evento",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Evento, "
+  ]
+ },
+ {
+  "id": 146,
+  "it": "Evento,",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 147,
+  "it": "Fase",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 148,
+  "it": "Fase della guerra",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 149,
+  "it": "Fonte",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"src\"><div class=\"k sub\">Fonte</div>Testo adattato "
+  ]
+ },
+ {
+  "id": 150,
+  "it": "Frontiera Galattica",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 151,
+  "it": "Frontiera Galattica: la parte dell'Orlo Esterno aperta all'esplorazione",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 152,
+  "it": "Gigante gassoso",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 153,
+  "it": "Grandi eventi dell'Alta Repubblica",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 154,
+  "it": "Guerre dei Cloni",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<ul class=\"cwb\" aria-label=\"Battaglie delle Guerre dei Cloni\">"
+  ]
+ },
+ {
+  "id": 155,
+  "it": "HOLOMAP",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": [
+   "HOLOMAP · misuratore (tasto P o logo premuto)\n",
+   "Benvenuto in HOLOMAP"
+  ]
+ },
+ {
+  "id": 156,
+  "it": "HOLOMAP · Mappa della galassia di Star Wars",
+  "dove": [
+   "html:content"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 157,
+  "it": "HOLOMAP · Mappa della galassia di Star Wars · Cambusa del Falcon",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 158,
+  "it": "HOLOMAP · misuratore (tasto P o logo premuto)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 159,
+  "it": "HOLOMAP è un progetto amatoriale e senza scopo di lucro della Cambusa del Falcon, non affiliato né approvato da Lucasfilm Ltd. o The Walt Disney Company. Star Wars e i relativi personaggi, luoghi, marchi e immagini ufficiali appartengono ai rispettivi titolari dei diritti. Le immagini di pianeti e sistemi sono generate con l'intelligenza artificiale. Testi da",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 160,
+  "it": "HOLOMAP, torna alla vista intera",
+  "dove": [
+   "html:aria-label"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 161,
+  "it": "Il browser ha smesso di disegnare la mappa, di solito per mancanza di memoria grafica.",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"n\" style=\"font-size:18px\">Mappa interrotta</div><p class=\"d\">Il browser ha smesso di disegnare la mappa, di solito per mancanza di memoria grafica.</p><button class=\"chip\" type=\"button\">Ricarica la mappa</but"
+  ]
+ },
+ {
+  "id": 162,
+  "it": "Il proiettore non si è acceso:",
+  "dove": [
+   "js:js_94345"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 163,
+  "it": "Immagine non disponibile",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"vnone\">Immagine non disponibile</div>"
+  ]
+ },
+ {
+  "id": 164,
+  "it": "Impero Galattico: governava la galassia conosciuta dal Nucleo all'Orlo Esterno (confine stimato)",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 165,
+  "it": "Incrocio",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 166,
+  "it": "Informazioni astrografiche",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 167,
+  "it": "Informazioni fisiche",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 168,
+  "it": "Informazioni sociali",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 169,
+  "it": "Inquadratura",
+  "dove": [
+   "html:aria-label"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 170,
+  "it": "Iperrotta",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 171,
+  "it": "Koros",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Koros Trunk Line",
+   "Koros Trunk Line"
+  ]
+ },
+ {
+  "id": 172,
+  "it": "Koros Trunk Line",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 173,
+  "it": "La Cambusa del Falcon",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 174,
+  "it": "La galassia di Star Wars, regione per regione. Trascina per ruotare la mappa e avvicinati per vedere sistemi, rotte e nebulose.",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button type=\"button\" class=\"wx\" aria-label=\"Chiudi\">×</button><p class=\"wt\">Benvenuto al tavolo olografico</p><p class=\"wd\">La galassia di Star Wars, regione per regione. Trascina per ruotare la mappa e avvicinati per v"
+  ]
+ },
+ {
+  "id": 175,
+  "it": "La mappa va a scatti",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 176,
+  "it": "Lasciale accese",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 177,
+  "it": "Le macroregioni al posto di regioni e settori",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 178,
+  "it": "Le tappe tratteggiate non sono sistemi catalogati.",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<p class=\"rnote\">Le tappe tratteggiate non sono sistemi catalogati.</p>"
+  ]
+ },
+ {
+  "id": 179,
+  "it": "Legends",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   " · Legends",
+   " (Legends)"
+  ]
+ },
+ {
+  "id": 180,
+  "it": "Luna",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Luna non catalogata",
+   "Luna non catalogata"
+  ]
+ },
+ {
+  "id": 181,
+  "it": "Luna di",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 182,
+  "it": "Luna non catalogata",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 183,
+  "it": "Lune",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 184,
+  "it": "Luoghi di battaglia della fase",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 185,
+  "it": "Macroregione",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 186,
+  "it": "Macroregioni",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 187,
+  "it": "Mappa interattiva della galassia di Star Wars in italiano: oltre 6.500 sistemi, pianeti e lune esplorabili, regioni, settori, rotte iperspaziali e le ere della saga.",
+  "dove": [
+   "html:content"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 188,
+  "it": "Mappa interrotta",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"n\" style=\"font-size:18px\">Mappa interrotta</div><p class=\"d\">Il browser ha smesso di disegnare la mappa, di solito per mancanza di memoria grafica.</p><button class=\"chip\" type=\"button\">Ricarica la mappa</but"
+  ]
+ },
+ {
+  "id": 189,
+  "it": "Menu",
+  "dove": [
+   "html:aria-label",
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"sh\"><button type=\"button\" class=\"ind\"><svg viewBox=\"0 0 8 12\" width=\"8\" height=\"12\" aria-hidden=\"true\"><path d=\"M6.5 1 1.5 6l5 5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" st",
+   "Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. "
+  ]
+ },
+ {
+  "id": 190,
+  "it": "Mondi del Nucleo",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 191,
+  "it": "Mondi del Primo Ordine: prima di Hosnian Prime quelli della guerra fredda, poi tutti quelli noti",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 192,
+  "it": "Mondi dell'Alleanza Ribelle: membri e alleati (nella fase della guerra civile). Nessun settore intero passò ai ribelli",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 193,
+  "it": "Mondi della Nuova Repubblica (fino al 33 ABY)",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 194,
+  "it": "Muro Tempesta, la barriera che chiudeva la zona e si spostava con le espansioni",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 195,
+  "it": "NFD",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 196,
+  "it": "Nella timeline",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"tlk\"><span>Nella timeline</span>"
+  ]
+ },
+ {
+  "id": 197,
+  "it": "Nessun risultato: prova con un altro nome",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<li class=\"none\" role=\"option\" aria-disabled=\"true\">Nessun risultato: prova con un altro nome</li>"
+  ]
+ },
+ {
+  "id": 198,
+  "it": "Nessuna",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": [
+   "<p class=\"d none\">Nessuna storia registrata per questa rotta.</p>"
+  ]
+ },
+ {
+  "id": 199,
+  "it": "Nessuna storia registrata per questa rotta.",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<p class=\"d none\">Nessuna storia registrata per questa rotta.</p>"
+  ]
+ },
+ {
+  "id": 200,
+  "it": "Nessuno",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 201,
+  "it": "Nome originale",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dt>Nome originale</dt><dd>"
+  ]
+ },
+ {
+  "id": 202,
+  "it": "Non catalogate",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<p class=\"d none\">Non catalogate</p>"
+  ]
+ },
+ {
+  "id": 203,
+  "it": "Note",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"grp\"><div class=\"k sub\">Note</div><p class=\"d\">"
+  ]
+ },
+ {
+  "id": 204,
+  "it": "Nucleo Profondo",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 205,
+  "it": "Nuova Repubblica",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Vittoria della Nuova Repubblica o della Resistenza",
+   "<ul class=\"cwb\" aria-label=\"Battaglie dell'era della Nuova Repubblica\">"
+  ]
+ },
+ {
+  "id": 206,
+  "it": "Nuova Repubblica: dal Nucleo all'Orlo Intermedio (confine stimato)",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 207,
+  "it": "Oggetti in orbita",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"grp orb\"><div class=\"k sub\">Oggetti in orbita</div>",
+   "<div class=\"grp orb\"><div class=\"k sub\">Oggetti in orbita</div>"
+  ]
+ },
+ {
+  "id": 208,
+  "it": "Oggetto",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button type=\"button\" class=\"chip\" aria-label=\"Oggetto precedente\">‹</button><button type=\"button\" class=\"chip\" aria-label=\"Oggetto successivo\">›</button>",
+   "Oggetto successivo"
+  ]
+ },
+ {
+  "id": 209,
+  "it": "Oggetto precedente",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button type=\"button\" class=\"chip\" aria-label=\"Oggetto precedente\">‹</button><button type=\"button\" class=\"chip\" aria-label=\"Oggetto successivo\">›</button>"
+  ]
+ },
+ {
+  "id": 210,
+  "it": "Oggetto successivo",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button type=\"button\" class=\"chip\" aria-label=\"Oggetto precedente\">‹</button><button type=\"button\" class=\"chip\" aria-label=\"Oggetto successivo\">›</button>"
+  ]
+ },
+ {
+  "id": 211,
+  "it": "Opera della timeline ·",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 212,
+  "it": "Orlo Esterno",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 213,
+  "it": "Orlo Esterno: formalmente della Nuova Repubblica, ma con poca presenza",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 214,
+  "it": "Orlo Intermedio",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 215,
+  "it": "Orlo Interno",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 216,
+  "it": "Passa sopra un sistema per leggerne la scheda. Clic per fissarla.",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"hint\">Passa sopra un sistema per leggerne la scheda. Clic per fissarla.</div>"
+  ]
+ },
+ {
+  "id": 217,
+  "it": "Pianeta",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Pianeta minore non catalogato",
+   "Pianeta non catalogato"
+  ]
+ },
+ {
+  "id": 218,
+  "it": "Pianeta minore non catalogato",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 219,
+  "it": "Pianeta non catalogato",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 220,
+  "it": "Pijal",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attravers"
+  ]
+ },
+ {
+  "id": 221,
+  "it": "Prima",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 222,
+  "it": "Primo Ordine nella guerra fredda (29–34 ABY): i settori dei mondi che si staccarono dalla Nuova Repubblica per unirsi a lui",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 223,
+  "it": "Quadrante",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 224,
+  "it": "Regione di Espansione",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 225,
+  "it": "Regioni Ignote",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 226,
+  "it": "Repubblica Galattica",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 227,
+  "it": "Repubblica Galattica: dal Nucleo all'Orlo Intermedio",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 228,
+  "it": "ResizeObserver",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 229,
+  "it": "Ricarica la mappa",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"n\" style=\"font-size:18px\">Mappa interrotta</div><p class=\"d\">Il browser ha smesso di disegnare la mappa, di solito per mancanza di memoria grafica.</p><button class=\"chip\" type=\"button\">Ricarica la mappa</but"
+  ]
+ },
+ {
+  "id": 230,
+  "it": "RingGeometry",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 231,
+  "it": "Risultati",
+  "dove": [
+   "html:aria-label"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 232,
+  "it": "Rotazione",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 233,
+  "it": "Rotta Nexus",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 234,
+  "it": "Rotta iperspaziale principale",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 235,
+  "it": "Rotta iperspaziale secondaria",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 236,
+  "it": "Rotte",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"rsw\" role=\"group\" aria-label=\"Rotte in questo tratto\">",
+   "<dl><dt>Rotte</dt><dd>"
+  ]
+ },
+ {
+  "id": 237,
+  "it": "Rotte che scorrono, orbite dei pianeti, nubi e lampi delle stelle rendono la mappa più viva, ma la tengono sempre in movimento: su telefoni e computer meno potenti la pagina può andare a scatti e consumare più batteria. Puoi spegnerle in ogni momento dal Menu in alto a destra.",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 238,
+  "it": "Rotte che scorrono, orbite, nubi e lampi delle stelle",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 239,
+  "it": "Rotte in questo tratto",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"rsw\" role=\"group\" aria-label=\"Rotte in questo tratto\">"
+  ]
+ },
+ {
+  "id": 240,
+  "it": "Scali",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dt>Scali</dt><dd>",
+   "<div class=\"k sub\">Scali</div><div class=\"rstops\">"
+  ]
+ },
+ {
+  "id": 241,
+  "it": "Scegli un'era",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<button type=\"button\" class=\"wx\" aria-label=\"Chiudi\">×</button><p class=\"wt\">Benvenuto al tavolo olografico</p><p class=\"wd\">La galassia di Star Wars, regione per regione. Trascina per ruotare la mappa e avvicinati per v"
+  ]
+ },
+ {
+  "id": 242,
+  "it": "Scegli una lettera",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<h3>Sistemi esplorabili<small>Scegli una lettera</small></h3><div class=\"lett\">"
+  ]
+ },
+ {
+  "id": 243,
+  "it": "Scontro con altre fazioni",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 244,
+  "it": "Settore",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 245,
+  "it": "Settori attraversati",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dt>Settori attraversati</dt><dd>"
+  ]
+ },
+ {
+  "id": 246,
+  "it": "Settori contesi: membri della Confederazione dentro lo spazio della Repubblica",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 247,
+  "it": "ShapeGeometry",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 248,
+  "it": "Sistema",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Sistema successivo: ",
+   "<span class=\"tx\">Sistema successivo</span><span class=\"ico\" aria-hidden=\"true\"> ›</span>"
+  ]
+ },
+ {
+  "id": 249,
+  "it": "Sistema esplorabile",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 250,
+  "it": "Sistema non catalogato",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<span title=\"Sistema non catalogato\">"
+  ]
+ },
+ {
+  "id": 251,
+  "it": "Sistema successivo",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Sistema successivo: ",
+   "<span class=\"tx\">Sistema successivo</span><span class=\"ico\" aria-hidden=\"true\"> ›</span>"
+  ]
+ },
+ {
+  "id": 252,
+  "it": "Sistema successivo:",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 253,
+  "it": "Sistemi esplorabili",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<h3>Sistemi esplorabili<small>Scegli una lettera</small></h3><div class=\"lett\">"
+  ]
+ },
+ {
+  "id": 254,
+  "it": "Sole di",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 255,
+  "it": "Soli di",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 256,
+  "it": "Sottosettore",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<small>Sottosettore</small> "
+  ]
+ },
+ {
+  "id": 257,
+  "it": "Spazio Hutt",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 258,
+  "it": "Spazio Hutt: il Clan Hutt restò fuori dalla guerra",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 259,
+  "it": "Spazio Hutt: regione autonoma del Clan Hutt (stessi confini di oggi)",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 260,
+  "it": "Spazio Hutt: rimase nelle mani dei clan Hutt",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 261,
+  "it": "Spazio Selvaggio",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 262,
+  "it": "Specie native",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 263,
+  "it": "Stazione ad anello",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 264,
+  "it": "Stazione spaziale",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 265,
+  "it": "Stella del sistema",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 266,
+  "it": "Stelle",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 267,
+  "it": "Stimato",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attravers"
+  ]
+ },
+ {
+  "id": 268,
+  "it": "Su questo dispositivo le animazioni sembrano appesantire la pagina. Disattivarle? Potrai riaccenderle dal Menu in alto a destra.",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 269,
+  "it": "Tavolo olografico: un dito per spostarsi, due dita per avvicinare e ruotare",
+  "dove": [
+   "html:aria-label"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 270,
+  "it": "Testo adattato",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<div class=\"src\"><div class=\"k sub\">Fonte</div>Testo adattato "
+  ]
+ },
+ {
+  "id": 271,
+  "it": "Tocca per",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 272,
+  "it": "Torna al menu principale",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 273,
+  "it": "Torna alla galassia",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<span class=\"ico\" aria-hidden=\"true\">‹</span><span class=\"tx\">Torna alla galassia</span>"
+  ]
+ },
+ {
+  "id": 274,
+  "it": "Tracciato",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<dl><dt>Dove</dt><dd>Attraverso la nebulosa Byrnum Maw, passando per Pijal</dd><dt>Com'è nato</dt><dd>Ancore iperspaziali su Pijal e sulla sua luna stabilizzano un tratto centrale della nebulosa e permettono di attravers"
+  ]
+ },
+ {
+  "id": 275,
+  "it": "Tutti i sistemi dalla A alla Z",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 276,
+  "it": "Tutto",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 277,
+  "it": "Vinte dai Separatisti",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 278,
+  "it": "Vinte dai ribelli: Alleanza, cellule ribelli, partigiani, Jedi, Nuova Repubblica",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 279,
+  "it": "Vinte dal Primo Ordine o dai resti imperiali",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 280,
+  "it": "Vinte dall'Impero",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 281,
+  "it": "Vinte dalla Nuova Repubblica o dalla Resistenza",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 282,
+  "it": "Vinte dalla Repubblica",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 283,
+  "it": "Vinti dai Nihil",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 284,
+  "it": "Vinti dalla Repubblica e dai Jedi",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 285,
+  "it": "Vista",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 286,
+  "it": "Vittoria dei Nihil",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 287,
+  "it": "Vittoria dei Separatisti",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 288,
+  "it": "Vittoria dei ribelli",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 289,
+  "it": "Vittoria del Primo Ordine o dei resti imperiali",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 290,
+  "it": "Vittoria dell'Impero",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 291,
+  "it": "Vittoria della Nuova Repubblica o della Resistenza",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 292,
+  "it": "Vittoria della Repubblica",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Vittoria della Repubblica e dei Jedi"
+  ]
+ },
+ {
+  "id": 293,
+  "it": "Vittoria della Repubblica e dei Jedi",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 294,
+  "it": "Vittorie di tutte e due le parti",
+  "dove": [
+   "html:testo",
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 295,
+  "it": "Wookieepedia",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": [
+   " di Wookieepedia, con licenza <a href=\""
+  ]
+ },
+ {
+  "id": 296,
+  "it": "ZYX",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 297,
+  "it": "Zona di Occlusione",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 298,
+  "it": "Zona di Occlusione dei Nihil: scegli una fase",
+  "dove": [
+   "html:testo"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 299,
+  "it": "[data-era]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 300,
+  "it": "[data-ph]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 301,
+  "it": "[data-rt]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 302,
+  "it": "[data-st]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 303,
+  "it": "[data-v]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 304,
+  "it": "blur(",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 305,
+  "it": "bordo dorato: scalo Legends.",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<p class=\"rnote\"><span class=\"lkey\">L</span> bordo dorato: scalo Legends.</p>"
+  ]
+ },
+ {
+  "id": 306,
+  "it": "button[data-i]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 307,
+  "it": "button[data-k]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 308,
+  "it": "color-mix(in srgb,",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": [
+   "linear-gradient(180deg,color-mix(in srgb,"
+  ]
+ },
+ {
+  "id": 309,
+  "it": "data/",
+  "dove": [
+   "js:js_95135"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 310,
+  "it": "deg\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 311,
+  "it": "del sistema",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "Stella del sistema "
+  ]
+ },
+ {
+  "id": 312,
+  "it": "di",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "div",
+   "div"
+  ]
+ },
+ {
+  "id": 313,
+  "it": "di Wookieepedia, con licenza <a href=\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 314,
+  "it": "era:",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "era:rep",
+   "era:fr"
+  ]
+ },
+ {
+  "id": 315,
+  "it": "float scan=.9+.1*sin(vP.y*30.+t*2.);",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 316,
+  "it": "float scan=.9+.1*sin(vW.z*9.+t*1.3);",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 317,
+  "it": "float sk=smoothstep(.3,.8,st);float I=pow(1.-x,1.8)*(.3+.9*sk+.25*fine)*smoothstep(0.,.06,x)*(1.-smoothstep(.7,1.,x));float dop=.55+.75*(.5+.5*cos(a-d));",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 318,
+  "it": "float w=abs(vU.y-.5)*2.;float core=exp(-w*w*30.);float halo=exp(-w*w*3.);float ends=smoothstep(0.,fd,vU.x)*smoothstep(1.,1.-fe,vU.x);",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 319,
+  "it": "fotogrammi/s   peggiore",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 320,
+  "it": "giganti gassosi non catalogati",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 321,
+  "it": "img/cielo-1.jpg",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 322,
+  "it": "img/cielo-2.jpg",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 323,
+  "it": "img/cielo-3.jpg",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 324,
+  "it": "img/glavis-citta.jpg",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 325,
+  "it": "img/glavis-scafo.jpg",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 326,
+  "it": "img[data-pk]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 327,
+  "it": "k\nnebulose: strati",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 328,
+  "it": "li[data-i]",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 329,
+  "it": "linear-gradient(180deg,color-mix(in srgb,",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 330,
+  "it": "lune non catalogate",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 331,
+  "it": "mac:",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 332,
+  "it": "ms\naltro",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 333,
+  "it": "ms\nnomi: posti",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 334,
+  "it": "ms\nscena (CPU)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 335,
+  "it": "ms\nscheda video",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 336,
+  "it": "non-catalogato-14",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 337,
+  "it": "pianeti minori non catalogati",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 338,
+  "it": "pianeti non catalogati",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 339,
+  "it": "position:absolute;top:0;left:0;width:1px;height:100lvh;visibility:hidden;pointer-events:none",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 340,
+  "it": "position:fixed;left:0;bottom:0;width:1px;height:1px;visibility:hidden;pointer-events:none",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 341,
+  "it": "position:fixed;right:10px;",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 342,
+  "it": "px)",
+  "dove": [
+   "js:js_325",
+   "js:js_756476"
+  ],
+  "contesto": [
+   "(max-width:700px) and (orientation:portrait)",
+   "(max-width:700px)"
+  ]
+ },
+ {
+  "id": 343,
+  "it": "qualità",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 344,
+  "it": "reg:",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 345,
+  "it": "rgb(0,0,0)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 346,
+  "it": "rgb(112,112,112)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 347,
+  "it": "rgba(0,0,0,0)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 348,
+  "it": "rgba(111,217,255,.035)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 349,
+  "it": "rgba(111,217,255,.075)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 350,
+  "it": "rgba(111,217,255,0)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 351,
+  "it": "rgba(150,160,172,.35)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 352,
+  "it": "rgba(150,160,172,.5)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 353,
+  "it": "rgba(20,80,120,0)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 354,
+  "it": "rgba(255,255,255,",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "rgba(255,255,255,1)",
+   "rgba(255,255,255,.85)"
+  ]
+ },
+ {
+  "id": 355,
+  "it": "rgba(255,255,255,.22)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 356,
+  "it": "rgba(255,255,255,.85)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 357,
+  "it": "rgba(255,255,255,0)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 358,
+  "it": "rgba(255,255,255,1)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 359,
+  "it": "rgba(40,120,180,.04)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 360,
+  "it": "rgba(40,120,180,.05)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 361,
+  "it": "rgba(40,140,200,.05)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 362,
+  "it": "rgba(6,18,28,.78)",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 363,
+  "it": "rgba(60,170,230,.05)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 364,
+  "it": "rgba(80,180,240,.09)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 365,
+  "it": "rgba(80,200,255,.08)",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 366,
+  "it": "scalo di rotta",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   "<span><b class=\"dot\" style=\"background:var(--amber);box-shadow:0 0 6px var(--amber)\"></b>esplorabile</span><span><b class=\"dot\" style=\"background:#cf9dff;box-shadow:0 0 6px #cf9dff\"></b>compare nella timeline</span><span"
+  ]
+ },
+ {
+  "id": 367,
+  "it": "sec|",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 368,
+  "it": "selector(:has(a))",
+  "dove": [
+   "js:js_325"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 369,
+  "it": "sistema di",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": [
+   " <small class=\"al\">sistema di "
+  ]
+ },
+ {
+  "id": 370,
+  "it": "sistemi, dalla A alla Z",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 371,
+  "it": "small.n",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 372,
+  "it": "url(",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 373,
+  "it": "vh\"",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 374,
+  "it": "· Legends",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 375,
+  "it": "· Posizione stimata",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 376,
+  "it": "×   distanza",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ },
+ {
+  "id": 377,
+  "it": "— il prossimo è",
+  "dove": [
+   "js:js_756476"
+  ],
+  "contesto": []
+ }
+]

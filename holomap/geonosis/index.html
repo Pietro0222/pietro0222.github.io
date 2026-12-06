@@ -6,8 +6,12 @@
 <title>Geonosis · HOLOMAP, mappa della galassia di Star Wars</title>
 <meta name="description" content="Il sistema Geonosis era un sistema stellare del settore Arkanis, nella Slice dell&#x27;Orlo Esterno, nel quadrante R-16 della Griglia Galattica Standard, sulla…">
 <link rel="canonical" href="https://cambusadelfalcon.it/holomap/geonosis/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/geonosis/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/geonosis/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/geonosis/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Geonosis · HOLOMAP">
 <meta property="og:description" content="Il sistema Geonosis era un sistema stellare del settore Arkanis, nella Slice dell&#x27;Orlo Esterno, nel quadrante R-16 della Griglia Galattica Standard, sulla…">
 <meta property="og:url" content="https://cambusadelfalcon.it/holomap/geonosis/">
@@ -19,16 +23,16 @@
 </head>
 <body>
 <div class="carica">Accensione del proiettore…</div>
-<article class="porta"><h1>Geonosis</h1><p>Geonosis si trova nell&#x27;Orlo Esterno, nel settore Arkanis, nel quadrante R-16 della Griglia Galattica Standard.</p><p>Il sistema Geonosis era un sistema stellare del settore Arkanis, nella Slice dell&#x27;Orlo Esterno, nel quadrante R-16 della Griglia Galattica Standard, sulla Crystal Passage e sulla Rotta Commerciale Triellus. Comprendeva la stella Ea, il pianeta Geonosis, secondo del sistema, con i suoi anelli e quindici lune fra cui Bahryn, alcuni giganti gassosi circondati da campi di asteroidi e una fascia di asteroidi attorno a Geonosis. In epoca imperiale attorno al pianeta orbitavano i moduli di costruzione della Morte Nera, fra cui la Orbital Foundry 7. Nel corso del tempo il sistema fu legato all&#x27;alveare di Stalgasin, alla Confederazione dei Sistemi Indipendenti e, durante le occupazioni, alla Repubblica Galattica e all&#x27;Impero Galattico.</p><p><a href="../#geonosis">Apri Geonosis nella mappa di HOLOMAP</a></p></article>
+<article class="porta"><h1>Geonosis</h1><p>Geonosis si trova nell&#x27;Orlo Esterno, nel settore Arkanis, nel quadrante R-16 della Griglia Galattica Standard.</p><p>Il sistema Geonosis era un sistema stellare del settore Arkanis, nella Slice dell&#x27;Orlo Esterno, nel quadrante R-16 della Griglia Galattica Standard, sulla Crystal Passage e sulla Rotta Commerciale di Triellus. Comprendeva la stella Ea, il pianeta Geonosis, secondo del sistema, con i suoi anelli e quindici lune fra cui Bahryn, alcuni giganti gassosi circondati da campi di asteroidi e una fascia di asteroidi attorno a Geonosis. In epoca imperiale attorno al pianeta orbitavano i moduli di costruzione della Morte Nera, fra cui la Orbital Foundry 7. Nel corso del tempo il sistema fu legato all&#x27;alveare di Stalgasin, alla Confederazione dei Sistemi Indipendenti e, durante le occupazioni, alla Repubblica Galattica e all&#x27;Impero Galattico.</p><p><a href="../#geonosis">Apri Geonosis nella mappa di HOLOMAP</a></p></article>
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
-     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();

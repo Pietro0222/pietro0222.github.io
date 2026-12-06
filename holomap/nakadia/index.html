@@ -6,8 +6,12 @@
 <title>Nakadia · HOLOMAP, mappa della galassia di Star Wars</title>
 <meta name="description" content="Il sistema Nakadia, nel settore Tregillis della Regione di Espansione, conteneva il pianeta agricolo Nakadia, patria dei Nakadiani, poco lontano dalla Rotta…">
 <link rel="canonical" href="https://cambusadelfalcon.it/holomap/nakadia/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/nakadia/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/nakadia/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/nakadia/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Nakadia · HOLOMAP">
 <meta property="og:description" content="Il sistema Nakadia, nel settore Tregillis della Regione di Espansione, conteneva il pianeta agricolo Nakadia, patria dei Nakadiani, poco lontano dalla Rotta…">
 <meta property="og:url" content="https://cambusadelfalcon.it/holomap/nakadia/">
@@ -19,16 +23,16 @@
 </head>
 <body>
 <div class="carica">Accensione del proiettore…</div>
-<article class="porta"><h1>Nakadia</h1><p>Nakadia si trova nella Regione di Espansione, nel settore Tregillis, nel quadrante M-15 della Griglia Galattica Standard.</p><p>Il sistema Nakadia, nel settore Tregillis della Regione di Espansione, conteneva il pianeta agricolo Nakadia, patria dei Nakadiani, poco lontano dalla Rotta Commerciale Rimma. Occupato dai Separatisti durante le Guerre dei Cloni e poi sfruttato dall&#x27;Impero Galattico per le sue fabbriche di plastoide, distrutte nel 3 ABY dalla 61ª Fanteria Mobile ribelle, nel 5 ABY divenne la sede provvisoria del Senato della Nuova Repubblica nella città di Quarrow.</p><p><a href="../#nakadia">Apri Nakadia nella mappa di HOLOMAP</a></p></article>
+<article class="porta"><h1>Nakadia</h1><p>Nakadia si trova nella Regione di Espansione, nel settore Tregillis, nel quadrante M-15 della Griglia Galattica Standard.</p><p>Il sistema Nakadia, nel settore Tregillis della Regione di Espansione, conteneva il pianeta agricolo Nakadia, patria dei Nakadiani, poco lontano dalla Rotta Commerciale di Rimma. Occupato dai Separatisti durante le Guerre dei Cloni e poi sfruttato dall&#x27;Impero Galattico per le sue fabbriche di plastoide, distrutte nel 3 ABY dalla 61ª Fanteria Mobile ribelle, nel 5 ABY divenne la sede provvisoria del Senato della Nuova Repubblica nella città di Quarrow.</p><p><a href="../#nakadia">Apri Nakadia nella mappa di HOLOMAP</a></p></article>
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
-     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();

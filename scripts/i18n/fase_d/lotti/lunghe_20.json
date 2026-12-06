@@ -1,0 +1,2152 @@
+[
+{
+"id": "l09255",
+"it": "Agias Rikton, Gandr Spanjaf, Jessa Spanjaf, Juno Eclipse, Lero Danthe, Merei Spanjaf, Valen Rudor, Wenton Chan",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"corulag"
+],
+"file": "views"
+},
+{
+"id": "l09256",
+"it": "Il sistema Corulag era un sistema stellare del settore Bormea, nei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard. Comprendeva il pianeta Corulag.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"corulag"
+],
+"file": "views"
+},
+{
+"id": "l09257",
+"it": "Pianeta del sistema Galitan, nella Ringali Nebula, attorno al quale orbitava la luna Galitan. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galitan-primary"
+],
+"file": "views"
+},
+{
+"id": "l09258",
+"it": "Galitan era una luna remota del sistema omonimo, nella Ringali Nebula del settore Bormea, nei Mondi del Nucleo. Le forze turbolente della nebulosa l'avevano in parte frantumata in un campo di asteroidi di frammenti fusi, rendendola molto instabile. Durante la Guerra Civile Galattica il Titan Squadron del capitano Terisa Kerrill e i rinforzi imperiali della flotta dell'ammiraglio Rae Sloane vi intrappolarono la flotta del generale Hera Syndulla per distruggere il prototipo Starhawk. Gravemente danneggiato, lo Starhawk fu evacuato e trascinato con il suo raggio traente verso il nucleo esposto della luna: l'impatto fece esplodere Galitan insieme alle navi imperiali vicine, mentre la Temperance e la scorta sfuggivano all'onda d'urto.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galitan"
+],
+"file": "views"
+},
+{
+"id": "l09259",
+"it": "Galitan era una remota luna del sistema omonimo, situata nella Ringali Nebula, nel settore Bormea dei Mondi del Nucleo. Le forze turbolente della nebulosa l'avevano parzialmente frantumata, generando un campo di asteroidi composto da frammenti fusi e lasciando la luna stessa estremamente instabile, con il nucleo in parte esposto.\n\nDurante la Guerra Civile Galattica vi si combatté una grande battaglia tra l'Impero Galattico e la Nuova Repubblica. Lo Squadrone Titan del capitano Terisa Kerrill e i rinforzi della flotta dell'ammiraglio Rae Sloane intrappolarono la flotta del generale Hera Syndulla con l'obiettivo di distruggere il prototipo Starhawk. La nave, gravemente danneggiata, fu evacuata dalle forze repubblicane, che ne usarono il raggio traente per trascinarla verso il nucleo esposto di Galitan. Nonostante i tentativi imperiali di fermarle, lo Starhawk si schiantò sul nucleo provocando un'enorme esplosione che distrusse la luna e tutte le navi imperiali vicine; il Temperance e la sua scorta scamparono all'onda d'urto.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galitan"
+],
+"file": "views"
+},
+{
+"id": "l09260",
+"it": "Nebulosa pericolosa del settore Bormea che contiene il sistema Galitan; le sue forze turbolente hanno in parte frantumato la luna Galitan.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galitan"
+],
+"file": "views"
+},
+{
+"id": "l09261",
+"it": "Il sistema Galitan era un sistema stellare del settore Bormea, nei Mondi del Nucleo, al quadrante L-9 della Griglia Galattica Standard, situato all'interno della Ringali Nebula. Comprendeva la luna Galitan, in parte frantumata dalle forze turbolente della nebulosa e infine distrutta durante la Guerra Civile Galattica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galitan"
+],
+"file": "views"
+},
+{
+"id": "l09262",
+"it": "Ganthel era un pianeta industriale nel settore Bormea dei Mondi del Nucleo, lungo la Rotta Commerciale Rimma, con molti cantieri e moli da cui si esportava kelerium; nelle sue terre selvagge vivevano gli scarabei notturni. Il gruppo criminale Kotaska, dedito a spezia e schiavi, vi operò finché l'Impero Galattico non lo smantellò. Vi nacque Rae Sloane, che da ragazza povera sognava un mondo più ricco e verde e, divenuta alto ufficiale imperiale, ironizzò sul barone Lero Danthe. Otto anni prima dell'Impero un lettore di Bormea Today del pianeta interrogò la senatrice Mon Mothma sui suoi gusti musicali; da qui veniva anche il pilota della J-Squadron della Resistenza Leeson Juben.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ganthel"
+],
+"file": "views"
+},
+{
+"id": "l09263",
+"it": "Il sistema Ganthel era un sistema stellare del settore Bormea, nei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard. Comprendeva il pianeta industriale Ganthel ed era attraversato dalla Rotta Commerciale Perlemiana.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ganthel"
+],
+"file": "views"
+},
+{
+"id": "l09264",
+"it": "Fascia di asteroidi del sistema Nadiri; il nome non è pubblicato. I Nadiri Dockyards sono ricavati dentro uno dei suoi asteroidi più grandi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fascia-di-asteroidi"
+],
+"file": "views"
+},
+{
+"id": "l09265",
+"it": "I Nadiri Dockyards, chiamati anche semplicemente Nadiri, erano un impianto di costruzione navale della Nuova Repubblica ricavato all'interno di un grande asteroide e nascosto ai margini della Ringali Nebula, nel sistema Nadiri del settore Bormea, nei Mondi del Nucleo. Dopo la battaglia di Endor vi si costruivano diverse classi di navi capitali per la Flotta di Difesa della Nuova Repubblica, tutte ricavate smontando velivoli imperiali catturati, fra cui numerosi Star Destroyer classe Imperial II. L'impianto comprendeva piattaforme e gru di supporto che spostavano i materiali dall'area di recupero; le difese contavano torrette turbolaser, generatori di scudi e lanciamissili montati sugli asteroidi a protezione del perimetro esterno, mentre gli hangar ospitavano caccia X-wing T-65B, affiancati da una flotta con un incrociatore stellare MC75, corvette CR90 e trasporti medi GR-75.\n\nStoria\nDurante la Guerra Civile Galattica i cantieri ospitarono il progetto segreto Project Starhawk, culla della corazzata classe Starhawk, il cui prototipo, lo Starhawk, fu costruito dopo Endor. Il generale Hera Syndulla e il comandante Lindon Javes, con la sua flotta, avevano il compito di proteggerlo, e i dettagli erano tenuti segreti anche al resto della Nuova Repubblica per timore di un attacco imperiale. Lo scoprì la Vanguard Squadron, che con il capitano Wedge Antilles aveva rubato lo Star Destroyer classe Imperial II Victorum e lo scortò ai cantieri perché fosse smontato e usato per costruire lo Starhawk.\n\nQuando alcune navi della flotta dell'ammiraglio Rae Sloane cominciarono a sparire, Sloane incaricò il capitano Terisa Kerrill di trovare il progetto. L'agente imperiale Thorn ottenne informazioni decisive, e la Titan Squadron la recuperò da un avamposto orbitale della Nuova Repubblica sopra Hosnian Prime, scoprendo che un convoglio di ingegneri diretto alla base segreta partiva da quel pianeta; Kerrill fece abbordare i trasporti per estrarne le coordinate del settore e poi distruggere il convoglio, come messaggio per Javes. Per rallentare la caccia, Javes ordinò un contrattacco contro un posto d'ascolto imperiale sopra Esseles per attirare lo Star Destroyer di Kerrill, l'Overseer, in un'imboscata nello Zavian Abyss: lo Starhawk usò il suo potente raggio traente per spingere l'Overseer contro gli asteroidi, costringendolo alla ritirata, ma Kerrill scoprì così la posizione dei cantieri.\n\nSloane lanciò allora attacchi mordi e fuggi in tutta la galassia, fra cui Mon Cala, Onderon e Gorse, per tenere occupata la flotta di difesa. La Titan Squadron distrusse le difese missilistiche esterne, i generatori di scudi e gli hangar, abbatté i trasporti in fuga e colpì lo Starhawk con missili al baradio, danneggiandone anche l'iperguida; il Temperance comparve all'improvviso per intercettare il fuoco dell'Overseer, riportando a sua volta danni all'iperguida. Al ritorno della flotta della Nuova Repubblica Kerrill si ritirò, ma con i cantieri ormai esposti Syndulla ordinò l'evacuazione verso Chandrila. Lo Starhawk e il Temperance attraversarono a fatica il campo di detriti presso Sissubo, dove le trappole della Titan Squadron li spinsero nella Ringali Nebula; nella battaglia sopra la vicina luna Galitan lo Starhawk andò distrutto, ma l'equipaggio fu evacuato su Chandrila e il progetto proseguì. Dopo l'evacuazione Syndulla inviò la Meteor Squadron e la Hail Squadron a mettere in sicurezza i cantieri, e in seguito Javes vi guidò i migliori talenti della Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cantieri-di-nadiri"
+],
+"file": "views"
+},
+{
+"id": "l09266",
+"it": "Battaglia dei cantieri di Nadiri, Missione per il controllo dei cantieri di Nadiri",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Battaglie"
+],
+"dove": [
+"cantieri-di-nadiri"
+],
+"file": "views"
+},
+{
+"id": "l09267",
+"it": "Il sistema Nadiri era un sistema stellare del settore Bormea, nei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard. Vi sorgevano i segreti Nadiri Dockyards, i cantieri navali della Nuova Repubblica ricavati all'interno di un grande asteroide ai margini della Ringali Nebula.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nadiri"
+],
+"file": "views"
+},
+{
+"id": "l09268",
+"it": "Stella gialla di sequenza principale, di classe G, del sistema Corelliano. Salendo in orbita su una navetta, Han Solo notò che non sembrava più piccola, ma solo più bianca e forse più luminosa, mentre Corellia diventava un minuscolo punto lucente.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09269",
+"it": "Corellia era un antico pianeta del settore Corelliano, nei Mondi del Nucleo, famoso per i suoi piloti eccezionali e le sue grandi astronavi. Aveva un clima temperato ed era coperto di foreste, giungle e centri urbani; i suoi colori ufficiali erano il blu e l'oro. La capitale costiera, Coronet City, ospitava gli enormi cantieri navali che per secoli produssero caccia e astronavi, fra cui il cargo leggero YT-1300 e quindi il Millennium Falcon, e che in epoca imperiale sfornarono TIE fighter e Star Destroyer.\n\nDescrizione\nGli umani del posto, i Corelliani, erano noti per la loro irrequieta voglia di viaggiare; con loro vivevano Barbadelani, Besalisk, Czerialani, Grindalid, Kel Dor, Pa'lowick, Rodiani, Sullustani, Twi'lek e Ugor, oltre ad animali nativi come i segugi corelliani e le anguille fleek. La politica locale era pericolosa e talvolta sanguinosa, fra politici in lotta per le cariche e affari poco puliti. Vi nacquero Han Solo, Qi'ra, Wedge Antilles, Crix Madine, BoShek, il Besalisk Gadren, l'ufficiale archivista Winshur Bratt, i cacciatori di taglie Dengar e Mercurial Swift e gli iniziati Jedi Kalifa e Petro.\n\nStoria antica\nPrima del volo spaziale i Corelliani sfogavano la loro voglia di viaggiare con spedizioni oceaniche, alla scoperta di nuovi continenti e di grandi banchi di pesce. Con l'avvento dei viaggi spaziali la monarchia corelliana finanziò esplorazioni e colonie che spinsero più in là le frontiere della giovane Repubblica: coloni corelliani si stabilirono su migliaia di mondi e i loro esploratori iperspaziali tracciarono molte delle grandi rotte della galassia. Col tempo l'antica dinastia, che annoverava il principe-ammiraglio Jonashe Solo, si spense e il trono restò vacante per molti anni; nei millenni precedenti l'era imperiale il potere passò a mondi più giovani e Corellia divenne nota per inquinamento, povertà e crimine, pur restando rispettata per la sua importanza storica.\n\nL'era dell'Alta Repubblica\nDurante l'Alta Repubblica la popolazione mostrò tendenze isolazioniste, che ispirarono la canzone satirica Corellia for Corellians. I Nihil infiltrarono il governo corelliano per contribuire alla distruzione dello Starlight Beacon; gli infiltrati furono sconfitti dai Jedi, ma l'episodio aprì la strada alla guerra civile corelliana del 229 BBY. Una presa di ostaggi a Coronet City si protrasse per settimane, e il massacro di The Greens cancellò di fatto la presenza dei Nihil sul pianeta.\n\nIl crepuscolo della Repubblica\nNegli ultimi anni della Repubblica il cacciatore di taglie Cad Bane fu coinvolto su Corellia in un episodio che definì umiliante. Alla fine delle Guerre dei Cloni il senatore Garm Bel Iblis, che rappresentava il pianeta, fu tra i senatori contrari al governo del Cancelliere Supremo Sheev Palpatine; l'oscuro Republic Group avrebbe avuto legami con società finanziarie di Corellia e di Coruscant.\n\nL'età dell'Impero\nSotto l'Impero Galattico i cantieri furono convertiti in impianti imperiali per costruire TIE fighter e Star Destroyer, mentre molti corelliani poveri cercavano di fuggire verso una vita migliore. Subito dopo la guerra la famiglia Barsha stava per assumere la guida della produzione di Star Destroyer, ma il «figlio sbagliato» Sliro Barsha accusò i suoi di complottare contro Palpatine, rovinandoli per fare carriera, e mandò il droide commando BX ND-5 a sterminarli; l'erede Jaylen Barsha riuscì però a sopraffare il droide e a usarlo per i propri scopi. Entro il 13 BBY le Corellian Security Forces, compresi i funzionari dell'emigrazione, erano diventate un braccio della sicurezza imperiale, affiancate dai Patrol Trooper. A Coronet City operavano diversi sindacati criminali, fra cui i White Worms di Lady Proxima, che sfruttavano i ragazzi di strada detti scrumrat; l'Unbroken Clan vi aveva un palazzo, residenza del suo Gran Capo. Fuggiti dal covo dei White Worms, Han e Qi'ra cercarono di lasciare il pianeta corrompendo un funzionario dello spazioporto: Qi'ra fu ricatturata e venduta a Sarkin Enneb, per poi diventare luogotenente di Dryden Vos nella Crimson Dawn, mentre Han partì, entrò all'accademia di Carida e, per insubordinazione, finì soldato della palude su Mimban.\n\nIntorno al 10 BBY la banda di Nakano Lash vi compì una missione nella guerra fra l'Unbroken Clan e il Mourner's Wail, mentre la Corellian Resistance combatteva l'Impero e Miru Nadrinakar cercò di avvertirla di un'imminente repressione. Nel 3 ABY la contrabbandiera Sana Starros aveva su Corellia un rifugio fornito di provviste, tè compreso. Negli stessi anni Jaylen Barsha, ormai noto come Jaylen Vrax, rovesciò il fratello Sliro, divenuto direttore dell'ISB e capo occulto del sindacato Zerek Besh, e ottenne dall'Impero il controllo dell'organizzazione, ma fu ucciso poco dopo da ND-5, ormai libero.\n\nL'ascesa della Nuova Repubblica\nDopo la battaglia di Endor Dengar propose a Mercurial Swift una società e, al suo rifiuto, i due si affrontarono; Dengar lo avvertì che la Nuova Repubblica avrebbe messo taglie sui cacciatori di taglie, ma Swift lo ignorò. Nel 5 ABY il culto degli Acolytes of the Beyond, adoratori dei Sith, reclutò la ragazza pantorana Kiza e attaccò Coronet City perché lei e il ragazzo Oblivion rubassero una spada laser dagli archivi sotto il quartier generale di Peace and Security; Kiza uccise numerosi agenti e Oblivion tranciò la mano del detective Erno. Prima della battaglia di Jakku la polizia di Coronet City collegò i propri archivi alla banca dati della Nuova Repubblica, permettendo a Norra Wexley e alla sua squadra di rintracciare Swift.\n\nNel 9 ABY Ahsoka Tano e il generale Hera Syndulla, indagando sui resti dell'Impero, visitarono i cantieri Santhe, dove il supervisore regionale Myn Weaver mostrò loro la Facility 301G, in cui le navi imperiali venivano riadattate per la Flotta di Difesa della Nuova Repubblica. Attaccate da ex operai imperiali, si separarono: Ahsoka affrontò l'ex inquisitore Marrok, mentre Hera inseguì con il Phantom II un'iperguida di Super Star Destroyer trasportata in orbita, che però riuscì a fuggire; Weaver e diversi operai furono arrestati.\n\nIl Primo Ordine\nIl Primo Ordine occupò poi Corellia per impadronirsi dei suoi cantieri e nazionalizzò la Corellian Engineering Corporation. Dopo la battaglia di Crait Poe Dameron e Finn si infiltrarono alla festa di compleanno di Nifera Shu per rubare un elenco di membri della Resistenza; costretti alla fuga da un'irruzione degli assaltatori, liberarono Ransolm Casterfo e altri prigionieri e rubarono altre navi per la flotta della Resistenza. All'epoca della missione su Batuu Hondo Ohnaka assaltò con il Millennium Falcon un treno merci del Primo Ordine, rubando un carico di coaxium per la Resistenza. Nel 35 ABY la Corellian Merchants' Guild era influente nel Thieves' Quarter di Kijimi; dopo la battaglia di Exegol Corellia era in aperta rivolta contro il Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09270",
+"it": "3 · Gus · Gus Talon · Gus Treta · luna più vicina di Corellia",
+"n": 2,
+"chiavi": [
+"astro",
+"facts"
+],
+"etichette": [
+"Lune"
+],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09271",
+"it": "Bottoms, Gilded Descent Casino, Centro di addestramento imperiale, Istituto di navigazione, Santhe Shipyards — Facility 301G, Unbroken Clan Palace, YT-Series Warranty and Repair Shipyard B33",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09272",
+"it": "Calamaro di baia, Aliante bluevev, Gluttonbug corelliano, Segugio corelliano, Pantera delle sabbie corelliana, Garsmelt, Needlegawp, Razza pulsar, Screerat, Snomat, Spukami, Starlow",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Fauna"
+],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09273",
+"it": "\"Backstabber\", Adea Rite, Alys Ongwa, Annali Bissa, Attico Wred, Bansee, Beeta, Bob Hudsol, BoShek, Bruckman, Chates, Cosdra, Crix Madine, Dalla Suul, Dannl Faytonni, Darg Neros, Deklar Graf, Denetrius Vidian, Dengar, Dubat Krom, Ecclessis Figg, Ellias Gorlin, Ema, Erno, Ezvangolt, Falthina Sharest, Fastidima, Finmos Tagge, Gadren, Gann, Gilad Pellaeon, Graim Torv, Hallon, Hallro, Han Solo, Hansifred Quay, Hethra Mcgrrrr, Jacira Ako, Jagleo, Jaylen Vrax, Jonashe Solo, Kalifa, Kilmo, Kiza, Klaus Vandangante, Kola Yoan, LeKelf, Lexi, Malakili, Mercurial Swift, Mercy, Moloch, Monti Calay, Nomar Tralmat, Nossen Vellur, Nozzo Naytaan, Odair Bel-Opis, Odon Obrit, Ovus Buckell, Petro, Proxima, Prybolt Garavult, Qi'ra, Quek Rai, Rebolt, Relva Jace, Remi, Rieve, Ront Byrnloo, Rothgar Deng, Ruu, Sammie, Serenata, Shoan Kilian, Shreen, Sibak, Skaak Tippers, Skelly, Sliro Barsha, Spob Rydel, Svi'no Atchapat, Syke, Taomat, Taradon, Tivoche Bilure, Toli, Torrick, Vanizma, Viera Creel, Viktor Hel, Waria Junus, Wedge Antilles, Winshur Bratt, Xyla, Zazima",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09274",
+"it": "Arcona, Besalisk, Bonbrak, Dowutin, Grindalid, Kel Dor, Kubaz, Lasat, Savrip mantelliano, Pa'lowick, Rodian, Sullustano, Twi'lek, Ugor, Weequay, Wookiee",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Altre specie"
+],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09275",
+"it": "Coronet City (capitale), Kor Vella, Tyrena, Bela Vistal, Doaba Guerfel",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Città principali"
+],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09276",
+"it": "Repubblica Galattica, Impero Galattico, Nuova Repubblica, Primo Ordine (occupazione)",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09277",
+"it": "Gus Talon era una luna di Corellia. Nell'era dell'Alta Repubblica i Nihil la inserirono in un piano supervisionato da Sabata Krill, della cellula di Krix Kamerat: una vertenza sindacale sulla luna doveva attirarvi i Jedi e la CorSec, lasciando ai predoni campo libero per impadronirsi delle navi dei cantieri Santhe.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gus-talon"
+],
+"file": "views"
+},
+{
+"id": "l09278",
+"it": "Gus Treta era una luna di Corellia, nei Mondi del Nucleo, dove la famiglia Barsha possedeva una residenza su un'isola. La famiglia vi fu confinata in esilio per alcune settimane e, poco prima della grazia, venne sterminata dal droide commando BX ND-5; si salvò soltanto Jaylen Barsha.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gus-treta"
+],
+"file": "views"
+},
+{
+"id": "l09279",
+"it": "Gus era una delle tre lune di Corellia, nel sistema Corelliano dei Mondi del Nucleo. Nel 230 BBY due lune corelliane avevano un nome che cominciava con Gus, ma solo Gus Talon conteneva una T nella parola successiva; entro il 19 BBY una luna di Corellia era conosciuta come Gus Treta.\n\nNel 230 BBY, durante l'infiltrazione dei Nihil su Corellia, il comandante Krix Kamerat fu catturato da una task force Jedi e trasferito verso Starlight Beacon a bordo dello Star Hopper. Durante il viaggio Zeen Mrala, sua ex migliore amica, gli fece credere che la sua vice Er'Kit avesse tradito i Nihil; Kamerat lasciò intendere di averla mandata su Gus Talon e, accorgendosi troppo tardi di aver citato la T, rivelò l'informazione. Zeen poté così distinguere tra le due lune e corse ad avvertire i suoi amici.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gus"
+],
+"file": "views"
+},
+{
+"id": "l09280",
+"it": "Selonia era uno dei cinque pianeti in orbita attorno al sole Corell, nel sistema Corellia del settore Corelliano, nei Mondi del Nucleo.\n\nStoria\nIl pianeta fu citato quando Han Solo, Qi'ra e Tsuulo, travestiti da scienziati dei laboratori Sienar con l'aiuto degli Engineer, cercarono di liberare il Wookiee Kirroo dal quartier generale della CorSec. Han disse al droide dell'accoglienza di essere appena arrivato da Selonia per una riunione imperiale; al dubbio del droide sugli interessi della Sienar su quel mondo, rispose che il laboratorio aveva interessi ovunque. L'inganno riuscì e Kirroo fu liberato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"selonia"
+],
+"file": "views"
+},
+{
+"id": "l09281",
+"it": "Pianeta del sistema Corellia, gemello di Tralus. Sotto l'Impero era retto dal governatore planetario Ili P'tan, apertamente xenofobo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"talus"
+],
+"file": "views"
+},
+{
+"id": "l09282",
+"it": "Pianeta del sistema Corellia (quadrante F-8), gemello di Talus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tralus"
+],
+"file": "views"
+},
+{
+"id": "l09283",
+"it": "Il sistema Corelliano, noto anche come sistema Corellia, era un sistema stellare dei Mondi del Nucleo che comprendeva la stella Corell e i pianeti Corellia, Selonia, Talus e Tralus. Fu uno dei sistemi fondatori della Repubblica Galattica. Prima delle Guerre dei Cloni si oppose al Military Creation Act, arrivando a chiudere i propri confini pur senza dichiarare l'indipendenza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"corellia"
+],
+"file": "views"
+},
+{
+"id": "l09284",
+"it": "Archivio di Palpatine, Posto di controllo Delta-Three, Piattaforma agricola non catalogata",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Stazioni spaziali"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09285",
+"it": "Rotta Corelliana, Rotta Commerciale Metellos, Corridoio Namadii, Rotta Nexus, Rotta Commerciale Perlemiana, Koros Trunk Line, Vicolo di Stassia",
+"n": 1,
+"chiavi": [
+"facts"
+],
+"etichette": [
+"Rotte documentate"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09286",
+"it": "Piccola stella bianco-azzurra di sequenza principale, di classe B, dei Mondi del Nucleo. Coruscant le orbita attorno a una distanza relativamente grande, fra 207 e 251 milioni di chilometri.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09287",
+"it": "Coruscant, detto il Gioiello dei Mondi del Nucleo e in epoca imperiale Imperial Center, era un pianeta-città del sistema omonimo, nel settore Corusca, in una zona in cui si sovrapponevano i Mondi del Nucleo e l'Interior, nel quadrante L-9 della Griglia Galattica Standard. Si trovava all'incrocio di rotte vitali come la Rotta Corelliana, la Koros Trunk Line, la Rotta Commerciale Metellos, il Corridoio Namadii, la Rotta Commerciale Perlemiana, la Stassia Alley e la segreta Rotta Nexus; fu il mondo del trono della Repubblica Galattica, poi dell'Impero Galattico e brevemente, nel 9 ABY, della Nuova Repubblica, e per questo ebbe per convenzione le coordinate 0,0,0 pur non trovandosi al centro della galassia.\n\nPanoramica\nOrbitava attorno alla stella Coruscant Prime e aveva quattro lune: Centax-1, Centax-2, Centax-3 e Hesperidium. Il suo anno durava 365 giorni di 24 ore standard, e su questi periodi fu basato il Calendario Galattico Standard; la settimana locale aveva cinque giorni, Primeday, Centaxday, Taungsday, Zhellday e Benduday, dedicati al sole, alla luna principale, ai Taung, agli Zhell e ai monaci Dai Bendu. Dallo spazio si vedevano le luci della città che copriva l'intero pianeta, velate da una foschia di nubi; il clima artificiale era temperato, con rare nevicate, ma nei bassifondi e all'interno dei grattacieli più alti le differenze di temperatura e pressione creavano microclimi violenti e imprevedibili. Millenni di urbanizzazione avevano cancellato monti e mari: restava solo la vetta dell'Umate, la più alta della catena Manarai, che sporgeva nella Monument Plaza al livello 5216; nel 232 BBY un anello scuro ne cingeva la base, lasciato dalle innumerevoli mani che l'avevano toccata, e durante l'Alta Repubblica attorno alla vetta fu ricreato un manto di vegetazione. In orbita c'erano piattaforme di difesa Golan, decine delle quali di tipo Golan II e Golan III in epoca imperiale. Nei suoi canali di scolo vivevano piccoli rettili mutati, usati come segnalini in un gioco di roulette.\n\nImperial City\nLa città che copriva il pianeta, detta Galactic City e poi Imperial City, contava oltre cinquemila livelli sovrapposti, con grattacieli alti fino a 6000 metri, torri di transparacciaio accanto a vecchi edifici di duracemento; il livello abitabile più basso conosciuto era il 5. Era divisa in settori indicati da coordinate, talvolta con nomi informali come Sah'c Town, e in zone finanziarie, senatoriali o industriali. Il traffico degli speeder seguiva corsie aeree a guida automatica, per cui gli incidenti erano rarissimi, e quasi tutti gli edifici avevano scudi protettivi. Vi avevano sede uffici governativi e quartier generali come quelli della Tagge Corporation, i centri di ricerca della Cybot Galactica e la Bank of the Core; le torri più grandi ospitavano oltre un milione di persone. La ricchezza cresceva con l'altitudine: i livelli più bassi erano bui e abbandonati, il livello 1 inabitabile e popolato da strane creature; sopra si stendevano livelli senza legge abitati da miliardi di lavoratori, mentre le super-torri del livello 5217 erano riservate ai più ricchi, che respiravano aria filtrata mentre in basso si respiravano fumi tossici. La città offriva condizioni ideali ai ladri, soprattutto a danno dei turisti venuti da mondi più tranquilli.\n\nAbitanti\nGli abitanti, detti Coruscanti, erano trilioni, per il 68% umani, provenienti da mille mondi; senatori e delegati vi avevano tutti una residenza, e molte specie non umane vivevano nei livelli inferiori, dove con l'Impero furono confinati anche gli umani dei mondi caduti in disgrazia come Alderaan. Nei grattacieli i ricchi e i potenti, dal Cancelliere Supremo ai senatori, si spostavano in speeder privati o taxi aerei fra teatri, club e opere, continuando la loro vita lussuosa anche mentre la Repubblica decadeva; nelle strade lavorava la classe operaia, e nei livelli sotterranei vivevano milioni di poveri e criminali che raramente vedevano la superficie, come il ladro kubaz Glikkin.\n\nStoria antica\nIn antichità Coruscant era abitato dai Taung e dagli Zhell; era anche ritenuto, senza prove certe, il mondo d'origine degli umani. Civiltà scomparse vi combatterono per il controllo del pianeta, e i loro campi di battaglia divennero le fondamenta di nuove civiltà; nel 100.000 BBY i livelli più bassi erano ancora abitati, poi furono sepolti dalla crescita della città. Vi si succedettero imperi brutali, dittature e democrazie. Fondatore della Repubblica Galattica, Coruscant superò i rivali diventando il motore economico e culturale della galassia lungo le nuove rotte iperspaziali, attirando migranti di ogni specie; cinquemila anni prima della Guerra Civile Galattica la città copriva quasi tutta la superficie. I Sith vi costruirono un santuario, su cui i Jedi, cacciatili, edificarono il loro Tempio. Durante la guerra fra Jedi e Sith il pianeta fu conquistato dai Sith e poi riconquistato con la Liberazione di Coruscant; la vittoria di Ruusan diede vita alla Repubblica moderna con capitale Coruscant. Era convinzione diffusa che chi controllava Coruscant controllasse la galassia.\n\nL'era dell'Alta Repubblica\nPer millenni il Senato Galattico vi si riunì, facendone la capitale. Nel 382 BBY Axel Greylark, figlio della Cancelliera Suprema Kyong Greylark, fu arrestato dalla Guardia di Coruscant dopo una rissa nel casinò Raik's Parlor al livello 2623, mentre Marda Ro sognava di portare fino a Coruscant l'insurrezione del Path of the Closed Fist. Alla fine dell'era repubblicana il Signore dei Sith Darth Sidious, nascosto sul pianeta come senatore Sheev Palpatine di Naboo, avviò il suo piano: dopo il blocco di Naboo nel 32 BBY la regina Padmé Amidala venne su Coruscant e chiese una guida più forte, il Cancelliere Finis Valorum fu sfiduciato e Palpatine eletto al suo posto; Qui-Gon Jinn portò al Tempio Jedi Anakin Skywalker, ritenuto il Prescelto.\n\nUna capitale in guerra\nNel 22 BBY Obi-Wan Kenobi e Anakin salvarono Amidala dai cacciatori di taglie Zam Wesell e Jango Fett; su proposta di Jar Jar Binks il Senato concesse poteri d'emergenza al Cancelliere, che creò il Grande Esercito della Repubblica. Durante le Guerre dei Cloni Coruscant fu bersaglio militare e politico: Palpatine sostituì le Guardie del Senato con le sue Guardie Rosse, nacque la Guardia di Coruscant del comandante Fox, e dal suo ufficio il Cancelliere guidò in segreto entrambe le parti. La Bestia Zillo, portata da Malastare per studiarla, devastò il distretto del Senato prima di essere uccisa col gas; Cad Bane prese in ostaggio dei senatori per liberare Ziro, e il fallimento delle Guardie del Senato giustificò l'impiego dei cloni sulla capitale. Un attentato separatista alla rete energetica, appoggiato dai senatori Nix Card e Lott Dod, fece fallire un'iniziativa di pace e portò alla deregolamentazione delle banche per finanziare altri cloni. Verso la fine della guerra l'opinione pubblica si rivoltò contro i Jedi; dopo l'attentato all'hangar del Tempio, opera di Letta Turmond, Ahsoka Tano fu accusata ingiustamente, fuggì nei bassifondi, fu processata per tradimento e scagionata dalla confessione di Barriss Offee, ma lasciò l'Ordine.\n\nLo scontro finale su Coruscant\nNel 19 BBY un attacco a sorpresa dei Separatisti portò alla battaglia di Coruscant, in cui Palpatine fu rapito a bordo della Invisible Hand e salvato da Anakin e Obi-Wan. Rivelatosi ad Anakin come Signore dei Sith, Sidious uccise i Maestri Mace Windu, Kit Fisto, Saesee Tiin e Agen Kolar venuti ad arrestarlo, grazie all'intervento di Anakin, che divenne Darth Vader. Con l'Ordine 66 Vader e la 501ª Legione assaltarono il Tempio Jedi, e Palpatine si proclamò Imperatore davanti al Senato. Yoda e Obi-Wan tornarono al Tempio e scoprirono la verità; Yoda affrontò invano l'Imperatore e si esiliò su Dagobah, mentre Vader, gravemente ferito su Mustafar, fu ricostruito come cyborg su Coruscant.\n\nCapitale imperiale\nSotto l'Impero il pianeta fu ribattezzato Imperial Center; il Tempio divenne il Palazzo Imperiale, vertice del «triangolo supremo» con il complesso del COMPNOR, sede dell'ISB, e il quartier generale dell'Intelligence navale, mentre le ricchezze della galassia venivano dirottate verso il Nucleo e la città assumeva linee squadrate. Le politiche contro i non umani alimentarono il malcontento nei bassifondi; la Krrupt Gang difendeva il proprio territorio al livello 3726. Nel 9 BBY la squadra di Cal Kestis rubò informazioni militari al senatore Daho Sejan, ucciso dalla Nona Sorella, a sua volta uccisa da Kestis. Il trasferimento forzato dei Mon Calamari provocò rivolte nell'Old Market Sector, represse duramente, e dopo la distruzione di Alderaan le veglie degli Alderaaniani al livello 3204 sfociarono in rivolte soffocate sparando sulla folla.\n\nLa guerra civile planetaria\nDopo la battaglia di Endor, nel 4 ABY, i Coruscanti esultarono abbattendo le statue di Palpatine, e la repressione scatenò una guerra civile planetaria fra settori ribelli e lealisti. Mas Amedda prese il controllo delle forze imperiali locali, ma Gallius Rax impedì alla flotta di intervenire, considerando il pianeta il simbolo della decadenza dell'Impero; l'ISB organizzò un blocco nominale e fortificò i distretti Verity e Federale. Amedda cercò di arrendersi a Mon Mothma e Leia Organa, che gli chiesero una resa completa. All'epoca di Jakku era prigioniero di Rax nel Palazzo Imperiale; liberato dai ragazzi dell'Anklebiter Brigade, nata nei combattimenti di CoCo Town, si arrese e firmò su Chandrila la Galactic Concordance. Coruscant passò alla Nuova Repubblica con un governo provvisorio guidato da Amedda, privo di poteri reali sotto osservatori repubblicani, e la fine del dominio imperiale fu festeggiata per settimane.\n\nUn nuovo ruolo\nLa Nuova Repubblica decise di far ruotare la capitale, ma riportò su Coruscant parte delle attività amministrative e nel 9 ABY, dopo Chandrila, ne fece la capitale. Il pianeta contava ancora un trilione di residenti; la Forza di Difesa vi sorvegliava lo smantellamento delle navi da guerra, e gli Star Destroyer inservibili finivano allo Shipyard Depot. Il Re-Integration Institute e il New Republic Amnesty Program accoglievano ex ufficiali e scienziati imperiali; lo scienziato L52 fu arrestato nel 9 ABY per aver ripreso le ricerche sulla clonazione vietate dagli Accordi di Coruscant. Quell'anno Hera Syndulla vi fu convocata davanti a una commissione del Senato per insubordinazione.\n\nNell'illegalità\nIn seguito Coruscant si schierò con i Centristi, favorevoli a un forte governo centrale; nel 28 ABY era rappresentato dal senatore anziano Arbo, centrista e interventista, e dal senatore Orris Madmund, e dopo la mancata elezione del Primo Senatore i Centristi lasciarono la Nuova Repubblica formando l'ala politica del Primo Ordine. Già dopo la caduta dell'Impero, però, il pianeta era finito sotto il controllo dei sindacati criminali, e dopo la battaglia di Crait le bande si contendevano anche i quartieri più rispettabili: il turismo scomparve e per essere al sicuro servivano droidi e guardie armate. Nella Galactic Explorer's Guide di Hondo Ohnaka il droide DK-RA-43 definiva questa decadenza una delle grandi tragedie dell'epoca. Durante la guerra fra Primo Ordine e Resistenza Coruscant e i sistemi dell'Inner respinsero almeno due grandi gruppi da battaglia del Primo Ordine, che sperava di governare la galassia dalla vecchia capitale imperiale, e dopo la battaglia di Exegol il pianeta insorse contro il Primo Ordine.\n\nGoverno\nSotto la Repubblica il Cancelliere e il Senato influivano direttamente sul governo del pianeta; con l'Impero i senatori aprirono uffici di assistenza ai cittadini, finché Palpatine sciolse il Senato. La sicurezza era affidata alla Coruscant Security Force, con droidi poliziotti in superficie e una dura polizia dei bassifondi; c'erano inoltre il Coruscant Health Office, il Ministero dell'Immigrazione e le dogane. Il Senato era protetto dalla Guardia del Senato, sostituita durante la guerra dalla Guardia di Coruscant e poi dagli assaltatori imperiali.\n\nLuoghi\nFra i luoghi noti c'erano CoCo Town, quartiere industriale dove sorgeva il Dex's Diner di Dexter Jettster, che riconobbe per Obi-Wan il dardo di Kamino; il complesso del COMPNOR, con gli uffici del ministro Pollux Hax; il Grand Republic Medical Facility, dove Palpatine custodiva reperti Sith, smascherò il clone Fives e fece costruire l'armatura di Vader; l'edificio esecutivo del Senato, con l'ufficio rosso del Cancelliere; il centro militare della Repubblica progettato da Orson Krennic, poi Imperial Inspectorate HQ, con la prigione da cui fuggì Ahsoka; il Tempio Jedi dalle cinque guglie, con l'Archivio e il Consiglio Supremo, trasformato nel Palazzo Imperiale con la sala del trono nella guglia centrale; l'edificio del Senato, la cui cupola di due chilometri ospitava oltre mille delegazioni su piattaforme fluttuanti; i bassifondi, città sotto la città illuminata artificialmente; il livello 2046, con negozi e il fast food Desi's Noodles; il distretto di Uscru, con il Galaxies Opera House, dove Palpatine raccontò ad Anakin la storia di Darth Plagueis, e l'Outlander Club, dove fu trovata Zam Wesell; e The Works, antico distretto manifatturiero abbandonato, dove Darth Sidious incontrava in segreto Darth Tyranus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09288",
+"it": "Verme dei condotti, ghoul dei corridoi, fringuello coronato, lumaca del duracrete, lumaca del granito, nuna, pikobi, passero cantore, acaro della pietra, tooka",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Fauna"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09289",
+"it": "Umani (contestato ma generalmente accettato), Taung (un tempo), Zhell (un tempo)",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie native"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09290",
+"it": "Adi Gallia, Agen Kolar, Ahsoka Tano, Alexsandr Kallus, Alinka Aloo, Alistar Sinclar, Anya Razar, Arbo, Arquel, Axel Greylark, Bannamu, Bia Rovyno, Blevin, Carmiya Nalle, Chassellon Stevis, Chemish Runazha, Cincey, Dedra Meero, Del Meeko, Dreelan, Eedy Karn, Elia Kane, Exmar Kloris, Finis Valorum, Fong Do, Foslo, Garan, Gina Moonsong, Glikkin, Gorkel, Halland Goth, Honor Salima, Hoolie, Iggs, Indara, Ione Marcy, Jak, Jocasta Nu, Jutchins, Kade Genti, Kamose, Kanan Jarrus, Kassius Konstantine, Katja Mox, Kelleran Beq, Kyong Greylark, Letta Turmond, Lio Partagaz, Lohim Nara, Lorth Needa, Magreda, Matese, Minas Velti, Mog Adana, Nanz, Nittel Karkson, Norikus, Orris Madmund, Pax Maripher, Pintu Son-El, Pitina Mar-Mas Voor, Qui-Gon Jinn, Ra Sara, Rafa Martez, Reath Silas, Reina Bilass, Ribert, Rina Greylark, Silman, Sol, Spennie, Streaks, Syril Karn, Tak, Tanivos Exantor Divo, Terisa Kerrill, Thalvus Agyomenidus, Toro Calican, Trace Martez, Tri Tellon, Tsuulo, Turnok, Tuttle, Tuya, Urk G'lar, Valin Hess, Ved Foslo, Vekin Menez, Vernestra Rwoh, Wenchins, Wini Eres, Wullf Yularen, Xovi, Zhuna",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09291",
+"it": "Repubblica rappresentativa — Senato Galattico, governo coruscanti, governo provvisorio di Coruscant",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Governo"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09292",
+"it": "90.000.000.000.000 (132 BBY; stima) — 78% umani, 22% altri; quasi 3.000 miliardi, di cui un terzo residenti permanenti (9 ABY; stima)",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Popolazione"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09293",
+"it": "Imperial City — Abbo-Suer District, Arts District, B'ankor Refuge, Distretto Bindai, Central District, Collective Commerce District (CoCo Town), Federal District (capitale; Palace Court), Fobosi District, Financial District, Industrial District (The Works), Jrade District, distretti dei mercati inferiori, vecchio centro, Port District, Sah'c Town, Shipyard Depot, TriOpt District, distretto residenziale non identificato, Uscru District (Uscru Entertainment District), Distretto Wellness, Coruscant Underworld",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Città principali"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09294",
+"it": "Dai Bendu, Repubblica Galattica, Ordine Jedi, Ordine Sith, Impero Galattico, Nuova Repubblica, Primo Ordine",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09295",
+"it": "Centax-1 era la luna principale di Coruscant, nel sottosettore Coruscant del settore Corusca, nei Mondi del Nucleo. Il mese standard si basava sulla sizigia di Centax-1, e da essa prendeva il nome il giorno chiamato Centaxday.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"centax-1"
+],
+"file": "views"
+},
+{
+"id": "l09296",
+"it": "Centax-2 era una luna del pianeta Coruscant, nel sistema omonimo del settore Corusca (sottosettore di Coruscant), nei Mondi del Nucleo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"centax-2"
+],
+"file": "views"
+},
+{
+"id": "l09297",
+"it": "Centax-3, detta anche Centax 3 e soprannominata «la Zia», era la terza delle quattro lune che orbitavano attorno a Coruscant, nei Mondi del Nucleo. La sua superficie era coperta da oceani punteggiati di isole rocciose; la famiglia Aloo vi possedeva una residenza e vi aveva sede il quartier generale della Coalizione per il Progresso, l'apparato propagandistico dell'Impero Galattico. Poco dopo la distruzione di Alderaan, l'alderaaniana Anandra Milon, che viveva su Coruscant, chiese al vecchio gestore del chiosco Hangra's Meat Shack di una «consegna per Centax 3»; l'uomo non capì a cosa si riferisse e alla fine, impietosito, le diede un po' da mangiare.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"centax-3"
+],
+"file": "views"
+},
+{
+"id": "l09298",
+"it": "Hesperidium era una delle quattro lune di Coruscant, nel settore Corusca dei Mondi del Nucleo (coordinate L-9); il suo nome era dato anche a un rettilineo della corsa Dragonfire Circuit. Un tempo roccia senza vita, verso il 19 BBY fu terraformata dai ricchi coruscanti in un luogo di villeggiatura e riserva naturale, con parchi che imitavano una dozzina di biomi, montagne per l'arrampicata e oceani violacei solcati da grandi yacht.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hesperidium"
+],
+"file": "views"
+},
+{
+"id": "l09299",
+"it": "Terraformata: parchi con una dozzina di biomi, montagne per l'arrampicata, oceani viola",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Terreno"
+],
+"dove": [
+"hesperidium"
+],
+"file": "views"
+},
+{
+"id": "l09300",
+"it": "Diverse stazioni di difesa Golan percorrevano un'orbita fissa attorno a Coruscant. In epoca imperiale decine di piattaforme Golan II e Golan III orbitavano attorno al pianeta, come attorno ad altri importanti Mondi del Nucleo dell'Impero, per difenderlo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"piattaforme-golan-coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09301",
+"it": "L'Archivio di Palpatine era una stazione spaziale di classe II del sistema Coruscant, in cui l'Impero Galattico custodiva opere d'arte e manufatti di valore. Vi era conservato il Totem di Saglanost, che l'Impero aveva sottratto ai Rekk di Rekkana; Lando Calrissian e Jaxxon lo rubarono dall'Archivio per restituirlo ai Rekk.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"palpatine-archive"
+],
+"file": "views"
+},
+{
+"id": "l09302",
+"it": "Il posto di controllo di sicurezza Delta-Three si trovava sulla rotta d'avvicinamento a Coruscant: qui l'Impero Galattico ispezionava le navi in arrivo e i loro carichi. Fra il 3 e il 4 ABY vi fu ispezionato il carico di fertilizzanti del trasporto ribelle Pikka's Pride, che nascondeva al suo interno altre navi ribelli; superato il controllo, il trasporto raggiunse una piattaforma agricola del sistema e le liberò per la loro missione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"checkpoint-delta-three"
+],
+"file": "views"
+},
+{
+"id": "l09303",
+"it": "Una piattaforma agricola del sistema Coruscant, con coltivazioni di alghe. Fra il 3 e il 4 ABY il trasporto Pikka's Pride, in realtà una nave ribelle, vi consegnò un carico di fertilizzanti per le coltivazioni, portando di nascosto quattro navi ribelli dirette in missione su Coruscant.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"piattaforma-agricola-coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09304",
+"it": "Il sistema Coruscant era un sistema stellare del settore Corusca, nei Mondi del Nucleo, che comprendeva il pianeta Coruscant e le sue quattro lune, tutti in orbita attorno a un piccolo sole. Vi si trovavano anche stazioni spaziali come l'Archivio di Palpatine, in cui l'Impero custodiva opere d'arte e manufatti, il posto di controllo Delta-Three sulla rotta d'avvicinamento al pianeta e una piattaforma agricola, mentre piattaforme di difesa Golan orbitavano attorno a Coruscant. Dopo la battaglia di Endor il sistema fu posto sotto blocco dall'Ufficio di Sicurezza Imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "views"
+},
+{
+"id": "l09305",
+"it": "Salliche era un mondo agricolo dei Mondi del Nucleo, situato nel sistema omonimo nel quadrante K-10 della Griglia Galattica Standard. Patria del popolo Sallichen, era considerato il granaio del Nucleo e riforniva di raccolti pianeti vicini come Coruscant, capitale della Repubblica Galattica.\n\nStoria\nMembro della Repubblica, era rappresentato in Senato dal Sallichen Bulgeski. Quando il pianeta subì le devastazioni dei predoni Norkronian, il senatore chiese l'intervento della Republic Guard. Poco dopo, nel 42 BBY, il Maestro Jedi Dooku intervenne davanti al Senato per conto dell'Ordine Jedi, sconsigliando tagli al programma di difesa delle rotte commerciali. Bulgeski protestò contro l'ingerenza dei Jedi, e Dooku gli ricordò la sua recente richiesta di protezione, sostenendo che anche l'Orlo Esterno meritasse lo stesso trattamento e insinuando che Salliche temesse la concorrenza dei mondi agricoli di quelle regioni. Il senatore definì l'accusa scandalosa e il Cancelliere Supremo Kalpana respinse il consiglio di Dooku.\n\nNel 14 BBY una fregata della Marina Imperiale portava il nome del pianeta. Nel 3 ABY l'Impero Galattico condusse operazioni su Salliche, dichiarandole un successo totale e prive di vittime civili, secondo un servizio della HoloNet News firmato da Dorna Parros.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"salliche"
+],
+"file": "views"
+},
+{
+"id": "l09306",
+"it": "Il sistema Salliche era un sistema stellare dei Mondi del Nucleo, privo di settore, situato nel quadrante K-10 della Griglia Galattica Standard. Ospitava Salliche, un mondo agricolo considerato il granaio del Nucleo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"salliche"
+],
+"file": "views"
+},
+{
+"id": "l09307",
+"it": "Esseles era un pianeta del sistema omonimo, nel settore Darpa dei Mondi del Nucleo, territorio conteso per tutta la Guerra Civile Galattica. Nei suoi anelli di ghiaccio l'Impero Galattico nascondeva un posto d'ascolto segreto. Su Esseles la Damorian Manufacturing Corporation progettò e costruì l'incrociatore leggero classe Carrack.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"esseles"
+],
+"file": "views"
+},
+{
+"id": "l09308",
+"it": "Il sistema Esseles si trovava nel settore Darpa dei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard, e comprendeva il pianeta Esseles, conteso per tutta la Guerra Civile Galattica, nei cui anelli di ghiaccio l'Impero Galattico nascondeva un posto d'ascolto segreto.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"esseles"
+],
+"file": "views"
+},
+{
+"id": "l09309",
+"it": "Duro era un pianeta temperato del sistema omonimo, nel settore Duro dei Mondi del Nucleo, al quadrante M-11 della Griglia Galattica Standard, lungo la Spina Commerciale Corelliana. Era il mondo d'origine dei Duros, che a causa dei predatori locali avevano sviluppato la capacità di secernere lungo le costole un olio maleodorante e disgustoso nei momenti di forte tensione. In una delle sue città, infestata dal crimine, crebbero il famigerato cacciatore di taglie Cad Bane e il suo amico Niro; in orbita si trovava una città satellite.\n\nStoria\nPrima del 10 BBY il pianeta fu governato da un sovrano noto come Lost King of Duro. Durante le Guerre dei Cloni il Cavaliere Jedi Pablo-Jill affrontò il generale Grievous in una città satellite che crollava sopra Duro: rimase ferito e il cyborg raccolse fra i detriti la sua spada laser. In un'altra occasione Padmé Amidala disse al marito Anakin Skywalker di essere diretta su Duro, mentre in realtà si recava sul mondo neutrale di Clabron per convincerlo a entrare nella Repubblica Galattica.\n\nCon la proclamazione dell'Impero Galattico, Duro fu fra i primi Mondi del Nucleo a cadere sotto il controllo imperiale, e molti Duros, divenuti fuggiaschi, si unirono all'Alleanza Ribelle.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"duro"
+],
+"file": "views"
+},
+{
+"id": "l09310",
+"it": "Cad Bane, Darth Caldoth, L'ulo L'ampar, Norath Kev, Olan Renz, Shriv Suurgav",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"duro"
+],
+"file": "views"
+},
+{
+"id": "l09311",
+"it": "Il sistema Duro era un sistema stellare del settore Duro, nei Mondi del Nucleo, situato nel quadrante M-11 della Griglia Galattica Standard; comprendeva il corpo celeste Duro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"duro"
+],
+"file": "views"
+},
+{
+"id": "l09312",
+"it": "Sole di Hosnian; per breve tempo, durante l'Hosnian Cataclysm, anche il nucleo di Hosnian Prime",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Stelle"
+],
+"dove": [
+"hosnian"
+],
+"file": "views"
+},
+{
+"id": "l09313",
+"it": "La stella del sistema Hosnian, attorno a cui orbitavano Hosnian, Hosnian Prime, Cardota, Raysho e Courtsilius. Fu distrutta con i cinque pianeti dal Primo Ordine nel 34 ABY.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "views"
+},
+{
+"id": "l09314",
+"it": "Courtsilius era un pianeta-città del sistema Hosnian, nell'omonimo settore dei Mondi del Nucleo, e fungeva da centro commerciale dell'intero sistema. All'epoca delle Guerre dei Cloni l'urbanizzazione sfrenata ne aveva ormai esaurito le risorse naturali, rendendolo dipendente dalle importazioni: diverse megacorporazioni si arricchivano con i contratti commerciali, mentre negli strati inferiori della città molti abitanti erano abbandonati a se stessi.\n\nL'era della Repubblica\nDecenni prima della nascita dell'Impero Galattico il pianeta fu teatro della Courtsilius Wax Revolution, un'atrocità ormai quasi dimenticata legata al Chrysalis Party, che costò la vita a un decimo della popolazione; Mon Mothma ne era a conoscenza già nel 29 BBY e anni dopo, a un ricevimento su Coruscant, una Gossam le ricordò l'evento suggerendole di cercare l'appoggio dell'ex separatista Tychon Nulvolio.\n\nNel 19 BBY la Confederazione dei Sistemi Indipendenti puntò a impadronirsi del pianeta: l'Infinite Coil, setta paramilitare filoseparatista, assoldò la banda locale degli Slugrats per contrabbandare migliaia di casse di droidi da battaglia come avanguardia di un'invasione. La Zero Company di Tesh Keff Hawks seguì la setta fino ai moli del Gressan Breakbulk Dockyard e scese nelle caverne sotto la città per intercettarne il misterioso capo Kundri Fathom.\n\nL'era imperiale e oltre\nNel 34 ABY Courtsilius venne distrutto con tutto il sistema Hosnian dal Primo Ordine con la Starkiller Base, in un attacco mirato alla capitale della Nuova Repubblica, Hosnian Prime; la catastrofe fu visibile da mondi lontanissimi come Takodana e Vardos, mentre su Castilon fu seguita attraverso una trasmissione del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"courtsilius"
+],
+"file": "views"
+},
+{
+"id": "l09315",
+"it": "Raysho era uno dei cinque pianeti che orbitavano attorno allo stesso sole formando il sistema Hosnian, nel settore Hosnian dei Mondi del Nucleo. Nel 34 ABY il pianeta fu distrutto, insieme all'intero sistema, dal Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"raysho"
+],
+"file": "views"
+},
+{
+"id": "l09316",
+"it": "Hosnian era uno dei cinque pianeti che orbitavano attorno allo stesso sole formando il sistema Hosnian, nel settore Hosnian dei Mondi del Nucleo. Nel 34 ABY il pianeta fu distrutto, insieme all'intero sistema, dal Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "views"
+},
+{
+"id": "l09317",
+"it": "Cardota era uno dei cinque pianeti che orbitavano attorno allo stesso sole formando il sistema Hosnian, nel settore Hosnian dei Mondi del Nucleo. Era noto anche come Hosnian Cardota. Nel 34 ABY il pianeta fu distrutto, insieme all'intero sistema, dal Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cardota"
+],
+"file": "views"
+},
+{
+"id": "l09318",
+"it": "Hosnian Prime era un pianeta urbano del sistema Hosnian, nel settore omonimo dei Mondi del Nucleo, nel quadrante M-12 della Griglia Galattica Standard, lungo la Spina Commerciale Corelliana. Dominato da splendide città di architetture svettanti, ospitava anche oceani e boschi; aveva un'atmosfera respirabile di tipo I e un'unica luna. Fra le città c'erano la capitale Republic City e Darropolis; oltre al complesso senatoriale della Nuova Repubblica vi si trovavano i giardini pensili, le redazioni del Galaxy Beacon e la Hosnian Prime Academy of Law Enforcement, e droidi cuochi tostavano caffè in fabbriche artigianali di pregio. Gli abitanti, di cultura molto politica, celebravano l'Equinox Day, festa esclusiva del pianeta che segnava l'inizio dell'autunno.\n\nLa grande «pace»\nMembro della Repubblica Galattica, durante l'Alta Repubblica era considerato un centro di stile ed eleganza secondo solo a Coruscant per intrighi politici e tradimenti, e i suoi cantieri costruivano navi per la Repubblica, come la corvetta classe Longbeam Aurora IX. Durante il conflitto con i Nihil lo rappresentava la stimata Ghirra Starros, segretamente agente dell'Occhio dei Nihil Marchion Ro per conservare il proprio potere facendo il doppio gioco; il pianeta sembrò allora avviarsi verso un'era favorevole ai Nihil, ma tornò poi fedele alla Repubblica. Negli ultimi anni della Repubblica la Czerka Arms vi gestiva un complesso industriale con lavoro schiavile: nelle miniere sotterranee nacque schiava Rahara Wick.\n\nIl regno dell'Impero\nSotto l'Impero Galattico il console chirurgo Plas Lelkot nascose rifugiati nel suo castello e, per il suo sostegno all'Alleanza Ribelle, fu rinchiuso nella prigione di Ashmead's Lock su Kashyyyk. Fra il 12 e l'11 BBY il Quinto Fratello vi affrontò Cal Kestis e Merrin. Intorno al 3 BBY Han Solo ebbe uno scontro con guardie di sicurezza torriane, e poco dopo, con Chewbacca e l'aiuto della cacciatrice di taglie Sana Starros, recuperò il trasmettitore Phylanx Redux per il boss Mozeen Parapa al Freerago's Satellite Diner and Motel, in orbita attorno al pianeta. Dopo la battaglia di Yavin la tenente Iden Versio vi fu interrogata e si riprese dalle ferite; più tardi la Titan Squadron del capitano Terisa Kerrill recuperò l'agente Thorn da un avamposto orbitale, scoprendo un convoglio della Nuova Repubblica diretto al Project Starhawk.\n\nL'ascesa della Nuova Repubblica\nNel 5 ABY la Nuova Repubblica gestiva a Darropolis un ospedale per veterani, dove il soldato Dade Hetkins ricevette una gamba cibernetica e, dal dottor Arsad, il prototipo di droide terapeutico QT-9. All'epoca di Jakku Yuprin Arlo rappresentava il pianeta nel Senato Galattico, e Sondiv Sella, anch'egli originario di Hosnian Prime, vi era consigliere. Dopo Jakku la Nuova Repubblica vi aprì un'accademia di volo con Wedge Antilles come istruttore capo; Norra Wexley vi accettò un posto da istruttrice e il figlio Temmin vi si iscrisse.\n\nUna capitale cosmopolita\nEntro il 28 ABY Hosnian Prime era stato eletto capitale della Nuova Repubblica, governo che faceva ruotare regolarmente la propria capitale, e ospitava umani, Wookiee, Gungan, Bothan e molte altre specie. Il Senato era diviso fra i Populisti, favorevoli all'autonomia dei mondi, e i Centristi, favorevoli a un governo centrale forte. Quell'anno il complesso senatoriale fu danneggiato dal Napkin Bombing, opera di Arliz Hadrassian, ex pilota TIE e ufficiale dell'ISB a capo degli Amaxine warriors, milizia di copertura del Primo Ordine. Qui il senatore centrista Ransolm Casterfo, manipolato dall'agente del Primo Ordine Lady Carise Sindian, rivelò che la senatrice populista Leia Organa era figlia di Darth Vader. Hadrassian uccise poi in un parco il senatore populista Tai-Lin Garr, candidato a Primo Senatore, e Sindian fece ricadere la colpa su Casterfo; Organa annunciò le dimissioni dal Senato e fondò la Resistenza. Nel 29 ABY vi fu costruito il droide BB-8.\n\nIl Cataclisma di Hosnian\nNel 34 ABY il Primo Ordine, che considerava la Repubblica un governo illegittimo, colpì il sistema Hosnian con la Base Starkiller, incenerendo il pianeta e tutti i corpi del sistema con un raggio di energia fantasma. Morirono il cancelliere Lanever Villecham, il comandante della Resistenza Korr Sella, innumerevoli senatori e tutti gli abitanti del sistema; il nucleo incendiato trasformò Hosnian Prime in una seconda stella del sistema, in una pocket nova.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hosnian-prime"
+],
+"file": "views"
+},
+{
+"id": "l09319",
+"it": "Hosnian Prime Academy of Law Enforcement, Complesso industriale di Hosnian Prime, Accademia di volo di Hosnian Prime, Avamposto orbitale di Hosnian Prime, Redazioni del Galaxy Beacon, Cantieri navali della Repubblica, Hangar del Senato, Fattoria della famiglia Starros, Vorashian Sea",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"hosnian-prime"
+],
+"file": "views"
+},
+{
+"id": "l09320",
+"it": "Bothan (delegazione al Senato), Gungan (delegazione al Senato), Umani, Pantorano, Tarsunt (delegazione al Senato), Wookiee (delegazione al Senato)",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"hosnian-prime"
+],
+"file": "views"
+},
+{
+"id": "l09321",
+"it": "Exantor Divo, Ghirra Starros, Hamato Xiono, Jysell Thulo, Kai Brightstar, Kazuda Xiono, Kevmo Zink, Korr Sella, Rahara Wick, Rilo Grenth, Sondiv Sella, Yuprin Arlo",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"hosnian-prime"
+],
+"file": "views"
+},
+{
+"id": "l09322",
+"it": "Il sistema Hosnian, nel settore omonimo del Nucleo, comprendeva Cardota, Courtsilius, Hosnian, Hosnian Prime e Raysho. Durante la battaglia di Endor un'armata imperiale lo attaccò a sorpresa: gli MC75 Temperance e Accordance la affrontarono e, pur perdendo l'Accordance, vinsero. Un mese dopo Jakku una giornalista del sistema annunciò l'imminente resa imperiale, e il messaggio fu captato perfino nella Queluhan Nebula. Nel 28 ABY su Hosnian Prime aveva sede il Senato della Nuova Repubblica.\n\nNel 34 ABY il raggio della Base Starkiller distrusse tutti i corpi del sistema; lo spettacolo fu visibile in tutta la galassia, anche da Takodana e Vardos, e il nucleo di Hosnian Prime, acceso in una nova, rese per breve tempo il sistema binario.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "views"
+},
+{
+"id": "l09323",
+"it": "Dopo l'attacco della Base Starkiller, nel 34 ABY, il nucleo incendiato di Hosnian Prime lo trasformò in una seconda stella del sistema, che orbita insieme al Sole di Hosnian.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "views"
+},
+{
+"id": "l09324",
+"it": "Dopo che la Base Starkiller del Primo Ordine distrusse i pianeti del sistema Hosnian nel 34 ABY, i loro resti formarono un grande campo di asteroidi attorno ai due soli: il Sole di Hosnian e Hosnian Prime, divenuto a sua volta una stella.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "views"
+},
+{
+"id": "l09325",
+"it": "Resti di Hosnian, Hosnian Prime, Cardota, Raysho e Courtsilius",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Origine"
+],
+"dove": [
+"hosnian"
+],
+"file": "views"
+},
+{
+"id": "l09326",
+"it": "Kuat era un pianeta terrestre di nubi, acque e terre emerse nel sistema omonimo, nei Mondi del Nucleo, patria del popolo Kuati e governato da un'aristocrazia tradizionale. Mondo fabbrica di primaria importanza, era famoso per la Kuat Drive Yards e per i suoi cantieri navali, alloggiati in un enorme anello artificiale che cingeva l'equatore: un'impalcatura immensa, arricchita da habitat e macchinari, al cui interno prendevano forma gli scheletri delle navi; la superficie abitabile dell'anello era però inferiore a trecentomila chilometri quadrati. Data la sua importanza, il pianeta era difeso da una grande guarnigione e da una flotta numerosa, ed era ritenuto quasi inespugnabile.\n\nAl servizio della Repubblica\nIn un lontano passato i Kuati respinsero un'invasione dei Rakatan. Durante la Repubblica Galattica i cantieri fornivano navi alle forze di pace, e nelle Guerre dei Cloni produssero Star Destroyer classe Venator, fregate classe Pelta e navi d'assalto classe Acclamator; il senatore Giddean Danu, che rappresentava il pianeta, aderì alla Delegation of 2,000, e la Clone Force 99 vi svolse una rapida missione.\n\nL'età dell'Impero\nSotto l'Impero Galattico Kuat era l'unico cantiere in grado di costruire e mantenere molti Star Destroyer classe Imperial, elemento chiave della strategia imperiale, e ospitava la One-Oh-Seventh Stormtrooper Legion, specializzata nel reprimere rivolte di operai e schiavi; gli aristocratici locali sposarono con orgoglio la visione dell'Impero. Dopo la distruzione della prima Morte Nera i ribelli bombardarono i cantieri con scarsi risultati. Dopo Hoth l'ex governatrice Everi Chalis ideò con la 61st Mobile Infantry l'Operazione Ringbreaker, che mirava a distogliere la flotta con attacchi diversivi per poi sabotare l'anello dall'interno, ma il piano fu abbandonato dopo i costosi combattimenti su Sullust. Dopo Endor la Nuova Repubblica catturò una dreadnought in una battaglia sopra Kuat, seguita da settimane di scontri per i cantieri. Nel 28 ABY il pianeta era rappresentato in Senato da Ormes Apolin, e in seguito si unì al Primo Ordine insieme ad altri mondi centristi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kuat"
+],
+"file": "views"
+},
+{
+"id": "l09327",
+"it": "Rakata, Repubblica Galattica, Impero Galattico, Nuova Repubblica, Primo Ordine",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"kuat"
+],
+"file": "views"
+},
+{
+"id": "l09328",
+"it": "La Kuat Drive Yards (KDY), detta anche Kuat Drive Yards Corporation, era un costruttore di astronavi con sede su Kuat. Il suo impianto principale erano i cantieri orbitali della Kuat Drive Yards, l'anello che cingeva l'equatore del pianeta: un'impalcatura immensa arricchita da habitat e macchinari, al cui interno prendevano forma gli scheletri delle navi. Fra le sue filiali c'erano la Kuat Vehicles, dedicata ai mezzi di terra civili, e la Kuat Systems Engineering, che produceva caccia stellari.\n\nFra le maggiori industrie navali militari della galassia, nell'800 BBY acquistò il mondo di Rothana, da cui nacque la filiale Rothana Heavy Engineering; negli ultimi decenni dell'Alta Repubblica aveva interessi nel Settore Corporativo ed era tra i firmatari del suo statuto. Un decennio prima delle Guerre dei Cloni, dopo l'assassinio dei dirigenti kuati alla Conferenza di Eriadu, che lasciò la Federazione dei Mercanti in mano a un gruppo di ambiziosi Neimoidiani, Kuat si schierò con il Cancelliere Supremo.\n\nDurante la guerra, con l'aiuto della Rothana Heavy Engineering, la KDY produsse quasi tutte le navi e i veicoli delle forze armate della Repubblica: navi d'assalto classe Acclamator, cannoniere LAAT/i, camminatori AT-TE e Star Destroyer classe Venator. La sua società madre, la Tecno Unione, commerciava con entrambe le parti pur favorendo di fatto i Separatisti, e l'importanza di Kuat per la produzione repubblicana aiutava la Tecno Unione a sostenere la propria neutralità.\n\nCon la nascita dell'Impero Galattico la KDY ne divenne il principale fornitore di navi e veicoli, traendone enormi profitti: dall'intreccio fra potere industriale e militare nacquero le caratteristiche navi a forma di pugnale, come lo Star Destroyer classe Imperial, e i camminatori AT-AT. L'Ammiragliato privilegiava le grandi navi della KDY, con disappunto dell'Imperial Starfighter Corps.\n\nNei mesi successivi alla battaglia di Endor la flotta della Nuova Repubblica, guidata dall'ammiraglio Gial Ackbar e dalla commodoro Kyrsta Agate, assediò Kuat e i suoi cantieri; dopo pesanti perdite il Moff Pollus Maksim e il capo della gilda della KDY si arresero. La perdita dei cantieri spinse il Grande Ammiraglio Rae Sloane ad aprire trattative di pace con la Nuova Repubblica, che in realtà erano una copertura con cui l'Ammiraglio della Flotta Gallius Rax intendeva colpire i vertici della Nuova Repubblica su Chandrila e rovesciare Sloane.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cantieri-di-kuat"
+],
+"file": "views"
+},
+{
+"id": "l09329",
+"it": "Il sistema Kuat era un sistema stellare dei Mondi del Nucleo che ospitava Kuat, pianeta industriale celebre per i suoi cantieri navali.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kuat"
+],
+"file": "views"
+},
+{
+"id": "l09330",
+"it": "Spira era un pianeta tropicale dei Mondi del Nucleo, famoso per le spiagge dorate, meta di vacanze e di ville di lusso. Nell'era dell'Alta Repubblica era un membro importante della Repubblica Galattica e ricevette un'isola celeste alla Republic Fair su Valo; in epoca imperiale ospitava un'asta semestrale di antiquariato con pezzi unici, e nel 3 ABY sul casinò volante Morenia fu annunciato che Ayadra Ogo aveva vinto un viaggio tutto compreso sulle sue spiagge.\n\nStoria\nTra il 3 e il 4 ABY Amilyn Holdo ottenne da un'amica di usarne la villa con Leia Organa, Chewbacca, Lando Calrissian, Lobot e Luke Skywalker. Il gruppo cercò all'asta di aggiudicarsi una nave d'assalto Nihil per il suo motore Path e, sconfitto, lo rubò al vincitore, il curatore del Galactic Museum di Coruscant. Inseguiti dai TIE, che distrussero la villa, scapparono sulla Skyfarer, ma il motore si attivò prima che uscissero dall'atmosfera e li scagliò nel No-Space. Anche Poe Dameron vi passò una vacanza, che ricordò assaggiando una bevanda all'asta di Nifera Shu su Corellia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"spira"
+],
+"file": "views"
+},
+{
+"id": "l09331",
+"it": "Il sistema Spira era un sistema stellare del settore Lytton che ospitava Spira.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"spira"
+],
+"file": "views"
+},
+{
+"id": "l09332",
+"it": "Espinar era un pianeta del sistema omonimo, nei Mondi del Nucleo. Lyra Erso vi guidò una squadra di rilevamento che scoprì e mappò un sistema di grotte promettente per i suoi rari depositi cristallini. Su Espinar vide per la prima volta Galen Erso, che sarebbe diventato suo marito: lei gli fece da guida mentre lui conduceva una squadra di studio dei minerali, ma nessuno dei due trovò cristalli kyber. Poco dopo il ritorno dal pianeta Galen incontrò Orson Krennic, presentandogli inaspettatamente il suo nuovo amore. Anni dopo, prigioniera su Vallt, Lyra ricordò quel primo incontro su Espinar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"espinar"
+],
+"file": "views"
+},
+{
+"id": "l09333",
+"it": "Il sistema Espinar era un sistema stellare dei Mondi del Nucleo che ospitava Espinar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"espinar"
+],
+"file": "views"
+},
+{
+"id": "l09334",
+"it": "Skako era un pianeta dei Mondi del Nucleo, nel sistema omonimo e nel quadrante L-9 della Griglia Galattica Standard, situato sulla Via Hydiana tra Brentaal e Fedalle. Mondo natale della specie senziente degli Skakoani, aveva un'atmosfera di metano ad alta pressione, sgradevole o letale per gli stranieri e opprimente perfino per i respiratori di metano non nativi; gli strati superiori, densi, erano velati da una foschia alcalina causata dalla radiazione solare. Sfruttando il metano e le abbondanti risorse metalliche, gli Skakoani, popolo votato alla tecnologia, ricoprirono il pianeta di industrie fino a trasformarlo in un'ecumenopoli.\n\nPer millenni, a causa della xenofobia e dell'isolazionismo dei suoi abitanti, il mondo rimase separato dalla Repubblica Galattica, finché il caposquadra Wat Tambor della Tecno Unione non ne divenne di fatto il rappresentante al Senato Galattico. Durante le Guerre dei Cloni, per via dell'alleanza di Tambor con la Confederazione dei Sistemi Indipendenti, Skako sostenne indirettamente i Separatisti e fu perciò conquistato dalla Repubblica. Dopo la guerra l'Impero Galattico impose restrizioni all'emigrazione che fecero soffrire molto la popolazione, anche se numerosi Skakoani accolsero volentieri l'isolamento dal resto della galassia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"skako"
+],
+"file": "views"
+},
+{
+"id": "l09335",
+"it": "Skako Minor, detto a volte semplicemente Skako, era un pianeta temperato dei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard, sulla Via Hydiana tra Brentaal e Fedalle. La superficie, avvolta dalle nebbie, era fatta di canyon, montagne, caverne, crateri e foreste di funghi. In alcune zone l'atmosfera di idrogeno solforato permetteva agli Skakoani di vivere senza le loro tute pressurizzate, mentre in altre dovevano indossarle e le altre specie potevano muoversi liberamente. Era il mondo natale dei Poletec e vi vivevano creature come gli octuptarra e i grandi rettili volanti keeradak.\n\nStoria\nA un certo punto industriali skakoani del vicino pianeta Skako si trasferirono su Skako Minor, e quando il mondo passò in gran parte sotto il controllo della loro specie vi fu spostata la sede della Tecno Unione, la città di Purkoll, costruita vicino a un villaggio poletec. Vi sorgeva anche un deposito della Tecno Unione, laboratorio personale di Wat Tambor, che gli Skakoani consideravano un luogo sacro.\n\nDurante la Crisi Separatista il caposquadra Wat Tambor schierò la Tecno Unione con la Confederazione dei Sistemi Indipendenti. Ufficialmente neutrale, la gilda sostenne lo sforzo bellico separatista e Skako Minor fu uno dei mondi fabbrica della Confederazione; a Purkoll fu tenuto prigioniero il soldato ARC Echo, il cui algoritmo strategico della Repubblica veniva sfruttato contro di essa. Nell'ultimo anno della guerra un'incursione della Repubblica violò la neutralità del pianeta e liberò Echo; almeno una tribù poletec combatté a fianco dei cloni e promise il proprio aiuto se i Jedi fossero tornati.\n\nAlla fine della guerra Darth Vader uccise Wat Tambor; in seguito tornò su Skako Minor, massacrò il Consiglio di governo, fra cui il figlio Wat Tambor II, e insediò un nuovo regime fedele all'Impero Galattico, che occupò il pianeta. Gli Skakoani che protestavano contro il dominio imperiale furono esiliati, condannati a esaurire l'aria speciale delle loro tute.\n\nFra il 3 e il 4 ABY il nazionalista Jul Tambor, nipote di Wat, cercò di riconquistare il pianeta arruolando pirati per bloccarlo e accumulare tecnologia, a scapito di molti innocenti. Vader e il capitano di corvetta Sabé si recarono su Skako per trovarlo, ma vi incontrarono solo pirati; Sabé fu allora inviata su Brentaal IV, dove Jul distribuiva aria skakoana ai profughi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"skako-minor"
+],
+"file": "views"
+},
+{
+"id": "l09336",
+"it": "Tecno Unione; Repubblica Galattica (Guerre dei Cloni); Impero Galattico",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"skako-minor"
+],
+"file": "views"
+},
+{
+"id": "l09337",
+"it": "Il sistema Skako si trovava nei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard, lungo la Via Hydiana, e comprendeva i pianeti Skako e Skako Minor. Skako era il mondo natale degli Skakoani, la specie di Wat Tambor, caposquadra della Tecno Unione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"skako"
+],
+"file": "views"
+},
+{
+"id": "l09338",
+"it": "Athulla era un pianeta del sistema Jinata, nei Mondi del Nucleo, abitato da numerosi minatori. Un tempo aveva una luna, devastata da un disastro minerario prima del 34 ABY: i suoi resti formavano i detriti che circondavano il pianeta. L'agente della Jinata Security Leema Kai lo considerava un posto estremamente sgradevole in cui vivere.\n\nStoria\nEntro il 34 ABY Athulla era sotto il controllo della Jinata Security. Dopo che i ritardi e una fuga di notizie avevano permesso a Del Meeko di scoprire il progetto segreto Project Resurrection, il comandante del Primo Ordine Gideon Hask annunciò alla protettrice aqualish Gleb che lo avrebbe chiuso; Gleb lo rassicurò che i suoi uomini avrebbero triplicato gli sforzi su Athulla, e Hask lasciò sul posto alcuni dei suoi per assicurarsi che il Protettorato mantenesse la parola.\n\nNello stesso anno, cercando il marito Del Meeko, l'ex comandante della Squadra Inferno Iden Versio affrontò Leema Kai e la sua flotta di navi modificate nel campo di asteroidi attorno al pianeta. Iden e la figlia Zay Versio, sui loro X-wing, distrussero tre trasporti medi GR-75 corazzati che scortavano la fregata Nebulon-B modificata di Kai, la Opportunity, mentre la combattente della Resistenza Shriv Suurgav inseguiva la fregata al comando della corvetta classe Raider II Corvus. Colpita, Zay rientrò sulla Corvus, e Iden affrontò Kai in persona, uscito dalla fregata con il suo caccia N-1 pesantemente modificato: lo abbatté e lo uccise, mentre Zay convinse la Opportunity ad arrendersi approfittando del fatto che l'equipaggio ignorava che la Corvus fosse priva di armamento pesante.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"athulla"
+],
+"file": "views"
+},
+{
+"id": "l09339",
+"it": "Pillio era un pianeta acquatico remoto e non colonizzato, ai margini del sistema Jinata nei Mondi del Nucleo, dove vivevano più di tre milioni di specie. Una colossale barriera corallina si estendeva su tutto il pianeta e i suoi oceani brulicavano di vita marina; nelle profonde grotte coralline restavano nascosti fossili antichi, specie rare e altri segreti. Pillio era la principale fonte di cibo del sistema Jinata, e le compagnie di pesca nautolane e mon calamari si contendevano i profitti delle sue risorse. Vi sorgeva anche uno degli osservatori dell'imperatore Palpatine.\n\nLa Guerra Civile Galattica\nDopo la distruzione della seconda Morte Nera, nel 4 ABY, il Cavaliere Jedi Luke Skywalker si sentì chiamato su Pillio e vi si recò; vi giunsero anche forze imperiali, fra cui Del Meeko della Squadra Inferno, con l'ordine di distruggere un osservatorio di Darth Sidious. Pur stando su fronti opposti, Luke e Del collaborarono per raggiungere l'osservatorio, dove Luke recuperò una bussola speciale, poi le loro strade si separarono.\n\nL'era della Nuova Repubblica\nDurante la guerra fredda fra la Nuova Repubblica e il Primo Ordine, Del Meeko tornò su Pillio per rintracciare alcuni Athullani rapiti, ma fu catturato dalla Jinata Security. Kylo Ren arrivò per interrogarlo sulla mappa che portava al Maestro Jedi Luke Skywalker; scoperto che Lor San Tekka l'aveva portata su Bayora, ripartì lasciando il comando a Gideon Hask, che giustiziò Del a bordo della Corvus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pillio"
+],
+"file": "views"
+},
+{
+"id": "l09340",
+"it": "Vardos era un pianeta del sistema Jinata, nei Mondi del Nucleo, patria di Iden e Garrick Versio. Definito un'«utopia imperiale», era noto per la diversità e la lealtà dei suoi abitanti: era pieno di installazioni, campi d'addestramento e basi militari e ospitava milioni di cittadini, alieni compresi, fedeli all'Impero Galattico. Il suo suolo di un rosso intenso era visibile dallo spazio, come le catene montuose e gli oceani. Il suo gioiello era la capitale Kestro, centro imperiale, sede della Future Imperial Leaders Military Preparatory School e del quartier generale della Jinata Security, con cui governava il Protettore Gleb.\n\nL'età dell'Impero\nFu Garrick Versio a portare l'Impero su Vardos, e per questo fu onorato come eroe con una statua. Sposò la propagandista imperiale Zeehay Versio, da cui divorziò quando la figlia Iden era ancora piccola; Iden frequentò l'accademia locale, dove conobbe Gideon Hask e fu seguita da Gleb, e si diplomò prima del suo corso con il massimo dei voti. Dopo la distruzione della Morte Nera Garrick formò l'Inferno Squad e la incaricò di infiltrare i Dreamers, eredi dei Partisans di Saw Gerrera: fingendosi traditrice, Iden fu mandata ai lavori forzati su Vardos, ospite in casa di Gleb, che conosceva la missione e fece in modo che i Dreamers la trovassero. I Dreamers la «liberarono» e la squadra li annientò; in quel periodo morì Zeehay, che aveva scoperto che la figlia non era una vera traditrice.\n\nDopo la morte dell'Imperatore scattò l'Operazione Cinder. A bordo dell'Eviscerator, sopra Vardos, l'ammiraglio Versio informò Iden e mandò l'Inferno Squad su Fondor a prendere i satelliti per l'alterazione climatica, che il Dauntless portò poi su Vardos. Inorridita all'idea che il padre colpisse il proprio mondo natale, per giunta fedele all'Impero, Iden fu inviata con la squadra a prelevare Gleb dall'Archivio mentre in pochi minuti si formavano tempeste devastanti. La popolazione, a cui era vietato partire pena l'abbattimento delle navi, fu travolta dai fulmini che flagellavano Kestro. Iden e Del Meeko decisero di evacuare i civili rifugiati nell'Archivio; Hask si oppose e Iden lo ferì a una gamba prima che lui le sparasse. Braccati come traditori, mentre i civili in rivolta tentavano di fuggire sotto il fuoco delle batterie antiaeree, Iden e Meeko rubarono un AT-AT, distrussero il relè che controllava le batterie e, perso il camminatore colpito da un fulmine, fuggirono sul Corvus insieme a molti civili; Hask riportò Gleb all'ammiraglio e fu promosso comandante.\n\nL'era della Nuova Repubblica\nDopo l'Operazione Cinder Vardos restò un mondo morto, con le grandi città ridotte a centri fantasma coperti dalla cenere lasciata dalle tempeste. Gannis Ducain, dopo aver rubato il Millennium Falcon a Han Solo, vi incontrò il suo datore di lavoro, che gli promise un ruolo importante nel Primo Ordine. Dopo la sconfitta imperiale a Jakku il pianeta divenne una base del Project Resurrection, il rapimento di bambini da trasformare in assaltatori del Primo Ordine. Nel 34 ABY Gleb sovrintendeva alla ricostruzione, mentre la capitale Kestro era ancora disabitata.\n\nDopo aver ucciso Meeko, Hask, ormai ufficiale del Primo Ordine, tese una trappola su Vardos alla sua ex comandante. Iden vi giunse con Shriv Suurgav e la figlia Zay; dirette all'Archivio, Iden e Shriv videro in cielo la distruzione del sistema Hosnian, intuendo che fosse opera del Primo Ordine. All'Archivio scoprirono che Hask aveva ucciso Gleb; catturate, assistettero all'abbattimento del Corvus da parte dello Star Destroyer classe Resurgent Retribution, mentre Hask ordinava di bruciare la città. La morte di Gleb spinse la Jinata Security a combattere il Primo Ordine: Iden e Shriv si liberarono, ritrovarono Zay viva fra i rottami del Corvus e, con due caccia TIE rubati, salirono a bordo del Retribution prima che entrasse nell'iperspazio, per portare informazioni a Leia Organa.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vardos"
+],
+"file": "views"
+},
+{
+"id": "l09341",
+"it": "Future Imperial Leaders Military Preparatory School, AA Targeting Array",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"vardos"
+],
+"file": "views"
+},
+{
+"id": "l09342",
+"it": "Abednedo, Aqualish, Umani, Mirialan, Quarren, Twi'lek, Weequay",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"vardos"
+],
+"file": "views"
+},
+{
+"id": "l09343",
+"it": "Il sistema Jinata era un sistema stellare dei Mondi del Nucleo che comprendeva i pianeti Athulla, Pillio e Vardos, oltre a un campo di asteroidi. In tutto l'Impero Galattico era lodato per l'efficienza con cui controllava i suoi mondi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vardos"
+],
+"file": "views"
+},
+{
+"id": "l09344",
+"it": "Pianeta del sistema Velusia attorno al quale orbitano le lune Sixmoon e Sevenmoon. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sevenmoon-primary"
+],
+"file": "views"
+},
+{
+"id": "l09345",
+"it": "Sixmoon era una località del sistema Velusia, nei Mondi del Nucleo, al quadrante L-9 della Griglia Galattica Standard; il sistema comprendeva anche Velusia, patria dei Velusian, e Sevenmoon. Fu il mondo natale dell'ufficiale imperiale Sid Uddra e condivideva il nome con la Sixmoon, una nave dell'Alleanza per la Restaurazione della Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sixmoon"
+],
+"file": "views"
+},
+{
+"id": "l09346",
+"it": "Sevenmoon era una luna del sistema Velusia, nei Mondi del Nucleo, al quadrante L-9 della Griglia Galattica Standard. Fu il mondo natale di Sinjir Rath Velus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sevenmoon"
+],
+"file": "views"
+},
+{
+"id": "l09347",
+"it": "Velusia era un pianeta del sistema omonimo, nei Mondi del Nucleo, patria dei Velusian, che ne occupavano quasi tutto il territorio tranne l'atollo vulcanico di Kolo-ha. Nel 5 ABY esponenti della Nuova Repubblica, tra cui la Cancelliera Mon Mothma e la senatrice Leia Organa, vi si recarono per negoziare la resa del Gran Visir Mas Amedda. Nei suoi mari vivevano i chomong, creature marine i cui resti fossili formavano un anello di sedimenti scintillanti al largo di Kolo-ha.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"velusia"
+],
+"file": "views"
+},
+{
+"id": "l09348",
+"it": "Il sistema Velusia era un sistema stellare dei Mondi del Nucleo, nel quadrante L-9. Conteneva Velusia, patria dei Velusian, oltre a Sevenmoon e Sixmoon. Nel 5 ABY la Nuova Repubblica vi negoziò la resa del Gran Visir Mas Amedda.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"velusia"
+],
+"file": "views"
+},
+{
+"id": "l09349",
+"it": "Bar'leth era un pianeta dei Mondi del Nucleo, al quadrante M-10 della Griglia Galattica Standard, sede dell'Università di Bar'leth e del Museo di Bar'leth. In un'epoca precedente alla fondazione della Repubblica Galattica il pianeta fu il nascondiglio del culto degli Ascendant, finché i Darkseekers Sith non li rintracciarono e li annientarono nella loro Tomb of the Spark Eternal.\n\nNegli anni successivi sul sito della tomba fu costruito il Museo di Bar'leth, e i suoi segreti caddero quasi nell'oblio. All'inizio del dominio dell'Impero Galattico il Grande Inquisitore e Iskat Akaris visitarono Bar'leth per recuperare un manufatto Sith; Akaris, che vi era già stata da Padawan, notò che il pianeta non era cambiato molto sotto il regime imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bar-leth"
+],
+"file": "views"
+},
+{
+"id": "l09350",
+"it": "Base aerea imperiale, Museo di Bar'leth, Università di Bar'leth",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"bar-leth"
+],
+"file": "views"
+},
+{
+"id": "l09351",
+"it": "Il sistema Bar'leth era un sistema stellare dei Mondi del Nucleo che ospitava Bar'leth.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bar-leth"
+],
+"file": "views"
+},
+{
+"id": "l09352",
+"it": "Bellassa era un mondo del sistema omonimo, nei Mondi del Nucleo, al quadrante M-11 della Griglia Galattica Standard. La super-iperrotta Via Hydiana lo collegava ai pianeti Exodeen e Fedalle. Il suo nome era condiviso dal pepe bellassano e dal gruppo ribelle Bellassan Galaxy Petitionists.\n\nIntorno al 9 ABY l'equipaggio dell'astronave Onyx Cinder si recò alla Observatory Moon per chiedere all'astronoma Kh'ymm di aiutarlo a trovare il pianeta perduto At Attin; mentre Kh'ymm consultava il suo archivio, Bellassa comparve in Aurebesh sullo schermo del computer fra le possibili località. Nel 34 ABY l'astrocrociera Halcyon della Chandrila Star Line passò accanto a Bellassa durante una crociera da Chandrila verso l'Orlo Esterno, e diversi schermi di bordo ne indicavano la posizione su una mappa parziale della galassia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bellassa"
+],
+"file": "views"
+},
+{
+"id": "l09353",
+"it": "Il sistema Bellassa era un sistema stellare dei Mondi del Nucleo, situato nel quadrante M-11 della Griglia Galattica Standard, che comprendeva il mondo Bellassa. La Via Hydiana lo collegava ai pianeti Exodeen e Fedalle. Al sistema dovevano il nome il pepe bellassano e il gruppo ribelle dei Bellassan Galaxy Petitionists. Nel 34 ABY la nave da crociera Halcyon della Chandrila Star Line ne passò nei pressi durante un viaggio dal sistema Chandrila verso l'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bellassa"
+],
+"file": "views"
+},
+{
+"id": "l09354",
+"it": "Pianeta non catalogato del sistema Dutar, attorno a cui orbitavano le lune di Dutar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dutar-primary"
+],
+"file": "views"
+},
+{
+"id": "l09355",
+"it": "Le lune di Dutar erano un gruppo di lune di colore bianco del sistema Dutar, fra i Mondi del Nucleo e l'Interior, al quadrante L-10 della Griglia Galattica Standard, lungo la Rotta Corelliana fra i sistemi Bar'leth e Wukkar.\n\nNel 231 BBY, parlando con il Padawan Jedi Bell Zettifar del conduttore della rete GoNet Sine Spenning, l'umano Valon Jom Lariin disse che non l'avrebbe dimenticato per via dei suoi denti strani; Kitrep Soh, figlio della Cancelliera della Repubblica Galattica Lina Soh, gli diede ragione aggiungendo che quei denti erano più bianchi delle lune di Dutar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moons-of-dutar"
+],
+"file": "views"
+},
+{
+"id": "l09356",
+"it": "Il sistema Dutar era un sistema stellare situato tra i Mondi del Nucleo e l'Interior, nel quadrante L-10 della Griglia Galattica Standard, lungo la Rotta Corelliana fra i sistemi Bar'leth e Wukkar. Comprendeva le lune di Dutar, un gruppo di lune di colore bianco.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dutar"
+],
+"file": "views"
+},
+{
+"id": "l09357",
+"it": "Fedalle era un pianeta terrestre del sistema omonimo, nei Mondi del Nucleo, al quadrante M-10 della Griglia Galattica Standard. Si trovava lungo la super-iperrotta Via Hydiana, che lo collegava ai sistemi Trellen e Skako e a Bellassa, ed era il punto di partenza di una seconda iperrotta diretta a Kuat. Nella regione delle Warplands sorgevano le rovine fedallesi di Navosh-Hul, già antichissime quando l'umano Soran Keize, da bambino, le visitò come sito turistico.\n\nIntorno al 3 ABY il Signore dei Sith Darth Vader e l'assassino Sith Ochi portarono su Fedalle, a bordo di una navetta classe Lambda T-4a, l'ex ancella di Naboo Dormé, usandola come esca per le sue compagne Eirtaé, Saché e Rabé Tonsort. Le tre arrivarono poco dopo su uno Star Commuter 2000 e si scontrarono con Vader, ma alla fine accettarono di collaborare con lui per salvare l'amica comune Sabé e lasciarono il pianeta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fedalle"
+],
+"file": "views"
+},
+{
+"id": "l09358",
+"it": "Il sistema Fedalle era un sistema stellare dei Mondi del Nucleo, nel quadrante M-10 della Griglia Galattica Standard. Si trovava lungo la Via Hydiana, che lo collegava ai sistemi Trellen e Skako, ed era il punto di partenza di un'iperrotta diretta a Kuat. Il pianeta Fedalle ospitava le antiche rovine di Navosh-Hul nelle Warplands, che Soran Keize visitò da bambino come meta turistica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fedalle"
+],
+"file": "views"
+},
+{
+"id": "l09359",
+"it": "Uno dei numerosi soli di Gatalenta, senza designazione; numero di soli stimato.",
+"n": 3,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gatalenta"
+],
+"file": "views"
+},
+{
+"id": "l09360",
+"it": "Gatalenta era un pianeta caldo e insolitamente tranquillo del sistema omonimo, nei Mondi del Nucleo, lungo la Rotta Commerciale Trellen. Era famoso per il suo tè, per la sua poesia lunga ed erudita e per i ritiri di meditazione; il tè gatalentano, molto amato da Leia Organa, era la sua principale esportazione insieme alle candele da meditazione.\n\nI Gatalentani erano noti per la loro calma e serenità: ogni giorno si alzavano per ringraziare i numerosi soli del pianeta di essere sorti. Praticavano diffusamente lo skyfaring, una ginnastica che consisteva nell'arrampicarsi su impalcature di legno con l'aiuto di sciarpe e nel restare sospesi a mezz'aria; i praticanti più esperti riuscivano a meditare così, staccati dal suolo, a beneficio del proprio benessere spirituale e di chi stava loro intorno, e il complesso senatoriale gatalentano su Coruscant aveva una sala apposita. Amore e compassione erano insegnati con cura, e piangere apertamente era considerato una virtù e la prova di un cuore premuroso. Vivevano in modo austero, vestiti solo di grigio chiaro o di bianco, con l'unica eccezione dei tradizionali mantelli scarlatti. Il pianeta era governato dal Council of Mothers; la schiavitù era illegale e non era mai stata istituzionalizzata, e uno schiavo portato su Gatalenta veniva liberato se il padrone era colto sul fatto.\n\nStoria\nPrima dell'ascesa dell'Impero Galattico i Jedi aiutarono il popolo di Gatalenta, che vantava una forte tradizione Jedi e ne mantenne vive le leggende anche dopo la Grande Purga Jedi. Vi nacque l'inserviente Strick, vissuto nell'era imperiale. Come membro della Nuova Repubblica fu rappresentato in Senato per oltre vent'anni da Tai-Lin Garr; ne erano originari anche il pilota Joph Seastriker e il viceammiraglio della Resistenza Amilyn Holdo. Proprio per la sua tradizione Jedi fu fra le prime mete di Luke Skywalker quando iniziò a studiare la storia dell'Ordine Jedi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gatalenta"
+],
+"file": "views"
+},
+{
+"id": "l09361",
+"it": "Il sistema Gatalenta era un sistema stellare dei Mondi del Nucleo che ospitava Gatalenta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gatalenta"
+],
+"file": "views"
+},
+{
+"id": "l09362",
+"it": "Il Glavis Ringworld, detto semplicemente Glavis, era una stazione spaziale che circondava una piccola stella nel sistema Glavis, nel settore Caisra dei Mondi del Nucleo. Si trovava nel quadrante M-11 della Griglia Galattica Standard, lungo la Via Hydiana tra Exodeen e il sistema Trellen. La superficie era costantemente illuminata dal sole e l'alternanza di giorno e notte era artificiale: la luce passava attraverso l'anello aperto, mentre piastre di eclissi scorrevano sulla faccia rivolta alla stella simulando la notte.\n\nL'anello aveva zone aperte verso lo spazio su entrambe le superfici pur conservando un'atmosfera, e la gravità artificiale era sempre orientata verso la superficie interna: per questo un comportamento imprudente sulle passerelle di manutenzione della superficie esterna poteva far precipitare nel vuoto. Il mondo ad anello ospitava una città abitata da specie diverse, con circa 1,63 milioni di abitanti. Durante l'era della Nuova Repubblica il cacciatore di taglie mandaloriano Din Djarin vi si recò per cercare la Tribe.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"glavis-ringworld"
+],
+"file": "views"
+},
+{
+"id": "l09363",
+"it": "Spazioporto del Glavis Ringworld, Kolzoc Alley, Lenapi Meatpacking Degree, covo mandaloriano",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"glavis-ringworld"
+],
+"file": "views"
+},
+{
+"id": "l09364",
+"it": "Il sistema Glavis era un sistema stellare dei Mondi del Nucleo, nel settore Caisra, nel quadrante M-11 della Griglia Galattica Standard, lungo la Via Hydiana. Conteneva la stazione spaziale Glavis Ringworld, un anello aperto che circondava la piccola stella del sistema.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"glavis"
+],
+"file": "views"
+},
+{
+"id": "l09365",
+"it": "Lanz Carpo era un piccolo pianeta del sistema omonimo, nei Mondi del Nucleo, con uno dei tassi di criminalità più alti della regione. Era controllato da Boss Carpo e dal suo Carpo Crime Syndicate, ed era sfuggito all'occupazione dell'Impero Galattico perché Carpo aveva denunciato molti membri dell'Alleanza Ribelle. Il generale ribelle Carlist Rieekan inviò Leia Organa e Han Solo in missione sul pianeta per indurre l'Impero a credere che Carpo collaborasse con i ribelli, distogliendo così l'attenzione dalle altre operazioni dell'Alleanza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lanz-carpo"
+],
+"file": "views"
+},
+{
+"id": "l09366",
+"it": "Il sistema Lanz Carpo era un sistema stellare dei Mondi del Nucleo che ospitava Lanz Carpo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lanz-carpo"
+],
+"file": "views"
+},
+{
+"id": "l09367",
+"it": "Stella rossa e ardente del sistema Abregado, nei Mondi del Nucleo, attorno a cui orbita Abregado-rae. La sua luce fioca basta a sostenere la vita sul pianeta. Nel 22 BBY fu teatro della battaglia di Abregado, dove la Malevolence distrusse da sola un'intera flotta della Repubblica, lasciando in orbita un campo di rottami.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"abregado"
+],
+"file": "views"
+},
+{
+"id": "l09368",
+"it": "Abregado-rae, detto anche semplicemente Abregado e talvolta scritto Abregado-Rae, era un mondo commerciale dei Mondi del Nucleo, all'inizio della Rotta Commerciale Rimma. Aveva fama di pianeta piuttosto privo di legge, e il suo spazioporto principale era quanto di più simile a un porto sicuro per contrabbandieri si potesse trovare nel Nucleo.\n\nNell'era dell'Alta Repubblica una contessa che viveva su Abregado-rae ordinò da Tibrin un pesce sciabola per il suo acquario privato, trasportato nel Nucleo dall'astronave Legacy Run; quando il pesce si ammalò, perché la sua gente non sapeva come curarlo, la contessa pagò perché la Legacy Run lo riportasse su Tibrin. Sotto l'Impero Galattico lo spazioporto di Abregado-Rae era controllato dal Sindacato Pyke. Verso il 5 BBY il cacciatore di taglie Caviness Thorn e la sua banda accettarono una taglia su Han Solo e progettarono di tendergli un agguato allo spazioporto; il cacciatore di taglie Beilert Valance si unì a loro, ma quando scoprì che il bersaglio era Solo, suo ex compagno all'accademia imperiale, il lavoro degenerò in uno scontro fra lui e la banda di Thorn, e Solo e il wookiee Chewbacca riuscirono a fuggire.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"abregado"
+],
+"file": "views"
+},
+{
+"id": "l09369",
+"it": "Il campo di relitti di Abregado si trovava nel sistema di Abregado, nei Mondi del Nucleo, e orbitava attorno ad Anza, la stella del sistema.\n\nNacque dai rottami di una flotta della Repubblica Galattica annientata dall'incrociatore pesante separatista Malevolence, di classe Subjugator, durante la battaglia di Abregado, uno dei primi scontri delle Guerre dei Cloni. I resti delle navi repubblicane rimasero da allora sparsi in orbita attorno alla stella.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"abregado"
+],
+"file": "views"
+},
+{
+"id": "l09370",
+"it": "Il sistema Abregado si trovava nei Mondi del Nucleo e comprendeva la stella Anza e il pianeta Abregado-rae. Era noto per la battaglia combattuta nelle prime fasi delle Guerre dei Cloni, che lasciò dietro di sé un campo di detriti.\n\nNel 22 BBY il Consiglio Jedi, allarmato dalle voci su un'arma segreta separatista che seminava il caos nella galassia, incaricò il Maestro Plo Koon di indagare. Koon rintracciò l'arma, l'incrociatore pesante classe Subjugator Malevolence del conte Dooku e del generale Grievous, proprio ad Abregado. Prima di attaccare con la sua ammiraglia Triumphant e due Star Destroyer classe Venator contattò Anakin Skywalker e Ahsoka Tano nel vicino sistema Bith, che però non potevano raggiungerlo, e le comunicazioni furono disturbate dalla nave nemica. Prima ancora di arrivare a tiro, la flotta repubblicana fu investita dall'onda d'urto di un cannone ionico che la lasciò senza energia: i due Venator vennero fatti a pezzi dai turbolaser e la Triumphant fu evacuata. Quattro capsule si salvarono, ma una esplose subito contro un detrito; Koon era su un'altra insieme al comandante Wolffe, a Boost e al sergente Sinker.\n\nPer mantenere segreta la posizione della Malevolence, Dooku inviò un cacciatore di capsule a eliminare i superstiti; due capsule furono distrutte con i loro occupanti. Quando toccò a quella di Koon, il Jedi uscì a combattere con Sinker e Boost mentre Wolffe teneva attivo il segnale di soccorso, e riuscirono ad annientare i droidi e il loro vascello, rivelando però al nemico di essere vivi. Skywalker e Ahsoka, disobbedendo al Consiglio e al cancelliere Palpatine, li raggiunsero con la Twilight; la Malevolence li individuò per colpa di un droide medico rimasto acceso e sparò di nuovo, ma il cargo balzò nell'iperspazio prima dell'onda ionica. Tornati nel sistema Bith, i Jedi riferirono al Consiglio l'esistenza della nuova arma, con grande rabbia di Dooku e Grievous.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"abregado"
+],
+"file": "views"
+},
+{
+"id": "l09371",
+"it": "Balosar era un pianeta in rovina del sistema omonimo, nei Mondi del Nucleo, mondo natale della specie Balosar. Era noto per i funghi balo endemici, che aziende come BioTech Industries e Fergriss Pharmaceuticals raffinavano per ricavarne l'ixetal cilona, un potente narcotico usato nei bastoncini della morte e nelle droghe da interrogatorio.\n\nIl pianeta era dominato dalle fabbriche di queste società, che si facevano spesso guerra a colpi di spionaggio e sabotaggio, sovente coinvolgendo i nativi. A causa della morsa delle compagnie molti Balosar vivevano in povertà, e parecchi si rivolsero all'Alleanza Ribelle per sopravvivere e combattere l'Impero Galattico, che chiudeva un occhio su quanto accadeva. L'inquinamento era tale da oscurare le stelle nel cielo notturno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balosar"
+],
+"file": "views"
+},
+{
+"id": "l09372",
+"it": "BioTech Industries, Fergriss Pharmaceuticals, Impero Galattico",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"balosar"
+],
+"file": "views"
+},
+{
+"id": "l09373",
+"it": "Il sistema Balosar era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-12 della Griglia Galattica Standard. Comprendeva il pianeta Balosar, mondo natale dell'omonima specie.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balosar"
+],
+"file": "views"
+},
+{
+"id": "l09374",
+"it": "Protobranch era un mondo agricolo del sistema omonimo, nei Mondi del Nucleo, pianeta natale della specie Bivall, a cui apparteneva la scienziata Sionver Boll, al servizio della Repubblica Galattica durante le Guerre dei Cloni.\n\nSifo-Dyas ebbe nella Forza la visione di una catastrofica tempesta solare che minacciava il pianeta, ma nonostante l'appoggio di Dooku e Kostana il Consiglio Jedi ignorò l'avvertimento, ritenendo le visioni inaffidabili perché il futuro era sempre in movimento. Frustrati, i tre contattarono in segreto il senatore del pianeta, Tavetti, che sembrava però più preoccupato della possibile perdita di risorse che della popolazione. Dooku, Kostana, Sifo-Dyas e un esitante Yoda si recarono allora direttamente su Protobranch; la visione si rivelò esatta: la tempesta colpì con violenza devastante, uccidendo gran parte degli abitanti, e i Jedi riuscirono a malapena a sopravvivere.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"protobranch"
+],
+"file": "views"
+},
+{
+"id": "l09375",
+"it": "Spazioporto di Protobranch, Tabor Plains, Yarvellian Institute",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"protobranch"
+],
+"file": "views"
+},
+{
+"id": "l09376",
+"it": "Chalara Matanga, Quin Carree, Rolettan, Sionver Boll, Tavetti",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"protobranch"
+],
+"file": "views"
+},
+{
+"id": "l09377",
+"it": "Il sistema Protobranch era un sistema stellare dei Mondi del Nucleo, privo di settore, nel quadrante J-13, con una sola stella. Comprendeva il pianeta agricolo Protobranch, mondo natale della specie Bivall.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"protobranch"
+],
+"file": "views"
+},
+{
+"id": "l09378",
+"it": "Foerost era un corpo celeste terrestre del sistema omonimo, dove i Mondi del Nucleo si sovrapponevano all'Interior, al quadrante L-10 della Griglia Galattica Standard. Nei suoi dintorni si combatté la battaglia di Foerost, alla quale prese parte Tabor Seitaron, ufficiale della Repubblica e poi dell'Impero, che la considerava il trionfo della propria carriera. Nel 5 BBY era previsto un servizio di linea dal Coruscant Eastern Spaceport verso Foerost, proprio il giorno in cui Syril Karn arrivò in quello spazioporto da Morlana One.\n\nStoria\nIn epoca imperiale su Foerost sorgeva una torre di comunicazione, che il drabatan Pao distrusse entro l'1 BBY nella sua prima missione nota per l'Alleanza Ribelle. Poco prima della battaglia di Scarif Cassian Andor ripensò a quell'operazione, simile a quella che la sua squadra stava per compiere, e si propose di chiedere a Pao qualche dettaglio. Nel 3 ABY, a bordo dello Star Destroyer Herald, un guardiamarina osservò davanti a Seitaron che l'efficienza superiore del dieci per cento della nave sarebbe stata preziosa a Foerost.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"foerost"
+],
+"file": "views"
+},
+{
+"id": "l09379",
+"it": "Il sistema Foerost era un sistema stellare dei Mondi del Nucleo che ospitava Foerost.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"foerost"
+],
+"file": "views"
+},
+{
+"id": "l09380",
+"it": "Devaron era un pianeta temperato delle Colonie, nel sistema omonimo, coperto di giungle, montagne, fiumi e valli. Patria dei Devaroniani, era stato da loro preservato per innumerevoli generazioni: le zone poco abitate restavano allo stato naturale e città e insediamenti non si espandevano oltre i propri confini. Le giungle erano intrecciate da enormi liane che, scavalcando colline e valli, servivano da passerelle e ponti e davano riparo a una fauna ricchissima.\n\nFin dall'epoca preindustriale la società devaroniana fu segnata da una divisione tra i sessi: i maschi, spinti dalla voglia di vagare, partivano per lunghe cacce che divennero un rito di passaggio, mentre le femmine organizzavano gli insediamenti e svilupparono l'industria. Già trentamila anni prima della battaglia di Yavin i Devaroniani viaggiavano nello spazio e contribuirono a tracciare la Spina Commerciale Corelliana. Ogni spazioporto aveva una piazza, il Punto della Partenza, dove le famiglie salutavano gli esploratori. Tra i primi membri della Repubblica Galattica, il pianeta prosperò grazie ai guadagni inviati dagli emigrati senza dover inquinare il suo territorio; la sua democrazia era equilibrata, ma le élite erano soprattutto femminili.\n\nI Jedi e le Guerre dei Cloni\nNel cuore della giungla l'Ordine Jedi costruì il Tempio di Eedit sopra una potente vergenza della Forza; vi crebbe Gella Nattai. Durante le Guerre dei Cloni il pianeta, sede di un avamposto repubblicano, fu attaccato da Cad Bane e dai Separatisti, e Savage Opress assaltò il tempio uccidendo il Maestro Halsey e il suo Padawan Knox, i cui corpi furono recuperati dalla Delta Squad. Sotto l'Impero Galattico un governatore corrotto, amante delle cacce sfarzose, impedì agli abitanti di coltivare il proprio cibo e ostacolò le rimesse degli emigrati, spingendo molti Devaroniani verso l'Alleanza Ribelle. Poco dopo la battaglia di Yavin Luke Skywalker, guidato da visioni, raggiunse il tempio attraverso una grotta segreta, vi si allenò e fece amicizia con la giovane Farnay, mantenendo la promessa di tornare dopo Endor. Nel 5 ABY la Nuova Repubblica vi aprì alcuni avamposti, uno dei quali fu attaccato poco prima della battaglia di Jakku dagli Accoliti dell'Oltre guidati dall'ex consigliere imperiale Yupe Tashu, nell'ambito di una serie di attacchi agli avamposti repubblicani in tutta la galassia; durante l'assalto la pantorana Kiza uccise il suo compagno Remi, che cercava di riprenderle la spada laser.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"devaron"
+],
+"file": "views"
+},
+{
+"id": "l09381",
+"it": "Monti Karatokai, Sentiero del Viandante, Punto della Partenza, Avamposto della Nuova Repubblica su Devaron, Tempio di Eedit",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"devaron"
+],
+"file": "views"
+},
+{
+"id": "l09382",
+"it": "Burg, Cikatro Vizago, Duna Hilaris, Farnay, Hector Qoel, Kardue'sai'Malloc, Kivas, Kleeve, Laqasa Trill, Opato, Porst, Torro Sbazzle, Tress Hacnua",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"devaron"
+],
+"file": "views"
+},
+{
+"id": "l09383",
+"it": "Montellian Serat (capitale), Assarda, Plaeree, Tikaroo, Ton-biri",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Città principali"
+],
+"dove": [
+"devaron"
+],
+"file": "views"
+},
+{
+"id": "l09384",
+"it": "Repubblica Galattica, Ordine Jedi, Impero Galattico, Nuova Repubblica",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"devaron"
+],
+"file": "views"
+},
+{
+"id": "l09385",
+"it": "Il sistema Devaron era un sistema stellare del settore Duluur, nelle Colonie, al quadrante M-13 della Griglia Galattica Standard, lungo la Spina Commerciale Corelliana. Comprendeva il pianeta Devaron, mondo natale dei Devaroniani.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"devaron"
+],
+"file": "views"
+},
+{
+"id": "l09386",
+"it": "Bestoon era un pianeta dell'omonimo sistema, nella regione delle Colonie che rientrava anche nell'Interior, alle coordinate J-9 della Griglia Galattica Standard. Era il mondo natale di Ochi, assassino sith della specie Bestoonian legato al culto dei Sith Eternal, spesso chiamato Ochi di Bestoon, che brandiva un pugnale ornato noto come Lama di Ochi di Bestoon. Era al comando della nave Bestoon Legacy, rimasta al suo droide D-O dopo la sua morte in una tana di vexis su Pasaana. Dal pianeta prendevano il nome anche i Droid Crush Pirates of Bestoon, una banda pirata che collaborò con Ochi durante la Guerra Civile Galattica e l'era della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bestoon"
+],
+"file": "views"
+},
+{
+"id": "l09387",
+"it": "Il sistema Bestoon era un sistema stellare delle Colonie, situato nel quadrante J-9 della Griglia Galattica Standard, che ospitava il pianeta Bestoon.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bestoon"
+],
+"file": "views"
+},
+{
+"id": "l09388",
+"it": "Stella del sistema Cato Neimoidia nel settore Quellor (Colonie e Slice), attorno a cui orbitano il pianeta e le sue due lune. Si trova lungo la rotta Quellor Run.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09389",
+"it": "Cato Neimoidia era un pianeta del settore Quellor, nella regione delle Colonie, uno dei più importanti Mondi Borsa colonizzati dai Neimoidiani e capitale di un proprio governo planetario. Avvolto da una nebbia persistente, aveva oceani acidi e tempestosi da cui emergono enormi archi rocciosi, scogliere e canyon coperti di foreste e praterie; sugli archi poggiavano le città-ponte e i palazzi ingioiellati dei baroni della Federazione dei Mercanti, che aveva qui il suo quartier generale; i baroni si sfidavano in sfoggi di lusso. Vi aveva sede un'università frequentata da ingegneri.\n\nLe Guerre dei Cloni\nEntrato nella Repubblica circa 25.000 anni prima di Yavin, nell'Era dell'Alta Repubblica era noto per l'opera. Nel 22 BBY cercò di restare neutrale, e Anakin Skywalker vi salvò Obi-Wan Kenobi in una missione complicata. La Federazione cedette le sue proprietà, incluso il pianeta, al Clan Bancario in cambio di un prestito, pur mantenendone il controllo; Padmé Amidala vi accompagnò Rush Clovis in un negoziato con Lott Dod. Il pianeta passò più volte di mano: Anakin e Ahsoka furono richiamati a Coruscant subito dopo esservi giunti, e Cato Neimoidia ricadde in mano ai Separatisti, rivelando la falsa neutralità della Federazione. La Repubblica attaccò la roccaforte di Nute Gunray, che fuggì; negli ultimi giorni di guerra il Maestro Plo Koon riconquistò il pianeta, ma con l'Ordine 66 i suoi gregari lo abbatterono.\n\nIl regno dell'Impero Galattico\nCon l'Impero il pianeta, con settori in rovina privi di acqua e medicine, divenne un protettorato con guarnigione e la Federazione un fantoccio; gli aiuti furono bloccati per ripicca politica, e non vi fu mai una ribellione aperta; l'agente dell'intelligence repubblicana Matese vi aveva perso un occhio durante la guerra, e l'Impero vi impiegava convogli conveyex 20-T. Mon Mothma si chiese se la stabilità valesse quei sacrifici. Intorno al 10 BBY Dryden Vos vi possedeva un magazzino, e durante la Guerra Civile Galattica Leia Organa incontrò nella sua villa il mercante d'armi Luk Hutsok. Verso il 28 ABY vi si correva la pericolosissima gara annuale The Gauntlet, e nella Guerra Fredda la Resistenza vi salvò Lor San Tekka.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09390",
+"it": "Oceani acidi, canyon, scogliere, praterie, foreste, archi di roccia",
+"n": 2,
+"chiavi": [
+"facts",
+"fisiche"
+],
+"etichette": [
+"Terreno"
+],
+"dove": [
+"cato-neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09391",
+"it": "Città-ponte, Grandi Caveau di Cato Neimoidia, Palazzo di Reya, Università di Cato Neimoidia",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"cato-neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09392",
+"it": "Hallion Nark, Lott Dod, Paw Maccon, Reya, Ruug Quarnom, Sib Canay",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"cato-neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09393",
+"it": "Repubblica Galattica, Federazione dei Mercanti, Clan Bancario InterGalattico, Confederazione dei Sistemi Indipendenti, Impero Galattico",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"cato-neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09394",
+"it": "Il sistema Cato Neimoidia si trovava nel settore Quellor, nella regione delle Colonie, alle coordinate N-11 della Griglia Galattica Standard. Comprendeva il pianeta omonimo e le sue due lune, che orbitavano attorno alla stella Neri. Cato Neimoidia era uno dei tre Mondi Borsa e fu la sede principale della Federazione dei Mercanti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cato-neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09395",
+"it": "Stella del sistema Neimoidia nel settore Quellor (Colonie e Slice), attorno a cui orbitano Neimoidia e la sua unica luna, lungo un'importante rotta iperspaziale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09396",
+"it": "Neimoidia, detta anche Pure Neimoidia, era un pianeta terrestre del sistema omonimo, nel cuore delle Colonie, nel quadrante M-10, lungo la Rotta Commerciale Trellen che lo collegava a Kattada, Balmorra e Commenor. Aveva un diametro di 10.830 chilometri, un giorno di ventinove ore standard, un anno di 221 giorni locali attorno alla stella Nen e almeno una luna. Con un'atmosfera dalla gravità elevata e un clima umido, nebbioso e grigio, ospitava circa quattrocento milioni di abitanti; il territorio comprendeva giungle calde con alberi-fungo, frutteti di manax e coleotteri raccoglitori, oltre a deserti, pianure e foreste pluviali.\n\nLa colonizzazione di Neimoidia\nAlmeno venticinquemila anni prima della Battaglia di Yavin esploratori Duros partiti da Duro scoprirono e colonizzarono il pianeta, che divenne un'entità alleata ma distinta dal loro mondo e nel 22.000 BBY entrò nella Repubblica Galattica come mondo indipendente. Mentre i Duros si dedicavano all'esplorazione, i coloni puntarono al profitto, e nel corso di diecimila anni clima e gravità li trasformarono nella specie distinta dei Neimoidiani.\n\nLa nascita dei Mondi Borsa\nDecisi a espandersi, i Neimoidiani fondarono i ricchi Mondi Borsa di Cato Neimoidia, Deko Neimoidia e Koru Neimoidia, e su Cato Neimoidia costruirono città-ponte. Oscurata dai Mondi Borsa, Neimoidia prese a chiamarsi Pure Neimoidia e sviluppò allevamenti di larve e fattorie nelle giungle; molti abitanti emigrarono, restando solo lavoratori, il governo e la casata del Monarca Commerciale, sovrano del pianeta e dei Mondi Borsa, mentre i cargo continuavano a decollare ogni ora dalla capitale Koto-Si.\n\nNeimoidiani e Duros\nNeimoidia fu tra i fondatori della Federazione dei Mercanti nel 350 BBY; dopo l'invasione di Naboo del 32 BBY la Federazione si ritirò dal pianeta a favore dei Mondi Borsa. Alla fine delle Guerre dei Cloni la Repubblica lo attaccò e devastò gli allevamenti di larve, mettendo a rischio le attività neimoidiane. Fra i Neimoidiani nativi del pianeta vi furono Nute Gunray, Rune Haako e Lott Dod della Federazione dei Mercanti e, fra i Separatisti, il generale Lok Durd e il capitano Mar Tuuk. Vi vivevano anche i coleotteri raccoglitori, addomesticati per coltivare i funghi che arricchirono i Neimoidiani, le larve parassite della zecca neimoidiana, le mistfly, i neekoflight e gli uccelli pylat.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09397",
+"it": "Scarabeo mietitore, mosca della nebbia, neekoflight, larva di zecca neimoidiana, uccello pylat",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Fauna"
+],
+"dove": [
+"neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09398",
+"it": "La luna di Neimoidia era l'unico satellite noto del pianeta Neimoidia, mondo natale dei Neimoidiani, nel sistema omonimo del settore Quellor, nelle Colonie. Del suo nome e del suo aspetto non si sa nulla.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luna-di-neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09399",
+"it": "Il sistema Neimoidia era un sistema stellare delle Colonie e della Slice, nel settore Quellor, quadrante M-10. Comprendeva il pianeta Neimoidia, mondo natale dei Neimoidiani, e la sua unica luna, in orbita attorno alla stella Nen, ed era attraversato dall’iperrotta Fedalle–Kuat.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"neimoidia"
+],
+"file": "views"
+},
+{
+"id": "l09400",
+"it": "Ghorman era un pianeta terrestre del sistema omonimo, nel settore Sern, in una zona dove si sovrapponevano l'Interior e le Colonie, al quadrante L-13 della Griglia Galattica Standard. Lungo la Rotta Commerciale Rimma si trovava fra Giju e Thyferra. Era diviso in nove province e, oltre alla capitale Palmo, contava almeno altre otto città; nel sottosuolo custodiva grandi giacimenti profondi di kalkite foliata.\n\nNel millennio precedente la fine della Repubblica Galattica vi nacque un'industria tessile basata sulla raccolta delle tele dei ragni nativi, i ghorlectipodi. Seta e twill di Ghorman, diffusi in tutta la galassia, divennero sinonimo di lusso e qualità, e per i giovani stilisti visitare il pianeta era un rito di passaggio. L'economia dipendeva quasi solo da questo prodotto, lavorato da un'efficiente rete di trasporto e trasformazione, e da un po' di turismo nella capitale; quasi tutto ciò che serviva alla sopravvivenza veniva importato, cosa che rendeva il pianeta vulnerabile alle dispute commerciali. Gli abitanti, i Ghor, erano fieri della propria lingua e della propria cultura.\n\nScontri con il nuovo ordine\nDurante le Guerre dei Cloni il settore Sern era rappresentato nel Senato dal senatore Fang Zar, che verso la fine del conflitto firmò la Petizione dei 2000 per chiedere al cancelliere Palpatine di rinunciare ai poteri d'emergenza. Il giorno dopo la nascita dell'Impero Galattico Zar fu arrestato con altri sessantadue firmatari, accusati di complicità con una presunta insurrezione jedi. Ghorman e altri mondi del settore, come Albrae-Don, erano considerati ribelli. Nel 19 BBY, durante una manifestazione pacifica nella piazza di Palmo, il moff Wilhuff Tarkin volle far atterrare lì il suo incrociatore; la folla non si disperse, anzi crebbe per sfida, e Tarkin atterrò comunque, uccidendo cinquecento persone. Il Massacro di Tarkin suscitò un tale sdegno che il moff fu trasferito alle campagne di pacificazione dei Western Reaches; nella piazza fu eretto il Monumento ai Caduti, e lo statuto imperiale di Ghorman promise che nessuna ombra sarebbe mai stata proiettata su di esso.\n\nUn'occupazione crescente\nSotto l'Impero l'occupazione e l'oppressione crebbero. Nelle assemblee clandestine i cittadini esprimevano il proprio malcontento, e nacque la cellula ribelle del Fronte di Ghorman, guidata in segreto dall'imprenditore e funzionario di Palmo Carro Rylanz, che strinse un legame con la rete di Luthen Rael; la sua assistente Kleya Marki fornì alla cellula una radio speciale per collegarsi alla rete. Nel 5 BBY la politica imperiale verso Ghorman fu oggetto dei Dibattiti su Ghorman nel Senato imperiale, dove il pianeta era rappresentato dal senatore Dasi Oran. Quell'anno il Ministero dell'Illuminazione avviò una campagna di propaganda per screditare i Ghorman e organizzò l'uccisione di un ispettore navale, attribuita ai rivoluzionari locali; per rappresaglia funzionari come Ars Dangor e Sly Moore bloccarono le rotte commerciali del pianeta, tagliando quasi tutti i rifornimenti. Mon Mothma, che detestava quella decisione, sostenne la proposta del senatore Dhow di una commissione d'inchiesta e riuscì poi a raccogliere i voti per revocare il breve embargo, mentre dopo il colpo di Aldhani veniva approvata la Public Order Resentencing Directive, che inaspriva le pene per ogni reato contro l'Impero.\n\nPiani di pacificazione\nEntro il 4 BBY gli scienziati legati al direttore Orson Krennic scoprirono che sotto la superficie abbondava la kalkite, necessaria per rivestire le lenti dei reattori del suo progetto energetico; per estrarla serviva uno scavo a sventramento che metteva a rischio il nucleo del pianeta. Krennic riunì i vertici di vari rami imperiali sul Maltheen Divide, il giorno prima dell'inizio dei lavori per una nuova armeria al centro di Palmo, che avrebbe violato lo statuto perché troppo vicina al Monumento ai Caduti. L'ammiraglio Daysar propose di provocare epidemie o disastri naturali per costringere la popolazione ad andarsene, mentre la supervisora dell'Ufficio di Sicurezza Imperiale Dedra Meero suggerì di spingere gli insorti locali a compiere un passo falso, così da giustificare la repressione; il controllo del pianeta fu affidato a lei.\n\nL'attenzione dei ribelli\nNell'anno seguente l'armeria avanzò, le regole imperiali soffocarono il commercio e la propaganda contro i Ghorman si intensificò; davanti al Monumento ai Caduti si protestava ogni giorno. Per infiltrare il Fronte di Ghorman fu scelto Syril Karn, funzionario dell'Ufficio Imperiale degli Standard e compagno di Meero, trasferito a Palmo come capo divisione col pretesto di contare i ghorlectipodi. I ribelli lo spiarono, lo avvicinarono durante un'assemblea cittadina e, convinti dalle sue critiche all'Impero, ottennero da lui i manifesti di carico dei convogli che attraversavano Palmo. Nel frattempo Luthen Rael, avvertito dal suo informatore Lonni Jung dell'interesse di Meero per Ghorman, mandò sul pianeta Cassian Andor, sotto le false vesti dello stilista Varian Skye, a valutare la cellula. Con l'aiuto di Cinta Kaz e Vel Sartha, inviate dalla rete come consigliere, il Fronte assaltò un convoglio militare e rubò casse di blaster, mentre l'Ufficio di Sicurezza Imperiale, informato da Karn, lasciava fare per incoraggiare l'insurrezione.\n\nLa scintilla della ribellione\nNel 2 BBY l'Impero cominciò a calare piattaforme e droidi minerari in località come Leequa e Jel-Novi. Poco dopo gli abitanti di Palmo si riunirono nella piazza principale per una manifestazione pacifica, cantando l'inno planetario; le truppe imperiali li avevano però chiusi in trappola con sbarramenti, e l'uccisione inscenata di un soldato servì da pretesto per aprire il fuoco. Il capitano Kaido scatenò poi almeno sei droidi KX all'inseguimento dei superstiti per le strade: alla fine le vittime furono migliaia, e il Massacro di Ghorman divenne il simbolo della tirannia imperiale.\n\nLa galassia osserva\nDopo la strage Mon Mothma accusò apertamente in Senato Palpatine di averla ordinata, lasciò l'aula e si diede alla latitanza; poco dopo fondò l'Alleanza Ribelle, riunendo molte cellule. La giornalista Corwi Selgrothe lasciò l'HoloNet News per unirsi ai ribelli, mentre il ministro dell'informazione Pollux Hax dichiarò che solo accettando la legge imperiale i cittadini potevano proteggersi dal disordine. La Dichiarazione di Ribellione di Mothma circolò anche su Ghorman. Lo sventramento minerario mise a dura prova il nucleo del pianeta, che ne uscì praticamente distrutto.\n\nAbitanti\nIntorno al 3 ABY l'agente dell'Ufficio di Sicurezza Imperiale Andressa Divo osservò che le stragi di civili su mondi popolati come Ghorman e Garel avevano spinto l'Alleanza a cercare basi su pianeti disabitati. In seguito fu eretto il Memoriale agli Scomparsi di Ghorman, e nel 35 ABY lo storico Beaumont Kin, che aveva consultato il fascicolo imperiale sulle «attività di rappresaglia», scrisse che la strage aveva insegnato a chi simpatizzava per i ribelli che con l'Impero non c'era compromesso politico possibile. Fra i Ghorman che si unirono alla ribellione vi furono Magva Yarro, sopravvissuta al massacro e poi entrata nei Partisans, e Fennro Drogan, già membro del Fronte di Ghorman e poi nella Bitter Pill Company dell'Alleanza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ghorman"
+],
+"file": "views"
+},
+{
+"id": "l09401",
+"it": "Valle di Beldoni, Corei, Grandi Valli di Ghorman, Jel-Novi, Kescrat, Leequa, Navishare, Deposito Sud",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"ghorman"
+],
+"file": "views"
+},
+{
+"id": "l09402",
+"it": "Capso, Carro Rylanz, Dasi Oran, Dilan, Dreena, Enza Rylanz, Fennro Drogan, Lezine, Magva Yarro, Moree, Samm, Thela",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"ghorman"
+],
+"file": "views"
+},
+{
+"id": "l09403",
+"it": "Il sistema Ghorman era un sistema stellare del settore Sern, lungo la Rotta Commerciale Rimma fra Giju e Thyferra, e conteneva il pianeta omonimo, in orbita attorno al sole di Ghorman. Nel 2 BBY vi giunse una flotta mineraria imperiale legata al progetto della Morte Nera, che cominciò a calare piattaforme e droidi minerari sul pianeta per estrarne la kalkite. Quando gli abitanti della capitale lo scoprirono, molti protestarono nella piazza principale e furono massacrati dalle forze imperiali: fu il Massacro di Ghorman.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ghorman"
+],
+"file": "views"
+},
+{
+"id": "l09404",
+"it": "Bardotta era un pianeta remoto del settore Shasos, nelle Colonie, situato lungo la Rotta di Giju. Catene montuose, mari caldi e foreste rigogliose ne disegnavano i paesaggi, ma la fauna era scarsa; il clima era freddo per la distanza dal sole e la gravità leggermente inferiore alla media. Patria dei Bardottan, era celebre per l'arte e la musica e per i mercati colmi di tessuti e arazzi in seta bardottana. Le leggi erano poche, ma chi le violava veniva subito esiliato; l'unico crimine organizzato era il contrabbando di antichità, considerato il tradimento supremo e punito con un marchio sul volto e il bando.\n\nL'Alta Repubblica e le Guerre dei Cloni\nLa civiltà nacque verso il 6000 BBY con i Frangawl, società guerriera che attingeva al lato oscuro e scolpiva templi nella roccia. Dopo quattro millenni di guerre, intorno al 2000 BBY si impose l'Ordine Dagoyan, dedito alla meditazione e allo studio della Forza, che mise al bando il Culto Frangawl e trasformò i suoi templi in luoghi di contemplazione. Il pianeta divenne una monarchia teocratica neutrale; i rapporti con i Jedi si incrinarono quando questi presero bambini bardottan da addestrare, poi restituiti. Nel 382 BBY il Maestro Jedi Porter Engle partecipò a un assedio di cinque giorni che gli valse il soprannome di «Lama di Bardotta», e lo stesso anno vi fece tappa Axel Greylark, figlio della Cancelliera Suprema Kyong Greylark.\n\nNel 19 BBY la regina Julia chiese l'aiuto di Jar Jar Binks per la scomparsa di alcuni suoi consiglieri spirituali; con lui giunse il Maestro Jedi Mace Windu. La regina fu rapita da cultisti Frangawl nelle grotte sotto il palazzo reale, pronti a sacrificarla per cederne la forza vitale a Madre Talzin tramite la Sfera Bardottana, ma i Jedi la salvarono e i rapporti tra i due Ordini si ricomposero. Caduti i Jedi, i Dagoyan riconobbero l'Impero Galattico per sottrarsi alla sua attenzione, e nel 9 ABY Bardotta rientrò nei confini della Nuova Repubblica. Riservati e contemplativi, i Bardottan vivevano in monasteri e templi montani; tutti ricevevano un'educazione dagoyana e la meditazione accompagnava la loro vita, anche se aderire all'Ordine non era obbligatorio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bardotta"
+],
+"file": "views"
+},
+{
+"id": "l09405",
+"it": "Palazzo reale bardottano, Tempio Frangawl, Monastero Dagoyan di Halsoun",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"bardotta"
+],
+"file": "views"
+},
+{
+"id": "l09406",
+"it": "Culto Frangawl, Ordine Dagoyan, Impero Galattico, Nuova Repubblica",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"bardotta"
+],
+"file": "views"
+},
+{
+"id": "l09407",
+"it": "Moudotta era una luna del pianeta Bardotta, mondo natale dei Bardottan, nel sistema omonimo del settore Shasos, nelle Colonie.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moudotta"
+],
+"file": "views"
+},
+{
+"id": "l09408",
+"it": "Il sistema Bardotta, chiamato anche sistema Bardottan, era un sistema stellare situato nel settore Shasos delle Colonie. Vi si trovava il pianeta Bardotta, mondo natale della specie dei Bardottan.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bardotta"
+],
+"file": "views"
+},
+{
+"id": "l09409",
+"it": "Uviuy Exen era un mondo del sistema omonimo, nel settore Shwuy, tra le Colonie e l'Interior, nel quadrante L-9 della Griglia Galattica Standard. La super-iperrotta Via Hydiana lo collegava al sistema Brentaal nei Mondi del Nucleo e al sistema Champala nell'Orlo Interno, mentre la Shwuy Exchange lo univa al sistema Palanhi.\n\nNel 9 ABY rientrava nei confini della Nuova Repubblica; nello stesso periodo, mentre l'astronoma Kh'ymm consultava sulla Observatory Moon il suo archivio di mondi alla ricerca del perduto pianeta At Attin, il suo nome comparve sullo schermo tra molti altri. Nel 34 ABY alcuni schermi a bordo della Star Cruiser Halcyon della Chandrila Star Line mostravano una mappa parziale della galassia che indicava la posizione del sistema.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"uviuy-exen"
+],
+"file": "views"
+},
+{
+"id": "l09410",
+"it": "Il sistema Uviuy Exen era un sistema stellare del settore Shwuy, nelle Colonie, nel quadrante L-9 della Griglia Galattica Standard, e comprendeva il pianeta Uviuy Exen. Si trovava sulla Via Hydiana, che lo collegava a Brentaal e Champala, mentre lo Shwuy Exchange lo univa al sistema Palanhi. Nel 9 ABY rientrava nei confini della Nuova Repubblica, e nel 34 ABY la sua posizione compariva su una mappa galattica mostrata dagli schermi dello Star Cruiser Halcyon della Chandrila Star Line.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"uviuy-exen"
+],
+"file": "views"
+},
+{
+"id": "l09411",
+"it": "Fondor era un pianeta delle Colonie, nel quadrante L-13 della Griglia Galattica Standard, con una superficie viola solcata da linee e cerchi luminosi interconnessi e almeno una luna.\n\nLe Guerre dei Cloni\nNegli ultimi anni della Repubblica Galattica riceveva, via Malastare, la lommite esportata da Eriadu. Durante la Crisi Separatista il Conte Dooku cercò di convincere il governatore Tarkin che Fondor si sarebbe unito alla Confederazione, ma Tarkin sospettò che sarebbe stato conquistato con la forza e rimase fedele alla Repubblica.\n\nL'era imperiale\nCon l'Impero Galattico Fondor divenne un grande polo manifatturiero, con decine di cantieri orbitali, i Cantieri navali di Fondor, paragonabili a quelli di Scarif e Kuat. Popolato da cittadini, scienziati e ufficiali leali all'Impero, ospitava ricerche su tecnologie segrete, tra cui le prime fasi dei dispositivi per la distruzione del clima. Nel 14 BBY vi era di stanza lo Star Destroyer Sovereign. Vi era nato Luthen Rael, capo della rete ribelle Axis.\n\nLa Guerra Civile Galattica\nDopo la battaglia di Endor Iden Versio della Inferno Squad ricevette in un cantiere sopra il pianeta gli ordini per l'Operazione Cinder; una volta caricati i dispositivi sulla Dauntless, i cantieri furono attaccati dall'Alleanza Ribelle, e poco prima della battaglia di Jakku un secondo scontro con la Nuova Repubblica si concluse con la sconfitta imperiale. Molto più tardi Fondor rifiutò aiuto alla Resistenza; quando il Primo Ordine vi giunse in cerca di tracce dei ribelli, il Leader Supremo Kylo Ren ordinò comunque il sequestro dei cantieri con l'accusa di tradimento e uccise un funzionario che protestava.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fondor"
+],
+"file": "views"
+},
+{
+"id": "l09412",
+"it": "I Cantieri navali di Fondor orbitavano attorno al pianeta Fondor: il complesso comprendeva almeno diciannove grandi bacini imperiali a forma di ruota, con numerosi hangar e diversi attracchi per Star Destroyer classe Imperial. Prima della battaglia di Scarif agenti ribelli sorvegliavano i cantieri riferendo al generale Airen Cracken. Durante la Guerra Civile Galattica forze ribelli guidate dal maggiore Shin attaccarono i cantieri per distruggere uno Star Destroyer classe Imperial II in riparazione, difeso dalla colonnella Brenna e dai suoi caccia.\n\nStoria\nDopo la battaglia di Endor l'Inferno Squad fu inviata a uno dei cantieri per sorvegliare i disgregatori climatici destinati all'Operazione Cenere, su ordine dell'ammiraglio Garrick Versio e di un droide sentinella del defunto imperatore; un attacco dell'Alleanza per impadronirsi dello Star Destroyer Dauntless, che trasportava i dispositivi, fu respinto. Prima della battaglia di Jakku la Nuova Repubblica attaccò i cantieri e ne prese il controllo. Dopo la battaglia di Crait il Primo Ordine inviò almeno tredici Star Destroyer classe Resurgent per voci di attività della Resistenza: il Leader Supremo Kylo Ren dichiarò tradimento ogni contatto con essa e pose i cantieri sotto il controllo del Primo Ordine, giustiziando un membro del personale che ricordava come Fondor fosse sempre stato indipendente, status rispettato persino dall'Impero.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cantieri-di-fondor"
+],
+"file": "views"
+}
+]

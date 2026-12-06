@@ -6,8 +6,12 @@
 <title>At Attin · HOLOMAP, mappa della galassia di Star Wars</title>
 <meta name="description" content="Il sistema At Attin era un sistema stellare del settore Quelii, nell&#x27;Orlo Esterno, nel quadrante N-6 della Griglia Galattica Standard. Comprendeva il pianeta…">
 <link rel="canonical" href="https://cambusadelfalcon.it/holomap/at-attin/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/at-attin/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/at-attin/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/at-attin/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="it_IT">
 <meta property="og:title" content="At Attin · HOLOMAP">
 <meta property="og:description" content="Il sistema At Attin era un sistema stellare del settore Quelii, nell&#x27;Orlo Esterno, nel quadrante N-6 della Griglia Galattica Standard. Comprendeva il pianeta…">
 <meta property="og:url" content="https://cambusadelfalcon.it/holomap/at-attin/">
@@ -19,16 +23,16 @@
 </head>
 <body>
 <div class="carica">Accensione del proiettore…</div>
-<article class="porta"><h1>At Attin</h1><p>At Attin si trova nell&#x27;Orlo Esterno, nel settore Quelii, nel quadrante N-6 della Griglia Galattica Standard.</p><p>Il sistema At Attin era un sistema stellare del settore Quelii, nell&#x27;Orlo Esterno, nel quadrante N-6 della Griglia Galattica Standard. Comprendeva il pianeta At Attin, nascosto per secoli sotto una barriera dall&#x27;Antica Repubblica.</p><p><a href="../#at-attin">Apri At Attin nella mappa di HOLOMAP</a></p></article>
+<article class="porta"><h1>At Attin</h1><p>At Attin si trova nell&#x27;Orlo Esterno, nel settore Quelii, nel quadrante N-6 della Griglia Galattica Standard.</p><p>Il sistema At Attin era un sistema stellare del settore Quelii, nell&#x27;Orlo Esterno, nel quadrante N-6 della Griglia Galattica Standard. Comprendeva il pianeta At Attin, nascosto sotto una barriera dall&#x27;Antica Repubblica.</p><p><a href="../#at-attin">Apri At Attin nella mappa di HOLOMAP</a></p></article>
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
-     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();

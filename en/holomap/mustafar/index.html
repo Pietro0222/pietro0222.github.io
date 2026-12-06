@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-sistema="mustafar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mustafar · HOLOMAP, Star Wars galaxy map</title>
+<meta name="description" content="The Mustafar system was a star system in the Atravis sector that contained the volcanic planet Mustafar, the gas giant Jestefad and its oceanic moon Nur, and…">
+<link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/mustafar/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/mustafar/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/mustafar/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/mustafar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Mustafar · HOLOMAP">
+<meta property="og:description" content="The Mustafar system was a star system in the Atravis sector that contained the volcanic planet Mustafar, the gas giant Jestefad and its oceanic moon Nur, and…">
+<meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/mustafar/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-mustafar-jestefad-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Powering up the holoprojector…</div>
+<article class="porta"><h1>Mustafar</h1><p>Mustafar is located in the Outer Rim, in the Atravis sector, in grid square L-19 of the Standard Galactic Grid.</p><p>The Mustafar system was a star system in the Atravis sector that contained the volcanic planet Mustafar, the gas giant Jestefad and its oceanic moon Nur, and another gas giant, Lefrani, all of which orbited the star Priate. It was called “Vader&#x27;s system.”</p><p>History</p><p>During the Clone Wars the system was affiliated with the Confederacy of Independent Systems. Mustafar was the final refuge of the Executive Separatist Council, sent there by General Grievous and butchered by the newly anointed Sith apprentice Darth Vader, whom its members had been tricked into trusting by his Master and their supposed ally, Darth Sidious. Immediately afterward Vader and his former mentor, Jedi Master Obi-Wan Kenobi, fought the Duel on Mustafar, which left Vader horribly injured and forced to live within a cybernetic suit.</p><p>During the Imperial era Vader requested control over Mustafar and built Fortress Vader on the Gahenn Plains; the entire system fell under his personal control. To keep a close eye on his agents he chose nearby Nur as the base of operations for the Inquisitorius, the group of Jedi hunters under his command. Vader&#x27;s control over the system was known to the Hidden Path, an underground network dedicated to helping Force-sensitives. During the war against the Sith the Knights of Ren broke into Fortress Vader, which proved to Sidious that he faced a determined enemy, which turned out to be Crimson Dawn.</p><p>After Vader&#x27;s death and redemption back into Anakin Skywalker at the Battle of Endor, the fortress was abandoned; his former servant Vaneé, however, remained trapped inside, and once released he conducted a failed ritual to resurrect Vader. Anakin&#x27;s spirit then ventured to Mustafar and his former castle to guide Vaneé&#x27;s captives out of the building.</p><p><a href="../#mustafar">Open Mustafar in the HOLOMAP galaxy map</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

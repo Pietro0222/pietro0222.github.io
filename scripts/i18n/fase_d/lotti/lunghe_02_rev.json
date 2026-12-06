@@ -1,0 +1,224 @@
+[
+ {
+  "id": "l00651",
+  "en_proposta": "During an auction held by Doctor Aphra aboard the Sorca Retreat, the entity Rur took control of a droid and a fight broke out. In the end Vader took the Rur crystal for himself.",
+  "motivo": "Source wording: “Darth Vader takes the Rur crystal” (Skirmish aboard the Sorca Retreat)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00652",
+  "en_proposta": "In the Recluse's Nebula the rebel fleet suffered losses in a clash that General Baccam Grafis reported to Mon Mothma in detail, item by item.",
+  "motivo": "Unnatural English (“a clash of which … made a report”)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00668",
+  "en_proposta": "In 14 BBY Tarkin and Vader intercepted the stolen Carrion Spike while it was refueling above Phindar. Yellow Squadron attacked the corvette, but Berch Teller's cell managed to escape.",
+  "motivo": "British spelling; must be American (refueling)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00669",
+  "en_proposta": "The rebels were driven back and realized they had been betrayed by Rancit, who was then executed by Vader.",
+  "motivo": "British spelling; must be American (realized)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00670",
+  "en_proposta": "Toward the end of Berch Teller's campaign, in 14 BBY, the rebels attacked an Imperial facility in the Nouane system. Vice Admiral Rancit had fortified it: despite the Carrion Spike's cloaking device, the rebels had to withdraw.",
+  "motivo": "American usage: toward",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00684",
+  "en_proposta": "A year after the Clone Wars the farmers of the agricultural moon Raada, secretly led by Ahsoka Tano, rebelled against the Empire, which was imposing crops that destroyed the soil. An unauthorized attack brought matters to a head; in the end the entire population was evacuated and Ahsoka joined the rebellion as the agent Fulcrum.",
+  "motivo": "British spelling; must be American (unauthorized)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00707",
+  "en_proposta": "In 9 BBY, on the mining world of Mapuzo, the Inquisitors caught up with Obi-Wan Kenobi and Leia Organa. Kenobi was burned but escaped; the Third Sister captured Leia.",
+  "motivo": "Unnatural passive (“were caught up with by”)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00717",
+  "en_proposta": "After the escape from the Chimaera, the Empire found the Grysk Hegemony colonizing the moons of Mokivj. Vader led the 1st Legion into the old droid factory and Thrawn led the fleet: eight Force-sensitive Chiss girls were rescued.",
+  "motivo": "British spelling; must be American (colonizing)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00725",
+  "en_proposta": "In 9 BBY the Bedlam Raiders assaulted the Imperials at the Mountain Observatory on Koboh. Cal Kestis and the Mantis crew confronted their leader there, the fallen Jedi Dagan Gera, and killed him, recovering the Abyss compass.",
+  "motivo": "«Osservatorio sulla montagna di Koboh» = the Mountain Observatory on Koboh (source: “a battle occurred at the Mountain Observatory on the planet Koboh”); “on the mountain” is awkward",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00735",
+  "en_proposta": "In 3 ABY, on Calior, Ankala Sahm's Revengers attacked the forces of Cygnus Anton, a Crimson Dawn auditor who wanted to seize the water facilities. Anton was killed and Vader recruited the Revengers.",
+  "motivo": "Unnatural word order (“attacked on Calior the forces”)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00750",
+  "en_proposta": "Victory for the defenders: the pirates withdrew after Kazuda Xiono had jammed their communications, but his contribution went unrecognized.",
+  "motivo": "British spelling; must be American (unrecognized)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00753",
+  "en_proposta": "In a new assault on the Colossus, Kragan Gorr made use of the spy Synara San, who warned him that the Aces were away and the turrets' targeting was out of action. The pirates did a great deal of damage before Yeager and Kaz reactivated the defenses and forced them to retreat.",
+  "motivo": "British spelling; must be American (defenses)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00757",
+  "en_proposta": "After the failed attempt on Castilon to recover Tam Ryvora, who had become disillusioned with the First Order, Yeager and Kaz were pursued by Agent Tierny and the Thunderer as far as Barabesh. Captured, they managed to escape with Tam and CB-23; Tierny was later executed by Kylo Ren for her failure.",
+  "motivo": "Italian word order kept; “…, disillusioned with the First Order, on Castilon,” reads badly",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00765",
+  "en_proposta": "Around 18 ABY, a few months after joining the Spice Runners of Kijimi, Poe Dameron found himself caught up in a clash near Ankot Station during one of the gang's missions.",
+  "motivo": "Official name is “Ankot Station” (Wookieepedia article title, capital S)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00780",
+  "en_proposta": "Fett gotra victory: the Pykes decided to leave Tatooine and their leaders were eliminated by Fennec Shand.",
+  "motivo": "«gotra» is not a typo: Wookieepedia's infobox result for the Battle of Mos Espa is “Fett gotra victory” (the Fett gotra is the official name of Boba Fett's organization). Use the official term and the fixed outcome pattern “X victory”",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00785",
+  "en_proposta": "Between 7 and 9 ABY the New Republic tried to make Corvus one of its members and to convince Morgan Elsbeth to give up power. Elsbeth had Ambassador Nadura and all the Republic forces killed and ordered the planet's forests to be cut down.",
+  "motivo": "Unnatural English (“bring Corvus in among its members”)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00809",
+  "en_proposta": "Poe Dameron located the Yissira Zyde and escaped the enemy fleet; his unauthorized mission led him to join the Resistance.",
+  "motivo": "British spelling; must be American (unauthorized)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00810",
+  "en_proposta": "In 31 ABY Poe Dameron, on an unauthorized mission to find the hijacked freighter Yissira Zyde, sparked a clash near OR-Kappa-2722. It led to his meeting with Leia Organa, who brought him and Rapier Squadron into the Resistance.",
+  "motivo": "British spelling; must be American (unauthorized)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00817",
+  "en_proposta": "After the destruction of the Hosnian system, in 34 ABY, a battle broke out at Kestro City, capital of Vardos. There Iden Versio discovered Del Meeko's fate and, with her daughter Zay and Shriv, boarded the Retribution; Jinata Security was destroyed.",
+  "motivo": "Ambiguity: “Shriv and her daughter Zay” suggests Zay is Shriv's daughter; she is Iden's",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00830",
+  "en_proposta": "In 9 ABY a village on Sorgan hired Din Djarin and Cara Dune against the Klatooinian raiders who were plundering it. The two trained the villagers and prepared the defenses and traps; the raiders and their AT-ST were defeated.",
+  "motivo": "British spelling; must be American (defenses)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00842",
+  "en_proposta": "Thanks to a system for tracking ships through hyperspace, the First Order caught up with and harried the Resistance fleet in the Oetchi system. Almost all of the Resistance leadership died; Holdo's suicide maneuver, however, destroyed the Supremacy, and the survivors fled toward Crait.",
+  "motivo": "British spelling; must be American (maneuver; toward)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00846",
+  "en_proposta": "When the First Order declared that Ikkrukk was under its control, Black Squadron, with Poe Dameron back after Crait, defended Grail City. The city was saved, although some of its cultural centers were destroyed by First Order sympathizers.",
+  "motivo": "British spelling; must be American (centers, sympathizers)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00851",
+  "en_proposta": "The decisive battle of the war: the Resistance and the Citizens' Fleet destroyed the Final Order's fleet of Star Destroyers on the hidden planet Exegol. Rey defeated Palpatine for good, the Knights of Ren fell and the victory sparked an uprising across the galaxy.",
+  "motivo": "Unnatural English (“set the galaxy rising up”)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l00852",
+  "en_proposta": "The Resistance escaped the stormtroopers and, although it did not secure an immediate alliance, received from the Oruans a promise of help when it was needed.",
+  "motivo": "Official species name is Oruan, plural Oruans (Battle for Horizon Base: “Recruit the Oruans”); «Oruani» is the Italian plural",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00853",
+  "en_proposta": "Between 34 and 35 ABY the Resistance fought near Horizon Base to win the Oruans over to its side.",
+  "motivo": "Official species name is Oruan, plural Oruans (Battle for Horizon Base); «Oruani» is the Italian plural",
+  "gravita": "errore"
+ },
+ {
+  "id": "l00909",
+  "en_proposta": "The Yan Korelda system was a star system in the Prefsbelt sector, in the Outer Rim, that contained the terrestrial celestial body of the same name. On Yan Korelda Rae Sloane, while still a recruit of the Galactic Empire, escaped a band of rebels after refueling her speeder bike.",
+  "motivo": "British spelling; must be American (refueling)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01005",
+  "en_proposta": "The Rapacc system was a star system in the Unknown Regions that contained the terrestrial planet Rapacc, homeworld of the Paccosh and seat of the Paccian Governance, with its capital at Boropacc, around which numerous space stations orbited. It was a so-called “box system”: strong electromagnetic fluxes made it even more treacherous than the rest of the Chaos for ships entering or leaving hyperspace, and a cataclysm that had occurred millennia before the Chiss first visited had strewn it with meteors, making navigation within it dangerous.\n\nDuring the Nikardun conquests General Yiv of the Nikardun Destiny placed Rapacc under blockade because the planet had taken in the refugees of a people fleeing a catastrophic civil war. That conflict had been orchestrated by the Agbui Haplif, who convinced the Nikardun that the refugees wanted to raise an army against Yiv the Benevolent.",
+  "motivo": "Source wording (Rapacc system: “unusually strong electromagnetic fluxes”)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01011",
+  "en_proposta": "The Zenn-La system, in the Venzeiia sector of the Expansion Region and the Slice, contained the location Zenn-La, homeworld of Jlibbous, a chef already famous in 146 BBY. In 34 ABY the Artiodac chef Strono Tuggs mentioned Zenn-La in his first cookbook, alongside a recipe for fried zuchii.",
+  "motivo": "“the Slice” lowercase article as elsewhere (shared decision «nella Slice» → in the Slice); source: “Zenn-La was a location in the Zenn-La system” — “the location of Zenn-La” changes the meaning",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01045",
+  "en_proposta": "The Oanne system was a star system in the Bon'nyuw-Luq sector, in the Outer Rim, whose only inhabited planet was Oanne, a forest-covered world and homeworld of the Elia-An, who spoke the An-An language. The Elia-An had a symbiotic gestation with the planet's nativity trees, on whose roots grew a fungus usable as an efficient electroconductor.\n\nDuring the High Republic era the Galactic Republic concluded a trade agreement with the Elia-An for the fungus and welcomed them into the Republic, in exchange for its scientists being able to study their bond with the trees, so as to allow them to travel off-world. When the Nihil Occlusion Zone expanded to the point of bringing its barrier, the Stormwall, near Oanne, an evacuation team of the Republic Defense Coalition and the Jedi Knights Burryaga Agaburry and Bell Zettifar set out on a mission to rescue the Elia-An should the border push further.",
+  "motivo": "Shared decision: “the High Republic era” (source: “During the High Republic Era”)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01066",
+  "en_proposta": "The Thelj system was a star system in the Airam sector, in the Outer Rim, that contained the planet Thelj, located four sectors away from Dalna. It was a frozen world, with emerald-green expanses of frozen water, beneath which lived the Theljan whales; life on the surface was possible only in artificial temperate zones, where stood the only city, Bhatiqu, and the Graf family compound. It was inhabited by a mixed population of humans and Duros.\n\nHistory\nAbout three hundred years before 382 BBY Thelj was colonized by the Galactic Republic, but shortly afterwards its sun went out and collapsed: the planet froze and many colonists died, until Republic scientists harnessed the heat of the core to create hot-air vents. Around 382 BBY Yana Ro, Kor Plouth and Treze of the Children of the Path attempted to break into the Graf compound to seize the Jedi Tears, but the mission failed; in 230 BBY the planet was attacked by Nihil pirates.",
+  "motivo": "«Figli del Sentiero» = “Children of the Path”, an official Wookieepedia name of the group (redirect to Children of the Open Hand) and the exact wording of the source article Thelj (“Children of the Path members Yana Ro, Kor Plouth, and Treze”). “Children of the Open Hand” is not wrong (article title) but departs from both the Italian and the source",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01105",
+  "en_proposta": "The Mirial system was a star system in the Illisurevimurasi sector, in the Outer Rim, linked to Listehol by the Listehol Run hyperspace route. It comprised at least two planets, including Mirial, the homeworld of the near-human Mirialan species.\n\nHistory\nMirial was a cold, arid desert planet with a pink and green landscape. The Mirialans closely resembled humans, but had green or purple skin. It was a tradition for Mirialan Jedi to choose apprentices of their own species, as Luminara Unduli did with Barriss Offee, both natives of the planet; others, such as Vernestra Rwoh and Cyslin Myr, instead trained members of other species. Keo Venzee, a New Republic pilot, and Synara San, a pirate of the New Republic era, also came from Mirial.\n\nAround 1 BBY a small group of rebel militiamen from the system's planets was imprisoned by the Galactic Empire in different prisons to split it up. The Mirialan Yalla, held on Wobani, nevertheless managed to get in contact with other members of the group locked up there; their escape attempt failed and Yalla was killed.",
+  "motivo": "Lowercase “humans” as in the source (Mirial: “looked mostly human”) and as elsewhere in this batch (l01101, l01113)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01116",
+  "en_proposta": "The Thila system was a star system in the Illisurevimurasi sector, in the Outer Rim, that contained the astronomical object Thila. During the Imperial era the Rebel Alliance carried out the reinforcement of Thila, an episode that, along with the Battle of Scarif and the evacuation of Hoth, was among the favorite stories with which Resistance veterans impressed new recruits.",
+  "motivo": "Source uses lowercase: “the reinforcement of Thila was carried out by the Alliance”",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01165",
+  "en_proposta": "The Gavriza system, in the Prackla sector of the Expansion Region, contained the terrestrial celestial body Gavriza. At some point by 35 ABY Lazu Lirona was a track star there, until an outbreak of pneumogray cut her career short; she then became a courier and later a smuggler.",
+  "motivo": "Source wording (Gavriza: “At some point by 35 ABY, Lazu Lirona was a track star on Gavriza”); “By 35 ABY … was … until” reads oddly",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01173",
+  "en_proposta": "The Rystan system was a star system in Wild Space and the Western Reaches, made up of a faint star, the tidally locked planet Rystan, a comet and the dangerous icy asteroid field of the Rystan Badlands. Rystan was a frigid and inhospitable world, with dusty fields and the frozen expanses of Golamaran, but it retained a habitable band in which some forms of life lived, such as the slarga.\n\nAfter 500 BBY the system became a meeting place for the Evereni, as Velya Faer revealed to the pirate Marda Ro, who mentioned it in the journal she left to her descendants. Later the Great Leveler, a creature that fed on the living Force, ended up in a shrine beneath the ice of Golamaran, a destination for pilgrimages that were later abandoned.\n\nIn 231 BBY Marchion Ro, Marda's great-great-grandson and Eye of the Nihil, reached Rystan aboard the Squall Spider piloted by the Talortai navigator Udi Dis, crossing the wreck-strewn Badlands. Guided by Kufa, Ro's cousin, the two reached the shrine: having obtained the Leveler, Ro killed Kufa and Dis and took the creature to the planetoid Grizal. In 230 BBY the system, initially thought to be isolated, actually remained outside the Stormwall erected by the Nihil.",
+  "motivo": "Talortai is the navigator's species, not part of his name: Wookieepedia (Rystan system) has “the Force-sensitive Talortai navigator Udi Dis”; the text itself later calls him “Dis”",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01174",
+  "en_proposta": "Star around which Rystan revolves, always keeping the same face turned toward it.",
+  "motivo": "Unnatural English; American “toward”",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01195",
+  "en_proposta": "The Grizmallt system, in the Core Worlds, in grid square L-9, contained the planet Grizmallt, a war-torn world from which came the humans who colonized Naboo: around 3900 BBY a civil war drove a group of Grizmallti to flee on colony ships and settle on Naboo, where they crash-landed. The planet had the office of commissar.",
+  "motivo": "Official demonym is “Grizmallti” (Grizmallt article: “a group Grizmallti”); the office is “commissar” (“Commissar was a position of authority on the planet”)",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01196",
+  "en_proposta": "War-scarred planet from which the humans who colonized Naboo set out: around 3900 BBY a civil war drove a group of Grizmallti to flee on colony ships.",
+  "motivo": "Official demonym is “Grizmallti” (Grizmallt article)",
+  "gravita": "errore"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "id": "l08499",
+  "en_proposta": "Fytoun was a terrestrial astronomical object with at least one moon, in the system of the same name in the Brak sector of the Expansion Region, in grid square O-14 of the Standard Galactic Grid. It was home to the rich human collector Sinvatt Bovic, whose residence was located near foliage beside a valley lit by moonlight during the night.\n\nShortly before 22 BBY, Bovic was in heavy debt to the InterGalactic Banking Clan, which sent the bounty hunter Zam Wesell to capture him alive. After a day of scouting, judging that there were too many guards (security droids, humans, and three Mabari warriors), Wesell asked Jango Fett for help, offering him half of the bounty. Fett landed Slave I in the valley; the two took down the guards and blasted an outer wall, but only Wesell's shapeshifting abilities allowed them to defeat the Mabari. In the study they found a false Bovic, another Clawdite, whom Fett killed, though not before being hit by a poison dart; Wesell then treated him with an antivenin. After blasting another wall, they reached the hangar where the real Bovic was trying to escape: Wesell shot his speeder and stunned him, and the pair left the planet with their quarry.",
+  "motivo": "«curato poi da Wesell» si riferisce a Fett: \"which Wesell then treated\" fa curare il dardo; anche \"whom Fett killed but not before being hit\" era sgrammaticato.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08532",
+  "en_proposta": "A celestial body, the homeworld of the Aruzan Manaroo, who in 3 ABY was held prisoner by Jabba on Tatooine over a debt; she was the partner of the bounty hunter Dengar.",
+  "motivo": "\"who in 3 ABY was held prisoner\" si attaccava a Dengar invece che a Manaroo.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08527",
+  "en_proposta": "Derra IV, also known simply as Derra, was a terrestrial celestial body in the Derra system, in the Mikaster sector, where the Expansion Region intersected the Trailing Sectors, in grid square N-15 of the Standard Galactic Grid.\n\nDuring the High Republic era, it housed the Jedi Order's Derra Outpost, headed in 231 BBY by Master Tera Sinube. Since Derra was relatively close to Cyclor, when the Nihil attacked the Cyclor Shipyards, Master Stellan Gios asked the outpost for assistance, and Sinube sent a drift of Vectors headed by Master Porter Engle. In 3 ABY, near Derra IV, Vice Admiral Rae Sloane, from aboard the Vigilance, ambushed Renegade Squadron and, with the Interdictor cruiser Retention, isolated and destroyed a large rebel supply convoy destined largely for Echo Base on Hoth.",
+  "motivo": "Regola comune: «Nell'Alta Repubblica» → \"During the High Republic era\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08670",
+  "en_proposta": "Cols was long under the control of the Galactic Republic, but by 228 BBY, during the High Republic era, it had passed to the Hutt Clan. Commander Velko Jahen informed Jedi Master Elzar Mann that the Republic Defense Coalition expected to retake it within a matter of weeks.",
+  "motivo": "Regola comune: sempre \"High Republic era\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08553",
+  "en_proposta": "Hovun IV, also known simply as Hovun, was the fourth planet of a system with one sun, in the Sepan sector of the Expansion Region. It had expanses of land and light purple oceans, beneath whose surface tentacled creatures lurked; a city floated on one of the oceans, with a cantina where sabacc was played.\n\nThe Pantoran criminal Dvorad, whose ship was rumored to contain a supply of blank identichips, operated there; the identichips had become priceless due to the Imperial control of trade routes, and he was the only one in the system who had them. Hired by who they thought was Dryden Vos of Crimson Dawn, the thief Tobias Beckett and his crew came to the planet: Rio Durant joined a game of sabacc in the cantina, Beckett entered disguised as a death priest pretending to Force choke Durant and, as the patrons fled, Val placed a tracker on Dvorad. Beckett jumped aboard Dvorad's speeder and the crew regrouped where Dvorad raised his ship from the water, holding them at gunpoint; Beckett, however, lured a creature to the surface to seize the ship and, taking advantage of the distraction, stole the identichips. The crew left aboard the Rampart for the space station Munt Ontdal.",
+  "motivo": "\"Dvorad operated there, whose ship\": relativa staccata dal nome; \"identichips, which\" catena di relative. \"him\" ambiguo: la fonte dice che fingeva di strangolare Rio Durant. Nella versione EN il soggetto di \"stole the identichips\" risultava la creatura (\"a creature ... that seized the ship and ... stole\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08617",
+  "en_proposta": "A market was held on the moon, where once a quarter the droid KB-68 bartered the distronic radiation farmed by Komat on Polaar for supplies.",
+  "motivo": "Ordine delle parole all'italiana (\"bartered once a quarter the ...\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08664",
+  "en_proposta": "During the Republic era, it was the site of the salvage yard of the Chevin Renzoh Silliac of the Blood Oath Syndicate. There, Jango Fett tracked down the transport of the thief of the Hope of Glee Anselm statue and had to face his rival Vigor Struk.",
+  "motivo": "Ordine delle parole all'italiana (\"tracked down there the transport\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08669",
+  "en_proposta": "The Cols system was a star system in the Kastolar sector of the Mid Rim, part of the Kashyyyk Region and the Slice. It contained the astronomical object Cols, which, once controlled by the Galactic Republic, had fallen into the hands of the Hutt Clan by 228 BBY; the Republic Defense Coalition expected to retake it.",
+  "motivo": "\"the Hutt Clan, which the Republic Defense Coalition expected to retake\": la relativa si attaccava al Clan Hutt invece che a Cols; anche \"by 228 BBY fallen\" era sgrammaticato.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08678",
+  "en_proposta": "The Yitabo system, in the Kastolar sector of the Mid Rim and the Slice, contained the terrestrial body Yitabo, which was located near Kwenn and exported foodstuff to the surrounding worlds. During the Republic era, Jedi Master Even Piell spent time there and stocked up on provisions for the Jedi Council's mission to Kwenn.",
+  "motivo": "\"near Kwenn, which exported foodstuff\": la relativa si attaccava a Kwenn (era Yitabo a esportare, cfr. l08680 e fonte); doppio \"there\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08682",
+  "en_proposta": "Under the Imperial Governor Haveland, it was one of the worlds where supplies for Project Stardust were repackaged, while the city of Tiquwe was in the hands of pirate gangs. Eli Vanto, Brierly Ronan, and the ISB agent Dayja Collerand discovered the proof there of the thefts orchestrated by Grand Admiral Savit.",
+  "motivo": "Ordine delle parole all'italiana (\"discovered there the proof\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08699",
+  "en_proposta": "The Sarkhai system was a star system in the M'shinni sector of the Mid Rim, situated in grid square M-7 of the Standard Galactic Grid. It contained the world Sarkhai, covered in thick woodlands and home to the sentient species of the same name, whose members painted their faces to protect themselves from predators. Between 34 and 35 ABY, the Artiodac chef Strono Tuggs navigated through the system to reach the Sarkhai, gathering the ingredients for Sarkhai Crisps there.",
+  "motivo": "Ordine delle parole all'italiana (\"gathering there the ingredients\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08700",
+  "en_proposta": "Sarkhai was a world covered in thick woodlands, the homeworld of the Sarkhai, who painted their faces to defend themselves from the predators of the forests. Between 34 and 35 ABY, the chef Strono Tuggs found the ingredients for Sarkhai Crisps on the planet; the recipe was later included in his cookbook.",
+  "motivo": "Ordine delle parole all'italiana (\"found there the ingredients\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08722",
+  "en_proposta": "The Chonsetta system, in the Metatessu sector, in the portion of the Mid Rim that included the Slice and the Kashyyyk Region, contained at least one comet. In 3 ABY, the Rebel Alliance's 61st Mobile Infantry was attacked there by around a dozen Imperial TIE interceptors that had followed a hypermatter leak from the hyperdrive of the corvette Thunderstrike and were hiding in a comet's trail.",
+  "motivo": "\"a comet trail, which had followed a hypermatter leak\": la relativa si attaccava alla scia della cometa invece che ai TIE.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08775",
+  "en_proposta": "The Nelgenam system, in the Tashtor sector of the Mid Rim, contained the planet Nelgenam, once a paradise world famous for its great library, later torched by Nihil raiders and reduced to a desolate rocky wasteland. Centuries later, the cartographer Emil Graf, having stolen its coordinates from the First Order, explored the Lost Library of Nelgenam, where he faced a Tarinna that fed on memories.",
+  "motivo": "Ordine delle parole all'italiana (\"faced there a Tarinna\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08776",
+  "en_proposta": "Nelgenam was a paradise world visited by the whole galaxy for its library, until the Nihil torched it, leaving it a wasteland. Centuries later, Emil Graf defeated a Tarinna lurking there in the ruins of the Lost Library.",
+  "motivo": "Ordine delle parole all'italiana (\"defeated there a Tarinna\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08777",
+  "en_proposta": "The Tozil system was a star system in the Tashtor sector of the Mid Rim, situated in grid square J-16 of the Standard Galactic Grid. It contained Tozil, a planet of forests and mountains that housed a Jedi temple. Around 149 BBY, the Jedi Yarzion Vell died there, and Master Kelnacca, who had arrived shortly before, agreed to become the new master of Vell's Padawan, Ordea.",
+  "motivo": "\"his Padawan\" si legge come Padawan di Kelnacca; «della sua Padawan» = di Yarzion Vell (fonte: \"His Padawan, Ordea\", riferito a Vell).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08655",
+  "en_proposta": "The Bothsoliman system, in the Hollan sector, between the Mid Rim and the New Territories, contained the terrestrial body Bothsoliman, known according to Lando Calrissian for its good tailors. Calrissian had spent time there by 21 ABY, and a sommelier there had given him a bottle opener for Azuran steam spirit; that same year, the bottle opener helped him escape from bounty hunters on Torrenoteer Minor.",
+  "motivo": "\"Azuran steam spirit, which ... helped him escape\": la relativa si attaccava al liquore invece che all'apribottiglie.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08612",
+  "en_proposta": "The Nuvar system defense station was a space station armed with missile launchers, captured from the New Republic by the Empire and crewed by an officer and five cadets. In 4 ABY, because the New Republic targeting protocols had never been erased, it destroyed the cruiser-carrier Exigent; the pilots Shen and Havina Vonreg then landed their TIE Reaper in the hangar to chastise the cadets.",
+  "motivo": "«repubblicani» qui = della Nuova Repubblica (fonte: \"New Republic targeting protocols\"); \"Republic\" da solo fa pensare alla Repubblica Galattica.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l08497",
+  "en_proposta": "Heap Nine was a terrestrial junker world in the system of the same name, in the Boeus sector, where the Expansion Region intersected the Trailing Sectors, at coordinates M-15 of the Standard Galactic Grid, with a Type I atmosphere that was breathable to humans and other species. An ancient civilization, long dead by the time of the Galactic Civil War, had left behind only garbage piles, which scavengers, scrap traders, hawkers, and thieves picked at and traded off; the Empire overlooked it. It had at least one settlement with junk shops and an open-air cantina.\n\nIn 3 ABY, the Rebel Alliance's 61st Mobile Infantry, engaged in Operation Ringbreaker along the Rimma Trade Route, stopped there overnight as suggested by Everi Chalis and Chief Medic Von Geiz. Hazram Namir, Brand, and Gadren descended from the corvette Thunderstrike and drank the local brew in the cantina; Brand was successful in her flirting, while Namir, who pretended to be a meteor miner, was rejected. Walking down the main street, Gadren and Namir talked about Dreivus and Ferrok Pax and the sacrifices of the campaign, before the dropships took everyone back aboard.",
+  "motivo": "\"returned everyone on board\" poco idiomatico per «riportassero tutti a bordo».",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08498",
+  "en_proposta": "The Fytoun system was a star system in the Brak sector of the Expansion Region that contained the terrestrial astronomical object Fytoun. Shortly before 22 BBY, the bounty hunters Zam Wesell and Jango Fett captured the rich collector Sinvatt Bovic, who was in debt to the InterGalactic Banking Clan, on Fytoun.",
+  "motivo": "Relativa separata dal nome da \"there\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08514",
+  "en_proposta": "The Yinchorr system, in the Fellwe sector of the Expansion Region, contained Yinchorr, home to one of the training hubs for the Emperor's Royal Guard. In 3 ABY, after the mass assassination of the Royal Guards on Coruscant attributed to Crimson Dawn, an urgent transfer of personnel from there to the capital was ordered; in 4 ABY, the New Republic laid siege to it, and in 9 ABY it was part of New Republic territory.",
+  "motivo": "«nel 9 ABY» = in 9 ABY (non \"by\"); \"its territories\" ambiguo.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08558",
+  "en_proposta": "The Blutopia system, in the Vensensor sector of the Expansion Region and along the Corellian Trade Spine, contained Blutopia, a watery world dotted with islands and the homeworld of the Blutopians, who lived mostly in its seas. During the Imperial era, it was the site of the Renner Family Winery, which produced wine from nermaline fruit; in 10 BBY, its owner, Bischt Renner, a secret agent of the Imperial Security Bureau, was killed there by the droid of the scoundrel Jaylen Vrax.",
+  "motivo": "Apposizione separata dal nome da \"there\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08559",
+  "en_proposta": "Blutopia was a planet in the system of the same name, in the Vensensor sector, where the Expansion Region intersected the Trailing Sectors, in grid square K-16 of the Standard Galactic Grid, connected to Rekardia and Ivarujar by the Corellian Trade Spine. It had a breathable Type I atmosphere and a temperate climate; it was largely covered in water, dotted with islands with trees and plants bearing nermaline fruit, and a tentacled creature with many eyes lived there. It was the native world of the Blutopians, who lived mostly in the seas, while some humans, such as the Renner family, lived on the islands; it had few resources to export. A typical dish was Blutopia pearls, one of the favorites of the Blutopian Oga Garra.\n\nIn the Imperial era, the Renner Family Winery stood on an island, producing nermaline fruit wine and serving as a vacation destination for crime syndicates. In 10 BBY, the scoundrel Jaylen Vrax met its owner, Bischt Renner, a secret agent of the Imperial Security Bureau, there and stole his datapad; in the ensuing skirmish, Vrax's droid commando ND-5 killed Renner, and Vrax departed to impersonate him at a gathering on Andara. In 9 ABY, Blutopia was part of the New Republic's territory. In 34 ABY, the Jedi Rey brought a creature from Blutopia to Batuu as a gift for Oga Garra, and between 34 and 35 ABY, the chef Strono Tuggs visited the planet and included the recipe for its pearls in his The Ultimate Cookbook.",
+  "motivo": "Apposizione separata dal nome; \"his droid commando\" ambiguo (sembra di Renner): il droide era di Vrax.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08581",
+  "en_proposta": "The Pzandias system, in the Bryx sector of the Mid Rim and the Slice, contained the planet Pzandias. During the Clone Wars, the planet sided with the Confederacy of Independent Systems along with its sector, and Count Dooku stationed the Separatists' Commander of Organic Training, General Horn Ambigene, there; he was tasked with training organics to defend their homeworlds from the Republic.",
+  "motivo": "Apposizione separata dal nome da \"there\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08649",
+  "en_proposta": "The Rohm system, in the Hevvrol sector of the Mid Rim and the Trailing Sectors, contained the agriworld Rohm, inhabited during the High Republic era by farmers who used colorful inks to paint intricate patterns on their cheeks. In 397 BBY, the Force-sensitive Rooper Nitani was born there, later taken to Coruscant by the Jedi Order; in 382 BBY, by then a Padawan, she contemplated the life she would have had if she had stayed on Rohm.",
+  "motivo": "Regola comune: \"High Republic era\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08651",
+  "en_proposta": "The Starlag system was located in the Hevvrol sector of the Mid Rim, in grid square O-15, and contained the space station Starlag XIX, a private prison attached to an asteroid. In 2 BBY, Hera Syndulla, Garazeb Orrelios, and Rex freed Ketsu Onyo, a prisoner of the owner Tolteck, from the station.",
+  "motivo": "Apposizione separata dal nome da \"there\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08656",
+  "en_proposta": "A terrestrial body where, according to Lando Calrissian, good tailors could be found. There, a sommelier gave Calrissian the bottle opener with which, in 21 ABY, he freed himself from a CAP-2 walker.",
+  "motivo": "Ordine delle parole all'italiana (\"received from a sommelier the bottle opener\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08659",
+  "en_proposta": "The Homon system, in the sector of the same name in the Mid Rim and the New Territories, contained the terrestrial body Homon, which during the reign of the Galactic Empire was the site of a flight school of the rebellion led by Mon Mothma. In 2 BBY, Homon appeared on Mothma's map as one of three starfighter hubs at level five or higher, along with Farstey and Tierfon.",
+  "motivo": "\"the site during the Galactic Empire of a flight school\" sintassi calcata sull'italiano.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08707",
+  "en_proposta": "Madurs was an ice moon whose inhabitants built ice palaces and held art in high regard. In 4 ABY, Leia Organa and Han Solo arrived there aboard the Halcyon to ask Prime Minister Dreand Yens to ally with the New Republic.",
+  "motivo": "\"held ... in great value\" non idiomatico.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l08779",
+  "en_proposta": "The Jero system was a star system in the Teraab sector of the Mid Rim and the Slice that contained the celestial body Jero. During the High Republic era, glaka root grew there; around 160 BBY, the Hutts had it farmed by large labor forces, as Jedi Master Vernestra Rwoh witnessed.",
+  "motivo": "Relativa \"which ... the Hutts had farmed by\" sgrammaticata.",
+  "gravita": "miglioramento"
+ }
+]

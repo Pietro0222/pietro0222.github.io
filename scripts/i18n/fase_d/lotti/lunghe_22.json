@@ -1,0 +1,3424 @@
+[
+{
+"id": "l09663",
+"it": "Stobar ospitava lo spazioporto di Stobar e la tavola calda Plop Dribble's, dove Savage Opress, in cerca di Maul, si scontrò con alcuni avventori.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"stobar"
+],
+"file": "views"
+},
+{
+"id": "l09664",
+"it": "Il sistema Stobar, nel settore Boeus della Regione di Espansione, conteneva il pianeta Stobar, sede dello spazioporto omonimo. Durante le Guerre dei Cloni Savage Opress vi giunse cercando il fratello Maul e si scontrò con alcuni avventori in una tavola calda; poco dopo vi indagarono il Cavaliere Jedi Anakin Skywalker e la sua Padawan Ahsoka Tano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"stobar"
+],
+"file": "views"
+},
+{
+"id": "l09665",
+"it": "Vendaxa era un mondo rigoglioso di foreste e pianure, patria degli acklay, che vivevano nelle sue acque e cacciavano i lemnai delle pianure. Nel 3 ABY Darth Vader vi trovò Sabé, e nel 34 ABY Kylo Ren vi cercò senza successo la Resistenza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vendaxa"
+],
+"file": "views"
+},
+{
+"id": "l09666",
+"it": "Mondo lussureggiante e fertile, coperto di foreste e vaste pianure verdi, con specchi d'acqua.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"vendaxa"
+],
+"file": "views"
+},
+{
+"id": "l09667",
+"it": "La luna di Kyzring era un satellite roccioso ricco di carnium, un minerale energetico, che la Gilda Mineraria sfruttava scavando ampie zone di roccia. Durante la guerra tra il Primo Ordine e la Resistenza, Poe Dameron vi portò Rey per un addestramento di volo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luna-di-kyzring"
+],
+"file": "views"
+},
+{
+"id": "l09668",
+"it": "Luna rocciosa con atmosfera respirabile, segnata da vaste aree di roccia scavate dalle miniere.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"luna-di-kyzring"
+],
+"file": "views"
+},
+{
+"id": "l09669",
+"it": "Il sistema Vendaxa, nel settore Chaykin della Regione di Espansione, comprendeva il pianeta Vendaxa, un mondo fertile di foreste e pianure da cui provenivano gli acklay, e la luna di Kyzring, ricca di carnium. Nel 3 ABY Darth Vader vi incontrò Sabé, l'ex ancella di Padmé Amidala; nel 34 ABY il Leader Supremo Kylo Ren e il generale Hux vi cercarono invano la Resistenza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vendaxa"
+],
+"file": "views"
+},
+{
+"id": "l09670",
+"it": "Mimban, chiamato Circarpous V dall'Impero Galattico, era un pianeta paludoso del settore Circarpous, nella Regione di Espansione, nel quadrante O-12 della Griglia Galattica Standard, lungo la Rotta Commerciale Nanth'ri fra Kerev Doi e Batuv. La sua atmosfera densa e ionizzata generava temporali che rendevano il cielo sempre coperto, e le paludi erano avvolte nella nebbia; la superficie umida era coperta di foreste pluviali e acquitrini. Era il mondo natale di diverse specie intelligenti, fra cui i Mimbanesi, e possedeva profondi giacimenti di iperbaride; lo sfruttamento minerario prima dei Separatisti e poi dell'Impero ne devastò il clima, coprendolo di fango.\n\nLe Guerre dei Cloni\nTrascurato a lungo dai mondi vicini, che lo giudicavano troppo selvaggio, fu invaso dalla Confederazione nel 22 BBY. I Mud Jumper della 224ª Divisione armarono e addestrarono il Mimbanese Liberation Army promettendo la libertà, e con la 501ª Legione del generale Jedi Laan Tik combatterono i droidi; ucciso Tik, il rappresentante Jar Jar Binks salvò il capitano Rex, che distrusse il generatore di scudi nemico.\n\nL'età dell'Impero\nNel 10 BBY la 224ª Divisione Corazzata Imperiale tornò sul pianeta con swamp trooper e assaltatori per combattere Iasento e i suoi ex alleati del Liberation Army. Cassian Andor vi combatté come cuoco per una fazione dell'esercito di liberazione, fra i soli cinquanta sopravvissuti della sua unità. Vi fu mandato anche Han Solo dopo l'espulsione dall'accademia: perso il maggiore Staz, fu accusato di diserzione per colpa di Tobias Beckett, gettato in pasto a Chewbacca dal tenente Alayus Bolandin e fuggì con lui e la banda di Beckett.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mimban"
+],
+"file": "views"
+},
+{
+"id": "l09671",
+"it": "Mondo umido coperto di paludi, foreste pluviali e distese di fango, sotto un cielo perennemente coperto da nubi temporalesche; nebbie sulle zone acquitrinose.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"mimban"
+],
+"file": "views"
+},
+{
+"id": "l09672",
+"it": "La Minemoon era una luna mineraria in orbita attorno a Mimban, dove lavoravano minatori mimbanesi. Vi fu scoperto un antico manufatto chiamato Mindsplinter; «Ren», capo dei Cavalieri di Ren, volendo impadronirsene, attaccò i minatori sulla luna.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"minemoon"
+],
+"file": "views"
+},
+{
+"id": "l09673",
+"it": "Camp Forward, Aeroporto di Camp Forward, Nanth flatlands, Southern Marshlands, Station 3-7",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"mimban"
+],
+"file": "views"
+},
+{
+"id": "l09674",
+"it": "Il sistema Circarpous era un sistema stellare remoto del settore Circarpous, nella Regione di Espansione, lungo la Rotta Commerciale Nanth'ri, che conteneva il pianeta paludoso Mimban, detto anche Circarpous V. Per decenni il pianeta fu conteso tra i suoi abitanti nativi e gli interessi minerari attratti dai giacimenti di iperbaride: durante le Guerre dei Cloni la Repubblica Galattica aiutò i Mimbanesi a respingere i Separatisti, ma sotto l'Impero Galattico gli stessi reparti tornarono per sottometterli.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"circarpous"
+],
+"file": "views"
+},
+{
+"id": "l09675",
+"it": "Kerev Doi era un pianeta produttore di spezia, noto per la sua storia senza legge e il suo sistema bancario corrotto, il cui cielo un tempo rosa si scurì dopo l'occupazione imperiale. Dopo la battaglia di Yavin vi fu di stanza Thane Kyrell, che decise di disertare; poco prima della battaglia di Jakku era ancora dominato da un residuo imperiale o da bande criminali.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kerev-doi"
+],
+"file": "views"
+},
+{
+"id": "l09676",
+"it": "Mondo di piantagioni di spezia e insediamenti urbani, con almeno una regione di mari; il cielo, un tempo rosa, divenne scuro dopo l'occupazione imperiale.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"kerev-doi"
+],
+"file": "views"
+},
+{
+"id": "l09677",
+"it": "Il sistema Kerev Doi era un sistema stellare del settore Circarpous, nella Regione di Espansione, lungo la Rotta Commerciale Nanth'ri, che conteneva il pianeta Kerev Doi, mondo produttore di spezia noto per il suo passato turbolento e senza legge e per il suo sistema bancario corrotto. Dopo la battaglia di Yavin vi prestò servizio l'ufficiale imperiale Thane Kyrell, che disertò dopo aver visto i maltrattamenti inflitti agli schiavi Bodach'i.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kerev-doi"
+],
+"file": "views"
+},
+{
+"id": "l09678",
+"it": "Dorin era il mondo natale dei Kel Dor, la cui atmosfera di gas dorin ed elio li costringeva a usare maschere respiratorie fuori dal pianeta, dato che l'ossigeno era per loro letale. Le sue piante native, come gli alberi kand e le noci zand, erano commestibili; durante le Guerre dei Cloni il pianeta subì un blocco separatista.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dorin"
+],
+"file": "views"
+},
+{
+"id": "l09679",
+"it": "Il sistema Dorin era un sistema stellare del settore Deadalis, nella Regione di Espansione, lungo il Corridoio Namadii e il Celanon Spur, che conteneva il pianeta Dorin, mondo natale dei Kel Dor. Durante le Guerre dei Cloni Anakin Skywalker e Ahsoka Tano sconfissero le forze separatiste nei pressi del pianeta, che più tardi nel conflitto subì un blocco separatista.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dorin"
+],
+"file": "views"
+},
+{
+"id": "l09680",
+"it": "Kiros era un mondo temperato di vaste valli verdi, fiumi e cascate, colonizzato da 50.000 Togruta. Occupato dai Separatisti del conte Dooku, fu liberato da Obi-Wan Kenobi, Anakin Skywalker e Ahsoka Tano, che però trovarono la popolazione già rapita dagli schiavisti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kiros"
+],
+"file": "views"
+},
+{
+"id": "l09681",
+"it": "Mondo temperato di vaste valli verdi solcate da fiumi e cascate, con una colonia di artisti.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"kiros"
+],
+"file": "views"
+},
+{
+"id": "l09682",
+"it": "Il sistema Kiros, nel settore Ehosiq della Regione di Espansione, conteneva Kiros, un mondo idilliaco di valli verdi e cascate dove sorgeva una colonia di artisti di 50.000 Togruta guidata dal governatore Gupat Roshti. Durante le Guerre dei Cloni il pianeta fu occupato dai Separatisti e la sua popolazione consegnata agli schiavisti zygerriani; liberati dopo la battaglia di Kadavo, i coloni tornarono a ricostruire la loro società.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kiros"
+],
+"file": "views"
+},
+{
+"id": "l09683",
+"it": "Shili era un pianeta del sistema omonimo, nel settore Ehosiq della Regione di Espansione, nello spazio togruta, e il mondo natale dei Togruta. Aveva praterie variopinte, vaste foreste di pini, colline e montagne; i motivi distintivi della pelle dei Togruta servivano a mimetizzarsi tra le erbe. Il pianeta era famoso per i suoi olovideo melodrammatici, e uno dei segni del suo zodiaco, Ai, associato a saggezza, carisma e straordinaria virilità, era rappresentato da una costellazione di nane blu.\n\nStoria\nNel 382 BBY, quando la Repubblica Galattica si spinse per la prima volta nello spazio togruta, i Togruta difesero con grande determinazione il loro pianeta, combattendo apertamente contro le forze della Repubblica e i Jedi. Shili fu il mondo natale delle Maestre Jedi Jora Malli e Shaak Ti e dell'ex Padawan Ahsoka Tano, che il Maestro Jedi Plo Koon, in visita sul pianeta, riconobbe sensibile alla Forza e portò al Tempio Jedi di Coruscant per iniziare l'addestramento.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shili"
+],
+"file": "views"
+},
+{
+"id": "l09684",
+"it": "Mondo di praterie dai colori vivaci, vaste foreste di pini, colline e catene montuose.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"shili"
+],
+"file": "views"
+},
+{
+"id": "l09685",
+"it": "Ahsoka Tano, Elarec Yovet, Gantika, Maramis, Nak-il Tano, Pav-ti Tano, Shaak Ti",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"shili"
+],
+"file": "views"
+},
+{
+"id": "l09686",
+"it": "Il sistema Shili era un sistema stellare del settore Ehosiq, nella Regione di Espansione e nello spazio togruta, che conteneva il pianeta Shili, mondo natale dei Togruta. Dal pianeta provenivano la Maestra Jedi Shaak Ti e Ahsoka Tano, scoperta da Plo Koon e portata al Tempio Jedi di Coruscant.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shili"
+],
+"file": "views"
+},
+{
+"id": "l09687",
+"it": "Atoa era un pianeta ghiacciato dal clima gelido. Tra il 22 e il 19 BBY i Separatisti vi tennero un campo di prigionia, dal quale Saw Gerrera liberò Karama; nel 9 ABY il cacciatore Sentinel raccontò di esservi forse stato da assaltatore imperiale, senza ricordare se si trattasse di Atoa, Hoth o Gigor.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"atoa"
+],
+"file": "views"
+},
+{
+"id": "l09688",
+"it": "Pianeta interamente coperto di ghiaccio e neve, dal clima gelido.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"atoa"
+],
+"file": "views"
+},
+{
+"id": "l09689",
+"it": "Il sistema Atoa era un sistema stellare del settore Ghost Nebula, nella Regione di Espansione, che conteneva il gelido pianeta ghiacciato Atoa. Durante le Guerre dei Cloni la Confederazione dei Sistemi Indipendenti vi allestì un campo di prigionia, da cui Saw Gerrera liberò l'ex giornalista Karama, poi unitosi ai Partisans.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"atoa"
+],
+"file": "views"
+},
+{
+"id": "l09690",
+"it": "Umbara, detto il «Mondo d'Ombra» perché in superficie non arrivava la luce del sole, era un pianeta della Regione di Espansione nel settore Ghost Nebula, che lo isolava dal resto della galassia: per questo gli Umbarani svilupparono tecnologie molto superiori allo standard galattico. Era coperto da giungle rigogliose con fauna e flora predatrici; le piante erano carnivore e aggressive e la bioluminescenza era comune. Aveva grandi riserve di doonium, metallo per la costruzione di astronavi, e un importante settore minerario; aveva diverse lune.\n\nFedeltà separatista\nMembri della Repubblica Galattica fin dalla sua fondazione, gli Umbarani mettevano sempre al primo posto il proprio mondo; durante la crisi separatista restarono leali e il senatore Mee Deechi sostenne l'aumento delle spese militari. Dopo il suo assassinio Umbara passò alla Confederazione, e la Repubblica la invase con la 501ª Legione e il 212º Battaglione d'Assalto agli ordini di Obi-Wan Kenobi, Saesee Tiin, Anakin Skywalker e Pong Krell. La battaglia fu lunga e sanguinosa; Krell, rivelatosi un traditore, spinse la 501ª e il 212º a combattersi, finché il capitano Rex lo fece arrestare e Dogma lo uccise. La Repubblica occupò il pianeta.\n\nL'era imperiale\nSotto l'Impero Galattico Rex vi tornò due volte nel 18 BBY con la Zero Company, liberando il commando Baker e distruggendo una base segreta del Progetto Blackstaff. L'insorto Nightswan vi fomentò una rivolta per favorire la presa imperiale del settore minerario; il capitano Thrawn convinse il comandante Alfren Cheno a bombardare un trasmettitore sulla luna più esterna, contro gli ordini dell'ammiraglio Carlou Gendling. Gravato da un debito impagabile, Umbara cedette la sua residua indipendenza e passò sotto il dominio diretto dell'Impero; la Gilda Mineraria sfruttò senza scrupoli un nuovo giacimento di doonium.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"umbara"
+],
+"file": "views"
+},
+{
+"id": "l09691",
+"it": "Mondo immerso in un'oscurità perenne: giungle fitte e pianure invase da vegetazione dai toni cupi, punteggiate dal bagliore bioluminescente delle piante; aree urbane attorno alla capitale umbarana; atmosfera umida e coprente.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"umbara"
+],
+"file": "views"
+},
+{
+"id": "l09692",
+"it": "La luna più esterna di Umbara ospitava un trasmettitore a terra, bombardato durante la rivolta istigata da Nightswan per iniziativa del comandante Alfren Cheno, convinto dal capitano Thrawn.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luna-non-catalogata-2"
+],
+"file": "views"
+},
+{
+"id": "l09693",
+"it": "Repubblica Galattica (fino alla secessione), Confederazione dei Sistemi Indipendenti, Impero Galattico",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"umbara"
+],
+"file": "views"
+},
+{
+"id": "l09694",
+"it": "Il sistema Umbara, nel settore Ghost Nebula della Regione di Espansione, ruotava attorno alla stella gialla Umbara e conteneva il pianeta omonimo, detto «Mondo d'Ombra» perché la sua atmosfera non lasciava giungere la luce del sole in superficie. Patria degli Umbarani ed esportatore di doonium, durante le Guerre dei Cloni passò dalla Repubblica Galattica alla Confederazione dei Sistemi Indipendenti e fu teatro di una delle maggiori battaglie del conflitto. In seguito cadde sotto il dominio diretto dell'Impero Galattico.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"umbara"
+],
+"file": "views"
+},
+{
+"id": "l09695",
+"it": "Balagash era un gigante gassoso orbitato da diciassette lune, su tutte le quali si combatté durante le Guerre dei Cloni. Visto da Balumbra appariva verde, come se ardesse di una luce verdastra e malsana.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balagash"
+],
+"file": "views"
+},
+{
+"id": "l09696",
+"it": "Gigante gassoso di colore verde, dal bagliore verdastro e malsano.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"balagash"
+],
+"file": "views"
+},
+{
+"id": "l09697",
+"it": "Ma'a era una luna terrestre del gigante gassoso Balagash, una delle diciassette, patria di un gruppo di guerrieri feroci. Durante le Guerre dei Cloni vi si combatté come su tutte le lune di Balagash; nel 19 BBY l'agente dell'Intelligence imperiale Haki Zeophrine, su Balumbra con Bail Organa, notò che quella luna non aveva i guerrieri di Ma'a ma era la più difendibile.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ma-a"
+],
+"file": "views"
+},
+{
+"id": "l09698",
+"it": "Rhoremone era una luna terrestre del gigante gassoso Balagash, una delle diciassette, su cui si trovavano dei giardini senzienti. Durante le Guerre dei Cloni vi si combatté come su tutte le lune di Balagash; nel 19 BBY l'agente dell'Intelligence imperiale Haki Zeophrine, su Balumbra con Bail Organa, notò che quella luna non aveva i giardini senzienti di Rhoremone ma era la più difendibile.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rhoremone"
+],
+"file": "views"
+},
+{
+"id": "l09699",
+"it": "Balumbra era l'ottava luna di Balagash, formata da metalli resistenti ai bombardamenti e riparata dalle orbite di tre lune più grandi, tanto da essere considerata la più difendibile. Nel 19 BBY vi giunsero Bail Organa e l'agente dell'Intelligence imperiale Haki Zeophrine, attraversando uno spazioporto protetto da uno scudo magnetico.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balumbra"
+],
+"file": "views"
+},
+{
+"id": "l09700",
+"it": "Il sistema Balagash era un sistema stellare del settore Hali, nella Regione di Espansione e nella Slice, che conteneva il gigante gassoso Balagash e le sue diciassette lune, tra cui Ma'a, Rhoremone e Balumbra. Durante le Guerre dei Cloni si combatté su tutte le lune del pianeta; nel 19 BBY il senatore Bail Organa visitò Balumbra durante la sua indagine sulle accuse dell'Impero contro l'Ordine Jedi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balagash"
+],
+"file": "views"
+},
+{
+"id": "l09701",
+"it": "Daiyu era un pianeta temperato del settore Hocatar, nella Regione di Espansione, nel quadrante P-12 della Griglia Galattica Standard, sotto il controllo dell'Impero Galattico durante il suo regno. Era un mondo in gran parte senza legge e quasi interamente urbanizzato: i criminali vendevano apertamente merci illegali e i cacciatori di taglie frequentavano i mercati in cerca di bersagli redditizi. Tutti i segnali in entrata e in uscita erano bloccati per proteggere i segreti degli abitanti. Per le strade di Daiyu City la spezia si scambiava per crediti e altri beni, i contenitori decorati di vetro e numinal ramato erano status symbol e gli spacciatori offrivano campioni gratuiti ai visitatori; Qui-Gon Jinn lo paragonava a Nar Shaddaa per numero di tagliagole e assassini.\n\nStoria\nIntorno al 33 BBY Vigor Struk aggredì tre fratelli Houk davanti al Two Blasters Bar per impadronirsi del localizzatore della taglia sulla statua rubata Hope of Glee Anselm; più tardi tutti i clienti del bar notarono una forte taglia su Jango Fett e Aurra Sing. Nel 9 BBY la Terza Sorella dell'Inquisitorius, per stanare Obi-Wan Kenobi sfruttando il suo legame con Bail Organa, fece rapire la figlia Leia dalla banda di Vect Nokru. Kenobi la seguì fino a Daiyu, dove l'imbroglione Haja Estree lo aiutò a trovarla in una cella dietro un laboratorio di spezia; nonostante la taglia sulla sua testa e l'intervento del Quinto Fratello, della Quarta Sorella e del Grande Inquisitore, fuggì con Leia. Dopo il 5 ABY il D.A.G.G.R. della Nuova Repubblica, perse due squadre sulle tracce del mercante d'arte Baff Baksheen e del Guanto Luoviano, inviò Chelli Lona Aphra e Luke Skywalker: in una cantina di Daiyu City il guanto si legò alla mano meccanica di Skywalker sprigionando energie pericolose, ma Aphra riuscì a toglierlo e i due lo riportarono al D.A.G.G.R.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"daiyu"
+],
+"file": "views"
+},
+{
+"id": "l09702",
+"it": "Pianeta temperato e piovoso ricoperto in gran parte da agglomerati urbani, sotto coltri di nubi di pioggia.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"daiyu"
+],
+"file": "views"
+},
+{
+"id": "l09703",
+"it": "Anomid, Boosodiani, Cyclorrian, Dybrinthe, Frigosiani, Umani, Jaluku, Shungbeek, Tostoniani, Trandoshani, Twi'lek, Zabrak",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"daiyu"
+],
+"file": "views"
+},
+{
+"id": "l09704",
+"it": "Il sistema Daiyu, nel settore Hocatar della Regione di Espansione e lungo la Rotta Commerciale Nanth'ri, conteneva Daiyu, un mondo temperato e piovoso quasi interamente urbanizzato e in gran parte senza legge, dove merci illegali e spezia si vendevano apertamente. Nel 9 BBY Obi-Wan Kenobi vi rintracciò e liberò la giovane Leia Organa, rapita per ordine della Terza Sorella dell'Inquisitorius.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"daiyu"
+],
+"file": "views"
+},
+{
+"id": "l09705",
+"it": "Pax rientrava nei territori della Nuova Repubblica nel 9 ABY. L'astronoma Kh'ymm lo incluse tra i mondi passati in rassegna per individuare At Attin.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pax"
+],
+"file": "views"
+},
+{
+"id": "l09706",
+"it": "Il sistema Pax, nel settore Kira della Regione di Espansione, sorgeva all'incrocio tra la Via Hydiana e l'Enarc Run e conteneva il mondo Pax. Nel 9 ABY rientrava nei confini della Nuova Repubblica, e il suo nome comparve tra i mondi esaminati dall'astronoma Kh'ymm nella ricerca del pianeta perduto At Attin.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pax"
+],
+"file": "views"
+},
+{
+"id": "l09707",
+"it": "Iktotchon era un pianeta che seguiva un'orbita molto lontana dalla stella del sistema, attorno al quale ruotava la luna Iktotch.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"iktotchon"
+],
+"file": "views"
+},
+{
+"id": "l09708",
+"it": "Iktotch era la luna rocciosa del pianeta Iktotchon, nella Regione di Espansione, dove si evolse la robusta specie degli Iktotchi. Per gli standard galattici era inospitale, flagellata da tempeste di sabbia e ghiaia che spazzavano il paesaggio arido; per sopravvivere gli Iktotchi svilupparono una spiccata sensibilità alla Forza, con doti precognitive che permettevano di prevedere l'arrivo delle tempeste.\n\nStoria\nGli Iktotchi svilupparono presto una civiltà e fondarono città su tutta la luna; prevedendo la nascita della Repubblica Galattica, scolpirono lo stemma della Repubblica sul fianco di una montagna dove gli esploratori sarebbero atterrati. Colpita da quel potere, la Repubblica avvertì l'Ordine Jedi, che cominciò ad accogliere gli Iktotchi più dotati e a studiare la luna: alcuni ipotizzarono che fosse un'enorme convergenza della Forza, e i Jedi notarono che il legame degli Iktotchi con la Forza si indeboliva allontanandosi da Iktotch. Negli anni precedenti le Guerre dei Cloni molti Iktotchi tornarono a casa, ma il velo del lato oscuro di Darth Sidious impedì loro di prevedere la caduta della Repubblica e dei Jedi.\n\nSalito al potere, l'Imperatore fece bloccare la luna dalla Marina imperiale: i visitatori dovevano avere permessi e deroghe per atterrare e agli Iktotchi era vietato partire, mentre molti rientravano per sfuggire alla Guerra Civile Galattica. Senza un governatore imperiale gli abitanti vivevano liberamente, ma senza alcun aiuto galattico in caso di crisi; piloti e contrabbandieri forzavano spesso il blocco, e alcuni cercarono l'Alleanza Ribelle. Secondo la propaganda vista da FN-2187, il Primo Ordine vi liberò un campo di lavoro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"iktotch"
+],
+"file": "views"
+},
+{
+"id": "l09709",
+"it": "Luna rocciosa e brulla, con deserti di ghiaia spazzati da violente tempeste di sabbia e ghiaia, e città sparse.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"iktotch"
+],
+"file": "views"
+},
+{
+"id": "l09710",
+"it": "Il sistema Iktotch era un sistema stellare del settore Narvath, nella Regione di Espansione e nella Slice, che comprendeva il pianeta Iktotchon, su un'orbita molto lontana dalla stella, e la sua luna Iktotch, mondo natale degli Iktotchi. Questa specie dotata di poteri precognitivi attirò l'interesse dell'Ordine Jedi; sotto l'Impero Galattico la luna fu sottoposta a blocco dalla Marina imperiale e agli Iktotchi fu vietato di lasciarla.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"iktotch"
+],
+"file": "views"
+},
+{
+"id": "l09711",
+"it": "Genetia era il mondo dei Genetiani, umani dalle spiccate doti empatiche, e il pianeta natale di Imri Cantaros e di suo padre. Le sue sette lune comparivano in un'esclamazione usata dalla pirata Nihil Klinith Da.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"genetia"
+],
+"file": "views"
+},
+{
+"id": "l09712",
+"it": "Il sistema Genetia, nella Regione di Espansione, conteneva il pianeta Genetia, attorno al quale orbitavano sette lune. Era abitato dai Genetiani, un popolo umano i cui membri sensibili alla Forza tendevano ad avere potenti capacità empatiche; vi era nato Imri Cantaros, che trascorse l'infanzia tra Genetia e Hynestia prima di entrare nel Tempio Jedi su Coruscant.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"genetia"
+],
+"file": "views"
+},
+{
+"id": "l09713",
+"it": "Dhandu era un pianeta orbitato da almeno tre lune, la terza delle quali era il mondo natale dei Dhanduese.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dhandu"
+],
+"file": "views"
+},
+{
+"id": "l09714",
+"it": "Dhandu 3, spesso chiamata semplicemente Dhandu, era la terza delle tre lune del pianeta Dhandu. Coperta di praterie, aveva una gravità bassissima e i visitatori dovevano indossare pesi per camminare in sicurezza. Vi vivevano i Turlossus, enormi rettili a sei zampe: poiché ogni costruzione al suolo rischiava di essere schiacciata, gli abitanti costruivano le città sui loro gusci piatti, collegandone le parti con ponti e passerelle che si potevano alzare e abbassare. Era anche il mondo natale dei Dhanduese, aviani piumati incapaci di volare.\n\nNel 10 BBY Mahjo Reeloo, clone creato dalla scienziata kaminoana Kolac Pru, ingaggiò Han Solo e Chewbacca per rubare i rubini noviani della cassetta di sicurezza di Jayyar Lu-wehs nei Sotterranei di Gwongdeen; con Hondo Ohnaka il gruppo arrivò sulla luna con il Millennium Falcon per sottrarre la chiave della cassetta. Tra il 34 e il 35 ABY lo chef artiodac Strono Tuggs visitò Dhandu 3 e ne parlò nel suo The Ultimate Cookbook a proposito della ricetta delle cosce alla dhanduese.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dhandu-3"
+],
+"file": "views"
+},
+{
+"id": "l09715",
+"it": "Il sistema Dhandu era un sistema stellare della Regione di Espansione e dell'Interior che conteneva il pianeta Dhandu, orbitato da almeno tre lune, tra cui Dhandu 3, le cui praterie a bassa gravità ospitavano gli aviani Dhanduese. Nel 10 BBY Han Solo e Chewbacca vi portarono Mahjo Reeloo, clone creato da Kolac Pru, che sulla terza luna recuperò la chiave di una cassetta di sicurezza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dhandu"
+],
+"file": "views"
+},
+{
+"id": "l09716",
+"it": "Setron era un pianeta di giungla del sistema omonimo, nel settore Noori della Regione di Espansione, nel quadrante O-11 della Griglia Galattica Standard. Dominato da alberi enormi e avvolto nella nebbia, aveva un terreno irregolare di creste e colline; dallo spazio appariva verde e aveva un odore rancido, che Wrecker paragonò a quello di un jotaz.\n\nStoria\nAll'inizio dell'Impero Galattico vi sorgeva un laboratorio medico diretto dal dottor Royce Hemlock, dove soldati clone prigionieri venivano sottoposti a prelievi di sangue per esperimenti. L'Impero vi creò anche un'arma biologica sperimentale, le slither vine, ma ne perse il controllo e le giungle ne furono invase: fu ordinato un bombardamento orbitale Base Delta Zero per distruggere la struttura e personale e attrezzature furono trasferiti altrove. Più tardi Hunter e Wrecker della Clone Force 99 arrivarono sul Marauder sperando di trovare la sorella Omega, ma scoprirono invece tre giovani cadetti clone, Deke, Stak e Mox, sopravvissuti alla distruzione; insieme esplorarono le rovine, recuperarono dati dall'archivio del laboratorio e fuggirono dal pianeta infestato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"setron"
+],
+"file": "views"
+},
+{
+"id": "l09717",
+"it": "Pianeta verde visto dallo spazio, coperto di giungle di alberi giganteschi e di paludi, avvolto da nebbie; terreno irregolare di creste e colline.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"setron"
+],
+"file": "views"
+},
+{
+"id": "l09718",
+"it": "Il sistema Setron, nel settore Noori della Regione di Espansione, conteneva Setron, un pianeta di giungle avvolto dalla nebbia. All'inizio dell'Impero Galattico il dottor Royce Hemlock vi diresse un laboratorio medico dove si prelevavano campioni di sangue ai cloni prigionieri; quando l'arma biologica delle slither vine sfuggì al controllo, la struttura fu distrutta con un bombardamento orbitale. In seguito Hunter e Wrecker della Clone Force 99 vi trovarono tre giovani cadetti clone sopravvissuti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"setron"
+],
+"file": "views"
+},
+{
+"id": "l09719",
+"it": "Pasaana era un pianeta desertico terrestre del sistema Middian, nel settore Ombakond della Regione di Espansione, alle coordinate O-13 della Griglia Galattica Standard, con una sola luna, un diametro di 11.135 chilometri e un anno di 378 giorni standard. Il clima era arido e l'atmosfera respirabile: lunghe distese di dune sbiancate dal sole e arbusteti erano interrotte da torreggianti picchi di granito e arenaria, che creavano valli ombrose dove si raccoglieva l'acqua. Sotto i deserti grotte popolate da predatori si collegavano a falde d'acqua dolce; vi vivevano anche sarlacc e molti insetti.\n\nStoria antica\nEra il mondo natale degli Aki-Aki, pacifici e ospitali, dalle due proboscidi prensili, che vivevano in villaggi sparsi e avevano uno straordinario senso del ritmo: le danze tradizionali nascevano da un antico linguaggio di battiti di piedi. Ogni quarantadue anni celebravano la Festa degli Antenati, attorno a un immenso cerchio di falò nella Valle Proibita, che attirava visitatori da tutta la galassia. La cercatrice di rotte Mari San Tekka scoprì un percorso fra Urber e Pasaana, che rivelò a Marchion Ro dei Nihil.\n\nLa guerra fra Primo Ordine e Resistenza\nNel 21 ABY l'assassino Ochi di Bestoon, ingannato dalle perline aki-aki di Miramir, vi cercò invano la piccola Rey e morì nella Valle Proibita; Luke Skywalker e Lando Calrissian vi seguirono le sue tracce e Lando vi rimase come eremita. Nel 35 ABY, durante la Festa, Rey, Finn, Poe Dameron, Chewbacca, C-3PO e BB-8 vi giunsero sulle tracce di Exegol: guidati da Lando alla Bestoon Legacy, caddero nelle Sabbie Mobili e trovarono i resti di Ochi e il suo pugnale; Rey abbatté il TIE whisper di Kylo Ren e, nella lotta con lui per il trasporto che portava via Chewbacca, lo distrusse con un fulmine della Forza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pasaana"
+],
+"file": "views"
+},
+{
+"id": "l09720",
+"it": "Lunghe distese di dune sbiancate dal sole e arbusteti, interrotte da alti torrioni di granito e arenaria e da catene montuose; valli in ombra dove si raccoglie l'acqua.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"pasaana"
+],
+"file": "views"
+},
+{
+"id": "l09721",
+"it": "Aki-Ktura, Forbidden Valley, Ikledu Wastes, Jamtareen Mountains, Lurch Canyon",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"pasaana"
+],
+"file": "views"
+},
+{
+"id": "l09722",
+"it": "Etobi, Gorpion, Gouge-beetle, Oki-poki, Sarlacc, Solif-spider, Thistlebuzzer, Titan-erke, Vexis",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Fauna"
+],
+"dove": [
+"pasaana"
+],
+"file": "views"
+},
+{
+"id": "l09723",
+"it": "Fadda-Rarb Arda, Gusyin Tatam, Jesba-Be Issa, Jo-Dapshi Gorobunn, Karoon Bogat, Kazza-Ki Sagree, Nambi Ghima, Tanruka Namhi, Wrushii-Do Elecra",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"pasaana"
+],
+"file": "views"
+},
+{
+"id": "l09724",
+"it": "L'ammasso di asteroidi del sistema Pasaana era il luogo in cui, nel 35 ABY, Rey, Finn, Poe Dameron e C-3PO si nascosero a bordo della Bestoon Legacy dopo aver lasciato Pasaana.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ammasso-di-asteroidi-del-sistema-pasaana"
+],
+"file": "views"
+},
+{
+"id": "l09725",
+"it": "Il sistema Middian, detto anche sistema Pasaana, era un sistema stellare del settore Ombakond, nella Regione di Espansione, che conteneva il pianeta desertico Pasaana, mondo natale degli Aki-Aki, e un ammasso di asteroidi. Pasaana era famoso per la gioiosa Festa degli Antenati, che si teneva ogni quarantadue anni; nel 35 ABY Rey e i suoi compagni vi giunsero sulle tracce di Exegol, scontrandosi con il Primo Ordine e con Kylo Ren.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"middian"
+],
+"file": "views"
+},
+{
+"id": "l09726",
+"it": "Il sistema Ploo era un sistema stellare del settore Ploo, nella Regione di Espansione, che conteneva gli oggetti astronomici Ploo II e Ploo IV ed era associato alle specie Fluggrian e Glymphid.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ploo"
+],
+"file": "views"
+},
+{
+"id": "l09727",
+"it": "Il sistema Sepan, nel settore omonimo della Regione di Espansione, comprendeva i pianeti Dimok e Ripoblus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sepan"
+],
+"file": "views"
+},
+{
+"id": "l09728",
+"it": "Jarbanov era un pianeta brullo circondato da anelli di rottami, sede di un avamposto civile che li lavorava per rifornire la Nuova Repubblica. Nel 5 ABY la colonia fu attaccata dallo Squadrone Quattro della 204ª Ala Caccia Imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jarbanov"
+],
+"file": "views"
+},
+{
+"id": "l09729",
+"it": "Pianeta brullo e spoglio, circondato da anelli orbitali di rottami.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"jarbanov"
+],
+"file": "views"
+},
+{
+"id": "l09730",
+"it": "La luna orbitava attorno a Jarbanov; nel 5 ABY l'incrociatore portacaccia imperiale Allegiance vi si nascose dietro per recuperare lo Squadrone Quattro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luna-di-jarbanov"
+],
+"file": "views"
+},
+{
+"id": "l09731",
+"it": "Jarbanov, ai margini dei sistemi dei rottamatori, era circondato da anelli di rottami; un avamposto civile li lavorava per ricavarne materiali. Nel 5 ABY i caccia TIE della 204ª Ala Caccia Imperiale vi recuperarono relitti dagli anelli orbitali.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jarbanov"
+],
+"file": "views"
+},
+{
+"id": "l09732",
+"it": "Il sistema Jarbanov si trovava nella Regione di Espansione, ai margini dei sistemi dei rottamatori, nel settore Serathrace; nella sua parte interna orbitavano il pianeta brullo Jarbanov, circondato da anelli di rottami, e la sua luna. Nel 5 ABY lo Squadrone Quattro della 204ª Ala Caccia Imperiale attaccò la colonia di Jarbanov mentre l'incrociatore portacaccia Aerie recuperava relitti di caccia TIE dagli anelli orbitali, per poi ricongiungersi all'Allegiance dietro la luna.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jarbanov"
+],
+"file": "views"
+},
+{
+"id": "l09733",
+"it": "Isobe era un pianeta lussureggiante del sistema Thustra, nel settore Sumitra della Regione di Espansione, illuminato da due soli. Aveva un'atmosfera respirabile e nuvolosa, montagne e laghi; le valli ai piedi dei monti erano coperte da giungle popolate di uccelli, da cui si levavano tre grandi torri.\n\nStoria\nEra uno dei pochi luoghi in cui si trovavano i cristalli tynzo, usati per rinforzare il vetro destinato all'iperspazio: la loro rarità rese ricchissima la famiglia reale di Isobe, e il pianeta divenne sede di una rinomata scuola di taglio dei cristalli. Durante l'era imperiale il giovane Jun Sato vi fu accolto come apprendista, ma era solo una copertura: si era unito a un giro di contrabbandieri che rubava i cristalli e li esportava a prezzi più bassi, danneggiando i guadagni del pianeta. Scoperto, fu bandito; tra il 4 e il 2 BBY tornò su Isobe e rivelò a Lord Hallux che dietro il contrabbando c'era suo figlio, il capitano Thelan.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"isobe"
+],
+"file": "views"
+},
+{
+"id": "l09734",
+"it": "Mondo rigoglioso con atmosfera nuvolosa: catene montuose e laghi, valli coperte di giungla abitata da uccelli; tre grandi torri si innalzano dalla giungla.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"isobe"
+],
+"file": "views"
+},
+{
+"id": "l09735",
+"it": "Il sistema Thustra, nel settore Sumitra della Regione di Espansione, conteneva i pianeti Thustra e Isobe. Da Thustra provenivano i flyer Sephi; Isobe, governato da una famiglia reale, era uno dei pochi luoghi in cui si trovavano i preziosi cristalli tynzo e ospitava una rinomata scuola di taglio dei cristalli.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thustra"
+],
+"file": "views"
+},
+{
+"id": "l09736",
+"it": "La fascia di asteroidi di Kafrene, povera di minerali preziosi, fece fallire l'impresa mineraria per cui era stato costruito il Ring of Kafrene.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fascia-di-asteroidi-di-kafrene"
+],
+"file": "views"
+},
+{
+"id": "l09737",
+"it": "Il Ring of Kafrene, chiamato anche semplicemente Kafrene, era una colonia mineraria e stazione commerciale nello spazio profondo, nella fascia di asteroidi di Kafrene del settore Thand. Era una costruzione monumentale in durasteel e plastoide, tesa fra due planetoidi deformi della fascia; dalle baie d'attracco, come quella di poppa coperta di graffiti fosforescenti dai colori sgargianti, partivano strade verso le lontane tane scavate nella roccia dei planetoidi. L'avamposto era un intrico di baracche, alloggi prefabbricati e corridoi a labirinto: attorno alle vie principali c'era un certo ordine, ma oltre quelle la pianta cambiava quasi ogni giorno, con ripari di lamiera e moduli abitativi riciclati da colonie straniere; dai condotti di ventilazione dei caseggiati alieni usciva odore di ammoniaca. Il Ring faceva da raccordo fra la Spina Commerciale Corelliana, verso Coruscant e Anoat, e la Biox Detour, verso Takodana e Malastare.\n\nStoria\nFu costruito da nobili della Repubblica Galattica per estrarre i minerali preziosi degli asteroidi e dei planetoidi della fascia, ma i fondatori scoprirono presto che erano scarsi: l'impresa fallì e la stazione divenne uno scalo commerciale e un punto di sosta per viaggiatori disperati di passaggio nel settore Thand. Durante le Guerre dei Cloni vi aveva il suo quartier generale la Zero Company, un'unità segreta di forze speciali che operava da un vecchio cargo dismesso, il Den. Alla fine della guerra, quando il Cancelliere Supremo Sheev Palpatine emanò l'Ordine 66, la squadra si rifiutò di consegnare ai cloni del Battaglione Stillwatch uno dei suoi membri, la Padawan Jedi Tel-Rea Vokoss: dopo uno scontro a fuoco rimise in funzione il Den e fuggì da Kafrene nell'iperspazio.\n\nCaduta la Repubblica, l'Impero Galattico mantenne una presenza sulla stazione, con assaltatori di pattuglia nelle strade. Prima della liberazione di Jyn Erso su Wobani, l'Alleanza per la Restaurazione della Repubblica mandò sul Ring l'agente Cassian Andor per capire perché l'Impero stesse spostando carichi di cristalli kyber in tutta la galassia: nella sezione nove Andor incontrò l'informatore dei Partigiani Tivik, che gli rivelò l'esistenza di un'arma capace di distruggere pianeti, la Morte Nera. Quando gli assaltatori li fermarono, Andor li abbatté e poi uccise Tivik, divenuto un pericolo, prima di fuggire.\n\nPiù tardi, mentre l'Alleanza riuniva la flotta ai Mako-Ta Space Docks, Han Solo arrivò sulla stazione con Chewbacca e C-3PO e comprò da un Alaphani dei codici transponder; seguito da due cacciatori di taglie, li sorprese, li disarmò e promise loro che Jabba avrebbe avuto i suoi soldi, poi ripartì sul Millennium Falcon e vendette in seguito quei dati a Sana Starros su Nar Shaddaa. Durante un rastrellamento sulla stazione gli Imperiali catturarono anche i droidi 0-0-0 e BT-1, che furono dotati di bulloni di contenimento e rimessi in servizio.\n\nCome scalo e punto di sosta, il Ring era affollato di umani, non umani ed esseri di ogni genere; molti finivano per restarvi bloccati, costretti a vivere fra la calca con un'andatura lenta e pesante. Di giorno si lavorava, e di notte ci si teneva alle vie principali, perché la pianta mutevole della stazione rendeva pericoloso avventurarsi altrove.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ring-of-kafrene"
+],
+"file": "views"
+},
+{
+"id": "l09738",
+"it": "Struttura monumentale di durasteel e plastoide sospesa fra due planetoidi deformi: un labirinto di baracche di lamiera, prefabbricati e corridoi, con graffiti fosforescenti nelle zone dei moli e strade che portano alle tane scavate nella roccia.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"ring-of-kafrene"
+],
+"file": "views"
+},
+{
+"id": "l09739",
+"it": "Il sistema Kafrene, nel settore Thand della Regione di Espansione, lungo la Biox Detour, conteneva la fascia di asteroidi di Kafrene, che ospitava il Ring of Kafrene, una colonia mineraria e stazione commerciale nello spazio profondo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ring-of-kafrene"
+],
+"file": "views"
+},
+{
+"id": "l09740",
+"it": "Garen IV era un mondo-prigione terrestre attivo durante le epoche dell'Impero e della Nuova Repubblica. Vi scontò una condanna a 15 anni per aggressione aggravata il criminale gamorreano Chargutt Lo, il cui profilo fu visto nel 9 ABY dalla marshal Carasynthia Dune.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"garen-iv"
+],
+"file": "views"
+},
+{
+"id": "l09741",
+"it": "Il sistema Garen era un sistema stellare del settore Thuldin's Grant, nella Regione di Espansione, che conteneva Garen IV, un mondo-prigione rimasto in funzione sia sotto l'Impero Galattico sia sotto la Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"garen"
+],
+"file": "views"
+},
+{
+"id": "l09742",
+"it": "Nakadia era un mondo agricolo terrestre del settore Tregillis, dove la Regione di Espansione si sovrapponeva ai Trailing Sectors, appena fuori dalla Rotta Commerciale Rimma, alle coordinate M-15 della Griglia Galattica Standard; era la patria dei Nakadiani. Aveva due lune, un'atmosfera di tipo I respirabile, un clima caldo e ventilato con piogge; a mezzogiorno il cielo prendeva una sfumatura violetta, di notte lo illuminavano le due lune. Il territorio era fatto di colline, campi e pascoli, con foreste di steli frondosi alti fino al collo, e il suolo particolare permetteva colture vitali, alcune trasformabili in plastoide.\n\nTeatro di guerra\nDurante le Guerre dei Cloni fu occupato a ondate dall'esercito di droidi separatista. Sotto l'Impero le sue fabbriche, sviluppate con l'aiuto di Everi Chalis, trasformavano milioni di tonnellate di raccolti in polimeri per armature e resine sintetiche, e un magazzino sulle colline custodiva armi biologiche. Nel 3 ABY, quarto bersaglio dell'Operazione Ringbreaker, le fabbriche furono colpite di notte dalla 61ª Fanteria Mobile; l'Impero rispose con speeder armati di tossine che uccisero molti ribelli, ma Hazram Namir guidò una squadra al magazzino e lo diede alle fiamme.\n\nLa cospirazione dei cinque voti\nLiberato nel 4 ABY, Nakadia divenne un grande esportatore di cibo per le truppe della Nuova Repubblica, che lo dichiarò pianeta protetto di Classe A. Nel 5 ABY, dopo l'attacco a Chandrila, il Senato fu trasferito nella città di Quarrow: lì cinque alleati di Mon Mothma smascherarono i senatori ricattati o corrotti da Black Sun e dai Red Key Raiders per bloccare l'attacco alla flotta imperiale su Jakku. Dopo la caduta dell'Impero vi fu giudicata e assolta l'ex imperiale Yrica Quell, e vi ebbe sede il D.A.G.G.R., per cui l'archeologa Chelli Aphra fu costretta a lavorare per ridurre la propria pena.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nakadia"
+],
+"file": "views"
+},
+{
+"id": "l09743",
+"it": "Mondo agricolo e pastorale: colline coperte di campi coltivati e pascoli, foreste di alti steli frondosi; clima mite e piovoso, cielo dai riflessi violetti nelle ore di luce.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"nakadia"
+],
+"file": "views"
+},
+{
+"id": "l09744",
+"it": "Uffici di Leia Organa e Mon Mothma, spazioporto settentrionale, fabbriche di plastoide, magazzino imperiale di armi biologiche",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"nakadia"
+],
+"file": "views"
+},
+{
+"id": "l09745",
+"it": "Confederazione dei Sistemi Indipendenti (occupazione), Impero Galattico, Nuova Repubblica",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"nakadia"
+],
+"file": "views"
+},
+{
+"id": "l09746",
+"it": "Il sistema Nakadia, nel settore Tregillis della Regione di Espansione, conteneva il pianeta agricolo Nakadia, patria dei Nakadiani, poco lontano dalla Rotta Commerciale Rimma. Occupato dai Separatisti durante le Guerre dei Cloni e poi sfruttato dall'Impero Galattico per le sue fabbriche di plastoide, distrutte nel 3 ABY dalla 61ª Fanteria Mobile ribelle, nel 5 ABY divenne la sede provvisoria del Senato della Nuova Repubblica nella città di Quarrow.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nakadia"
+],
+"file": "views"
+},
+{
+"id": "l09747",
+"it": "Steergard era un oggetto astronomico terrestre con oceani, nel sistema omonimo del settore Woostri, dove la Regione di Espansione si sovrapponeva ai Trailing Sectors, alle coordinate M-16 della Griglia Galattica Standard, lungo la Rotta Commerciale Rimma fra Woostri e Vondarc. Vi lavoravano numerosi operai e militari imperiali, umani e Blutopiani; comprendeva Port Steergard, una desolata zona industriale marittima.\n\nRaccolta di informazioni\nSotto l'Impero Galattico vi operava una base navale imperiale che custodiva tecnologie preziose e addestrava personale della flotta. Entro il 5 BBY vi furono diversi furti, fra cui tre deflettori di puntamento finiti a Luthen Rael; intorno al 6 BBY Cassian Andor, travestito con un'uniforme imperiale, vi rubò senza difficoltà un'unità N-S9 Starpath. Gli ufficiali cercarono di insabbiare il furto, ma la supervisora dell'ISB Dedra Meero, competente per il settore, ne fu informata e, quando l'unità fu recuperata nel 5 BBY, la collegò ad altri furti per indagare sulla rete di Rael. Lo stesso anno un pilota della cellula di Anto Kreegyr, catturato, fu interrogato su un cacciatorpediniere al largo di Steergard dal dottor Gorst per conto di Meero, che ne ricavò i piani di un'incursione. Nel 4 BBY, alle nozze di Leida Mothma, un cadetto addestrato su Steergard ne parlò a Rael sotto copertura; nel 3 BBY Rael andò a prendere Andor, di ritorno da Ghorman, a Port Steergard. Nel 9 ABY Steergard era nei confini della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"steergard"
+],
+"file": "views"
+},
+{
+"id": "l09748",
+"it": "Mondo di oceani con distese industriali costiere e un cantiere navale.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"steergard"
+],
+"file": "views"
+},
+{
+"id": "l09749",
+"it": "Il sistema Steergard, nel settore Woostri della Regione di Espansione e lungo la Rotta Commerciale Rimma, conteneva Steergard, un mondo di oceani sede di una base navale dell'Impero Galattico. Dalla base furono rubate tecnologie imperiali finite alla rete di Luthen Rael, tra cui un'unità N-S9 Starpath sottratta da Cassian Andor, e proprio da questi furti partirono le indagini della supervisora dell'ISB Dedra Meero. Nel 3 BBY Rael andò a prendere Andor a Port Steergard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"steergard"
+],
+"file": "views"
+},
+{
+"id": "l09750",
+"it": "Wynkahthu era un gigante gassoso dalle turbolente tempeste atmosferiche, situato vicino a Ord Mantell. Nel 2 BBY Ezra Bridger, Zeb Orrelios, Hondo Ohnaka e Azmorigan salirono a bordo di una nave da carico imperiale intrappolata nella tempesta per recuperarne il prezioso carico, mentre il Ghost restava fuori dalla perturbazione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wynkahthu"
+],
+"file": "views"
+},
+{
+"id": "l09751",
+"it": "Gigante gassoso interamente avvolto da nubi di gas, agitate da turbolente tempeste atmosferiche.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"wynkahthu"
+],
+"file": "views"
+},
+{
+"id": "l09752",
+"it": "Il sistema Wynkahthu, nel settore Alderath dell'Orlo Intermedio, non lontano da Ord Mantell, conteneva il gigante gassoso Wynkahthu. Nel 2 BBY gli Spectre, insieme al pirata Hondo Ohnaka e al gangster Azmorigan, vi si recarono per recuperare il carico di una nave da carico imperiale alla deriva, intrappolata nelle tempeste della sua atmosfera.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wynkahthu"
+],
+"file": "views"
+},
+{
+"id": "l09753",
+"it": "Variax era un pianeta roccioso che durante l'Alta Repubblica ospitava un cantiere navale. Il pirata Sellaccc Orryak e i Gangul tentarono di rubarvi delle astronavi, ma furono fermati dagli iniziati Jedi Kai Brightstar, Lys Solay e Nubs, con l'aiuto di Nash Durango e Chigg, e lasciati alla sicurezza di Variax.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"variax"
+],
+"file": "views"
+},
+{
+"id": "l09754",
+"it": "Superficie rocciosa di un mondo terrestre, con le strutture di un cantiere navale.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"variax"
+],
+"file": "views"
+},
+{
+"id": "l09755",
+"it": "Il sistema Variax era un sistema stellare del settore Aldino, nell'Orlo Intermedio, situato nel quadrante J-17 della Griglia Galattica Standard. Comprendeva il pianeta roccioso Variax, che durante l'Alta Repubblica ospitava un cantiere navale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"variax"
+],
+"file": "views"
+},
+{
+"id": "l09756",
+"it": "Uba era un oggetto astronomico dell'Orlo Intermedio, nel sistema omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"uba"
+],
+"file": "views"
+},
+{
+"id": "l09757",
+"it": "Uba IV era un pianeta terrestre in quarta posizione orbitale nel sistema Uba, nel settore Barsa, fra l'Orlo Intermedio e i New Territories, nel quadrante J-6 della Griglia Galattica Standard, con almeno una prateria. Era il mondo natale degli Ubese, una società notoriamente isolazionista che commerciava di rado con gli stranieri; chi veniva esiliato perdeva ogni traccia della propria identità nei registri pubblici e non poteva più tornare. Per generazioni la Tagge Corporation vi aprì rotte commerciali, mantenendo poi i contatti.\n\nI cinque Ubese Boushh, Ilini, Hareck, Brene e Tans commisero crimini sul pianeta: per colpa di Boushh un insediamento fu attaccato e raso al suolo, e Ilini e Hareck furono coinvolti nell'omicidio del padre di Ilini. Esiliati, divennero cacciatori di taglie; nel 3 ABY Crimson Dawn li incaricò di eliminare i vertici della Tagge Corporation e, dopo aver attaccato la loro nave Acquisitor, si accordarono con Domina Tagge.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"uba-iv"
+],
+"file": "views"
+},
+{
+"id": "l09758",
+"it": "Il sistema Uba era un sistema stellare del settore Barsa, nell'Orlo Intermedio, che conteneva l'oggetto astronomico Uba e il pianeta Uba IV.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"uba"
+],
+"file": "views"
+},
+{
+"id": "l09759",
+"it": "Coyerti era un pianeta terrestre del sistema omonimo, nel settore Bortele della Slice, ai margini dell'Orlo Intermedio, alle coordinate S-8 della Griglia Galattica Standard, con una luna. Colline e valli coperte di giungla, alberi dalle foglie spesse e felci rosse lo rendevano ricchissimo di vita vegetale e animale; l'aria umida aveva un forte odore vegetale che con i colpi di blaster diventava pungente. Era il mondo natale della specie senziente dei Coyerti.\n\nNegli anni prima delle Guerre dei Cloni il Senato discusse l'apertura di una rotta commerciale per il permacemento fra Coyerti e Malastare. Sotto l'Impero Galattico il pianeta divenne un avamposto di ricerca per le armi biologiche: i veleni, prodotti nella Distilleria imperiale fra le colline, venivano sperimentati sull'ecosistema, lasciando paludi di alberi marci, mentre i nativi combatterono gli occupanti per oltre un decennio. Prima dell'1 BBY anche Jyn Erso passò per Coyerti nei suoi vagabondaggi nell'Orlo Intermedio.\n\nNel 3 ABY, mentre i Coyerti erano indifesi nella loro stagione riproduttiva, l'Alto Comando ribelle mandò la 61ª Fanteria Mobile, la Twilight Company, a proteggerli, a coprire la ritirata delle forze ribelli dall'Orlo Intermedio e a verificare le informazioni dell'ex governatrice imperiale Everi Chalis sulla Distilleria. Nel quarto e quinto giorno della campagna la squadra del primo sergente Hazram Namir raggiunse la Distilleria attraverso la giungla d'altura: il soldato Brand vi piazzò un microdetonatore in un barile di sostanze tossiche, e durante l'evacuazione la squadra entrò da un ingresso secondario e minò l'impianto. Nel 4 ABY, su Dagobah, lo spirito di Obi-Wan Kenobi disse a Luke Skywalker che il destino di Coyerti e di molti altri mondi dipendeva dal suo scontro finale con Darth Vader.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"coyerti"
+],
+"file": "views"
+},
+{
+"id": "l09760",
+"it": "Colline e valli coperte da fitta giungla verde scuro di alberi dalle foglie spesse, con macchie di felci rosse; nelle zone avvelenate dall'Impero acquitrini e paludi bruno-verdastri di alberi marcescenti; atmosfera umida.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"coyerti"
+],
+"file": "views"
+},
+{
+"id": "l09761",
+"it": "Distilleria imperiale, posto di esplorazione imperiale, forte imperiale",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"coyerti"
+],
+"file": "views"
+},
+{
+"id": "l09762",
+"it": "Il sistema Coyerti era un sistema stellare del settore Bortele, nella porzione dell'Orlo Intermedio detta Slice, nel quadrante S-8 della Griglia Galattica Standard. Comprendeva il pianeta Coyerti, mondo natale della specie omonima, che sotto l'Impero Galattico divenne un centro di ricerca sulle armi biologiche. Nel 3 ABY vi si combatté la campagna di Coyerti, durante la quale la Twilight Company dell'Alleanza Ribelle distrusse la Distilleria imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"coyerti"
+],
+"file": "views"
+},
+{
+"id": "l09763",
+"it": "La Luna di Ordo era una luna rocciosa dall'atmosfera sottile, abitata dai draghi della Luna di Ordo, creature che si nutrivano di energia. Intorno al 19 BBY la Clone Force 99 vi atterrò di fortuna con il Marauder; un drago rubò il condensatore di ricambio e Omega lo recuperò nella tana della creatura.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ordo-moon"
+],
+"file": "views"
+},
+{
+"id": "l09764",
+"it": "Pianure rocciose grigie e brulle, segnate da crateri e da buche che conducevano a gallerie e caverne sotterranee; atmosfera sottile percorsa da tempeste.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"ordo-moon"
+],
+"file": "views"
+},
+{
+"id": "l09765",
+"it": "Tempestoso; le perturbazioni disturbano le comunicazioni a lungo raggio",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Clima"
+],
+"dove": [
+"ordo-moon"
+],
+"file": "views"
+},
+{
+"id": "l09766",
+"it": "Pianure rocciose e crateri, buche che portano a gallerie e caverne sotterranee",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Terreno"
+],
+"dove": [
+"ordo-moon"
+],
+"file": "views"
+},
+{
+"id": "l09767",
+"it": "Draghi della Luna di Ordo, che si nutrono di energia e vivono nelle caverne",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Fauna"
+],
+"dove": [
+"ordo-moon"
+],
+"file": "views"
+},
+{
+"id": "l09768",
+"it": "Il sistema della Luna di Ordo, nel settore Bortele dell'Orlo Intermedio e della Slice, conteneva un gigante gassoso azzurro attorno al quale orbitava la rocciosa Luna di Ordo. Intorno al 19 BBY la Clone Force 99, in fuga da Saleucami con lo shuttle Marauder danneggiato, fu costretta a un atterraggio di fortuna sulla luna.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ordo-moon"
+],
+"file": "views"
+},
+{
+"id": "l09769",
+"it": "Bothawui era un gigante gassoso cinto da un campo di asteroidi, ritenuto strategico durante le Guerre dei Cloni: vi si combatté una battaglia in cui Anakin Skywalker fermò l'avanzata separatista del Generale Grievous e, più avanti nella guerra, un secondo scontro costò molte perdite alla Repubblica. Da questo mondo provenivano alcuni degli istruttori di volo di Wilhuff Tarkin.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bothawui"
+],
+"file": "views"
+},
+{
+"id": "l09770",
+"it": "Il Museo della battaglia di Bothawui era una stazione spaziale in orbita sopra Bothawui, dedicata alla vittoria della Repubblica sulla flotta separatista di Grievous nel 22 BBY e custodita dal droide B1 riprogrammato Guy-Dee. Poco prima della distruzione di Hosnian Prime fu distrutto in un attacco del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"museo-della-battaglia-di-bothawui"
+],
+"file": "views"
+},
+{
+"id": "l09771",
+"it": "Bothan Run, Bothawui–Druckenwell hyperlane, Kaaga Run, Manda Merchant Route",
+"n": 1,
+"chiavi": [
+"astro"
+],
+"etichette": [
+"Rotte"
+],
+"dove": [
+"bothawui"
+],
+"file": "views"
+},
+{
+"id": "l09772",
+"it": "Il sistema Bothawui era un sistema stellare dello Spazio Bothan, nell'Orlo Intermedio, situato nel quadrante R-14 della Griglia Galattica Standard. Conteneva il gigante gassoso Bothawui, cinto da un campo di asteroidi, teatro durante le Guerre dei Cloni della battaglia in cui Anakin Skywalker fermò l'avanzata separatista del Generale Grievous. In orbita sorgeva un museo dedicato a quello scontro, distrutto dal Primo Ordine poco prima del 34 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bothawui"
+],
+"file": "views"
+},
+{
+"id": "l09773",
+"it": "Aleen era un pianeta roccioso del settore Bright Jewel, nell'Orlo Intermedio, con un'unica luna, Trohlu. Dallo spazio appariva bruno e desertico, con mesa, deserti, mari poco profondi e foreste isolate, dominato dagli alberi arbozoici, le cui radici pendevano dai bordi delle mesa; gli alberi morti, svuotati, diventavano i «colossi di Aleen», importanti nella cultura aleena. Sotto la crosta si apriva un dedalo di caverne scavate da acqua, lava e movimenti tettonici, un bioma con un clima e un'atmosfera propri, tossica per gli Aleena della superficie: era il Mondo di Sotto, patria dei Kindalo, una specie bioluminescente simile ad alberi.\n\nGli Aleena costruirono una cultura forte, un esercito temibile e monoliti sacri, e si espansero su altri mondi molto prima di essere scoperti dalla galassia; secondo gli studiosi imperiali erano forse una specie cliente dell'Impero Infinito dei Rakata. In seguito una terribile guerra tecnologica con i Kindalo rischiò di spegnere la vita sul pianeta, e le due specie stipularono un patto di non interferenza, ricordato dal Grande Sigillo posto all'ingresso principale del Mondo di Sotto. Riscoperto millenni dopo da esploratori duros, Aleen fu protetto per un periodo dai Jedi, che costruirono una sede sopra il Sigillo e poi l'abbandonarono. Nel 230 BBY i Nihil lo attaccarono come diversivo.\n\nNelle Guerre dei Cloni Aleen era rappresentato in Senato da Bogg Tyrell e il re era Manchucho. Una serie di terremoti smosse il Grande Sigillo e mescolò le due atmosfere; durante la missione umanitaria della Repubblica C-3PO e R2-D2 scesero nel Mondo di Sotto, incontrarono l'essere chiamato Orphne e i Kindalo, e il Sigillo fu rimesso al suo posto. Sotto l'Impero fu creato un posto d'ascolto su Trohlu; un attacco degli assaltatori a un villaggio aleena spinse tre soldati a disertare e a fuggire su Nothoiin con un bambino rimasto orfano, e il generale imperiale Octavion Sorin condusse test di armi in un complesso sul pianeta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aleen"
+],
+"file": "views"
+},
+{
+"id": "l09774",
+"it": "Visto dallo spazio un pianeta roccioso, bruno e desertico: mesa e butte rocciose, pianure desertiche, mari poco profondi e foreste isolate di alberi arbozoici vicino ai villaggi; le caverne sotterranee non sono visibili.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"aleen"
+],
+"file": "views"
+},
+{
+"id": "l09775",
+"it": "Unica luna di Aleen, nota anche come Alethea. In epoca imperiale l'Impero Galattico vi stabilì un posto di osservazione e una stazione di ascolto.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"trohlu"
+],
+"file": "views"
+},
+{
+"id": "l09776",
+"it": "Doppia: in superficie di Tipo I (respirabile); nel sottosuolo priva di ossigeno",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Atmosfera"
+],
+"dove": [
+"aleen"
+],
+"file": "views"
+},
+{
+"id": "l09777",
+"it": "In superficie mesa e butte rocciose, pianure desertiche, foreste isolate; nel sottosuolo caverne geologiche e di radici, boschetti di vegetazione luminescente",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Terreno"
+],
+"dove": [
+"aleen"
+],
+"file": "views"
+},
+{
+"id": "l09778",
+"it": "Aleen Underworld, Stazione del mainframe di Aleen, complesso imperiale di Aleen, villaggio Aleena, casa capitolare Jedi, Great Seal",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"aleen"
+],
+"file": "views"
+},
+{
+"id": "l09779",
+"it": "Almeno 18.000.000 in superficie (99% Aleena, 1% altri); sottosuolo sconosciuta",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Popolazione"
+],
+"dove": [
+"aleen"
+],
+"file": "views"
+},
+{
+"id": "l09780",
+"it": "Il sistema Aleen, nel settore Bright Jewel dell'Orlo Intermedio, comprendeva almeno due pianeti, tra cui Aleen, mondo natale degli Aleena e dei Kindalo, attorno al quale orbitava la luna Trohlu. Durante le Guerre dei Cloni la Repubblica Galattica inviò una missione umanitaria per aiutare gli Aleena dopo una serie di devastanti terremoti; in epoca imperiale l'Impero Galattico installò su Trohlu un posto di osservazione e una stazione di ascolto.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aleen"
+],
+"file": "views"
+},
+{
+"id": "l09781",
+"it": "Balnab era un pianeta temperato del sistema omonimo, nel settore Bright Jewel dell'Orlo Intermedio, vicino a Patitite Pattuna. Formatosi da un residuo stellare, all'epoca delle Guerre dei Cloni era ancora agli inizi del suo sviluppo, coperto di paludi e canyon rocciosi; vi vivevano in branchi sugli alberi a ombrello gli hesten, piccoli primati a quattro braccia.\n\nPrima delle Guerre dei Cloni un incrociatore alieno vi precipitò e i superstiti divennero l'unica presenza intelligente del pianeta, ingannati da un gruppo di droidi da box che si spacciavano per l'ologramma «Albee Dewaw»; durante la guerra C-3PO e R2-D2, capitati lì per caso, smascherarono il finto dittatore. Nel 10 BBY si diceva che il Sentiero Nascosto avesse una base su Balnab, per una trasmissione intercettata dall'Impero. Dopo la battaglia di Yavin e l'estrazione da Cyrkon Han Solo e Chewbacca si accamparono su Balnab con il Millennium Falcon; convinti da Luke Skywalker a consegnare delle casse su Calumdarian, allo spazioporto di Balnab Han finì in una rissa fra ribelli e il contrabbandiere Akko con la sua banda, aiutò i vecchi amici a spedire spezia fuori dal pianeta e la notte stessa partì per Troiken.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balnab"
+],
+"file": "views"
+},
+{
+"id": "l09782",
+"it": "Pianeta temperato coperto di paludi verde scuro e canyon rocciosi bruni, con boschi di alberi ombrello.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"balnab"
+],
+"file": "views"
+},
+{
+"id": "l09783",
+"it": "Il sistema Balnab era un sistema stellare del settore Bright Jewel, nell'Orlo Intermedio, vicino a Patitite Pattuna, che comprendeva il pianeta temperato Balnab. Durante le Guerre dei Cloni il pianeta, ancora primitivo, ospitò un gruppo di naufraghi alieni dominati dal falso dittatore «Albee Dewaw»; dopo la battaglia di Yavin vi sostarono Han Solo e Chewbacca.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balnab"
+],
+"file": "views"
+},
+{
+"id": "l09784",
+"it": "Numidian Prime era un pianeta di giungla ai margini dell'Orlo Intermedio, nel quadrante L-7 della Griglia Galattica Standard: caldo e bellissimo, con zone paludose e un'atmosfera respirabile, era una meta turistica esotica, ma anche un rifugio per contrabbandieri, ladri e debitori in fuga. Vi si trovavano un avamposto ben nascosto nella giungla e la roccaforte della cacciatrice di taglie falleen Shenda Mol, in una valle sassosa.\n\nNell'epoca dell'Alta Repubblica Axel Greylark trascorse due giorni nella giungla prima che la madre Kyong Greylark pagasse il suo riscatto. All'epoca della Repubblica i Jedi Dooku e Qui-Gon Jinn, con una squadra d'assalto, catturarono Shenda Mol e i suoi seguaci nella roccaforte e la imprigionarono su Stygeon Prime. Esisteva una variante del sabacc con regole di Numidian Prime, con cui Lando Calrissian vinse una mano, e sul pianeta Lando vinse a carte anche un dispositivo disabilitatore. Dopo aver abbandonato la banda di Tobias Beckett su Savareen, Lando venne su Numidian Prime, dove Han Solo e Chewbacca lo raggiunsero e Han gli vinse il Millennium Falcon a sabacc. Fra il 3 e il 4 ABY Luke Skywalker vi cercò con R2-D2 un tempio senza trovarlo, e fu catturato dalla dottoressa Chelli Aphra, che voleva reclutarlo per una missione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"numidian-prime"
+],
+"file": "views"
+},
+{
+"id": "l09785",
+"it": "Fitte giungle verdi e calde solcate da fiumi, con distese paludose e mari; una valle pietrosa nascosta fra le giungle.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"numidian-prime"
+],
+"file": "views"
+},
+{
+"id": "l09786",
+"it": "Il sistema Numidian era un sistema stellare del settore Bright Jewel, ai margini dell'Orlo Intermedio, che conteneva il pianeta giungla Numidian Prime. Il pianeta era un rifugio per contrabbandieri e ladri e, durante l'era imperiale, vi si giocò la partita di sabacc in cui Han Solo vinse il Millennium Falcon a Lando Calrissian.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"numidian-prime"
+],
+"file": "views"
+},
+{
+"id": "l09787",
+"it": "Ord Mantell era il pianeta capitale del sistema Bright Jewel, nel quadrante L-7 della Griglia Galattica Standard, secondo pianeta attorno alla stella blu Bright Jewel, con almeno quindici lune, fra cui Quantxi, e un diametro di 14.050 chilometri. Capitale del settore Bright Jewel e dell'omonimo supersettore, si trovava nella parte settentrionale dei New Territories dell'Orlo Intermedio, vicino al gigante gassoso Wynkahthu. Fra le sue città c'erano Worlport, Ord Mantell City, Freelonn e Savroia; i mercati aperti vendevano di tutto, i governatori chiudevano un occhio sui traffici illeciti e i tribunali rispettavano i diritti dei cacciatori di taglie. Sulla costa meridionale di Worlport fioriva un'industria di casinò e divertimenti per miliardi di turisti, dal Lady Fate Casino alle bische di Savroia, mentre le zone periferiche erano piene di discariche, montagne e miniere.\n\nIntorno al 12.000 BBY coloni corelliani ne fecero un deposito militare regionale, allora isolato nello Spazio Selvaggio settentrionale; con la crescita della Repubblica perse importanza strategica, ma i cantieri e i bacini attirarono il commercio. Gli abitanti, detti mantelliani, erano di molte specie, nessuna oltre il cinque per cento; il pianeta era anche la patria dei Savrip mantelliani. All'epoca del Cancelliere Valorum i Jedi Qui-Gon Jinn e Shaak Ti vi catturarono la ladra Phaedra, e nel 23 BBY Jango Fett vi portò il figlio Boba per una caccia con altri cacciatori.\n\nNelle Guerre dei Cloni Ord Mantell ospitava una grande base del Sole Nero, ma anche depositi, caserme e basi della Repubblica e il quartier generale della sua 8ª Armata di Settore; il Sole Nero si unì al Collettivo Ombra di Maul sperando di riprenderselo, e dopo la battaglia di Ord Mantell Maul catturò Dooku e Grievous. Nei primi anni dell'Impero la Clone Force 99 vi trovò Cid, la trandoshana proprietaria del Cid's Parlor, salvò Muchi dagli schiavisti zygerriani fra le rovine della vecchia Ord Mantell City e per un periodo lavorò da lì. In seguito l'Impero vi costruì un bacino di carenaggio profondo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ord-mantell"
+],
+"file": "views"
+},
+{
+"id": "l09788",
+"it": "Visto dallo spazio ha una tinta rosata dovuta alle fitte nubi che ne coprono i cieli. Continenti percorsi ovunque da catene montuose, con mesa, pianure e isole; continenti equatoriali aridi dove si concentra la popolazione, città costiere con casinò lungo le coste meridionali del continente Worlport, villaggi di pescatori sulle rive e grandi discariche nelle periferie.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"ord-mantell"
+],
+"file": "views"
+},
+{
+"id": "l09789",
+"it": "Quantxi, detta anche Luna-discarica di Ord Mantell, era una delle almeno tre lune del pianeta Ord Mantell, nel sistema Bright Jewel dell'Orlo Intermedio: una luna terrestre che dall'alto appariva rossa, coperta da un'immensa discarica.\n\nNell'epoca dell'Alta Repubblica era abitata dalle Junk Mavens, un gruppo con membri di una specie aviaria che volevano restare fuori dagli affari della galassia, e vi sorgeva una torre di comunicazione. L'Occhio dei Nihil Marchion Ro vi portò parte delle sue forze per attirare in trappola i Jedi e la Repubblica; le Mavens lo affrontarono, e quando una di loro corse alla torre Ro mandò il giovane Krix Kamerat a fermarla per mettere alla prova la sua lealtà, ma la Maven riuscì a lanciare un segnale di soccorso, raccolto dai caccia del Gran Maestro Yoda appena usciti da uno scontro con i pirati inviati da Ro come diversivo.\n\nSu Quantxi finì il relitto dell'Imperialis, lo yacht dell'Imperatore, rubato e distrutto, insieme a diversi droidi scavatori che erano stati mandati con la nave su Jakku già tre anni prima delle Guerre dei Cloni. Dopo la battaglia di Endor la Grand'ammiraglia Rae Sloane, che indagava sul passato dell'ammiraglio della flotta Gallius Rax, seppe dal Gran Visir Mas Amedda dove si trovavano nave e droidi e mandò su Quantxi il cacciatore di taglie Mercurial Swift: un affettatore esaminò i droidi e scoprì il pianeta d'origine di Rax, Jakku.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"quantxi"
+],
+"file": "views"
+},
+{
+"id": "l09790",
+"it": "Superficie rossastra vista dall'alto, interamente ricoperta da una vasta distesa di rottami e relitti.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"quantxi"
+],
+"file": "views"
+},
+{
+"id": "l09791",
+"it": "Ord Mantell barracks, Base di supporto della flotta di Ord Mantell, Deposito di Ord Mantell, Ord Mantell mining tunnels, Junkyard non identificato",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"ord-mantell"
+],
+"file": "views"
+},
+{
+"id": "l09792",
+"it": "Barion Raner, Bolo, Ciddarin Scaleback, Keeka Grim, Ketch, Mhar'li",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"ord-mantell"
+],
+"file": "views"
+},
+{
+"id": "l09793",
+"it": "Aqualish, Bith, Falleen, Devaroniani, Umani, Gotal, Ithoriani, Pantorani, Rodian, Trandoshani, Snivviani, Twi'lek, Weequay",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Altre specie"
+],
+"dove": [
+"ord-mantell"
+],
+"file": "views"
+},
+{
+"id": "l09794",
+"it": "Freelonn, Ord Mantell City, Old Ord Mantell City, Savroia, Worlport",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Città principali"
+],
+"dove": [
+"ord-mantell"
+],
+"file": "views"
+},
+{
+"id": "l09795",
+"it": "Repubblica Galattica, Black Sun, Shadow Collective, Impero Galattico",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"ord-mantell"
+],
+"file": "views"
+},
+{
+"id": "l09796",
+"it": "Phelbos era un corpo celeste orbitante attorno alla stella Bright Jewel, circondato da diversi anelli di asteroidi. Nei suoi anelli era nascosto Vizsla Keep 09, installazione militare della Ronda della Morte durante le Guerre dei Cloni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"phelbos"
+],
+"file": "views"
+},
+{
+"id": "l09797",
+"it": "Vizsla Keep 09, detto anche avamposto mandaloriano sull'asteroide, era un avamposto di rifornimento negli anelli di Phelbos, nel sistema Bright Jewel, costruito durante le Guerre dei Cloni dal capo della Ronda della Morte Pre Vizsla come una delle tante basi mandaloriane della galassia.\n\nDopo la morte di Vizsla per mano di Maul, il Collettivo Ombra ne prese il controllo. Dopo la battaglia di Ord Mantell Maul vi portò il conte Dooku e il generale Grievous, catturati, e da lì informò Darth Sidious; le forze della Repubblica guidate dai generali Jedi Obi-Wan Kenobi, Mace Windu, Aayla Secura e Tiplee attaccarono l'avamposto, finché Dooku uccise Tiplee e Rook Kast stordì i Jedi, e gli uomini di Maul dovettero abbandonarlo. Nel 2 BBY Maul vi portò l'equipaggio catturato del Ghost e attese Kanan Jarrus ed Ezra Bridger con l'holocron Sith: spinse Kanan nello spazio da una camera stagna, ma questi tornò a bordo con la Forza e liberò i compagni, mentre nel centro di comando Maul ed Ezra aprivano e univano l'holocron Sith e quello di Kanan.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vizsla-keep-09"
+],
+"file": "views"
+},
+{
+"id": "l09798",
+"it": "Il sistema Bright Jewel, detto anche sistema Ord Mantell, era un sistema stellare del settore Bright Jewel, nell'Orlo Intermedio, attorno alla stella azzurra Bright Jewel. Comprendeva il pianeta Ord Mantell, capitale del sistema e del settore, con le sue numerose lune, fra cui Quantxi, e il corpo celeste Phelbos. Negli anelli di asteroidi di Phelbos sorgeva Vizsla Keep 09, avamposto della Ronda della Morte durante le Guerre dei Cloni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ord-mantell"
+],
+"file": "views"
+},
+{
+"id": "l09799",
+"it": "Patitite Pattuna era il mondo natale dei minuscoli Patitite. Nel 20 BBY C-3PO e R2-D2 vi precipitarono; R2-D2 schiacciò accidentalmente il despota Hay-Zu e C-3PO introdusse la democrazia, il che scatenò una guerra civile.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"patitite-pattuna"
+],
+"file": "views"
+},
+{
+"id": "l09800",
+"it": "Paludi e suolo di terra nuda, senza erba, punteggiato da numerosi fiori e piante viola.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"patitite-pattuna"
+],
+"file": "views"
+},
+{
+"id": "l09801",
+"it": "Il sistema Patitite Pattuna, nel settore Bright Jewel dell'Orlo Intermedio, non lontano da Balnab, conteneva il pianeta Patitite Pattuna, mondo natale dei minuscoli Patitite. Nel 20 BBY C-3PO e R2-D2 vi precipitarono: R2-D2 schiacciò per errore il despota Hay-Zu e C-3PO introdusse la democrazia, provocando una guerra civile.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"patitite-pattuna"
+],
+"file": "views"
+},
+{
+"id": "l09802",
+"it": "Jekara era un pianeta terrestre ghiacciato del sistema Jekara, nell'Orlo Intermedio, in orbita attorno a una stella binaria: distese di ghiaccio solcate da fiumi d'acqua, un'atmosfera respirabile per molte specie con nubi e, di notte, aurore verdi e blu. Al pianeta erano associati gli squali jekarani.\n\nNel 3 ABY vi si tenne l'esclusiva asta di Crimson Dawn, il sindacato tornato alla ribalta sotto Lady Qi'ra, che aveva sottratto a Boba Fett Han Solo congelato nella carbonite mentre lo portava a Jabba. L'ammiraglia-fortezza Vermillion atterrò sui ghiacci per ospitare l'evento, a cui presero parte Jabba e il Gran Consiglio Hutt, Black Sun, l'Unbroken Clan e l'Impero; c'erano anche Chelli Aphra e Sana Starros, inviate da Domina Tagge, e l'assassino Just Lucky e la tenente Ariole Yu dei Sixth Kin, venuti a eliminare il traditore Gallin Crae. Fett si infiltrò all'asta dopo aver lasciato Bossk legato e mutilato nel gelo, mentre Leia Organa, Chewbacca, C-3PO, Lando Calrissian e Lobot, giunti per salvare Han, dovettero atterrare di fortuna con il Millennium Falcon. Jabba vinse con un milione di crediti, nonostante l'opposizione del consigliere hutt Bokku e i tentativi dell'amministratrice imperiale Sly Moore di influenzare gli offerenti con la Forza, ma prima che potesse partire Darth Vader atterrò dall'Executor e reclamò Solo per sé.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jekara"
+],
+"file": "views"
+},
+{
+"id": "l09803",
+"it": "Distese e formazioni di ghiaccio bianco-azzurro solcate da fiumi d'acqua, con un mare polare; banchi di nubi nell'atmosfera e aurore verdi e azzurre nel cielo notturno.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"jekara"
+],
+"file": "views"
+},
+{
+"id": "l09804",
+"it": "Il sistema Jekara era un sistema binario dell'Orlo Intermedio, nel settore Bryx, che comprendeva il pianeta ghiacciato Jekara. Nel 3 ABY vi si tenne l'asta di Crimson Dawn per Han Solo congelato nella carbonite; durante i disordini Lord Bokku del Gran Consiglio Hutt ordinò a tutte le navi hutt del sistema di aprire il fuoco sull'Executor, l'ammiraglia di Darth Vader.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jekara"
+],
+"file": "views"
+},
+{
+"id": "l09805",
+"it": "Kijimi era un gelido pianeta montuoso del settore Bryx dell'Orlo Intermedio, nel quadrante R-8 della Griglia Galattica Standard, vicino a una nebulosa. Lontanissimo dalla sua stella, riceveva poca luce e le montagne erano coperte di neve, ma l'attività vulcanica sotterranea manteneva acqua liquida sufficiente alla vita. Senza un governo centrale, era un'anarchia relativamente stabile e, da luogo famoso per la sua spiritualità, divenne un rifugio di criminali. Kijimi City, con lo spazioporto, sorgeva sulla vetta del monte Izukika; il Quartiere dei Ladri ospitava Zorii Bliss, capo degli Spice Runners of Kijimi, nativa del pianeta, e vi lavorava il costruttore di droidi anzellano Babu Frik.\n\nMille anni prima i monaci Dai Bendu costruirono un monastero al centro della futura Kijimi City, dove nelle notti fredde accendevano le lanterne in segno di gratitudine, e la Fratellanza del Volto Beatifico vi si stabilì nel Quartiere del Beatifico; nei secoli la città fu saccheggiata e i monaci sparirono. Nell'Alta Repubblica l'alveare melitto del Clan Ashiga divenne una potenza della malavita locale. Durante la Guerra Civile Galattica la regina Ashiga, ammirata per aver resistito all'Impero, gli concesse le miniere di rhydonium in cambio di contratti d'armi; la figlia Krisk si alleò con Crimson Dawn di Lady Qi'ra per spodestarla.\n\nDopo la caduta dell'Impero i pirati di Kijimi ottennero una rotta esclusiva sulla Rotta di Kessel ampliata; il giovane Karr Nuq Sin, in cerca di reliquie Jedi, vi fece rifornimento con lo yacht Avadora e fu interrogato dal Primo Ordine. L'occupazione del Primo Ordine fu brutale: legge marziale, rotte bloccate e bambini rapiti per farne assaltatori; gli Spice Runners furono sterminati, salvo Zorii e Babu Frik. Nel 35 ABY il Primo Ordine ritirò le truppe con il Protocollo 13 e lo Star Destroyer classe Xyston Derriphan della Flotta Finale dei Sith Eterni distrusse il pianeta; Zorii e Babu Frik fuggirono pochi secondi prima.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kijimi"
+],
+"file": "views"
+},
+{
+"id": "l09806",
+"it": "Mondo montuoso coperto da spesse coltri di neve, poco illuminato per la grande distanza dalla stella; ghiacciai, gole e valli fluviali con acqua liquida mantenuta dall'attività vulcanica sotterranea; la città di Kijimi City annidata fra le vette sul monte Izukika.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"kijimi"
+],
+"file": "views"
+},
+{
+"id": "l09807",
+"it": "Valle del fiume Galinkandoker, massiccio Ghollidaru, gola Ghal Kadarthu, caverne Kijimiko, ghiacciaio Lha-Mi, monte Izukika",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"kijimi"
+],
+"file": "views"
+},
+{
+"id": "l09808",
+"it": "Dai Bendu, Clan Ashiga, Impero Galattico, Primo Ordine (occupazione)",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"kijimi"
+],
+"file": "views"
+},
+{
+"id": "l09809",
+"it": "La Nebulosa di Kijimi era una nebulosa di gas denso con grandi formazioni di ghiaccio, situata vicino al pianeta e suddivisa in settori come Nebula Core, Shaddow Pass e Pilot's End. Entro il 3 ABY era frequentata dai pirati e piena di relitti di astronavi perdute.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kijimi"
+],
+"file": "views"
+},
+{
+"id": "l09810",
+"it": "Il sistema Kijimi era un sistema stellare del settore Bryx, nell'Orlo Intermedio, che conteneva il gelido pianeta montuoso Kijimi e la Nebulosa di Kijimi. Un tempo noto per la sua spiritualità, Kijimi divenne un rifugio di criminali; occupato dal Primo Ordine, fu distrutto nel 35 ABY dallo Star Destroyer Derriphan della Flotta dell'Ordine Finale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kijimi"
+],
+"file": "views"
+},
+{
+"id": "l09811",
+"it": "Wobani era un pianeta temperato del sistema omonimo, nel settore Bryx dell'Orlo Intermedio, avvolto in una densa nube di polvere spaziale che di rado lasciava intravedere l'atmosfera. Nei suoi canyon sorgeva il centro di detenzione e campo di lavoro imperiale LEG-817.\n\nA sedici anni, durante la sua Sfida del Cuore, la principessa Leia Organa vi portò rifornimenti in missione umanitaria; sconvolta dal trattamento degli abitanti, ingannò il maggiore imperiale Tedam assumendo come equipaggio cento rifugiati e li portò su Alderaan, a spese della famiglia reale. Senza saperlo, però, mandò a monte i negoziati che il padre Bail Organa, Mon Mothma e altri senatori portavano avanti da mesi per ricollocare tutta la popolazione. Il pianeta continuò a decadere sotto l'Impero, che finì per usarlo solo per lavori forzati e prigionieri: Jyn Erso vi fu detenuta sei mesi in un campo di lavoro, finché la squadra d'estrazione Bravo dell'Alleanza Ribelle la liberò poco prima del furto dei piani della Morte Nera. Nel 3 ABY una navetta da trasporto partita da Wobani chiese priorità d'atterraggio su Kijimi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wobani"
+],
+"file": "views"
+},
+{
+"id": "l09812",
+"it": "Pianeta quasi sempre nascosto da una spessa nube di polvere vorticosa bruno-grigia; nei rari squarci si intravedono colline, pianure fangose, formazioni rocciose e canyon.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"wobani"
+],
+"file": "views"
+},
+{
+"id": "l09813",
+"it": "Centro di detenzione e campo di lavoro imperiale LEG-817, quartier generale imperiale, penitenziario di Wobani",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"wobani"
+],
+"file": "views"
+},
+{
+"id": "l09814",
+"it": "Il sistema Wobani era un sistema stellare del settore Bryx, nell'Orlo Intermedio e nella Slice, che comprendeva il pianeta Wobani. Sotto l'Impero Galattico il pianeta fu ridotto a luogo di campi di lavoro e prigionia, fra cui il centro di detenzione LEG-817, dove Jyn Erso restò rinchiusa fino alla liberazione da parte dei ribelli.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wobani"
+],
+"file": "views"
+},
+{
+"id": "l09815",
+"it": "Logal Ri, detta spesso luna di Logal Ri, era una luna rocciosa con atmosfera respirabile del sistema Logal Ri, nel settore Chaama dell'Orlo Intermedio.\n\nIn epoca imperiale vi vivevano come agricoltrici le umane T'onga e Losha Tarkon, in una fattoria con almeno due vaporizzatori d'umidità, alcuni edifici e diverse coltivazioni, dove speravano di vivere in pace. Nel 3 ABY T'onga, ormai ritirata dalla caccia alle taglie, seppe che la nautolana Nakano Lash, che riteneva responsabile della morte del fratello T'ongor, era ricomparsa con una grossa taglia sulla testa; nonostante le suppliche di Losha, che le ricordava la promessa di restare, partì a bordo della sua nave.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"logal-ri"
+],
+"file": "views"
+},
+{
+"id": "l09816",
+"it": "Superficie rocciosa sotto un'atmosfera respirabile, con una piccola fattoria circondata da vaporizzatori d'umidità e campi coltivati.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"logal-ri"
+],
+"file": "views"
+},
+{
+"id": "l09817",
+"it": "Il sistema Logal Ri era un sistema stellare del settore Chaama, nell'Orlo Intermedio, che conteneva la luna Logal Ri. Durante l'era imperiale vi vivevano come agricoltori T'onga e Losha Tarkon, finché nel 3 ABY T'onga partì per dare la caccia a Nakano Lash.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"logal-ri"
+],
+"file": "views"
+},
+{
+"id": "l09818",
+"it": "Shu-Torun era un pianeta vulcanico dell'Orlo Intermedio, nel quadrante J-7 della Griglia Galattica Standard, ricchissimo di minerali rari: oceani di lava e vulcani in eruzione coprivano la superficie, mentre il sottosuolo era percorso da vaste reti di caverne. L'economia viveva dell'estrazione, con enormi veicoli minerari come cittadelle perforanti e trivelle da combattimento. I primi coloni umani, nei primi tempi della Repubblica, costruirono lo Spike, una struttura che scendeva verso il nucleo e ne sfruttava i campi gravitazionali per alimentare gli scudi che rendevano abitabili le zone minerarie. A questo ambiente ostile si contrapponeva una società aristocratica ed elegante, guidata da una famiglia reale che teneva a bada i duchi del minerale con cerimonie e sfarzi; fra le strutture c'erano il palazzo reale, l'Ancestral Retreat, le Spires dove si portavano i minerali e, sottoterra, le Abyssal Rooms per feste e ricevimenti.\n\nSotto l'Impero il pianeta riforniva di risorse l'Impero. Dopo la distruzione della Morte Nera Darth Vader vi giunse per verificarne la lealtà: il re si rivelò traditore e i droidi 0-0-0 e BT-1 uccisero lui, le guardie e i figli maggiori, e Vader incoronò regina la principessa Trios. Quando i duchi del minerale si ribellarono, Vader, Trios e il dottor Cylo guidarono la flotta perforante lealista contro il barone Rubix e la rivolta fu schiacciata.\n\nDopo che Trios ebbe finto di allearsi con i ribelli per poi tradirli a Mako-Ta, Leia Organa progettò un colpo economico contro l'Impero: disattivare lo Spike. Con il clawdite Tunga Arpagion, l'ingegnere Meorti e i Partisans di Jedha i ribelli si infiltrarono durante una festa alle Abyssal Rooms; Luke Skywalker entrò nello Spike con Benthic, che però, per vendicare Jedha, sabotò la struttura perché la sua distruzione dilaniasse il pianeta. Trios cercò di difendere il suo mondo e fu uccisa da Leia, ignara del piano dei Partisans.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "views"
+},
+{
+"id": "l09819",
+"it": "Oceani di lava incandescente arancione fra masse di roccia scura punteggiate di vulcani in eruzione; sulla poca superficie solida sorgono grandi strutture come il palazzo reale, l'Ancestral Retreat e le torri delle Spires, mentre gran parte degli insediamenti è in caverne sotterranee.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "views"
+},
+{
+"id": "l09820",
+"it": "Abyssal Approach, Abyssal Rooms, Ancestral Retreat, palazzo reale di Shu-Torun, Spike, Spires",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"shu-torun"
+],
+"file": "views"
+},
+{
+"id": "l09821",
+"it": "Il sistema Shu-Torun era un sistema stellare del settore Chaama, nell'Orlo Intermedio, nel quadrante J-7 della Griglia Galattica Standard. Comprendeva il pianeta vulcanico Shu-Torun, mondo minerario retto da una monarchia di ore-dukes che sotto l'Impero Galattico forniva minerali all'Impero. Durante la Guerra Civile Galattica la regina Trios tradì l'Alleanza Ribelle e fu uccisa da Leia Organa durante l'attacco ribelle allo Spike, che i Partigiani sovraccaricarono per distruggere il pianeta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "views"
+},
+{
+"id": "l09822",
+"it": "Naboo era un piccolo e rigoglioso mondo pastorale del settore Chommell, nell'Orlo Intermedio e nei Trailing Sectors, vicino al confine con l'Orlo Esterno, a 34.000 anni luce dai Mondi del Nucleo. Privo di un nucleo fuso, era formato da grandi corpi rocciosi attraversati da una rete di gallerie e caverne allagate. Vi vivevano due società: gli anfibi Gungan, nativi, che costruivano le loro città nelle acque, e gli umani detti Naboo, pacifici e amanti dell'arte, governati da un monarca eletto, con capitale Theed.\n\nAgli inizi i Gungan combatterono gli Anziani, una specie rettile che sparì lasciando solo statue; intorno al 4000 BBY il popolo grizmallti scoprì il pianeta, chiamandolo Nabu, e dopo un secolo come riserva di caccia vi giunsero i coloni umani. Dopo le guerre fra umani e Gungan e fra le tribù gungan, che Boss Gallo riunì, i Naboo vissero il Tempo della Sofferenza fra città-stato rivali, finché il generale Jafan, divenuto re, inaugurò un'era di pace. Nel 228 BBY Naboo finì nella Zona di Occlusione dei Nihil e fu occupato dal generale Abediah Viess, che conquistò Theed; nel 132 BBY il settore era rappresentato in Senato da Sahen Idane.\n\nNaboo divenne centrale nella politica galattica come patria di Sheev Palpatine, che come Darth Sidious orchestrò l'invasione della Federazione dei Mercanti: la regina quattordicenne Padmé Amidala guidò la resistenza con i Gungan e liberò il pianeta nella battaglia di Naboo, mentre Palpatine diventava Cancelliere Supremo e Amidala in seguito senatrice. Nelle Guerre dei Cloni Naboo e i Gungan restarono fedeli alla Repubblica, rappresentati da Amidala e da Jar Jar Binks. Sotto l'Impero il pianeta ospitò una guarnigione, e migliaia di persone seguirono a Theed il funerale di Amidala. Dopo la battaglia di Endor gli abitanti festeggiarono la fine del tiranno, ma l'Operazione Cenere colpì Naboo con una rete orbitale di disgregazione climatica che scatenò tempeste, incendi e alluvioni, finché le forze dell'Alleanza e di Naboo la distrussero. Durante la Guerra Fredda il senatore di Naboo Thadlé Berenko morì nella distruzione di Hosnian Prime, e nel 35 ABY i cieli del pianeta erano pattugliati dagli Star Destroyer del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09823",
+"it": "Pianeta verde e azzurro: vaste pianure erbose e colline ondulate, paludi e laghi (Regione dei Laghi, Lago Paonga) collegati a una rete di gallerie e caverne allagate che conducono ai mari profondi, catene montuose come i Monti Gallo, boschi; città dall'architettura classica come Theed sulle scogliere lungo il fiume Solleu. L'interno di plasma, senza nucleo fuso, non è visibile dalla superficie.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09824",
+"it": "Ohma-D'un era una piccola luna di Naboo popolata dai bursa, colonizzata dai Gungan dopo la battaglia di Naboo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ohma-d-un"
+],
+"file": "views"
+},
+{
+"id": "l09825",
+"it": "Onoam era una luna di Naboo, nel settore Chommell, fra l'Orlo Intermedio e i Trailing Sectors, nel quadrante O-17 della Griglia Galattica Standard, con atmosfera di tipo I, cieli rosati, pianure ondulate d'erba alta, zone rocciose e almeno un fiume. Le sue pianure ospitavano le seconde case dei ricchi di Naboo, come lo chalet sul fiume di Quarsh Panaka, e un palazzo reale secondario per le visite della regina, in un'ansa del fiume sotto scogliere con cascate; nel sottosuolo si estraeva spezia medicinale, che per legge doveva essere lavorata da esseri senzienti e non da droidi.\n\nNel 228 BBY Onoam entrò nella Zona di Occlusione dei Nihil, chiusa da una barriera che impediva i viaggi iperspaziali; dissolta la zona lo stesso anno, Naboo scelse di rientrare nella Repubblica. Nel tempo la luna sviluppò una lunga tensione con Naboo: già all'epoca della senatrice Padmé Amidala i minatori protestavano per avere una quota maggiore dei profitti, e sotto l'Impero le condizioni peggiorarono.\n\nNel 3 BBY la principessa Leia Organa scelse Onoam per la missione umanitaria della sua Sfida del Cuore; atterrata con la Polestar, visitò la giovane regina Dalné nel palazzo secondario e con lei una miniera di spezia. Per mantenere la promessa fatta ai minatori le due chiesero udienza al Moff Quarsh Panaka, che ammise gli abusi di alcuni ufficiali e accettò di controllare meglio le miniere; ma i Partisans di Saw Gerrera avevano piazzato bombe nel suo chalet, che esplose appena le ragazze uscirono, uccidendolo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"onoam"
+],
+"file": "views"
+},
+{
+"id": "l09826",
+"it": "Pianure ondulate coperte d'erba alta, zone rocciose e almeno un fiume, sotto un cielo rosato.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"onoam"
+],
+"file": "views"
+},
+{
+"id": "l09827",
+"it": "Miniera di Onoam, Spazioporto di Onoam, Quarsh Panaka's chalet, Palazzo reale secondario",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"onoam"
+],
+"file": "views"
+},
+{
+"id": "l09828",
+"it": "Veruna era una delle tre lune di Naboo e portava il nome del re Ars Veruna, predecessore di Padmé Amidala.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"veruna"
+],
+"file": "views"
+},
+{
+"id": "l09829",
+"it": "Palazzo Reale di Theed, Regione dei Laghi, Lago Paonga, Monti Gallo, Grandi Pianure Erbose, Palude di Lianorm, fiume Solleu, Varykino, Ritiro dell'Imperatore",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09830",
+"it": "Alberi cambylictus, locap, millaflower, lattuga di Naboo, alberi perlote",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Flora"
+],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09831",
+"it": "Shaak, kaadu, fambaa, falumpaset, ikopi, mott, peko-peko, nuna, opee sea killer, sando aqua monster, colo claw fish",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Fauna"
+],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09832",
+"it": "Ameé, Antraya, Apailana, Aro N'cookaala, Ars Veruna, Blaise Zirkonn, Buggles, Cair San Tekka, Calla, Cash Sprax, Commodex Tahn, Cordé, Corin, Dalné, Dams Denna, Daneska Varbarós, Darth Sidious, Dormé, Duja, Eirtaé, Ellé, Erskin Semaj, Geeleen, Graf Zapalo, Gregar Typho, Hela Brandes, Hogan Tinmar, Horace Vancil, Hugo Eckener, Jamillia, Jar Jar Binks, Jobal Naberrie, Karté, Kayana, Kharl, Kluurt, Korro, Kwilaan, Lufta Shif, Lula Mrala-Talisola, Lunker, Lyonie, Mariek Panaka, Maxiron Agolerga, Miré, Moteé, Najeema Boddee, Neeyutnee, Oma Prumba, Omar Berenko, Oshadam, Padmé Amidala Naberrie, Palo Jemabie, Peppi Bow, Perri-Teeka, Pooja Naberrie, Praltal, Quarsh Panaka, Rabé Tonsort, Reyé Hollis, Ric Olié, Rish Loo, Roo-Roo Page, Roos Tarpals, Rugor Nass, Ryoo Naberrie, Réillata, Sabé, Saché, Shasa Zaro, Sio Bibble, Sola Naberrie, Sosha Soruna, Swamptoe, Teckla Minnau, Teers, Tepoh, Thaddeus Wolk, Thadlé Berenko, Titan, Tobler Ceel, Tonra, Versé, Yané, Yovité, Yram, Zerala Dinn",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09833",
+"it": "Theed (capitale umana), Otoh Gunga (capitale gungan), Keren, Moenia, Spinnaker, Dee'ja Peak",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Città principali"
+],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09834",
+"it": "Arte, oggetti culturali, cereali, stufato gungan, plasma, vino",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Esportazioni"
+],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09835",
+"it": "Alto Consiglio Gungan, Casa Reale di Naboo, Repubblica Galattica, Impero Galattico, Nuova Repubblica",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09836",
+"it": "Behpour era un pianeta del sistema Naboo con una popolazione relativamente piccola, rappresentato da Olan Carrus al vertice convocato dalla regina Padmé Amidala.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"behpour"
+],
+"file": "views"
+},
+{
+"id": "l09837",
+"it": "Il sistema Naboo era un sistema solare del settore Chommell, nell'Orlo Intermedio, noto soprattutto per il pianeta pastorale Naboo, patria dei Gungan e degli umani Naboo e luogo natale di Sheev Palpatine. Negli ultimi decenni della Repubblica Galattica fu rappresentato nel Senato Galattico prima da Palpatine e poi da Padmé Amidala. Comprendeva anche il pianeta poco popolato Behpour, mentre attorno a Naboo orbitavano tre lune: Ohma-D'un, Onoam e Veruna.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "views"
+},
+{
+"id": "l09838",
+"it": "Valashar era un corpo celeste terrestre del sistema omonimo, nel settore Churnis dell'Orlo Intermedio, nel quadrante I-7 della Griglia Galattica Standard. All'epoca della Guerra Fredda fra il Primo Ordine e la Resistenza vi operava una colonia mineraria.\n\nFlix e Orka, titolari dell'Office of Acquisitions sulla Colossus, rifiutarono di vendere un connettore di fase, raro e costoso strumento minerario, all'agente del Primo Ordine Teroj Kee, che in passato aveva cercato di derubarli, e lo vendettero invece alla colonia di Valashar. Nel 34 ABY il meccanico Kazuda Xiono, che gestiva il negozio in loro assenza, disse a Kee che il connettore era già della colonia; quando Kee tentò di rubarlo, Xiono fu costretto a distruggerlo per impedirgli di fuggire con la merce.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"valashar"
+],
+"file": "views"
+},
+{
+"id": "l09839",
+"it": "Il sistema Valashar era un sistema stellare del settore Churnis, nell'Orlo Intermedio, che comprendeva il corpo celeste Valashar, sede di una colonia mineraria. Nel 34 ABY Flix e Orka, titolari dell'Office of Acquisitions sul Colossus di Castilon, vendettero alla colonia un connettore di fase, che Kazuda Xiono distrusse pur di non lasciarlo all'agente del Primo Ordine Teroj Kee.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"valashar"
+],
+"file": "views"
+},
+{
+"id": "l09840",
+"it": "Ipsidon era un remoto pianeta arido flagellato da violente tempeste di sabbia con fulmini, che spingevano le mandrie di Ipsidon buck a correre nei canyon. Durante o dopo il 18 BBY la Clone Force 99 vi rimase bloccata durante una missione per estrarre ipsium da una miniera di Ciddarin Scaleback, quando il ladro Benni Baro rubò il loro Marauder.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ipsidon"
+],
+"file": "views"
+},
+{
+"id": "l09841",
+"it": "Distese desertiche e reti di canyon color ocra e sabbia, spazzate da tempeste di sabbia; pochi insediamenti come Mokkotown e uno spazioporto.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"ipsidon"
+],
+"file": "views"
+},
+{
+"id": "l09842",
+"it": "Il sistema Ipsidon era un sistema stellare del settore Corthenia, nell'Orlo Intermedio, nel quadrante K-7 della Griglia Galattica Standard. Comprendeva il remoto pianeta desertico Ipsidon, ricco di ipsium, dove dopo il 18 BBY la Clone Force 99 rimase bloccata durante una missione nella miniera di Cid.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ipsidon"
+],
+"file": "views"
+},
+{
+"id": "l09843",
+"it": "Tiferep Major, detto anche semplicemente Tiferep, era un pianeta terrestre del sistema omonimo, nel settore D'Aelgoth, dove l'Orlo Intermedio e i Western Reaches si sovrapponevano, nel quadrante L-17 della Griglia Galattica Standard, collegato da una rotta iperspaziale a Onod e al sistema Chroman. Aveva continenti circondati da oceani, due lune e un anello planetario, e una popolazione di due miliardi di abitanti, per il sessantasette per cento simpatizzanti dell'Alleanza Ribelle, di cui era una roccaforte.\n\nIntorno all'1 ABY la prigioniera Chelli Aphra scoprì sulla prigione-relitto imperiale Accresker Jail un'infestazione di spore uncinate gundraviane, un fungo dotato dei poteri della Forza di un Jedi morto; il comando dichiarò la prigione dismessa e l'Impero la lanciò contro Tiferep Major per eliminare insieme il fungo e i ribelli. La capitana-ispettrice Magna Tolvan, rimasta a bordo, ordinò di annullare l'impatto, ma il Controllo di Settore la prese per un'impostora. A pochi secondi dalla superficie l'Executor di Darth Vader, chiamato in segreto da Tolvan, bloccò la prigione con il raggio traente e Vader salì a bordo a cercare Aphra; nel frattempo Sana Starros fuggì con una capsula e chiamò rinforzi, e i ribelli approfittarono della distrazione per evacuare il pianeta. Quando Vader se ne andò il raggio fu spento: Accresker Jail sfondò l'anello e si schiantò su Tiferep Major, devastandolo e lasciando un grande cratere, una superficie spaccata e asteroidi fatti dei detriti. Nel 9 ABY Tiferep Major era nel territorio della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tiferep-major"
+],
+"file": "views"
+},
+{
+"id": "l09844",
+"it": "Masse continentali circondate da oceani, con nubi nell'atmosfera; un sistema di anelli planetari.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"tiferep-major"
+],
+"file": "views"
+},
+{
+"id": "l09845",
+"it": "Il sistema Tiferep Major era un sistema stellare del settore D'Aelgoth, fra l'Orlo Intermedio e le Western Reaches, che conteneva l'omonimo pianeta ad anelli. Roccaforte ribelle durante la Guerra Civile Galattica, verso l'1 ABY Tiferep Major fu devastato dalla prigione-relitto Accresker Jail, lanciata dall'Impero Galattico contro di esso; nel 9 ABY il sistema faceva parte della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tiferep-major"
+],
+"file": "views"
+},
+{
+"id": "l09846",
+"it": "Druckenwell era un corpo terrestre lungo la Rotta Corelliana. Intorno al 10 BBY la BlasTech Industries offriva un impiego che richiedeva il trasferimento sul pianeta, e prima del 3 ABY due ladri che vi rubavano skiff si unirono ai pirati Rokana Raiders.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"druckenwell"
+],
+"file": "views"
+},
+{
+"id": "l09847",
+"it": "Il sistema Druckenwell, nel settore Doldur dell'Orlo Intermedio e della Slice, lungo la Rotta Corelliana e all'inizio dell'iperrotta per Bothawui, conteneva il corpo terrestre Druckenwell. Intorno al 10 BBY la BlasTech Industries cercava un ingegnere di blaster da trasferire su Druckenwell.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"druckenwell"
+],
+"file": "views"
+},
+{
+"id": "l09848",
+"it": "Eroudac era un piccolo pianeta terrestre del sistema omonimo, nel settore Doldur, fra l'Orlo Intermedio e la Slice, nel quadrante P-15 della Griglia Galattica Standard, illuminato da una luna rosa e da almeno un'altra luna. Montagne di cristallo multicolori, mari caldi e altopiani ospitavano alberi, insetti colorati e il fiore curativo quiraawa, che secoli di catastrofi naturali avevano reso quasi estinto; una leggenda diceva che l'ultimo fiore fosse custodito da una sacerdotessa in cima a un monte, un'altra che fiorisse una volta ogni dieci anni alla luce delle lune calanti. I nativi, gli Heart of Eroudac, erano il cuore stesso del pianeta, e se uno di loro partiva la vita del mondo si indeboliva; vi si parlava l'eroudano.\n\nNell'Alta Repubblica sul fianco di un monte sorgeva un tempio Jedi, evacuato nel 230 BBY quando il Consiglio richiamò tutti i Jedi su Coruscant, con grande dispiacere del giovane Jamil Sollis. Nel 228 BBY lo scienziato hutt Churo, in cerca di un rimedio per Nal Hutta infestata dai Drengir, venne su Eroudac sulla sua nave Glowworm; con il cavaliere Jedi Sul-Nath-Rune, rimasto ferito durante una missione di soccorso della Coalizione di Difesa della Repubblica, aprì una caverna e raggiunse un'oasi nascosta, dove gli Heart of Eroudac gli spiegarono che prendere un quiraawa avrebbe danneggiato il pianeta, e Churo rinunciò.\n\nNel 21 ABY la famiglia Garsea, partita da Batuu, si stabilì alla Cittadella di Eroudac; la figlia Izal frequentava un'accademia locale ma passava le giornate a volare con la Meridian. Nel 34 ABY, tornata su Batuu, Izal raccontò tutto al vecchio amico Julen Rakab e lo invitò a un appuntamento su Eroudac, fra rovine antiche e la luna rosa, che però non avvenne.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"eroudac"
+],
+"file": "views"
+},
+{
+"id": "l09849",
+"it": "Piccolo pianeta di montagne di cristallo multicolori e altopiani affacciati su mari caldi, con alberi e vegetazione bassa; atmosfera di colore rosa.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"eroudac"
+],
+"file": "views"
+},
+{
+"id": "l09850",
+"it": "Luna di colore rosa che rifletteva la sua luce su Eroudac; il giovane Jedi Jamil Sollis amava osservarla dal tempio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luna-di-eroudac"
+],
+"file": "views"
+},
+{
+"id": "l09851",
+"it": "Rovine antiche; un'accademia; uno spazioporto; Cittadella di Eroudac; tempio Jedi di Eroudac; Monti Quiraawa",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"eroudac"
+],
+"file": "views"
+},
+{
+"id": "l09852",
+"it": "Il sistema Eroudac si trovava nel settore Doldur, fra l'Orlo Intermedio e la Slice, e comprendeva il pianeta Eroudac, mondo di montagne di cristallo e mari caldi abitato dai nativi Heart of Eroudac. Durante l'Alta Repubblica il pianeta ospitò un tempio Jedi, evacuato nel 230 BBY quando il Consiglio Jedi richiamò tutti i suoi membri su Coruscant.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"eroudac"
+],
+"file": "views"
+},
+{
+"id": "l09853",
+"it": "Bormus era sotto la giurisdizione della Repubblica Galattica durante le Guerre dei Cloni. In orbita la Koensayr Manufacturing conduceva i primi collaudi dei BTL-B Y-wing nell'ambito del progetto del senatore Ask Aak.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bormus"
+],
+"file": "views"
+},
+{
+"id": "l09854",
+"it": "Nell'impianto orbitale la Koensayr Manufacturing collaudava i bombardieri BTL-B Y-wing. Respinta la sua richiesta dal senatore Ask Aak, Anakin Skywalker vi prelevò direttamente i velivoli necessari.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"officine-orbitali-della-koensayr"
+],
+"file": "views"
+},
+{
+"id": "l09855",
+"it": "Il sistema Bormus era un sistema stellare del settore Dustig, nell'Orlo Intermedio, che conteneva il pianeta Bormus. Durante le Guerre dei Cloni la Koensayr Manufacturing vi collaudava in un impianto orbitale i bombardieri BTL-B Y-wing, da cui il generale Jedi Anakin Skywalker prelevò le navi che gli servivano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bormus"
+],
+"file": "views"
+},
+{
+"id": "l09856",
+"it": "Haruun Kal era un pianeta del sistema omonimo, nel settore Dustig dell'Orlo Intermedio, nel quadrante M-17 della Griglia Galattica Standard, mondo natale del Maestro Jedi Mace Windu. La capitale era Pelek Baw; a sud si stendevano paludi di gas, e il lago Haruuni si trovava così in alto fra le montagne che i suoi pesci quasi galleggiavano fuori dall'acqua.\n\nSecondo la leggenda il pianeta era stato colonizzato da Jedi naufragati, giunti con un'unica nave precipitata. Ogni bambino haruun riceveva una vaccinazione che lasciava una cicatrice rotonda e in rilievo sul petto, con cui gli abitanti si riconoscevano fuori dal pianeta; l'infanzia era dura, la mortalità giovanile alta, e lasciare il pianeta richiedeva volontà e sacrifici. Nelle Guerre dei Cloni vi si combatté una battaglia in cui il generale Grievous affrontò le truppe della Repubblica della generale Jedi Depa Billaba: Billaba fu sconfitta in duello e perse il novanta per cento dei suoi soldati. In epoca imperiale un'insurrezione rimasta dalla guerra fu soffocata con un bombardamento orbitale secondo il protocollo Base Gamma Uno, così intenso da far bollire i mari e da ridurre in cenere le foreste; nel 34 ABY cominciavano a spuntare nuovi alberi lammas.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"haruun-kal"
+],
+"file": "views"
+},
+{
+"id": "l09857",
+"it": "Foreste di alberi lammas, mari, montagne con laghi d'alta quota come il Lago Haruuni e paludi gassose nell'emisfero meridionale; la capitale Pelek Baw.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"haruun-kal"
+],
+"file": "views"
+},
+{
+"id": "l09858",
+"it": "Il sistema Haruun Kal, nel settore Dustig dell'Orlo Intermedio, conteneva il pianeta Haruun Kal, mondo natale del Maestro Jedi Mace Windu, con capitale Pelek Baw. Durante le Guerre dei Cloni vi si combatté una battaglia in cui il generale Grievous sconfisse la Jedi Depa Billaba. In seguito l'Impero Galattico soffocò un'insurrezione con un bombardamento orbitale che fece bollire i mari e ridusse in cenere le foreste.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"haruun-kal"
+],
+"file": "views"
+},
+{
+"id": "l09859",
+"it": "Malastare era un pianeta coperto di foreste del sistema omonimo, nel settore Dustig dell'Orlo Intermedio, all'incrocio fra la Via Hydiana, che lo collegava a ZeHeth e Darkknell, e il Biox Detour verso il Ring of Kafrene. Nel sottosuolo custodiva grandi riserve di carburante malastariano, tossico e presente solo lì, per estrarre il quale i Dug, nativi del pianeta, disboscarono ampie zone e costruirono raffinerie. Le corse di sgusci erano popolarissime: nella città di Pixelito era nato Sebulba.\n\nAnticamente le Bestie Zillo divoravano i Dug, finché questi scoprirono che il carburante era letale per loro e le portarono quasi all'estinzione; una profezia, tramandata in un manoscritto, diceva che una sarebbe tornata a distruggerne la civiltà. Secoli prima dell'Impero i Gran tentarono di colonizzare il pianeta, scatenando una guerra durissima con i Dug che costrinse la Repubblica a intervenire. Da allora il governo rifletteva la divisione: gli affari interni spettavano al Consiglio Dug di cinque membri guidato dal Doge, mentre in Senato Malastare era rappresentato dai Gran. All'epoca dell'invasione di Naboo il senatore gran Ainlee Teem fu candidato a Cancelliere Supremo, ma fu eletto Palpatine. In seguito una flotta dell'Alleanza Corporativa dell'ammiraglio Trench bloccò gli stretti di Malastare e fu affrontata da una task force della Repubblica di Wullf Yularen.\n\nNelle Guerre dei Cloni si combatté per le riserve di carburante: Palpatine autorizzò una bomba elettro-protonica sperimentale, che disattivò l'esercito droide ma aprì una voragine e risvegliò l'ultima Bestia Zillo. Mace Windu ne salvò i soldati sopravvissuti, la bestia fu neutralizzata e portata su Coruscant, e il Consiglio Dug del Doge Nakha Urus firmò il trattato che dava alla Repubblica accesso al carburante. Sotto l'Impero Malastare ospitava un'importante stazione di comunicazione e la Sorbee Manufacturing; doveva essere un bersaglio dell'Operazione Ringbreaker della 61ª Fanteria Mobile, poi annullata, e dopo Endor fu colpito dallo Squadrone Blade, ma la presenza imperiale vi rimase a lungo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "views"
+},
+{
+"id": "l09860",
+"it": "Superficie fittamente coperta di foreste, interrotte da terreni rocciosi e da vaste aree disboscate occupate dalle raffinerie di carburante; due grandi continenti, quello orientale dei Gran e quello occidentale dei Dug.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "views"
+},
+{
+"id": "l09861",
+"it": "Palazzo imperiale; stazione di comunicazione di Malastare; Malastare Narrows; palazzo di villeggiatura di Pandion",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"malastare"
+],
+"file": "views"
+},
+{
+"id": "l09862",
+"it": "Ainlee Teem, Aks Moe, Ask Aak, Baskol Yeesrim, Maklooq, Nakha Urus, Preigo, Seboca, Sebulba",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"malastare"
+],
+"file": "views"
+},
+{
+"id": "l09863",
+"it": "Il sistema Malastare si trovava nel settore Dustig dell'Orlo Intermedio, lungo la Via Hydiana, e comprendeva il pianeta Malastare, mondo natale dei Dug, in orbita attorno alla stella gialla Striar. Prima delle Guerre dei Cloni una task force della Repubblica guidata dal Maestro Jedi Kep-She e da Wullf Yularen spezzò il blocco imposto da una flotta corporativa dell'ammiraglio harch Trench. Nel 21 BBY i Separatisti, sul punto di impadronirsi delle riserve di carburante malastariano, furono fermati dalla bomba elettro-protonica della Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"malastare"
+],
+"file": "views"
+},
+{
+"id": "l09864",
+"it": "Var-Shaa era un pianeta terrestre ricco di risorse, nel sistema omonimo del settore Dustig dell'Orlo Intermedio, con atmosfera respirabile per gli umani. La superficie era coperta da enormi fiordi e canyon, con fiumi e oceani fra l'uno e l'altro e la vegetazione sulle cime rocciose, dove sorgevano numerose strutture.\n\nL'Impero Galattico gestiva in orbita il cantiere di Var-Shaa, tappa fondamentale della Marina Imperiale all'apice della sua potenza. Dopo la battaglia di Endor, nel 4 ABY, la neonata Nuova Repubblica lo attaccò di sorpresa: lo Star Destroyer classe Imperial II Overseer e lo Squadrone Titan del leader Varko Grey cercarono di difenderlo, ma il cantiere fu perduto e gli imperiali si ritirarono. Grey, rimasto indietro per aiutare Titan Tre, fu abbandonato quando l'Overseer saltò nell'iperspazio; inseguito nell'atmosfera da un pilota della Nuova Repubblica, lo fece schiantare con il suo X-wing contro una formazione rocciosa, poi precipitò con il suo TIE in un oceano e si mise in salvo, finché l'Overseer, seminati gli inseguitori, tornò a recuperarlo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"var-shaa"
+],
+"file": "views"
+},
+{
+"id": "l09865",
+"it": "Vasti fiordi e canyon rocciosi grigi con le cime coperte di vegetazione verde, solcati da fiumi e separati da grandi oceani blu; strutture sulle vette dei canyon.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"var-shaa"
+],
+"file": "views"
+},
+{
+"id": "l09866",
+"it": "Cantiere orbitale dell'Impero Galattico, tappa fondamentale della Marina Imperiale all'apice del potere imperiale. Fu distrutto da un attacco a sorpresa della Nuova Repubblica poco dopo la battaglia di Endor.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"var-shaa-dockyard"
+],
+"file": "views"
+},
+{
+"id": "l09867",
+"it": "Il sistema Var-Shaa era un sistema stellare del settore Dustig, nell'Orlo Intermedio, che comprendeva il pianeta Var-Shaa, ricco di risorse. In orbita l'Impero Galattico gestiva un cantiere che fu una tappa chiave della Marina Imperiale, finché poco dopo la battaglia di Endor, nel 4 ABY, fu distrutto da un attacco a sorpresa della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"var-shaa"
+],
+"file": "views"
+},
+{
+"id": "l09868",
+"it": "Pianeta terrestre lontano da Coruscant, sede di Olega City e di un tempio Jedi all'epoca dell'Alta Repubblica. Mae Aniseya vi si recò per uccidere il Maestro Jedi Torbin, che al tempio aveva preso il Voto Barash.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"olega"
+],
+"file": "views"
+},
+{
+"id": "l09869",
+"it": "Oceano esteso punteggiato da catene di isole; Olega City con il tempio Jedi sulla costa.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"olega"
+],
+"file": "views"
+},
+{
+"id": "l09870",
+"it": "Il sistema Olega, nel settore Esuain dell'Orlo Intermedio, conteneva Olega, un pianeta oceanico di catene di isole con tre lune. All'epoca dell'Alta Repubblica l'Ordine Jedi vi gestiva un tempio a Olega City; l'assassina sensibile alla Forza Mae Aniseya vi si recò per uccidere il Maestro Jedi Torbin e, affrontata da Sol, Jecki Lon, Yord Fandar e dalla sorella Osha, riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"olega"
+],
+"file": "views"
+},
+{
+"id": "l09871",
+"it": "Stazione spaziale di Ringo Vinda (bacino di carenaggio attorno al pianeta)",
+"n": 1,
+"chiavi": [
+"astro"
+],
+"etichette": [
+"Stazioni spaziali"
+],
+"dove": [
+"ringo-vinda"
+],
+"file": "views"
+},
+{
+"id": "l09872",
+"it": "Ringo Vinda era un pianeta dell'Orlo Intermedio, lungo la Rotta Commerciale Perlemiana, circondato da un immenso bacino di carenaggio civile. I suoi abitanti umani, i ringovindani, parlavano il basic con un accento caratteristico, che il cavaliere Jedi Rael Averross, nato sul pianeta, conservò pur essendo cresciuto su Coruscant.\n\nNelle Guerre dei Cloni la Confederazione dei Sistemi Indipendenti conquistò Ringo Vinda, e nel 19 BBY la Repubblica lanciò una lunga campagna per riprenderlo. Le forze repubblicane si ritirarono però quando il soldato clone CT-5385 «Tup» della 501ª Legione, per un guasto del chip inibitore che attivò il Protocollo 66, uccise la Maestra Jedi Tiplar, lasciando il pianeta ai Separatisti. Ufficialmente la colpa fu data a un'infezione parassitaria del pianeta e fu preparato un vaccino per gli altri cloni, nascondendo la vera natura dell'Ordine 66; la stessa scusa servì a screditare l'ARC CT-5555 «Fives», ucciso mentre cercava di rivelare ai Jedi la verità sui chip. Dopo la guerra Ringo Vinda passò all'Impero Galattico, che trasformò la stazione orbitale in un enorme cantiere per Star Destroyer classe Imperial.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ringo-vinda"
+],
+"file": "views"
+},
+{
+"id": "l09873",
+"it": "Un enorme bacino di carenaggio civile circondava interamente Ringo Vinda. Durante le Guerre dei Cloni fu al centro della lunga campagna della Repubblica Galattica per riconquistare il pianeta dai Separatisti; sotto l'Impero Galattico fu trasformato in un gigantesco impianto di costruzione di Star Destroyer classe Imperial.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"stazione-spaziale-di-ringo-vinda"
+],
+"file": "views"
+},
+{
+"id": "l09874",
+"it": "Stazione spaziale di Ringo Vinda (bacino di carenaggio ad anello)",
+"n": 1,
+"chiavi": [
+"astro"
+],
+"etichette": [
+"Stazioni spaziali"
+],
+"dove": [
+"ringo-vinda"
+],
+"file": "views"
+},
+{
+"id": "l09875",
+"it": "Quartier generale di Istan Zaly, stazione spaziale di Ringo Vinda",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"ringo-vinda"
+],
+"file": "views"
+},
+{
+"id": "l09876",
+"it": "Il sistema Ringo Vinda era un sistema stellare del settore Eucer, nell'Orlo Intermedio, lungo la Rotta Commerciale Perlemiana. Comprendeva il pianeta Ringo Vinda, circondato da un enorme bacino di carenaggio orbitale. Nel 19 BBY la Repubblica Galattica vi combatté a lungo per strapparlo ai Separatisti, ma si ritirò dopo che il clone Tup uccise la Maestra Jedi Tiplar; sotto l'Impero Galattico la stazione orbitale divenne un cantiere di Star Destroyer.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ringo-vinda"
+],
+"file": "views"
+},
+{
+"id": "l09877",
+"it": "Iridonia era un pianeta terrestre arido del sistema omonimo, nel settore Glythe, fra l'Orlo Intermedio e i New Territories, nel quadrante J-7 della Griglia Galattica Standard, mondo natale degli Zabrak; la sottospecie originaria del pianeta era detta zabrak iridoniana. L'ambiente duro e brutale forgiava abitanti resistenti, noti per la grande disciplina mentale e l'alta sopportazione del dolore, e molti diventavano cacciatori di taglie o pirati; fra gli animali c'erano gli anooba, carnivori simili a cani.\n\nGli Zabrak colonizzarono molti mondi, e alcuni consideravano loro patria il pianeta in cui erano cresciuti, come i Fratelli della Notte di Dathomir. Nell'Alta Repubblica vi visse la pirata Saya Keem, che lasciò il pianeta per le sue regole troppo rigide e si unì ai Dank Graks. Erano di Iridonia il Maestro Jedi Eeth Koth, membro del Consiglio Jedi, l'operatrice Leila Mond, la cacciatrice di taglie Sugi e sua nipote Jas Emari; nel 20 BBY Obi-Wan Kenobi credeva che vi fosse nato Darth Maul, ma Mace Windu gli spiegò che era cresciuto su Dathomir. Nel 9 ABY Iridonia era nel territorio della Nuova Repubblica; dallo stesso anno l'assassina Nox, cresciuta in un villaggio remoto da cui era fuggita dopo il rapimento della sorella e addestrata nell'Ordine del Vento Notturno, gareggiò negli Hunters of the Outer Rim su Vespaara. In seguito alcuni iridoniani si unirono alla Resistenza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"iridonia"
+],
+"file": "views"
+},
+{
+"id": "l09878",
+"it": "Il sistema Iridonia era un sistema stellare del settore Glythe, nell'Orlo Intermedio e in New Territories, che comprendeva il pianeta arido Iridonia, mondo natale degli Zabrak. Dal pianeta provennero il Maestro Jedi Eeth Koth, la cacciatrice di taglie Sugi e sua nipote Jas Emari; nel 9 ABY faceva parte dei territori della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"iridonia"
+],
+"file": "views"
+},
+{
+"id": "l09879",
+"it": "Tibrin era il mondo natale degli Ishi Tib, con capitale Tibrina. Nell'Alta Repubblica l'equipaggio della Legacy Run vi riportò un pesce sciabola preso dai suoi mari in tempesta; dopo la Battaglia di Yavin Leia Organa vi giunse per chiedere il sostegno degli Ishi Tib alla Ribellione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tibrin"
+],
+"file": "views"
+},
+{
+"id": "l09880",
+"it": "Pianeta interamente oceanico coperto da mari fosforescenti e luminosi, con barriere coralline alte fino al cielo e mari in tempesta.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"tibrin"
+],
+"file": "views"
+},
+{
+"id": "l09881",
+"it": "Il sistema Tibrin era un sistema trinario ai margini del settore Hadar, nell'Orlo Intermedio, che conteneva Tibrin, pianeta acquatico e mondo natale degli Ishi Tib. Dopo la Battaglia di Yavin l'Alleanza Ribelle vi inviò Leia Organa, sotto copertura come rappresentante della Casa Berenko di Naboo, per ottenere l'appoggio degli Ishi Tib.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tibrin"
+],
+"file": "views"
+},
+{
+"id": "l09882",
+"it": "Boz Pity era un pianeta del sistema omonimo, nella Regione di Kashyyyk e nella Slice dell'Orlo Intermedio. Nell'epoca dell'Alta Repubblica era considerato un membro importante della Repubblica Galattica, e alla Valo Republic Fair ebbe un'isola volante che ne riproduceva l'ambiente. Prima di unirsi alla compagnia mercenaria Zero Company, la mandaloriana Clytemnestra Kullervo vi uccise diciotto schiavisti gamorreani.\n\nAll'epoca delle Guerre dei Cloni il pianeta era in gran parte disabitato; la Confederazione dei Sistemi Indipendenti vi si insediò per colpire gli obiettivi repubblicani vicini e ne fece, con Metalorn, Saleucami e Felucia, uno dei mondi-fabbrica della Fonderia della Confederazione, dove operava anche la Techno Union. In risposta, la 12ª Armata di Settore della Repubblica lo cinse d'assedio nell'ambito degli Assedi dell'Orlo Esterno: l'assedio di Boz Pity fu una delle battaglie più dure della guerra, a cui presero parte il droide tattico separatista Linwodo, già difensore di Metalorn, e il generale Jedi Quinlan Vos, arrivato dopo l'assedio di Saleucami; poco dopo entrambi furono trasferiti alla battaglia di Kashyyyk. In epoca imperiale il Ghost degli Spettri usava un falso codice transponder con diritti di libero passaggio fra Lothal e Boz Pity; durante l'Impero vi si combatté anche una battaglia in cui fu ferito Gial Ackbar, e il pilota ribelle Nath Tensent vi vide morire alcuni amici in una missione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"boz-pity"
+],
+"file": "views"
+},
+{
+"id": "l09883",
+"it": "Repubblica Galattica, Tecno Unione, Confederazione dei Sistemi Indipendenti",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"boz-pity"
+],
+"file": "views"
+},
+{
+"id": "l09884",
+"it": "Il sistema Boz Pity era un sistema stellare dell'Orlo Intermedio, nella Regione di Kashyyyk e nella Slice, collegato dalla Diramazione di Ilosian ai sistemi Bimmisaari e Alee. Comprendeva il pianeta Boz Pity, che durante le Guerre dei Cloni divenne un mondo-fabbrica della Confederazione dei Sistemi Indipendenti e fu stretto d'assedio dalla Repubblica Galattica. Qualche tempo prima della battaglia di Yavin Han Solo vi truffò la figlia di un sultano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"boz-pity"
+],
+"file": "views"
+},
+{
+"id": "l09885",
+"it": "Mapuzo fu un pianeta minerario dell'Impero, un tempo rigoglioso e ridotto a una terra desolata dall'estrazione di vintrium, protetta da una batteria dell'Esercito Imperiale. Vi si rifugiò Obi-Wan Kenobi dopo aver salvato Leia Organa, e lì affrontò Darth Vader inseguito dall'Inquisitorio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mapuzo"
+],
+"file": "views"
+},
+{
+"id": "l09886",
+"it": "Terre un tempo rigogliose ridotte a distese desolate: savane e pianure ingiallite, montagne e formazioni rocciose, con villaggi minerari.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"mapuzo"
+],
+"file": "views"
+},
+{
+"id": "l09887",
+"it": "Caskadag, Condluran, Umani, Twi'lek, una specie dal collo lungo",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Altre specie"
+],
+"dove": [
+"mapuzo"
+],
+"file": "views"
+},
+{
+"id": "l09888",
+"it": "Il sistema Mapuzo era un sistema stellare del settore Hollan, nell'Orlo Intermedio, che comprendeva il pianeta minerario Mapuzo, controllato dall'Impero Galattico. Sotto l'Impero l'estrazione di vintrium trasformò il pianeta, un tempo rigoglioso, in una terra desolata. L'Inquisitorio vi seguì le tracce di Obi-Wan Kenobi, e sul pianeta Kenobi e Darth Vader si scontrarono per la prima volta dopo il duello su Mustafar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mapuzo"
+],
+"file": "views"
+},
+{
+"id": "l09889",
+"it": "Nacronis era un pianeta terrestre paludoso del sistema omonimo, nel settore Hollan, fra l'Orlo Intermedio e i New Territories, nel quadrante M-7 della Griglia Galattica Standard, con un'atmosfera di tipo I. La sua particolare meteorologia lo flagellava con venti fortissimi e tempeste di limo che sollevavano fango colorato, trasformando la superficie in una palude. Alcuni milioni di umani vivevano in antiche cittadelle di edifici a cupola in duracemento, con appartamenti, case, scuole e officine; «Silt Sea Threnody» era un canto funebre del pianeta.\n\nNel 19 BBY Saw Gerrera attribuì al separatista Soujen Vak-Nhalis, detto «Hress», una serie di omicidi anche su Nacronis, che in realtà erano un'invenzione. Nel 4 ABY, dopo la battaglia di Endor, l'Operazione Cenere ordinò ai piloti della 204ª Ala Caccia Imperiale di intensificare le tempeste con esplosivi: il pianeta fu devastato e la popolazione sterminata. Quando le tempeste calarono, la pilota Yrica Quell atterrò e vide ciò che aveva contribuito a fare; il maggiore Soran Keize, che aveva perso fiducia nell'operazione, la convinse a disertare fingendosi morta.\n\nCirca un mese dopo Quell entrò nell'Alphabet Squadron della Nuova Repubblica, che considerava Nacronis uno dei peggiori massacri dell'Impero, nascondendo il suo ruolo; l'agente Caern Adan scoprì la verità e la affidò a un messaggio automatico, partito quando fu rapito nel sistema Cerberon nel 5 ABY. Quell raccontò poi tutto alla generale Hera Syndulla; a guerra finita la Nuova Repubblica la lasciò libera, e sei anni dopo, su richiesta del senatore Wyl Lark, incontrò una sopravvissuta che si trovava fuori dal pianeta durante l'attacco. Nel 9 ABY Nacronis era nel territorio della Nuova Repubblica, e nel 35 ABY lo storico Beaumont Kin ne documentò la distruzione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nacronis"
+],
+"file": "views"
+},
+{
+"id": "l09890",
+"it": "Distese paludose sferzate da venti fortissimi e tempeste di limo che sollevano fango colorato nell'aria; antiche cittadelle di edifici a cupola.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"nacronis"
+],
+"file": "views"
+},
+{
+"id": "l09891",
+"it": "Il sistema Nacronis era un sistema stellare del settore Hollan, nell'Orlo Intermedio e in New Territories, che conteneva Nacronis, mondo paludoso popolato da diversi milioni di umani. Nel 4 ABY, durante l'Operazione Cenere, i piloti della 204ª Ala Caccia Imperiale ne alimentarono le tempeste di limo con detonatori a vortice, sterminando l'intera popolazione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nacronis"
+],
+"file": "views"
+},
+{
+"id": "l09892",
+"it": "Il barone Slandarv vi gestiva una fabbrica, circondata dagli alloggi degli operai, in cui sviluppava in segreto un nuovo modello di droide da battaglia. Darth Vader vi guidò una missione per impadronirsi della fabbrica e costringere Slandarv a riprogrammare i droidi perché gli obbedissero.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"slandarvia-m-9"
+],
+"file": "views"
+},
+{
+"id": "l09893",
+"it": "Il sistema Slandarvia M-9 si trovava nel settore Homon dell'Orlo Intermedio, nel quadrante M-7, e comprendeva il corpo celeste Slandarvia M-9, dove il barone imperiale Slandarv gestiva una fabbrica di droidi. Darth Vader, allora alleato della fazione Schism Imperial di Sly Moore, guidò una missione per prendere il controllo della fabbrica e dei nuovi droidi da battaglia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"slandarvia-m-9"
+],
+"file": "views"
+},
+{
+"id": "l09894",
+"it": "Sinta IV occupava la quarta posizione orbitale attorno alla stella Sinta ed era il mondo natale dell'Ovissian Boolio, sorvegliante della colonia mineraria del Sinta Glacier.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sinta-iv"
+],
+"file": "views"
+},
+{
+"id": "l09895",
+"it": "Il Sinta Glacier era un enorme blocco di ghiaccio vecchio di miliardi di anni, un tempo nucleo di una megacometa, catturato dall'orbita della stella Sinta. Vi sorgeva la Sinta Glacier Colony, che estraeva carote di ghiaccio con tracce di malsarr.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sinta-glacier"
+],
+"file": "views"
+},
+{
+"id": "l09896",
+"it": "Enorme blocco di ghiaccio antichissimo, nucleo di una ex megacometa, con l'insediamento minerario della colonia.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"sinta-glacier"
+],
+"file": "views"
+},
+{
+"id": "l09897",
+"it": "Il sistema Sinta era un sistema stellare del settore Hune, nell'Orlo Intermedio. Attorno alla stella Sinta orbitavano il mondo Sinta IV, patria degli Ovissian, e il Sinta Glacier, un enorme asteroide di ghiaccio un tempo nucleo di una megacometa, sul quale una colonia mineraria estraeva carote di ghiaccio contenenti malsarr.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sinta"
+],
+"file": "views"
+},
+{
+"id": "l09898",
+"it": "Orinda era un mondo terrestre del sistema omonimo, nel settore Irishi, fra l'Orlo Intermedio e i New Territories, nel quadrante K-6 della Griglia Galattica Standard, sulla Entralla Route che lo collegava a Ord Mantell e ad Ardennia. Aveva un'atmosfera respirabile di tipo I e una regione montuosa battuta da vento, pioggia e temporali, dove i cantieri di Orinda erano scavati in una parete di roccia, con piattaforme sospese sul precipizio; vi sorgeva anche un deposito di carburante.\n\nNelle Guerre dei Cloni era un avamposto separatista: nel 19 BBY la corazzata classe Lucrehulk Ossic Hand vi era in manutenzione con a bordo l'elenco completo delle spie della Repubblica, e quattro membri della compagnia mercenaria Zero Company, guidati da Tesh Keff Hawks, si infiltrarono per conto dell'Intelligence della Repubblica e recuperarono la lista combattendo contro il culto separatista dell'Infinite Coil. Entro il 10 BBY i Cloud-Riders razziarono il deposito di carburante e la guardia Batcha Hunaris si unì a loro. Sotto l'Impero la 204ª Ala Caccia Imperiale prese parte all'evento che chiamava «Insurrezione Rossa» e altri chiamarono Massacro di Orinda, da cui derivò il suo motto «Dove cadono le ombre, ogni cosa muore».\n\nNel 9 ABY Orinda faceva parte della Nuova Repubblica; nel 28 ABY era rappresentato dalla senatrice centrista Fatil, che con i suoi elogi alla collezione di cimeli imperiali di Ransolm Casterfo gli fece pensare che volesse il ritorno dell'Impero. Quando il Primo Ordine uscì dalle Regioni Ignote, nel 29 ABY, Orinda lasciò la Nuova Repubblica per unirsi a esso, fino alla sconfitta del Primo Ordine nel 35 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"orinda"
+],
+"file": "views"
+},
+{
+"id": "l09899",
+"it": "Mondo terrestre con atmosfera respirabile e regioni montuose battute da vento, pioggia e temporali con fulmini; cantieri navali costruiti in una parete di roccia a strapiombo su un canyon.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"orinda"
+],
+"file": "views"
+},
+{
+"id": "l09900",
+"it": "Confederazione dei Sistemi Indipendenti, Nuova Repubblica, Primo Ordine",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"orinda"
+],
+"file": "views"
+},
+{
+"id": "l09901",
+"it": "Il sistema Orinda, nel settore Irishi, tra l'Orlo Intermedio e New Territories, si trovava sulla Entralla Route, che lo collegava ai sistemi Ord Mantell e Ardennia, e comprendeva il pianeta terrestre Orinda. Durante le Guerre dei Cloni Orinda era un avamposto separatista: nel 19 BBY la Zero Company vi recuperò, dai cantieri dove era in manutenzione la corazzata Ossic Hand, una lista di spie della Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"orinda"
+],
+"file": "views"
+},
+{
+"id": "l09902",
+"it": "Onod I fu il mondo natale del falsario onodone Gwellis Bagnoro, nato intorno al 17 BBY, il cui profilo d'identità rubato finì nelle mani del pirata Hondo Ohnaka nel 34 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"onod-i"
+],
+"file": "views"
+},
+{
+"id": "l09903",
+"it": "Onod fu un pianeta del sistema omonimo, la cui posizione fu segnata dallo storico Eloc Throno nella mappa della sua Guida del viaggiatore a Batuu del 34 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"onod"
+],
+"file": "views"
+},
+{
+"id": "l09904",
+"it": "Il sistema Onod era un sistema stellare del settore Irnaj, nell'Orlo Intermedio e nei Western Reaches, collegato da una rotta iperspaziale ai sistemi Kriselist e Tiferep Major. Comprendeva il pianeta Onod e il corpo celeste Onod I, mondo natale del falsario onodone Gwellis Bagnoro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"onod"
+],
+"file": "views"
+},
+{
+"id": "l09905",
+"it": "Galmerah era un pianeta-cimitero terrestre, dalla superficie arida e rocciosa e dall'atmosfera respirabile, che orbitava attorno ad almeno due stelle; vi volava una specie di creature alate. La superficie era coperta di tombe e monumenti funebri, alcuni sospesi sopra il terreno, curati da monaci che si dicevano custodi delle anime dei defunti.\n\nNel 3 ABY ricomparve la cacciatrice di taglie nautolana Nakano Lash, sparita anni prima dopo aver tradito i compagni in una missione. L'archeologa Chelli Aphra scoprì il suo legame con Galmerah, dove erano sepolti i genitori di Lash, e passò l'informazione a Bossk; Boba Fett lo seppe interrogando su Eriadu il trafficante Jhorstek, e Beilert Valance guardando la registrazione dell'interrogatorio. Su Galmerah Valance scoprì che la tomba dei genitori di Lash trasmetteva un messaggio in lingua nautila con delle coordinate, ma prima che potesse seguirle fu attaccato da Bossk, che voleva trovare Lash da solo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galmerah"
+],
+"file": "views"
+},
+{
+"id": "l09906",
+"it": "Superficie rocciosa e brulla grigio-bruna, disseminata ovunque di tombe e monumenti funebri, alcuni sospesi sopra il suolo.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"galmerah"
+],
+"file": "views"
+},
+{
+"id": "l09907",
+"it": "Il sistema Galmerah era un sistema stellare del settore Jalor, nell'Orlo Intermedio, nel quadrante J-7 della Griglia Galattica Standard, con almeno due stelle. Comprendeva Galmerah, un pianeta-cimitero coperto di tombe e monumenti funebri custoditi da monaci. Nel 3 ABY vi si recarono diversi cacciatori di taglie sulle tracce di Nakano Lash, e Bossk vi affrontò Beilert Valance.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galmerah"
+],
+"file": "views"
+},
+{
+"id": "l09908",
+"it": "Glee Anselm era un pianeta oceanico del sistema Jalor, nell'Orlo Intermedio, senza grandi terre emerse: le piccole isole sparse sugli oceani ospitavano giungle, montagne, spiagge e prati, mentre nelle profondità non arrivava luce, tanto che i Nautolan svilupparono occhi scuri capaci di vedere al buio. Era il mondo natale di due specie senzienti, gli Anselmi, che vivevano sulla terraferma, e i Nautolan, che vivevano in acqua e che gli Anselmi disprezzavano chiamandoli «teste a branchie»; vi abitavano anche umani e creature come gabbiani-lucertola, balene e wooriid. Vi erano nati il criminale Tobias Beckett e il Maestro Jedi Kit Fisto.\n\nSecondo la leggenda, migliaia di anni prima della caduta della Repubblica il pianeta aveva un continente abitato, poi sprofondato sul fondale. Prima delle Guerre dei Cloni Yoda vi organizzò una prova per Obi-Wan Kenobi e Anakin Skywalker, che dovevano trovarlo sul pianeta; durante la guerra la Star Tours offriva viaggi turistici su Glee Anselm. Sotto l'Impero i senatori del pianeta erano ferocemente fedeli all'Impero, e nel 3 BBY Glee Anselm era fra i soli quaranta mondi che mandavano ancora rappresentanti all'Apprentice Legislature. Leia Organa possedeva un letto fatto con legni pregiati di Glee Anselm.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"glee-anselm"
+],
+"file": "views"
+},
+{
+"id": "l09909",
+"it": "Oceano profondo e scuro che copriva quasi tutta la superficie, senza grandi masse continentali; piccole isole sparse con giungle, montagne, spiagge e prati erbosi.",
+"n": 1,
+"chiavi": [
+"aspetto"
+],
+"etichette": [],
+"dove": [
+"glee-anselm"
+],
+"file": "views"
+},
+{
+"id": "l09910",
+"it": "Darsana, Fiarok, Finial Bright, Kit Fisto, Nakano Lash, Skrawll, Soleil Agra, Tobias Beckett, Zatt, Zinn Toa",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"glee-anselm"
+],
+"file": "views"
+},
+{
+"id": "l09911",
+"it": "Melacon era un mondo arido senza acqua in superficie; nel 26 BBY Obi-Wan Kenobi e Anakin Skywalker lo esclusero dalla ricerca perché nella trasmissione intercettata si sentiva il rumore dell'oceano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"melacon"
+],
+"file": "views"
+},
+{
+"id": "l09912",
+"it": "Ramitrix era una roccia senza vita e senza acqua in superficie; nel 26 BBY Obi-Wan Kenobi e Anakin Skywalker la scartarono durante la ricerca di Grynask Sanberge.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ramitrix"
+],
+"file": "views"
+},
+{
+"id": "l09913",
+"it": "Il sistema Jalor, noto anche come sistema Glee Anselm, nel settore Jalor dell'Orlo Intermedio, conteneva il pianeta oceanico Glee Anselm, mondo natale degli Anselmi e dei Nautolan, oltre all'arido Melacon e alla roccia senza vita Ramitrix. Glee Anselm diede i natali al Maestro Jedi Kit Fisto e al criminale Tobias Beckett; nel 26 BBY Obi-Wan Kenobi e Anakin Skywalker vi cercarono Yoda durante una prova organizzata dall'Ordine Jedi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"glee-anselm"
+],
+"file": "views"
+},
+{
+"id": "l09914",
+"it": "Corpo terrestre su cui era fiorita un'intera civiltà, crollata prima dell'11 BBY circa per la tempistica di un'eclissi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"praxat-sil"
+],
+"file": "views"
+},
+{
+"id": "l09915",
+"it": "Il sistema Sava, detto anche sistema Praxat Sil, nei Jidlor Marches dell'Orlo Intermedio, conteneva il corpo terrestre Praxat Sil, dove era sorta un'intera civiltà, crollata prima dell'11 BBY circa a causa della tempistica di un'eclissi. La droide L3-37 lo notò mentre il Millennium Falcon attraversava l'iperspazio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"praxat-sil"
+],
+"file": "views"
+},
+{
+"id": "l09916",
+"it": "Durkteel era un pianeta agricolo dell'Orlo Intermedio, mondo natale della specie rettile dei Saurin, con le città di Lund Gourley e Lund Berlo. Vi era nato anche Mattis Banz, umano sensibile alla Forza cresciuto in una fattoria per orfani e poi entrato nella Resistenza.\n\nL'Alleanza Ribelle liberò il pianeta nell'offensiva dell'Orlo Intermedio ma lo abbandonò nella ritirata successiva; nel 4 ABY l'Impero non l'aveva ancora rioccupato. Quell'anno l'Alleanza fece circolare la voce che Mon Mothma avrebbe visitato l'ex base ribelle del complesso Tak-Beam, fra le manovre diversive che precedettero l'attacco a Endor; Mothma decise di andarci davvero, ma la sua assistente Hendri Underholt la convinse a mandare lei al suo posto. Poco dopo il suo arrivo giunsero tre Star Destroyer imperiali, il cui comandante si limitò a bombardare la zona dall'orbita. Intorno al 34 ABY una squadra che scavava per una nuova torre di comunicazione trovò una stanza sigillata con reperti della guerra, fra cui una cassa blindata che conteneva i Rebel Files.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"durkteel"
+],
+"file": "views"
+},
+{
+"id": "l09917",
+"it": "Fikk, Golin, Hrchek Kal Fas, Jinby, Marn, Mattis Banz, Sol Charless, Tchock",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"durkteel"
+],
+"file": "views"
+},
+{
+"id": "l09918",
+"it": "Impero Galattico, Alleanza per la Restaurazione della Repubblica (resistenza Saurin)",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"durkteel"
+],
+"file": "views"
+}
+]

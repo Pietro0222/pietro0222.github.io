@@ -1,0 +1,41 @@
+# Errori nei dati italiani segnalati durante la traduzione (da correggere in scripts/correzioni_dati.py dopo verifica)
+- Basath (sysCards, desc): «Conteneva la luna Pianeta non catalogato.» — nome della luna sbagliato.
+- c07631 / c10722: liste con lo stesso Inquisitore due volte («Eighth Brother, Ottavo Fratello», «Fifth Brother, Quinto Fratello»).
+- Specie ripetute in due forme nella stessa riga («Huwawan, Huwawani»; «Una specie a base di mercurio, Specie a base di mercurio»).
+- l00255/l00256 (eras): esito «Vittoria ribelle» ma la descrizione dice che l'Impero respinse l'attacco.
+- l00231 (eras): Yarua chiamato «senatrice», ma il senatore Yarua è maschio.
+- l03094 (Black Nebula): la descrizione finisce con «la pagina non vi colloca alcun sistema» (nota redazionale rimasta nei dati).
+- l03195 (Lanjer, testo breve): dice che Lourna Dee «e altri Nihil» vi si rifugiarono; testo lungo e Wookieepedia: Lourna Dee e alcuni Jedi ci andarono cercando Muglan Tarantyne.
+- l02921/l02922: Jora Malli «Maestra» in un testo e «Maestro» nell'altro (Wookieepedia: maschio).
+- l03229/l03230: Cepa Bonshu «autore» in un testo e «autrice» nell'altro (verificare).
+- l01464: «avrebbe procurato» ambiguo (meglio «si diceva avesse procurato»).
+- l02709 (Talir): Karstaxon detto «settore… suddivisione del settore Tharin»; altrove «sottosettore Karstaxon».
+- l03711 (Ridlay, testo breve): «esseri che i nativi credevano divini»; testo lungo e Wookieepedia: spiriti.
+- l03100 e righe delle schede: «Carawak Sea» (Wookieepedia: Sea of Carawak) — nome inglese, lasciato.
+- l04119/l04121/l04123/l04125/l04127 (Trymant): cinque «Pianeta del sistema Trymant attorno al quale orbitava la luna X. Non catalogato.» — le lune orbitano tutte Trymant IV (pianeti segnaposto: struttura del sistema, da sistemare in MAPPA).
+- l04175 (Wasco, testo breve): «Pendewqell vi si rifugiò»; testo lungo e Wookieepedia: pensò di fuggirci ma fu ucciso prima.
+- l04472 (Kowak, popolazione): manca «21% umani» (infobox: 62% Zygerrian, 21% Human, 14% Thalassian, 3% altri).
+- l04660/l04661/l04663/l04664 (Anthan): pianeti segnaposto «non catalogati» con le lune Anthan 14/13/12/1, che orbitano tutte Anthan Prime (struttura, MAPPA).
+- l04455 (The Ring), l04593 (Recluse's Nebula), l04311 (Marcol Void): dettagli non presenti negli articoli Wookieepedia (nana nera in gas verde; striature come lividi; trenta anni luce).
+- l05207 (Phatrong): titoli «Storia» e «Abitanti» scambiati (il paragrafo sotto «Storia» parla dei Kyuzo).
+- Kerig'En, Ord Hout, Ord Ibanna, Tuerto: settore Brema nei dati, Sullust negli articoli dei sistemi (Wookieepedia incoerente). Muunilinst: Obtrexta nei dati e nell'articolo del sistema, Albarrio in quello del pianeta.
+- l05372 (Sarlucif): Orlo Esterno nei dati (carta DK?), Wild Space su Wookieepedia — lasciato com è, la carta DK è la fonte per le posizioni.
+- l05478 (Zastiga, testo breve): «i piani per la battaglia di Endor»; testo lungo e Wookieepedia: rivelarono che si costruiva una seconda Morte Nera.
+- l05804 (Eclipse): fonti.json punta all'evento astronomico; il testo descrive un oggetto del Nucleo Profondo (forse Eclipse Legends).
+- l05867 (Naporar): «il pianeta Csaplar» — Csaplar è la capitale di Csilla, non un pianeta.
+- l06134: Triellus Trade Route «Molavar e Tatooine» nella scheda del gigante gassoso, «tra Roon e Tatooine» nel testo del sistema.
+- Possibili dettagli Legends (non negli articoli canon): l06402 Chiloon Rift (nebulosa con uno dei campi di asteroidi più ricchi), l06605 Maramere (pianeta Maramere, stella Karthakk, specie Mere, 900 milioni di abitanti), l06530 Solay (sistema decuplo con dieci soli), l06473 Kaderin (mari blu), l06467 Lioaoi (pozzo gravitazionale).
+- Dalna—Sump con trattino lungo in l06385, corto altrove.
+- l06896 (Tancon): «avervi preso un blaster agli insorti» → «di avervi preso un colpo di blaster degli insorti» (Wookieepedia: insurgent blaster bolt).
+- l09254 (Corulag): Andor e i convogli di kyber (articolo: Horuz/Patriim); l09197 (Tython): frase di era imperiale sotto «L'era dell'Alta Repubblica»; l09115: id Riesa–Calipsa ma testo «fra Jinda e Calipsa, passando per Riesa».
+- l09292 (Coruscant, popolazione): «90.000.000.000.000 (132 BBY; stima)»; infobox Wookieepedia: 2,981,780,000,000 — verificare.
+- l09287 (Coruscant): «smascherò il clone Fives» → «si rivelò al clone Fives».
+- l09338/l09340 (Athulla, Vardos): Shriv Suurgav è maschio → «il combattente della Resistenza Shriv Suurgav», «diretti», «catturati».
+- «il Taglio» / «del Taglio» / «nel Taglio» per la Slice (l09425, l09533, l09632) → «la Slice».
+- l09501: titolo «La caduta della Fisher» (inglese "Fisher down": un pescatore, non una nave).
+- l09629 (Lonera): secondo paragrafo ripetuto (una volta «senatrice», una «senatore»): togliere l'ultimo.
+- l09656 (Cymoon 1): titolo «Caratteristiche» sopra la storia → «Storia».
+- l09731 (Jarbanov): furono i caccia TIE a recuperare i relitti; Wookieepedia: fu l'incrociatore portacaccia Aerie a raccogliere i relitti di nove TIE dagli anelli.
+- l10058 (Banchii): «Tempio Jedi (Giardino Sacro)» — Wookieepedia ha solo "Jedi temple".
+- l10043: «Accademia Imperiale di Coruscant» → «Accademia Reale Imperiale di Coruscant».
+- Mustafar (l10124 ¶138): frase su Sole Nero e Vigo quasi ripetuta nel paragrafo dopo, non presente in Wookieepedia.

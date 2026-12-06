@@ -1,0 +1,152 @@
+[
+ {
+  "id": "l06331",
+  "en_proposta": "The sister planet of Atterra Bravo; both were surrounded by a thick asteroid belt.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06370",
+  "en_proposta": "The home of the reptilian Tiss'shar, known for their cutthroat culture.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06382",
+  "en_proposta": "The twin of Gloam, once a desert and later a lush marsh.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06385",
+  "en_proposta": "The Dalnan system, also known as the Dalna system, was a star system in the Outer Rim, crossed by the Dalna–Sump hyperlane, that contained a binary star, the planet Dalna, and its two moons; Aqualish were also present in the system. Dalna was inhabited by the Dalnans, a society of humans and Pantorans who lived peacefully off agriculture but who, after a civil war that broke out a century before the Great Hyperspace Disaster, had also developed a warrior tradition: many learned to fight in anticipation of a new conflict or to fend off pirates.\n\nThe Dalnans, though welcoming to visitors, were isolationist and reluctant to travel through space, an aversion that grew after that catastrophe and the repeated attacks by Nihil pirates in the area. Young people were considered adults only after the Metamorphosis Trials, tests of the skills required by their chosen path in life. A Dalnan delegation, with Ambassador Weft, his son Honesty, and Janex, boarded the cruiser Steady Wing to attend the dedication of the Starlight Beacon station.",
+  "motivo": "Em dash in the route name: glossary and Wookieepedia title are \"Dalna–Sump hyperlane\" (en dash), as in l06388/l06394. The Italian source also has an em dash: «rotta iperspaziale Dalna—Sump» → «rotta iperspaziale Dalna–Sump».",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06413",
+  "en_proposta": "The Melagawni system, in the Likasha sector of the Mid Rim, contained the rocky body Melagawni and at least two other celestial bodies, one of which appeared orange from its surface and the other gray. During the Clone Wars, Melagawni was host to a city and a weapons depot of the Confederacy of Independent Systems; in 22 BBY the depot was destroyed on behalf of the Galactic Republic by a squad of former clone trooper deserters led by Heater.",
+  "motivo": "\"which in 22 BBY was destroyed\" attached to the Confederacy of Independent Systems instead of the depot (Italian «un deposito … che … fu distrutto»); \"which from its surface appeared one orange and the other gray\" is ungrammatical; source wording \"former clone trooper deserters\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06428",
+  "en_proposta": "The Arbooine system was located in the Arboo sector, in the freestanding subsectors of the Outer Rim and the Slice, and contained the terrestrial celestial body Arbooine. Its surface was covered in forests populated by the bearsloth, a large, venomous arboreal predator that posed a constant hazard to visitors and whose venom was used by the Sathari hunters in their diiro weapons.\n\nHistory\nThe bearsloths' venom itself attracted many individuals: during the Galactic Civil War, an arms dealer recruited a group to retrieve some, while Savas the Dreaded, after selling glitterstim spice on Arbooine, obtained an amount of it that he sold to the Hutt Mahon.",
+  "motivo": "Italian «all'epoca della Guerra Civile Galattica» = during; \"by the time of … recruited\" puts a simple past after \"by\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06449",
+  "en_proposta": "The Akkadese Maelstrom, also known simply as the Maelstrom, was a cluster of matter in the Kessel sector of the Outer Rim that surrounded the planet Kessel and was composed of interstellar gas, carbonbergs, ice chunks, and other large debris. Within it were the Maw Cluster and the massive creatures known as summa-verminoth; the Kessel Run was a charted route through the Maelstrom, which was in close proximity to Oba Diah, the base of operations of the Pyke Syndicate.",
+  "motivo": "\"which surrounded the planet Kessel\" attaches to \"debris\"; in the Italian «che circondava il pianeta Kessel» refers to the cluster (ammasso).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06467",
+  "en_proposta": "The planet of the Lioaoi and the capital of the Lioaoin Regime, near a gravity sink.",
+  "motivo": "Official name of «loro Regime» is the Lioaoin Regime (Wookieepedia article \"Lioaoin Regime\"); \"their Regime\" with capital R reads oddly.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06473",
+  "en_proposta": "Kaderin was a terrestrial celestial body, arid with blue seas, near which lay an asteroid field; during the Imperial era, the arms dealer Ebann Drake ran an arms-smuggling ring there.",
+  "motivo": "«il trafficante» here is Ebann Drake, an arms dealer (Wookieepedia, and l06472); bare \"the dealer\" suggests a drug dealer.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06482",
+  "en_proposta": "The Thune system was a star system in the Wazta sector of the Outer Rim, crossed by the Koda Spur hyperspace route. It contained the planet Thune, a brown and blue orb with a breathable atmosphere, whose capital, Thune City, was built entirely on canals.\n\nHistory\nNumerous sentient species lived on the planet, including Bith, Grans, Hutts, Ithorians, Rodians, Sullustans, Twi'leks, and Wookiees, as well as the Garbis family; its fauna included swarming insects and the Thunian wart-hornet. The young siblings Milo and Lina Graf traveled there with Dil Pexton, friend and agent of their missing parents. In 3 BBY, the Spectres came there in search of supplies for their new base, but ran afoul of the Garbis family, which swore revenge on them.",
+  "motivo": "Wookieepedia plural in running text is \"Grans\" (Thune article: \"Bith, Grans, Hutts, Ithorians…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06487",
+  "en_proposta": "The site of an Emergence during the High Republic era; two injured Hassarians were taken to Starlight Beacon.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06498",
+  "en_proposta": "A planet of the Shard system around which the moon Shard orbited. Uncatalogued.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\"). Fixed form: \"A planet of the X system around which…\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06508",
+  "en_proposta": "The Tierfon system, in the Sumitra sector of the Expansion Region, contained the terrestrial planet Tierfon. By 2 BBY, the planet had become home to a fighter launch base of the rebellion secretly led by Mon Mothma, with at least a hundred pilots and the X-wing squadron Tierfon Yellow Aces, whose members included Jek Porkins and Zal Dinnes, a native of the planet.\n\nHistory\nThe rebel activity, however, attracted the Galactic Empire's attention to the sector: under the increasing pressure of Imperial patrols, the base was abandoned and the Yellow Aces were disbanded and reassigned to other outposts.",
+  "motivo": "Error in the Italian source: the heading «Abitanti» stands over a paragraph about the rebel base being abandoned (history, not inhabitants). Italian fix: «Abitanti» → «Storia».",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06522",
+  "en_proposta": "A planet of the Moldour system around which the moon Moldour 14 orbited. Uncatalogued.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\"). Fixed form: \"A planet of the X system around which…\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06526",
+  "en_proposta": "The Oon system was a star system in the Lothal sector of the Outer Rim, where the Faleen species was also present, and contained Oon, an arid desert planet with a breathable atmosphere and at least one large settlement with an extensive industrial area. In 4 BBY, the Zygerrian MaDall ran a slave-trafficking operation there. The Mandalorian fighter Sabine Wren allowed herself to be captured by her agents in order to be taken to Oon, and helped free the prisoners.",
+  "motivo": "MaDall is female on Wookieepedia (gender Female, \"her new acquisition\"); \"his\" is invented.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06542",
+  "en_proposta": "The Moraband system was a star system in the Outer Rim, with an uncatalogued star, that contained the planet Moraband, known in antiquity as Korriban, the spiritual center of the Sith.",
+  "motivo": "«l'antico Korriban» means the planet's ancient name (Wookieepedia: \"known in antiquity as Korriban\"); \"the ancient Korriban\" reads as a different place.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06545",
+  "en_proposta": "The homeworld of the Devlikk, including the podracer pilot Wan Sandage.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06547",
+  "en_proposta": "The Thurra system, also known as the Thule system, was a star system in the Esstran sector of the Outer Rim, in grid square Q-5 of the Standard Galactic Grid, and contained the planet Thule, an ancient Sith world. In 22 BBY, during the Clone Wars, the Separatist Droid Army established a droid factory there, which was uncovered by Republic Intelligence. The Jedi Order sent Jedi Knights Josk Nivar, Tualon Yaluna, and Iskat Akaris there with Captain Spider's company of clones, which had been given very little information on the planet; Nivar and several clones died on the mission, and the survivors returned to Coruscant.",
+  "motivo": "\"Captain Spider, who had been given…\" makes Spider alone the one with little information; Italian «una compagnia di cloni del capitano Spider, a cui erano state date…» refers to the company (Wookieepedia: the mission had been given little information).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06622",
+  "en_proposta": "The Nettehi system was a star system in the Unknown Regions, in Holy Paataatus space, that contained the terrestrial planet Nettehi, homeworld and hive-home of the sentient Paataatus species and seat of their government, the Paataatus Hiveborn. Around 19 BBY, the planet was subjugated by the Nikardun Destiny, the Nikardun hegemony, which used Paataatus forces to attack Csilla, capital of the Chiss Ascendancy. The attack failed, and the Chiss sent a task force commanded by Admiral Ar'alani to Nettehi, where it struck the hive-world in retaliation.\n\nAbout a year later, a Nikardun force still controlled Nettehi. The Paataatus leader, the Prince Militaire, then allied with Thrawn, who had come to the planet looking for information on the Vagaari pirates, and together they defeated the Nikardun in space above the planet; the Paataatus then killed the Nikardun enslavers remaining on the ground.",
+  "motivo": "\"Admiral Ar'alani, which struck…\": \"which\" after a person's name; the Italian «che colpì» refers to the task force.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l06638",
+  "en_proposta": "The home of the human culture known as the Oktarians; invaded by the Separatists and liberated by the Republic during the Clone Wars.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\"). Wookieepedia: \"a human culture known as the Oktarians\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06653",
+  "en_proposta": "The Fikari system was a star system in the Thanium sector of the Outer Rim that contained Fikari, a terrestrial world with a breathable atmosphere.\n\nDuring the Imperial era, some members of the Hidden Hand crime syndicate operated on the planet. Darth Vader, having learned of a plot to assassinate him, arrived on Fikari, eliminated most of the organization's members, and interrogated one of them, Holaq, whom he then killed, unsatisfied with the answers. Vader later reported to the Emperor, who expressed his disappointment and reiterated the importance of destroying the syndicate; unbeknownst to the Sith Lord, he had been spied on by Gwi, another Hidden Hand associate.",
+  "motivo": "Holaq's gender is not stated on Wookieepedia (no gender/pronouns in the infobox); invented \"his\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06723",
+  "en_proposta": "Bartokan V was a terrestrial planet, fifth in orbital position in the Bartokan system, in the Tamarin sector of the Outer Rim, the homeworld of the sentient Bonbrak species. The Svor Clan that lived on the planet revered them as gods, calling them “barat-karabak,” and asked the Republic to declare them a protected species. In 230 BBY, the Shani singer Crufeela spoke of the planet to the Padawan Ram Jomaram; two years later, the planet fell within the Nihil Occlusion Zone, which was dissolved the same year with the fall of the Stormwall.",
+  "motivo": "«ne parlò» refers to the planet (Wookieepedia: \"told Jedi Padawan Ram Jomaram about the planet\"), not to the Bonbraks; article added before \"homeworld\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06726",
+  "en_proposta": "The Kirdo system was a star system in the Tamarin sector of the Outer Rim, crossed by the Sanrafsix–Cotellier hyperlane and containing Kirdo III, the homeworld of the Kitonak and a world whose native plants included the chindinkalu. On the way back from Rodia, Luke Skywalker forged a new route between Kirdo and Orto Plutonia, while the Kitonak musician Droopy McCool played a flute made from a hollow chindinkalu at Jabba's Palace in 4 ABY.",
+  "motivo": "\"the Kitonak, whose native plants…\" attaches the plants to the species; Italian «tra le cui piante native» refers to Kirdo III (Wookieepedia: \"Chindinkalu plants were native to Kirdo III\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06727",
+  "en_proposta": "The homeworld of the Kitonak; Luke Skywalker forged a new hyperspace route there on the way back from Rodia.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l06735",
+  "en_proposta": "The site of a battle in 4 ABY, months after Endor, won by the New Republic.",
+  "motivo": "Short card text must start with an article (shared rule: \"A planet…\", \"The homeworld of…\", \"The site of…\").",
+  "gravita": "errore"
+ }
+]

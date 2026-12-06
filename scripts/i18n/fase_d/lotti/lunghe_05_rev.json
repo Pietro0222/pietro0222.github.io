@@ -1,0 +1,176 @@
+[
+ {
+  "id": "l02272",
+  "en_proposta": "Planet in the Markez system around which Markez Moon orbited. Uncatalogued.",
+  "motivo": "Avoid the doubling \"the moon Markez Moon\" (official name already contains \"Moon\"); keeps the shared pattern.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02314",
+  "en_proposta": "Planet in the Hetzal system around which the Rooted Moon orbited. Uncatalogued.",
+  "motivo": "Avoid the doubling \"the moon Rooted Moon\". NOTE source/data error: the Rooted Moon orbits Hetzal Prime (see l02315/l02317 and Wookieepedia), so this uncatalogued placeholder planet should not exist.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02316",
+  "en_proposta": "Planet in the Hetzal system around which the Fruited Moon orbited. Uncatalogued.",
+  "motivo": "Avoid the doubling \"the moon Fruited Moon\". NOTE source/data error: the Fruited Moon orbits Hetzal Prime (l02317, Wookieepedia), so this uncatalogued placeholder planet should not exist.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02332",
+  "en_proposta": "The Magnus Horn system, in the Talcene sector of the Mid Rim and the Slice, contained the terrestrial celestial body Magnus Horn, where by 3 ABY the Rebel Alliance's 61st Mobile Infantry had been decimated. After the defeat the Alliance tried to reassign the survivors, but Captain Micha Evon fought to keep the company together and saved it from being disbanded.",
+  "motivo": "«Entro il 3 ABY» → past perfect (shared decision).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02333",
+  "en_proposta": "By 3 ABY the rebel 61st Mobile Infantry had been decimated there.",
+  "motivo": "«Entro il 3 ABY» → past perfect (shared decision).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02356",
+  "en_proposta": "The Saltear system was a star system in the Tarabba sector, in the Outer Rim and the Western Reaches, which contained the terrestrial moon of Saltear.\n\nHistory\nIn 230 BBY the Nihil raiders created the Occlusion Zone, an area cut off from the rest of the Galactic Republic by the barrier of the Stormwall, which prevented travel through hyperspace. Between then and 229 BBY the Jedi Knights Bell Zettifar, a human, and Burryaga Agaburry, a Wookiee, defended a settlement on the moon of Saltear from the Nihil. In 228 BBY the expansion of the Stormwall brought the system back into Nihil territory; later that same year the fall of the barrier led to the surrender of the Nihil and the dissolution of the Occlusion Zone, whose worlds were able to return to the Republic, while some remained independent or under the control of Nihil warlords.",
+  "motivo": "Species words lowercase in running text (\"human\", as the Wookieepedia article: \"the human and Wookiee Jedi Knights\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l02367",
+  "en_proposta": "Tynna was a terrestrial planet in the Expansion Region, in the system and sector of the same name, in grid square N-14 of the Standard Galactic Grid, along the Shipwrights' Trace between Chardaan and Allanteen VI. It was the homeworld of the Tynnans, thick-furred sentient aquatics with a talent for bureaucracy.\n\nDuring the Contagion of Tynna the Galactic Republic placed the planet under quarantine; the political figure Nermani Ulekt broke it to bring aid and was imprisoned for it. In the Clone Wars the Separatists occupied Tynna, and the Republic, following the example of the Battle of Ryloth, sent at least one commando squad that sabotaged the occupiers together with local fighters, but drew criticism for exposing civilians to reprisals. Senator Streamdrinker of Tynna signed the Petition of 2,000 against Chancellor Palpatine's emergency powers; the day after the birth of the Galactic Empire he was arrested along with sixty-two other senators on charges of complicity in an alleged Jedi insurrection, then released, and he continued to represent Tynna in the Imperial Senate, supporting the Imperial Rebirth Act proposed by Mon Mothma.\n\nBy 4 BBY the rebel cell Deep Current, led by the Tynnan Saltbite, had been operating from Tynna and along the Shipwrights' Trace, gathering data on Imperial deployments and shipyard traffic; General Davits Draven recommended it to Mon Mothma as a source of intelligence in exchange for protection. In 9 ABY Tynna lay within the borders of the New Republic.",
+  "motivo": "«Entro il 4 BBY» → past perfect (shared decision).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02370",
+  "en_proposta": "The Drez system was a star system in the Corva sector, in the Outer Rim and the New Territories, which contained the celestial body Drez. This world was the home planet of the Drezar Cabuck, born during the High Republic era around 166 BBY, who by 132 BBY was living on the planet Ueda.",
+  "motivo": "\"by 132 BBY lived\" is ungrammatical in English; use a continuous/perfect form.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02377",
+  "en_proposta": "Key member of the Republic in the High Republic; at the Republic Fair on Valo it had a sky-island that recreated its markets.",
+  "motivo": "«Fiera di Valo» is the Republic Fair (official name, shared decision); \"flying sky-island\" is redundant (Wookieepedia: \"sky-island\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02381",
+  "en_proposta": "The Sesid system was a star system in the Corva sector, in the Outer Rim, which was home to the planet Sesid, homeworld of the Draedan species. Seen from space, Sesid was a brilliant blue ball dotted with countless tropical and volcanic islands scattered across a turquoise ocean; at least one volcano was active east of the archipelago of the port town of Thrinaka. Enormous leaves much like lily pads floated on the waters, used by the inhabitants as landing platforms.\n\nThe Draedans were humanoids with silvery green skin, red eyes and sharp teeth and claws. The planet was a very popular tourist destination and the local authorities gladly catered to visitors; because of the risk of eruptions, the beach resorts kept hundreds of escape pods ready.\n\nHistory\nWith the advent of the Galactic Empire Sesid lost its freedom and a conflict broke out with the Draedans: Imperial corporations carried out pharmaceutical research there, protected by a garrison. In preparation for the Battle of Endor, the Rebel Alliance sent Leia Organa to spread false information as part of Operation Yellow Moon; attacked by stormtroopers, her team was rescued by the Draedan pirates of the resistance leader Aurelant, but the Empire responded with reprisals, capturing many Draedans and strengthening its presence on the planet.",
+  "motivo": "Wookieepedia plural is \"Draedans\" (source: \"The native Draedans\"); source wording \"much like lily pads\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l02385",
+  "en_proposta": "The Zayron system was a star system in the Corva sector, in the Outer Rim, which contained Zayron, an agricultural planet covered in forests. During the Imperial era a group of Jedi led by the Jedi Knight Tensu Run, a survivor of Order 66, lived there.",
+  "motivo": "«Cavaliere» = Jedi Knight (Wookieepedia: \"the Jedi Knight Tensu Run\"); bare \"the Knight\" is unnatural.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02458",
+  "en_proposta": "The Cerosha system was a star system in the Jospro sector, in the Outer Rim, which contained Cerosha, a terrestrial planet with a breathable atmosphere, mountains and oceans, home to several cities, including Cairos, Mock and Solace. According to legend Solace, long peaceful and lively but also frequented by people engaged in illegal trade, was protected by a figure known as the Wanderer, who saved it first from a group of pirates, then from an infestation of creatures uncovered in a mining operation, and finally from the tidal waves of the nearby Boralic Sea, which he held back until they receded; after that he left Cerosha and was never seen again.\n\nLater Solace was destroyed by a figure known only as the Dark Wraith. According to the rumors that spread in nearby Mock, the inhabitants had repeatedly refused to obey his orders and he punished them by razing the city, leaving few survivors; the ruins were never rebuilt and remained as a warning against disobedience.",
+  "motivo": "\"reminder against\" is unidiomatic; «monito» = warning.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02481",
+  "en_proposta": "The Kol Iben system was a star system in the Arkanis sector and the Arkanis Borderlands, in the area where the Outer Rim overlapped the Slice, in grid square R-16 of the Standard Galactic Grid, along the Triellus Trade Route. It comprised the gas giant Kol Iben and its estuary moon Trask; Querm Rybet, Mon Calamari, Quarren and humans lived there.",
+  "motivo": "Species words lowercase in running text (\"humans\", shared decision); Querm Rybet, Mon Calamari, Quarren keep their Wookieepedia capitals.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l02500",
+  "en_proposta": "The Holpern system was a star system in the Arkanis sector, in the Outer Rim and the Slice, which contained Holpern, a terrestrial celestial body home to large tree cows. During the High Republic era, by around 161 BBY, the human Jedi Padawan Indara had visited Holpern and gasped in wonder at the tree cows.\n\nAround 160 BBY, by then a Jedi Knight, Indara arrived on the planet Ingae and recalled the places she had visited, Holpern included, noting that none of those travels had prepared her for such beauty.",
+  "motivo": "«entro il 161 BBY circa» → past perfect (shared decision; Wookieepedia: \"had visited Holpern\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02514",
+  "en_proposta": "The Sirpar system was a star system in the Arkanis sector, in the Outer Rim, which contained Sirpar, a hilly planet with a warm climate and a breathable atmosphere, belonging to the Galactic Empire. The planet was known for its extremely high gravity compared to other human-inhabited worlds and for a sun so dazzling that visitors had to wear polarized goggles.\n\nGenerations of humans had adapted to these conditions, developing broad, heavily muscled builds, and many of them became instructors of Imperial cadets. Sirpar was used as a training forge for cadets of the Arkanis Academy, who during a three-day tour received provisional ranks and commanded, in live exercises, stormtroopers who had been rotated off active duty.",
+  "motivo": "Species words lowercase in running text (shared decision; Wookieepedia: \"human-inhabited planets\", \"Generations of humans\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l02534",
+  "en_proposta": "The Blacktar Cyst system, in the Oktos sector of the Mid Rim, contained the terrestrial celestial body Blacktar Cyst.\n\nHistory\nBy 3 ABY the Rebel Alliance's 61st Mobile Infantry, known as Twilight Company, and the 204th Imperial Fighter Wing had fought there: in the clash the soldier Pol Andrissus was left disfigured and with a stutter, and General Philap Bygar later believed that the company should never have been sent there. Around 5 ABY, on Troithe, the battle was still being recounted both by veterans of Twilight Company and by pilots of the 204th.",
+  "motivo": "«Entro il 3 ABY» → past perfect (shared decision).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02535",
+  "en_proposta": "By 3 ABY the rebel 61st Mobile Infantry and the 204th Imperial Fighter Wing had clashed there.",
+  "motivo": "«Entro il 3 ABY» → past perfect (shared decision).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02559",
+  "en_proposta": "The Dubrava system was a star system in the Albanin sector, in the Outer Rim, connected to the Barab I and Syvris systems by the Triellus Trade Route.",
+  "motivo": "No doubled words (\"Trade Route hyperspace route\"), per the shared decision on «rotta iperspaziale X».",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02620",
+  "en_proposta": "The Seswenna system was a star system in the sector of the same name, in the Outer Rim, with a single sun, which contained the terrestrial planet Seswenna, with a breathable atmosphere and the city of Seswenna City. In the High Republic era the planet was a stronghold of the Galactic Republic.\n\nWhen the Nihil marauders expanded the Stormwall, the barrier that surrounded their territory, the Occlusion Zone, the border bisected the system and Seswenna suddenly found itself within Nihil space. The human Admiral Conan Antonio Motti, a member of the Imperial Military's Joint Chiefs and head of naval operations aboard the first Death Star, came from Seswenna.",
+  "motivo": "Species words lowercase in running text (\"human\", shared decision; Wookieepedia: \"a human male\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l02637",
+  "en_proposta": "The Patriim system was a remote star system in the Seswenna sector, in the Outer Rim and the Western Reaches, which contained the planet Patriim, considered by some to be strategically insignificant.\n\nBetween 2 and 1 BBY the Galactic Empire had operations there: a local source reported to the Rebel Alliance's intelligence branch that a dreadnought camouflaged as an asteroid was being built there, but Colonel Haxen Delto, in a report to General Airen Cracken, judged the source unreliable. By 1 BBY, shortly before the Battle of Scarif, the Empire had made major deployments of forces there connected with the construction of the Death Star, accompanied by frequent communications blackouts, encrypted messages about the project and shipments of kyber crystals. As part of Operation Fracture, Cracken tasked Captain Cassian Andor with investigating, and his findings went into a dossier for Mon Mothma, who was concerned by it.\n\nDuring the Galactic Civil War the Empire maintained drydocks in the system. Captured on Xorrn, the Imperial Captain Ralchio Nervi alleged that a superweapon similar to the Death Star was being built there, but the reconnaissance led by the rebel agent Nath Alico found only the drydocks and a few Star Destroyers.",
+  "motivo": "«Entro l'1 BBY» → past perfect (shared decision).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02642",
+  "en_proposta": "The Drashima system, in the Majoor sector of the Expansion Region, contained Drashima III, where by 13 BBY Jenra, an applications engineer of the Galactic Empire, had discovered a type of poisonous fungus.",
+  "motivo": "«entro il 13 BBY» → past perfect (shared decision).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02655",
+  "en_proposta": "The Junkfort Station system was a star system in the Tharin sector, in the Outer Rim and the Slice, which contained the astronomical object Junkfort Station. It lay on the Triellus Trade Route, which linked it to the Dennogra and Ku'Bakai systems, and was connected by other routes to the Boonta and Oseon systems.\n\nHistory\nBy 10 BBY the smuggler Platt Okeefe, in an entry she made in the Smuggler's Guide, had included Junkfort Station among the shadowports and boltholes she thought worthy of being added to those noted by Maz Kanata. After Han Solo completed the Kessel Run in approximately twelve parsecs, an individual on Junkfort Station boasted of having made it in less than eleven: Solo, angered, vowed in the same guide to pick a fight with them at the first opportunity.",
+  "motivo": "No doubled \"Trade Route hyperspace route\"; «Entro il 10 BBY» → past perfect.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02656",
+  "en_proposta": "The Kara-bin system was a star system in the Tharin sector, in the Outer Rim, which contained Kara-bin, a terrestrial celestial body. The human smuggler Han Solo and his Wookiee copilot Chewbacca visited Kara-bin, contributing to the liberation of the Wookiees.",
+  "motivo": "Species words lowercase in running text (\"human\", shared decision; Wookieepedia: \"The human smuggler Han Solo\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l02686",
+  "en_proposta": "Genhu was a terrestrial astronomical object in the system of the same name, in the Periphery, a subsector of the Tharin sector in the Outer Rim, and the homeworld of Cost Niktur, who as a child was found in a Hendo bush by her parents and “Other.”",
+  "motivo": "Clumsy \"whom as a child her parents … found\"; natural passive, punctuation inside quotes.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02724",
+  "en_proposta": "The Excarga system was a star system in the Herios sector, in the Outer Rim, located along the Cranan-Excarga Route.",
+  "motivo": "No doubled \"Route hyperspace route\" (official name already says Route).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02734",
+  "en_proposta": "The Batuu system was a star system with three stars, Ubaat I, Ubaat II and Ubaat III, in the Trilon sector, in the Outer Rim, on the edge of the Unknown Regions, in grid square G-15 of the Standard Galactic Grid. It comprised the planet Batuu and its two moons, Destra and Valara; the Batuu–Ponemah hyperlane and the Xala–Cermau hyperlane passed through it.",
+  "motivo": "Unnamed X–Y links → \"X–Y hyperlane\" (fixed pattern; glossary has \"Batuu–Ponemah hyperlane\"; Wookieepedia articles \"Batuu–Ponemah hyperlane\", \"Xala–Cermau hyperlane\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l02735",
+  "en_proposta": "The Chardis system was a star system in the Trilon sector, in the Outer Rim, which contained the terrestrial planet Chardis. By 382 BBY Jedi Master Lee Harro had lost his starship in a gravity sink on that world.",
+  "motivo": "«Entro il 382 BBY» → past perfect; Wookieepedia term is \"gravity sink\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02736",
+  "en_proposta": "Jedi Master Lee Harro lost his ship in a gravity sink there before 382 BBY.",
+  "motivo": "Wookieepedia term \"gravity sink\" (consistency with l02735).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l02737",
+  "en_proposta": "The Gannaria system was a star system in the Trilon sector, in the Outer Rim, which contained the terrestrial planet of the same name. Gannaria was linked by hyperspace routes to the Batuu and Zaddja systems and shared its name with the route known as the Gannarian Run.\n\nFor centuries the planet was a hub of the illegal spice trade: smugglers traveling to or from Gannaria found it convenient to stop at Black Spire Outpost on nearby Batuu, which was visited by offworlders much more frequently. The human First Order stormtrooper HF-3311, born in 10 ABY, hailed from Gannaria.",
+  "motivo": "Species words lowercase in running text (\"human\", shared decision; Wookieepedia: \"The human First Order stormtrooper HF-3311\").",
+  "gravita": "errore"
+ }
+]

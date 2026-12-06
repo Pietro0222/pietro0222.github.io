@@ -1,0 +1,110 @@
+[
+ {
+  "id": 159,
+  "it": "HOLOMAP è un progetto amatoriale e senza scopo di lucro della Cambusa del Falcon, non affiliato né approvato da Lucasfilm Ltd. o The Walt Disney Company. Star Wars e i relativi personaggi, luoghi, marchi e immagini ufficiali appartengono ai rispettivi titolari dei diritti. Le immagini di pianeti e sistemi sono generate con l'intelligenza artificiale. Testi da",
+  "en_attuale": "HOLOMAP is a non-profit fan project by Cambusa del Falcon. It is not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company. Star Wars and all related characters, places, names and images are trademarks of their respective owners. Planet and system images are AI-generated. Texts adapted from",
+  "en_proposta": "HOLOMAP is a non-profit fan project by Cambusa del Falcon. It is not affiliated with or endorsed by Lucasfilm Ltd. or The Walt Disney Company. Star Wars and all related characters, places, trademarks and official images belong to their respective rights holders. Planet and system images are AI-generated. Texts adapted from",
+  "skip_proposto": false,
+  "motivo": "Disclaimer meaning changed: 'marchi e immagini ufficiali appartengono ai rispettivi titolari dei diritti' became 'names and images are trademarks of their respective owners' (claims characters/places/images are trademarks, drops 'official', 'marchi' became 'names'). Keep the Italian legal sense.",
+  "gravita": "errore"
+ },
+ {
+  "id": 385,
+  "it": "Avanti: oggetto successivo (freccia destra)",
+  "en_attuale": "Next: next object (right arrow)",
+  "en_proposta": "Next object (right arrow)",
+  "skip_proposto": false,
+  "motivo": "'Next: next object' is redundant; the Italian 'Avanti: oggetto successivo' reads as one idea in English (button is not attached to the DOM in the public build, so low impact).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 208,
+  "it": "Oggetto",
+  "en_attuale": null,
+  "en_proposta": "Object",
+  "skip_proposto": false,
+  "motivo": "Not only a regex prefix: the template piece `Oggetto ${n} di ${tot}` (stepB.title) is display text and in EN gives the mixed 'Oggetto 3 of 12'. Unskipping translates only that template piece (the /^Oggetto/ regex is not a string literal). stepB is never appended to the DOM in the public build, so invisible today.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 91,
+  "it": "Asteroide",
+  "en_attuale": "Asteroid",
+  "en_proposta": null,
+  "skip_proposto": true,
+  "motivo": "Code only: used exclusively in comparisons/keys against Italian data values (no display occurrence in the page). Translating it would break the map; today it survives only because genera_en.py blocks data-linked strings. Mark skip and keep the English in 'nota' for when the data is translated.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 119,
+  "it": "Collegamenti del Moddell",
+  "en_attuale": "Moddell sector hyperlanes",
+  "en_proposta": null,
+  "skip_proposto": true,
+  "motivo": "Code only: used exclusively in comparisons/keys against Italian data values (no display occurrence in the page). Translating it would break the map; today it survives only because genera_en.py blocks data-linked strings. Mark skip and keep the English in 'nota' for when the data is translated.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 152,
+  "it": "Gigante gassoso",
+  "en_attuale": "Gas giant",
+  "en_proposta": null,
+  "skip_proposto": true,
+  "motivo": "Code only: used exclusively in comparisons/keys against Italian data values (no display occurrence in the page). Translating it would break the map; today it survives only because genera_en.py blocks data-linked strings. Mark skip and keep the English in 'nota' for when the data is translated.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 170,
+  "it": "Iperrotta",
+  "en_attuale": "Hyperlane",
+  "en_proposta": null,
+  "skip_proposto": true,
+  "motivo": "Code only: used exclusively in comparisons/keys against Italian data values (no display occurrence in the page). Translating it would break the map; today it survives only because genera_en.py blocks data-linked strings. Mark skip and keep the English in 'nota' for when the data is translated.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 217,
+  "it": "Pianeta",
+  "en_attuale": "Planet",
+  "en_proposta": null,
+  "skip_proposto": true,
+  "motivo": "Code only: used exclusively in comparisons/keys against Italian data values (no display occurrence in the page). Translating it would break the map; today it survives only because genera_en.py blocks data-linked strings. Mark skip and keep the English in 'nota' for when the data is translated.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 233,
+  "it": "Rotta Nexus",
+  "en_attuale": "Nexus Route",
+  "en_proposta": null,
+  "skip_proposto": true,
+  "motivo": "Code only: used exclusively in comparisons/keys against Italian data values (no display occurrence in the page). Translating it would break the map; today it survives only because genera_en.py blocks data-linked strings. Mark skip and keep the English in 'nota' for when the data is translated.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 266,
+  "it": "Stelle",
+  "en_attuale": "Stars",
+  "en_proposta": null,
+  "skip_proposto": true,
+  "motivo": "Code only: used exclusively in comparisons/keys against Italian data values (no display occurrence in the page). Translating it would break the map; today it survives only because genera_en.py blocks data-linked strings. Mark skip and keep the English in 'nota' for when the data is translated.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 191,
+  "it": "Mondi del Primo Ordine: prima di Hosnian Prime quelli della guerra fredda, poi tutti quelli noti",
+  "en_attuale": "First Order worlds: the cold war ones before Hosnian Prime, then all known ones",
+  "en_proposta": "First Order worlds: cold war worlds before Hosnian Prime, then all known worlds",
+  "skip_proposto": false,
+  "motivo": "'the cold war ones' / 'all known ones' is clumsy UI English.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": 213,
+  "it": "Orlo Esterno: formalmente della Nuova Repubblica, ma con poca presenza",
+  "en_attuale": "Outer Rim: formally part of the New Republic, but with little presence",
+  "en_proposta": "Outer Rim: formally New Republic territory, but with little actual presence",
+  "skip_proposto": false,
+  "motivo": "'formally part of the New Republic, but with little presence' leaves 'presence' without an owner; reads unnaturally.",
+  "gravita": "miglioramento"
+ }
+]

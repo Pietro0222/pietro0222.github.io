@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-sistema="eriadu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eriadu · HOLOMAP, Star Wars galaxy map</title>
+<meta name="description" content="The Eriadu system was a star system in the Seswenna sector, in the Outer Rim, in grid square M-18 of the Standard Galactic Grid, at the intersection of major…">
+<link rel="canonical" href="https://cambusadelfalcon.it/en/holomap/eriadu/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/eriadu/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/eriadu/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/eriadu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Eriadu · HOLOMAP">
+<meta property="og:description" content="The Eriadu system was a star system in the Seswenna sector, in the Outer Rim, in grid square M-18 of the Standard Galactic Grid, at the intersection of major…">
+<meta property="og:url" content="https://cambusadelfalcon.it/en/holomap/eriadu/">
+<meta property="og:image" content="https://cambusadelfalcon.it/holomap/i/n-eriadu-eriadu-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#03070d}.carica{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}
+/* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
+.porta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}</style>
+</head>
+<body>
+<div class="carica">Powering up the holoprojector…</div>
+<article class="porta"><h1>Eriadu</h1><p>Eriadu is located in the Outer Rim, in the Seswenna sector, in grid square M-18 of the Standard Galactic Grid.</p><p>The Eriadu system was a star system in the Seswenna sector, in the Outer Rim, in grid square M-18 of the Standard Galactic Grid, at the intersection of major routes such as the Hydian Way, the Rimma Trade Route and the Lipsec Run. It comprised the planet Eriadu and its inhabited moon, and exported lommite.</p><p><a href="../#eriadu">Open Eriadu in the HOLOMAP galaxy map</a></p></article>
+<script>
+/* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
+(function(){var id=document.documentElement.dataset.sistema;
+ if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
+ fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../../../holomap/">'+tieni});
+  document.open();document.write(h);document.close();
+ }).catch(function(){location.replace('../#'+id)});
+})();
+</script>
+</body>
+</html>

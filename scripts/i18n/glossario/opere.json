@@ -1,0 +1,3685 @@
+[
+ {
+  "it": "Ahsoka",
+  "n": 2,
+  "contesto": [
+   {
+    "id": "ahsoka-131",
+    "tipo": null,
+    "uscita": null
+   },
+   {
+    "id": "ahsoka-291",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Thrawn",
+  "n": 2,
+  "contesto": [
+   {
+    "id": "thrawn-136",
+    "tipo": null,
+    "uscita": null
+   },
+   {
+    "id": "thrawn-137",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Solo: A Star Wars Story",
+  "n": 2,
+  "contesto": [
+   {
+    "id": "solo-a-star-wars-story-145",
+    "tipo": null,
+    "uscita": null
+   },
+   {
+    "id": "solo-a-star-wars-story-147",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Rogue One: A Star Wars Story",
+  "n": 2,
+  "contesto": [
+   {
+    "id": "rogue-one-a-star-wars-story-163",
+    "tipo": null,
+    "uscita": null
+   },
+   {
+    "id": "rogue-one-a-star-wars-story-165",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Young Jedi Adventures – Stagioni 1 e 2",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "young-jedi-adventures-0",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Nell'Oscurità",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-nell-oscurita-1",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica - La Luce dei Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-la-luce-dei-jedi-2",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2021) Vol. 1 – Rotta di Collisione",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2021-vol-1-rot-3",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – L'Equilibrio in Bilico Vol. 1",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-l-equilibrio-in-bilico-v-4",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Una Prova di Coraggio",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-una-prova-di-coraggio-5",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica (2021) Vol. 1 - Non c'è paura",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-2021-vol-1-non-c-e-paura-6",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2021) Vol. 2 – Missione a Bilbousa",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2021-vol-2-mis-7",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure – Il Mostro del Picco del Tempio",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-il-mostro-del--8",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Si Alza la Tempesta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-si-alza-la-tempesta-9",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica (2021) Vol. 2 – Il Cuore dei Drengir",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-2021-vol-2-il-cuore-dei--10",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Corsa alla Torre Crashpoint",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-corsa-alla-torre-crashpo-11",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Pista di Ombre",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-pista-di-ombre-12",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – L'Equilibrio in Bilico Vol. 2",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-l-equilibrio-in-bilico-v-13",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Fuori dalle ombre",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-fuori-dalle-ombre-14",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Smuovi Tempesta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-smuovi-tempesta-15",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica (2021) Vol. 3 – Fine di un Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-2021-vol-3-fine-di-un-je-16",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2021) Vol. 3 – Per la Luce e per la Vita",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2021-vol-3-per-17",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Prima del Disastro",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-prima-del-disastro-18",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Orizzonte di Mezzanotte",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-orizzonte-di-mezzanotte-19",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – La Stella Caduta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-la-stella-caduta-20",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – L'Ombra dello Starlight",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-l-ombra-dello-starlight-21",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – L'Equilibrio in Bilico: L'Antefatto",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-l-equilibrio-in-bilico-l-22",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Occhio della Tempesta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-occhio-della-tempesta-23",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure – Il Terrore Senza Nome",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-il-terrore-sen-24",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Fuga da Valo",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-fuga-da-valo-25",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – L'Occhio dell'Oscurità",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-l-occhio-dell-oscurita-26",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Acolyte",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-acolyte-27",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Eclipse",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "eclipse-28",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Convergenza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-convergenza-29",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Missione nella Città Perduta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-missione-nella-citta-per-30",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Il Sentiero dell'Inganno",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-il-sentiero-dell-inganno-31",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure – La Missione dei Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-la-missione-de-32",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – La Lama",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-la-lama-33",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2022) Vol. 1 – Padawan o Pirata?",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2022-vol-1-pad-34",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – La Battaglia di Jedha",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-la-battaglia-di-jedha-35",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica (2022) – L'Equilibrio della Forza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-2022-l-equilibrio-della--36",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2022) Vol. 2 – Salvataggio Pirata",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2022-vol-2-sal-37",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica (2022) – Battaglia per la Forza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-2022-battaglia-per-la-fo-38",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Il Sentiero della Vendetta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-il-sentiero-della-vendet-39",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Cataclisma",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-cataclisma-40",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Alla ricerca del Pianeta X",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-alla-ricerca-del-pianeta-41",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2023) Vol. 1 – Ora o Mai più",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2023-vol-1-ora-42",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure – Crash, Zona di Impatto",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-crash-zona-di--43",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Sfidare la Tempesta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-sfidare-la-tempesta-44",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2023) Vol. 2 – Figlie di Nessun Mondo",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2023-vol-2-fig-45",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – La Tentazione della Forza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-la-tentazione-della-forz-46",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Le Lacrime dei Senza Nome",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-le-lacrime-dei-senza-nom-47",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Attenti ai Senza Nome",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-attenti-ai-senza-nome-48",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure – Echi di Paura",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-echi-di-paura-49",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure – Spada a Pagamento",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-spada-a-pagame-50",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – L'Equilibrio in Bilico Vol. 3",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-l-equilibrio-in-bilico-v-51",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – L'Equilibrio in Bilico: Premonizione",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-l-equilibrio-in-bilico-p-52",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – L'Equilibrio in Bilico Vol. 4",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-l-equilibrio-in-bilico-v-53",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Gli Abissi dello Starlight",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-gli-abissi-dello-starlig-54",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Gli Orrori dello Starlight",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-gli-orrori-dello-starlig-55",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica (2023) Vol. 1 – Figli della Tempesta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-2023-vol-1-figli-della-t-56",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica (2023) Vol. 2 – La Preda",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-2023-vol-2-la-preda-57",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Frangi Tempesta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-frangi-tempesta-58",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2023) Vol. 3 – Rivolta Dietro il Murotempesta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2023-vol-3-riv-59",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure – Dispacci dalla Zona di Occlusione",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-dispacci-dalla-60",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure – Nella Luce",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-nella-luce-61",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Le Prove dei Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-le-prove-dei-jedi-62",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2023) Vol. 4 – La Battaglia di Eriadu",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2023-vol-4-la--63",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – La Paura dei Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-la-paura-dei-jedi-64",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica Avventure (2023) Vol. 5 – Lo Scontro Finale",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-avventure-2023-vol-5-lo--65",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Un Giuramento Solenne",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-un-giuramento-solenne-66",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Il Finale",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-il-finale-67",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Acolyte – Kelnacca",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-acolyte-kelnacca-68",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Maestro e Apprendista",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "maestro-e-apprendista-69",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Repubblica – Nemici: Darth Maul",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-repubblica-nemici-darth-maul-70",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Storie dall'Iperspazio – Qui-Gon Jinn",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "storie-dall-iperspazio-qui-gon-jinn-71",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio I – La minaccia fantasma",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-i-la-minaccia-fantasma-72",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio II – L'attacco dei cloni",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-ii-l-attacco-dei-cloni-73",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Inquisitori – L'Alba della Lama Rossa",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "inquisitori-l-alba-della-lama-rossa-74",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Jedi della Repubblica – Mace Windu",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "jedi-della-repubblica-mace-windu-75",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Fratelli",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "fratelli-76",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars: Storie dall'Iperspazio – Grievous",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-storie-dall-iperspazio-grievous-77",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Repubblica – Eroi: Anakin Skywalker",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-repubblica-eroi-anakin-skywalk-78",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Clone Wars – Il film",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-clone-wars-il-film-79",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Clone Wars – Stagioni 1 e 2",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-clone-wars-80",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Jedi - Giustizia",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-jedi-giustizia-81",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Jedi - Vita e Morte",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-jedi-vita-e-morte-82",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Jedi - La Pratica Rende Perfetti",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-jedi-la-pratica-rende-perfett-83",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Clone Wars – Stagione 3",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-clone-wars-84",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Jedi - Il Signore dei Sith",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-jedi-il-signore-dei-sith-85",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Catalizzatore",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "catalizzatore-86",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Clone Wars – Stagione 4",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-clone-wars-87",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Storie dall'Iperspazio – The Bad Batch: Agenti Fantasma",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "storie-dall-iperspazio-the-bad-batch-agent-88",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Repubblica – Nemici: Generale Grievous",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-repubblica-nemici-generale-gri-89",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Empire - Il Cammino della Paura",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-empire-il-cammino-della-paura-90",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Clone Wars – Stagione 5",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-clone-wars-91",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Clone Wars – Stagione 6",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-clone-wars-92",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Kanan - L'ultimo padawan",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "kanan-l-ultimo-padawan-93",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Thrawn: L'Ascendenza – Insorge il Caos",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "thrawn-l-ascendenza-insorge-il-caos-94",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Zero Company",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "zero-company-95",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Apprendista del Lato Oscuro",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-apprendista-del-lato-oscuro-96",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Maul – Figlio di Dathomir",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-maul-figlio-di-dathomir-97",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Repubblica – Eroi: Padmé Amidala",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-repubblica-eroi-padme-amidala-98",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Clone Wars – Stagione 7",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-clone-wars-99",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio III – La vendetta dei Sith",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-iii-la-vendetta-dei-sith-100",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Underworld - Una Bella Vita",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-underworld-una-bella-vita-101",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Underworld - Una Buona Azione",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-underworld-una-buona-azione-102",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Mace Windu – Missione al Crepuscolo",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "mace-windu-missione-al-crepuscolo-103",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Jedi - Scelte",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-jedi-scelte-104",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Padawan",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "padawan-105",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Underworld - Un Grosso Favore",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-underworld-un-grosso-favore-106",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Cavalieri Jedi (2025) Vol. 1 – Guardiani della Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "cavalieri-jedi-2025-vol-1-guardiani-della--107",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Repubblica – Eroi: Qui-Gon Jinn",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-repubblica-eroi-qui-gon-jinn-108",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Maul",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-maul-109",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Jango Fett – Sulle Tracce della Speranza Perduta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "jango-fett-sulle-tracce-della-speranza-per-110",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Repubblica – Eroi: Obi-Wan Kenobi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-repubblica-eroi-obi-wan-kenobi-111",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Orgoglio del Padawan",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-orgoglio-del-padawan-112",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Obi-Wan e Anakin",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "obi-wan-e-anakin-113",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Repubblica – Nemici: Conte Dooku",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-repubblica-nemici-conte-dooku-114",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Storie dall'Iperspazio – Abissi di Terrore",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "storie-dall-iperspazio-abissi-di-terrore-115",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Repubblica – Nemici: Jango Fett",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-repubblica-nemici-jango-fett-116",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dooku – Un Jedi Perduto",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dooku-un-jedi-perduto-117",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Bad Batch – Stagione 1",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-bad-batch-118",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2017) Vol. 1 – Macchina Imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2017-vol-1-macchina-imperiale-119",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Empire - Lealtà",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-empire-lealta-120",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Jedi - Coda",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-jedi-coda-121",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2017) Vol. 2 – La Luce Morente",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2017-vol-2-la-luce-morente-122",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Il Dominio dell'Impero: La Maschera della Paura",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "il-dominio-dell-impero-la-maschera-della-p-123",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Bad Batch – Stagione 2",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-bad-batch-124",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Underworld - Una Via D'Uscita",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-underworld-una-via-d-uscita-125",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Sanctuary: Un Romanzo della Bad Batch",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "sanctuary-un-romanzo-della-bad-batch-128",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Bad Batch – Stagione 3",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-bad-batch-129",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2017) Vol. 3 – Mari Infuocati",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2017-vol-3-mari-infuocati-130",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Thrawn: L'Ascendenza – Il Bene Superiore",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "thrawn-l-ascendenza-il-bene-superiore-132",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Thrawn: L'Ascendenza – Il Male Minore",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "thrawn-l-ascendenza-il-male-minore-133",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "I Signori dei Sith",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "i-signori-dei-sith-138",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tarkin",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tarkin-139",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2017) Vol. 4 – Fortezza Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2017-vol-4-fortezza-vader-140",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Jedi: Fallen Order",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "jedi-fallen-order-141",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Jedi: Fallen Order – Il Tempio Oscuro",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "jedi-fallen-order-il-tempio-oscuro-143",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Storia Segreta di Star Wars: Beckett",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-storia-segreta-di-star-wars-beckett-144",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Solo – A Star Wars Story - Edizione Ampliata",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "solo-a-star-wars-story-edizione-ampliata-146",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Han Solo – Cadetto Imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "han-solo-cadetto-imperiale-148",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Obi-Wan Kenobi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "obi-wan-kenobi-149",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Jedi: Survivor",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "jedi-survivor-150",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Jedi: Battle Scars",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "jedi-battle-scars-151",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Inquisitori",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "inquisitori-152",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Una Nuova Alba",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "una-nuova-alba-153",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Lando – Lascia o Raddoppia",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "lando-lascia-o-raddoppia-154",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Empire - Il Cammino dell'Ira",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-empire-il-cammino-dell-ira-155",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Han Solo e Chewbacca – Un Gioco da Ragazzi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "han-solo-e-chewbacca-un-gioco-da-ragazzi-156",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Han Solo e Chewbacca Vol. 2 – Vivi o Morti",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "han-solo-e-chewbacca-vol-2-vivi-o-morti-157",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Stelle Perdute",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "stelle-perdute-158",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Andor – Stagione 1",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "andor-160",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars Rebels – Stagione 1",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-rebels-161",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Rogue One – A Star Wars Story",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "rogue-one-a-star-wars-story-164",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Ribellione – Nemici: Grand Moff Tarkin",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-ribellione-nemici-grand-moff-t-166",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio IV – Una nuova speranza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-iv-una-nuova-speranza-167",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Da un Certo Punto di Vista",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "da-un-certo-punto-di-vista-168",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Principessa, la Canaglia e il Giovane Fattore",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-principessa-la-canaglia-e-il-giovane-fa-169",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Principessa Leia",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "principessa-leia-170",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Ribellione – Eroi: Han Solo",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-ribellione-eroi-han-solo-171",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Lando",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "lando-172",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Han Solo",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "han-solo-174",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Erede dei Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-erede-dei-jedi-175",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 1 – Skywalker Colpisce",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-1-skywalker-colpisce-176",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2015) Vol. 1 – Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2015-vol-1-vader-177",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 2 – Resa dei Conti sulla Luna dei Contrabbandieri",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-2-resa-dei-conti-sulla--178",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2015) Vol. 2 – Ombre e Segreti",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2015-vol-2-ombre-e-segreti-179",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Vader Colpito",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "vader-colpito-180",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 3 – Prigione Ribelle",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-3-prigione-ribelle-181",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2015) Vol. 3 – La Guerra di Shu-Torun",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2015-vol-3-la-guerra-di-shu-to-182",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2015) Vol. 4 – Fine dei Giochi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2015-vol-4-fine-dei-giochi-183",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 4 – L'Ultimo Volo della Harbinger",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-4-l-ultimo-volo-della-h-184",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 5 – La Guerra Segreta di Yoda",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-5-la-guerra-segreta-di--185",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2016) Vol. 1 – Aphra",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2016-vol-1-aphra-186",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Cittadella Urlante",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-cittadella-urlante-187",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2016) Vol. 2 – L'Enorme Profitto",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2016-vol-2-l-enorme-profi-188",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 6 – Tra le Stelle",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-6-tra-le-stelle-189",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 7 – Le Ceneri di Jedha",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-7-le-ceneri-di-jedha-190",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 8 – Ammutinamento su Mon Cala",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-8-ammutinamento-su-mon--191",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Storia Segreta di Star Wars: Gli Ultimi Jedi - Le Tempeste di Crait",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-storia-segreta-di-star-wars-gli-ultimi--192",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2016) Vol. 3 – Padronanza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2016-vol-3-padronanza-193",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2016) Vol. 4 – La Prigione della Morte",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2016-vol-4-la-prigione-de-194",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2016) Vol. 5 – Peggiore tra i Pari",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2016-vol-5-peggiore-tra-i-195",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 9 – La Speranza Muore",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-9-la-speranza-muore-196",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Ribellione – Eroi: Lando Calrissian",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-ribellione-eroi-lando-calrissi-197",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Ribellione – Nemici: Jabba the Hutt",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-ribellione-nemici-jabba-the-hu-198",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 10 – La Fuga",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-10-la-fuga-199",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 11 – La Flagellazione di Shu-Torun",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-11-la-flagellazione-di--200",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2016) Vol. 6 – Indicibile Superarma Ribelle",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2016-vol-6-indicibile-sup-201",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2016) Vol. 7 – La Fine di una Criminale",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2016-vol-7-la-fine-di-una-202",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 12 – Ribelli e Banditi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-12-ribelli-e-banditi-203",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2015) Vol. 13 – Banditi e Ribelli",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2015-vol-13-banditi-e-ribelli-204",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Ribellione – Nemici: Boba Fett",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-ribellione-nemici-boba-fett-205",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Battlefront: Compagnia Twilight",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "battlefront-compagnia-twilight-206",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Yoda",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "yoda-207",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio V – L'Impero colpisce ancora",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-v-l-impero-colpisce-ancora-208",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Da un Certo Punto di Vista – L'Impero Colpisce Ancora",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "da-un-certo-punto-di-vista-l-impero-colpis-209",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Vuoi diventare un Jedi?",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "vuoi-diventare-un-jedi-210",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 1 – La Strada del Destino",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-1-la-strada-del-destino-211",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 1 – Il Cuore Nero dei Sith",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-1-il-cuore-nero-dei-s-212",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Cacciatori di Taglie (2020) Vol. 1 – I Più Letali della Galassia",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "cacciatori-di-taglie-2020-vol-1-i-piu-leta-213",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2020) Vol. 1 – Fortuna e Fato",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2020-vol-1-fortuna-e-fato-214",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 2 – Operazione Starlight",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-2-operazione-starlight-215",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 2 – Tra le Fiamme",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-2-tra-le-fiamme-216",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Cacciatori di Taglie (2020) Vol. 2 – Obiettivo Valance",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "cacciatori-di-taglie-2020-vol-2-obiettivo--217",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2020) Vol. 2 – Il Motore Perduto",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2020-vol-2-il-motore-perd-218",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Guerra dei Cacciatori di Taglie",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-guerra-dei-cacciatori-di-taglie-219",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 3 – La Guerra dei Cacciatori di Taglie",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-3-la-guerra-dei-cacciat-220",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 3 – La Guerra dei Cacciatori di Taglie",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-3-la-guerra-dei-cacci-221",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Cacciatori di Taglie (2020) Vol. 3 – La Guerra dei Cacciatori di Taglie",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "cacciatori-di-taglie-2020-vol-3-la-guerra--222",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2020) Vol. 3 – La Guerra dei Cacciatori di Taglie",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2020-vol-3-la-guerra-dei--223",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Regno Cremisi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "regno-cremisi-224",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 4 – Regno Cremisi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-4-regno-cremisi-225",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 4 – Regno Cremisi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-4-regno-cremisi-226",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Cacciatori di Taglie (2020) Vol. 4 – Regno Cremisi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "cacciatori-di-taglie-2020-vol-4-regno-crem-227",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2020) Vol. 4 – Regno Cremisi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2020-vol-4-regno-cremisi-228",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars Outlaws",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-outlaws-229",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Rivelazioni",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "rivelazioni-230",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Impero Segreto",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "impero-segreto-231",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 5 – La Strada Verso la Vittoria",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-5-la-strada-verso-la-vi-232",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 5 – L'Ombra dell'Ombra",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-5-l-ombra-dell-ombra-233",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2020) Vol. 5 – La Scintilla Eterna",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2020-vol-5-la-scintilla-e-234",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Cacciatori di Taglie (2020) Vol. 5 – Assalto al Vermillion",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "cacciatori-di-taglie-2020-vol-5-assalto-al-235",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 6 – Le Prove della Forza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-6-le-prove-della-forza-236",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 6 – Il Ritorno delle Ancelle",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-6-il-ritorno-delle-an-237",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2020) Vol. 6 – Ascendente",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2020-vol-6-ascendente-238",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Cacciatori di Taglie (2020) Vol. 6 – Bolgia su Bestine",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "cacciatori-di-taglie-2020-vol-6-bolgia-su--239",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Sana Starros – Affari di Famiglia",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "sana-starros-affari-di-famiglia-240",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 7 – Forza Incontrollata",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-7-forza-incontrollata-241",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Droidi Oscuri",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "droidi-oscuri-242",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Droidi Oscuri – Squadra D",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "droidi-oscuri-squadra-d-243",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 7 – Droidi Oscuri",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-7-droidi-oscuri-244",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 8 – Droidi Oscuri",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-8-droidi-oscuri-245",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Cacciatori di Taglie (2020) Vol. 7 – Droidi Oscuri",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "cacciatori-di-taglie-2020-vol-7-droidi-osc-246",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2020) Vol. 7 – Droidi Oscuri",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2020-vol-7-droidi-oscuri-247",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 8 – Sith e Skywalker",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-8-sith-e-skywalker-248",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 9 – L'Ascesa dello Scisma Imperiale",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-9-l-ascesa-dello-scis-249",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2020) Vol. 9 – Il Cammino della Speranza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2020-vol-9-il-cammino-della-sper-250",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Vader (2020) Vol. 10 – Fantasmi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-vader-2020-vol-10-fantasmi-251",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Ribellione – Eroi: Principessa Leia",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-ribellione-eroi-principessa-le-252",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio VI – Il ritorno dello Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-vi-il-ritorno-dello-jedi-253",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Attento al Lato Oscuro",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "attento-al-lato-oscuro-254",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Il Ritorno dello Jedi – Canaglie, Ribelli e l'Impero",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "il-ritorno-dello-jedi-canaglie-ribelli-e-l-255",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Da un Certo Punto di Vista – Il Ritorno dello Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "da-un-certo-punto-di-vista-il-ritorno-dell-256",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Caccia TIE",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "caccia-tie-257",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Ribellione – Eroi: Luke Skywalker",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-ribellione-eroi-luke-skywalker-258",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Battlefront II",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "battlefront-ii-259",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Impero a Pezzi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-impero-a-pezzi-260",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Battaglia di Jakku",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-battaglia-di-jakku-261",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Principessa e la Canaglia",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-principessa-e-la-canaglia-262",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Ewok – Minaccia dalle Stelle",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "ewok-minaccia-dalle-stelle-263",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Insurrezione",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-insurrezione-264",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Aftermath",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "aftermath-265",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Squadrons",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "squadrons-266",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Aftermath – Debito di Vita",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "aftermath-debito-di-vita-267",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Aftermath – La Fine dell'Impero",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "aftermath-la-fine-dell-impero-268",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Andor – Stagione 2",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "andor-270",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars Rebels – Stagione 2",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-rebels-271",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Leia – Principessa di Alderaan",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "leia-principessa-di-alderaan-272",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars Rebels – Stagione 3",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-rebels-274",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Storia Segreta di Star Wars: Rogue One – Cassian & K-2SO Special",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-storia-segreta-di-star-wars-rogue-one-c-275",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Ribellione – Nemici: Darth Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-ribellione-nemici-darth-vader-276",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Thrawn – Alleanze",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "thrawn-alleanze-277",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Thrawn – Alleanze (Fumetto)",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "thrawn-alleanze-fumetto-278",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars Rebels – Stagione 4",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-rebels-279",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Bersaglio Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "bersaglio-vader-280",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Vader Immortal: A Star Wars VR Series",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "vader-immortal-a-star-wars-vr-series-281",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Thrawn – Tradimento",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "thrawn-tradimento-282",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Guardiani dei Whill",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "guardiani-dei-whill-283",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Obi-Wan – Il Fine di un Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "obi-wan-il-fine-di-un-jedi-285",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Mandalorian – Stagione 1",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-mandalorian-286",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Tales of the Empire - Il Cammino dell'Odio",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "tales-of-the-empire-il-cammino-dell-odio-287",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Mandalorian – Stagione 2",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-mandalorian-288",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Book of Boba Fett",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-book-of-boba-fett-289",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Mandalorian – Stagione 3",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-mandalorian-290",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Skeleton Crew",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "skeleton-crew-292",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "The Mandalorian and Grogu",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "the-mandalorian-and-grogu-293",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Legami di Sangue",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "legami-di-sangue-294",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Star Wars (2025) – Nuova Repubblica",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "star-wars-2025-nuova-repubblica-295",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Dottoressa Aphra (2025) – Agente del Caos",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "dottoressa-aphra-2025-agente-del-caos-296",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Last Shot",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "last-shot-297",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Ombra dei Sith",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-ombra-dei-sith-298",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Resistenza – Eroi: Rose Tico",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-resistenza-eroi-rose-tico-299",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Ascesa di Kylo Ren",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-ascesa-di-kylo-ren-300",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Resistenza – Nemici: Leader Supremo Snoke",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-resistenza-nemici-leader-supre-301",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Han Solo: Caccia al Falcon",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "han-solo-caccia-al-falcon-302",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Resistenza – Eroi: Poe Dameron",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-resistenza-eroi-poe-dameron-303",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Poe Dameron Vol. 1 – Squadriglia Nera",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "poe-dameron-vol-1-squadriglia-nera-304",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Storia Segreta di Star Wars: C-3PO - L'Arto Fantasma",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-storia-segreta-di-star-wars-c-3po-l-art-305",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Resistenza – Eroi: Finn",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-resistenza-eroi-finn-306",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Resistenza – Nemici: Generale Hux",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-resistenza-nemici-generale-hux-307",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Resistenza – Nemici: Kylo Ren",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-resistenza-nemici-kylo-ren-308",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Poe Dameron Vol. 2 – Minaccia Incombente",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "poe-dameron-vol-2-minaccia-incombente-309",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Poe Dameron Vol. 3 – Leggenda Perduta",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "poe-dameron-vol-3-leggenda-perduta-310",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Poe Dameron Vol. 4 – Leggenda Ritrovata",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "poe-dameron-vol-4-leggenda-ritrovata-311",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Resistance – Stagione 1",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "resistance-312",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Storie dall'Iperspazio – Il Decifratore",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "storie-dall-iperspazio-il-decifratore-313",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Phasma",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "phasma-314",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Resistenza – Nemici: Capitano Phasma",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-resistenza-nemici-capitano-pha-315",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio VII – Il risveglio della Forza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-vii-il-risveglio-della-forza-316",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Il Risveglio della Forza Novelization",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "il-risveglio-della-forza-novelization-317",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Il Risveglio della Forza (Fumetto)",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "il-risveglio-della-forza-fumetto-318",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Resistance – Stagione 2",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "resistance-319",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Capitano Phasma",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "capitano-phasma-320",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Età della Resistenza – Eroi: Rey",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eta-della-resistenza-eroi-rey-321",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "La Storia Segreta di Star Wars: DJ – Ricercato",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "la-storia-segreta-di-star-wars-dj-ricercat-322",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Le Leggende di Luke Skywalker",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "le-leggende-di-luke-skywalker-323",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Le Leggende di Luke Skywalker – Il Manga",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "le-leggende-di-luke-skywalker-il-manga-324",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio VIII – Gli ultimi Jedi",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-viii-gli-ultimi-jedi-325",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Gli Ultimi Jedi – Edizione Ampliata (Romanzo)",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "gli-ultimi-jedi-edizione-ampliata-romanzo-326",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Gli Ultimi Jedi (Fumetto)",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "gli-ultimi-jedi-fumetto-327",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Eredità di Vader (2025) – Il Regno di Kylo Ren",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-eredita-di-vader-2025-il-regno-di-kylo-r-328",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Poe Dameron Vol. 5 - La Scintilla e la Fiamma",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "poe-dameron-vol-5-la-scintilla-e-la-fiamma-329",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Lealtà",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "lealta-330",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Galaxy's Edge – Ai Margini della Galassia",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "galaxy-s-edge-ai-margini-della-galassia-331",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Halcyon Legacy",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "halcyon-legacy-332",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Ci vediamo in giro, Ragazzo",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "ci-vediamo-in-giro-ragazzo-333",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Episodio IX – L'ascesa di Skywalker",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "episodio-ix-l-ascesa-di-skywalker-334",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Ascesa di Skywalker (Fumetto)",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-ascesa-di-skywalker-fumetto-335",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Un Elogio per Snap",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "un-elogio-per-snap-336",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Starfighter",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "starfighter-337",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Darth Maul – Black, White & Red",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "darth-maul-black-white-red-340",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Boba Fett: Black, White & Red",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "boba-fett-black-white-red-342",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Vader – Visioni Oscure",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "vader-visioni-oscure-343",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Guardatevi dal Castello di Vader",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "guardatevi-dal-castello-di-vader-344",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Storie dall'Iperspazio (2022) Vol. 1 – Ribelli e Resistenza",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "storie-dall-iperspazio-2022-vol-1-ribelli--346",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Storie dall'Iperspazio (2022) Vol. 2 – Feccia e Malvagità",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "storie-dall-iperspazio-2022-vol-2-feccia-e-347",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Storie dall'Iperspazio (2022) Vol. 3 – Luci e Ombre",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "storie-dall-iperspazio-2022-vol-3-luci-e-o-348",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Miti e Favole",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "miti-e-favole-349",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "Leggende Oscure",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "leggende-oscure-350",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ },
+ {
+  "it": "L'Alta Repubblica – Racconti di Luce e Vita",
+  "n": 1,
+  "contesto": [
+   {
+    "id": "l-alta-repubblica-racconti-di-luce-e-vita-351",
+    "tipo": null,
+    "uscita": null
+   }
+  ]
+ }
+]

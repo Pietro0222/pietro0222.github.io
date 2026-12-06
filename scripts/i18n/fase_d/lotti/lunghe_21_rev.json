@@ -1,0 +1,152 @@
+[
+ {
+  "id": "l09427",
+  "en_proposta": "Commenor was an ancient, conservative planet in the Colonies and the Slice, in the Commenor system, located along the Trellen Trade Route and an endpoint of the Commenor Run and the Quellor Run. Rebel General Jan Dodonna hailed from there, as did the Imperial officer Fatimah Nurii. During the reign of the Galactic Empire, the planet supported Emperor Sheev Palpatine, though it was home to an underground resistance movement.\n\nHistory\nIn the aftermath of the Battle of Endor in 4 ABY, after the death of the Emperor, the Empire targeted Commenor as part of Operation: Cinder, attempting to destroy the world, and the Imperial fleets devastated its communities. After the signing of the Galactic Concordance, which conditionally allowed the remnants of the Empire to peacefully co-exist with the New Republic, Commenor came under the control of the Inner systems' Imperial remnant. Thirty years after Endor, by contrast, it was a member world of the New Republic, represented in the Senate by Thanlis Depallo.",
+  "motivo": "Italian source error: the last paragraph («Sotto l'Impero Galattico il pianeta sostenne…rappresentato in Senato da Thanlis Depallo.») duplicates content already given in the first paragraph and under «Storia». English proposed without it; Italian fix: delete that final paragraph (and the preceding \\n\\n).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09428",
+  "en_proposta": "The Commenor system was a star system in the Colonies and the Slice, with no sector, located in grid square N-10 of the Standard Galactic Grid. It contained Commenor, an ancient, conservative planet located along the Trellen Trade Route and an endpoint of the Commenor Run and the Quellor Run. Rebel General Jan Dodonna and the Imperial officer Fatimah Nurii hailed from Commenor.",
+  "motivo": "Shared rule: never add \"hyperspace route(s)\" after names ending in Run/Route («rotte iperspaziali Rotta di Commenor e Rotta di Quellor» → \"the Commenor Run and the Quellor Run\", as already done in l09427).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09453",
+  "en_proposta": "Orbital Shipyard CC-24 was a shipyard space station in orbit over the planet Castell, in the Colonies, manufactured by Republic Sienar Systems, later Sienar Fleet Systems, and taken over by the Galactic Empire. Starships were repaired and refitted there; it was armed with numerous turbolasers and had a wheel-shaped habitation section, and it was overseen by Commander Pasqual and manned by engineers, technicians and stormtroopers.\n\nHistory\nAfter the Battle of Yavin, one of Emperor Palpatine's luxury yachts, the Imperialis, was taken there for a refit; a team led by Lando Calrissian stole it in order to pay off a debt to Papa Toren, a crime boss operating off of Castell. The Emperor sent three Star Destroyers under Commodore Idel to capture the yacht and punish the personnel: they did not recover the Imperialis, but they destroyed the station along with everyone aboard, including Pasqual.",
+  "motivo": "Idiom: \"a debt to\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09454",
+  "en_proposta": "The Castell system was a star system in the Colonies, in the Slice, located along the Perlemian Trade Route in grid square M-9 of the Standard Galactic Grid. It contained the planet Castell, home of the Gossams and site of Commerce Guild interests, around which Sienar Fleet Systems' Orbital Shipyard CC-24 orbited.\n\nDuring the time of the Galactic Empire, a band of thieves led by the smuggler Lando Calrissian stole the Imperialis, Emperor Sheev Palpatine's personal yacht, from CC-24. Three Star Destroyers were sent to recover the yacht and to destroy the shipyard as punishment for allowing the theft: the Imperials annihilated CC-24, but they were unable to prevent the Imperialis from escaping.",
+  "motivo": "Wookieepedia species plural: Gossams.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09476",
+  "en_proposta": "Thyferra was a terrestrial planet in the Thyferra system, in the Jaso sector of the Inner Rim, in grid square L-14 of the Standard Galactic Grid. It lay on the Rimma Trade Route, which connected it to the Yag'Dhul and Ghorman systems. It was the homeworld of the Vratix, an insectoid species.\n\nHistory\nBy the time of the High Republic era, the Vratix had newly invented bacta and had become so addicted to it that they were compelled to produce more and more. When human settlers arrived on the planet and discovered the substance's healing properties, they took advantage of the natives' addiction by encouraging them to produce it, and then sold it to the general public: the settlers profited greatly, while the natives became an enslaved labor force. By 232 BBY the barley Vratixia renanicus, a key ingredient in bacta, had come to be cultivated there; around the same time the junkyard owner Marlaa Jinara had spent time adventuring there, experiences she recounted to the young Jedi Kai Brightstar. The natives also created the Bacta Slush, a beverage to remedy internal maladies.\n\nIn 3 ABY a freighter from Thyferra was expected at Mirogana Spaceport, on the moon Toshara, and in 4 ABY the Bacta Cartel operated on the planet; the human Arvel Crynyd, a native of the planet, flew a Z-95 Headhunter for it before joining the Rebel Alliance. In 9 ABY the world belonged to the New Republic, but it later came under the control of the First Order. In 34 ABY the Star Cruiser Halcyon passed by it during a cruise from Chandrila to the Outer Rim, and the chef Strono Tuggs included the recipe for the Bacta Slush in his 35 ABY book The Ultimate Cookbook. Following the First Order's defeat at the Battle of Exegol in 35 ABY, Thyferra entered open rebellion against the regime, following the example of Coruscant and Corellia.",
+  "motivo": "Awkward \"his The Ultimate Cookbook of 35 ABY\"; smoother word order.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09504",
+  "en_proposta": "Jakku was a remote desert planet in the Jakku system, in the Western Reaches of the Inner Rim, and the homeworld of the Teedo and Uthuthma species. Once a verdant world with forests and water, it was turned by some ancient calamity into a barren expanse of scorched badlands and marching dunes. It hosted the Wheel Races and mining operations; lichen from the southern buttes was used to make Knockback Nectar. The only major settlement was the trading post Niima Outpost, guarded by Constable Zuvio and home to the planet's only navigational beacon; other settlements were Tuanul, whose inhabitants followed the Church of the Force, Reestkii and Cratertown.\n\nThe Contingency\nThe planet's core still held a vital spark of life, which disgusted Palpatine, who regarded the Plaintive Hand plateau as significant. In 25 BBY he took the orphan Galli there as his protégé; raised under the Anchorite Kolob, Galli spent ten years guarding the excavation site, where the Jakku Observatory was built: the heart of the Contingency, the Emperor's fallback plan, with computers that projected paths into the Unknown Regions, Sith relics and a borehole leading to the core, to be used to detonate the planet and the remnants of the Empire. Galli became Admiral Gallius Rax. Later, the Hutt crime lady Niima established herself on the planet.\n\nBattle of Jakku\nAfter Endor, Rax gathered the Imperial fleet there, subjected the troops to brutal training, struck a deal with Niima and had orphans kidnapped to be turned into child soldiers under Brendol Hux, killing Kolob. Rae Sloane, Brentin Wexley, Norra Wexley and her companions arrived to stop him. In 5 ABY, one year and four days after Endor, the Battle of Jakku was fought, the last major battle of the Galactic Civil War: the Concord dragged the Super Star Destroyer Ravager down to the surface, while on the ground Brockway's forces assaulted the Imperial base. The New Republic victory marked the collapse of the Empire, and the wrecks remained scattered across the desert.\n\nRise of the First Order\nA generation later the scavenger Rey lived there; she helped Finn and BB-8 escape with the map leading to Luke Skywalker. By 35 ABY the planet had been placed under the direct control of the First Order, against which the populace rebelled after the Battle of Exegol.",
+  "motivo": "\"the trading post of Niima Outpost\" doubles the noun; source wording \"the trading post Niima Outpost\". Encyclopedic narration: \"there\", not \"here\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09512",
+  "en_proposta": "A planet of the Grast system around which the moon of Grast orbited. Its appearance was estimated.",
+  "motivo": "Fixed pattern: «aspetto stimato» → \"estimated appearance\"; a map note, not past narration. [coordinatore: \"Estimated appearance\" verrebbe tolto dal codice, l'italiano «L'aspetto era stimato» no]",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09517",
+  "en_proposta": "Obroa-skai was a planet in the Obroa-skai system, in the Inner Rim, connected by the Vaathkree Trade Corridor to Contruum and Ubduria. It was known mostly as a world of libraries and medcenters: at the end of the Clone Wars, one of these bought a fleet of Sephi flyers from Thustra for use during emergency evacuations. Galen Walton Erso taught at a college there.\n\nIn 14 BBY Berch Teller's rebel cell spread disinformation that it was traveling to Obroa-skai aboard the Carrion Spike, the corvette stolen from Moff Wilhuff Tarkin, sending the YT-1000 freighter Reticent as a decoy. The Empire diverted considerable resources, including three interdictor vessels; the gravity well projectors of the cruiser Immobilizer 418 malfunctioned and triggered an accident that involved several ships and claimed the lives of 1,100 passengers aboard the MC80 Star Cruiser Stellar Vista. The surviving ships were towed to the planet's shipyards for repairs.\n\nAround 0 ABY, Obroa-skai's Stratosphere Room hosted the Obroan Intelligence Summit, a meeting of information brokers.",
+  "motivo": "\"several ships, which claimed the lives\" attaches the clause to the ships; Italian «un incidente … in cui morirono» refers to the accident.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09525",
+  "en_proposta": "Bathoris was a frozen moon in the Bathoris system, in the Outer Rim, in grid square N-8 of the Standard Galactic Grid: its surface was nothing but a huge expanse of ice. According to legend, it was home to a temple of the Jedi Order, where the Jedi Bran Ath'Morath defeated the Sith Lord Darth Caldoth, who had launched a surprise attack on him. Around 362 BBY the Galactic Republic maintained a listening station there; around that time a team of Republic Pathfinders, who had come to the moon to investigate the death of a Jedi Master, discovered that the comms team had also been murdered.",
+  "motivo": "Italian source error: the «Descrizione» section repeats the first paragraph almost word for word (temple legend, listening station, Pathfinders). English proposed without it; Italian fix: delete «\\n\\nDescrizione\\nSecondo la leggenda su Bathoris sorgeva un tempio Jedi, … era stata uccisa sulla luna.» (if the coordinator prefers to keep a rank for Bran Ath'Morath, change «il Jedi Bran Ath'Morath» in the first paragraph to «il Cavaliere Jedi Bran Ath'Morath» and the English to \"Jedi Knight Bran Ath'Morath\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09530",
+  "en_proposta": "Orchis 2 was a terrestrial moon in the Orchis system, in the Inner Rim (grid square N-8), in whose sky several large celestial bodies loomed. For centuries it was home to the Graf family, a powerful family of hyperspace prospectors of the High Republic era, and it housed the Graf Archive, an immense depository of records and artifacts overseen by Amel Fortoon; over time the archive came to cover most of the surface, and unidentified items were moved to the underground Shadow Stacks.\n\nHistory\nThe Galactic Empire occupied the moon and used the archive as a library, damaging its databanks and texts when it left. Between 4 and 5 ABY Milo Graf returned there with the droid CR-8R, known as Crater, to restore it, but the droid, obeying his Dark Lord, electrocuted the boy and took him to Mustafar. Later the historian Eloc Throno studied cartography there under Fortoon, and after 35 ABY the archivist Tollan Magzax discovered maps and notes from Chond in the Shadow Stacks.",
+  "motivo": "Wrong attachment: \"Amel Fortoon, which over time came to cover most of the surface\" attaches the clause to Fortoon; the Italian «che col tempo arrivò a coprire» refers to the archive.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09532",
+  "en_proposta": "Delrian was a world in the Inner Rim which hosted an Imperial penal work camp. During the Imperial era, the prisoners were tasked with installing electronics on the durasteel restraints used in the Oovo 4 prison. With the advent of the New Republic the prison came under its control, and the Correctional Corps deployed N5 sentry droids there as guards. The alien criminal Vorg Alsum served a thirty-five-year sentence there for speeder theft; the sentence was listed on their profile in a database seen in 9 ABY by Marshal Cara Dune while she searched for the file of Migs Mayfeld.",
+  "motivo": "Vorg Alsum is they/their on Wookieepedia (gender unspecified): no invented \"his\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09538",
+  "en_proposta": "Quarzite was a small planet in the Quarzite system, orbiting the star Quarz in the Inner Rim, not far from the Colonies, in grid square M-13. It was flanked by the Corellian Trade Spine to the west and the Hydian Way to the east, near the Shipwrights' Trace. When viewed from space it appeared a tranquil world covered in gray clouds with violet flashes of lightning, but the surface was unreachable: the extremely thick, high-pressure atmosphere, with lightning and heavy rain, was nearly impossible for most organisms to survive in. Early explorers who attempted to land were crushed by it.\n\nThe planet, naturally cool, had a hollow crust: the underground was a maze of caverns filled with fields of crystals and crystalline structures that emanated a perpetual violet light, the key to the evolution of local life together with the oxygen-rich air of the caves. There were water basins, lakes, fungal growths and lichens. The Belugans and the Kage both evolved there, waging a nearly never-ceasing war; it was the Belugans who first made contact with the wider galaxy, gaining the rewards of trade.\n\nHistory\nDuring the Clone Wars Quarzite was ruled by the Belugan dictator Lord Otua Blank. When the Belugans kidnapped the young Kage Pluma Sodi so that Blank could marry her, Major Rigosso hired a group of bounty hunters to defend the subtram, the primary method of travel on the planet, which was to deliver her to the dictator. The hunters arrived aboard the Hound's Tooth and descended in a massive turbolift, the only way to reach the surface.",
+  "motivo": "Encyclopedic narration: \"there\", not \"here\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09553",
+  "en_proposta": "Dinwa Prime was a planet in the Dinwa system, located in an intersecting portion of the Inner Rim and the Interior, at coordinates L-8 of the Standard Galactic Grid and within reach of the Hydian Way.\n\nImperial devastation\nAfter its founding in 19 BBY, the Galactic Empire occupied the planet and committed atrocities there in the name of Emperor Sheev Palpatine; by 18 BBY these were being denounced in the anti-Imperial broadcasts of Ephraim and Mira Bridger from Lothal. In 6 BBY the planetary governor was killed, and the Empire, with little evidence, attributed the incident to a rebel terrorist fostered by the local community: as a collective punishment, Dinwa Prime became a firing range where Imperial Navy starships passing along the Hydian Way practiced orbital bombardments and TIE pilots practiced bombing runs. Over time the planet was reduced to ruins.\n\nAid and reflection\nIn 3 BBY Senator Bail Organa included Dinwa Prime in the list of locations in need of humanitarian aid that he gave to his daughter Leia, who instead chose Chasmeene. During the Galactic Civil War the light freighter Mighty Oak Apocalypse, with the former TIE pilot Thane Kyrell aboard, did a relief supply run there. The historian Beaumont Kin, having consulted the file on the “Dinwa Prime Firing-Range Directive” in the Imperial Archives, recalled these atrocities in his 35 ABY book The Rise and Fall of the Galactic Empire, observing that the people of Dinwa Prime were just as dead as those of Alderaan.",
+  "motivo": "Shared pattern: \"at coordinates L-8 of the Standard Galactic Grid\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09557",
+  "en_proposta": "Milvayne, the only known world of the Gyrica system (also known as the Milvayne system), was a terrestrial planet located where the Inner Rim met the Interior, in grid square L-8 of the Standard Galactic Grid. Seen from space it appeared green, but much of its surface was covered by the expansive and crowded Milvayne City. The upper levels were riddled with towers and passages beneath holographic propaganda viewscreens, with cantinas and luxury restaurants; below lay the undercity, made up of junk piles, slums and shantytowns, left foggy and polluted by the waste that Imperial bloatbarges pumped down from above, so that many wore breath masks.\n\nSociety and culture\nOrder was enforced by the Milvayne Authority, a harsh, justice-oriented law enforcement agency. Citizens were encouraged to report to the Informahub, in exchange for credits, anyone who broke the law or tarnished the planet's image of perfection: bankrupt debtors, people with wrongly stamped records, even droids with a speck of rust. The condemned were thrown over a ledge into the undercity, which thus became a lawless place filled with homeless people reduced to eating scraps or even to cannibalism.\n\nAccepting Imperial rule\nWith the founding of the Galactic Empire, Milvayne accepted its protection on the terms that the Imperial presence remained invisible. It became a model world, praised by Minister Pitina Mar-Mas Voor's Coalition for Progress on seven hundred occupied worlds, and inspired sixty-three other systems to capitulate. The officer Tam Posla investigated two visitors responsible for a rash of crimes, among them Cornelius Evazan, later nicknamed the “Mutilator of Milvayne.”\n\nFugitives on the run\nLater Chelli Aphra and the droid 0-0-0, linked by proximity bombs implanted by Evazan, came to the planet as fugitives from the law to find the cyberneticist Rajam Nuss, who failed to remove the bombs and was killed. Thrown into the undercity, the pair were helped by the scavenger Vulaada Klam and her qaberworm Gurtyl, pursued by Posla's revived corpse. When Evazan broadcast the feed from the droid's eyes to the whole city, the Empire intervened, going as far as firing on Milvayne City, and the riots that followed led Minister Voor to foresee years of martial law and orbital bombardments.",
+  "motivo": "\"high-up cuisine places\" is unidiomatic; the Italian says «ristoranti di lusso». \"the foul\" as a noun reads as an error; Italian «rifiuti» = waste.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09559",
+  "en_proposta": "Paqualis III was an astronomical object in the Paqualis system, situated along the Hydian Way in the Inner Rim, at coordinates L-8. Following a skirmish with the bounty hunters 4-LOM and Zuckuss, the smuggler Han Solo offered to fly the pair to an outpost on this world. Several weeks after the Battle of Endor, in 4 ABY, Lieutenant Yrica Quell, searching for a trace of the 204th Imperial Fighter Wing, discovered in the system a New Republic supply transport raided by pirates, left without its cargo or any living crew members.",
+  "motivo": "Shared pattern: \"at coordinates L-8\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09567",
+  "en_proposta": "A nebula surrounding the Pijal system, formed by the explosion of a dying star; Pijal lies in a space where the gas is thin, in the section stabilized by the hyperspace anchors.",
+  "motivo": "Wrong attachment: \"a dying star that surrounds the Pijal system\" makes the star (not the nebula, as in the Italian «Nebulosa … che avvolge») surround the system.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09591",
+  "en_proposta": "Hynestia Prime was a cold tundra planet orbited by a pair of moons, habitable to its human population only around the equator; underground, it had extensive systems of caves and hot springs. It was ruled by the Hynestian royal family, and during the High Republic era it hosted a Jedi temple outpost manned by Master Stellan Gios.",
+  "motivo": "Italian source error: the «Descrizione» section only repeats the last sentence of the first paragraph (royal family, Jedi temple outpost, Stellan Gios). English proposed without it; Italian fix: delete «\\n\\nDescrizione\\nIl pianeta era governato dalla famiglia reale hynestiana. Durante l'Alta Repubblica vi sorgeva un avamposto del tempio Jedi, affidato al Maestro Jedi Stellan Gios.»",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09599",
+  "en_proposta": "One of at least five moons of the planet Thrinittik (the first from the planet), without a designation. Uncatalogued.",
+  "motivo": "\"One of the at least five moons\" is ungrammatical: \"One of at least five moons\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09601",
+  "en_proposta": "One of at least five moons of the planet Thrinittik (the third from the planet), without a designation. Uncatalogued.",
+  "motivo": "\"One of the at least five moons\" is ungrammatical: \"One of at least five moons\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09602",
+  "en_proposta": "One of at least five moons of the planet Thrinittik (the fourth from the planet), without a designation. Uncatalogued.",
+  "motivo": "\"One of the at least five moons\" is ungrammatical: \"One of at least five moons\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09618",
+  "en_proposta": "Uveron was a planet in the system of the same name, in the Colonies and the Slice, located along the Perlemian Trade Route; it had a breathable atmosphere and the city Uveron City. Between 3 and 4 ABY, the Rebel Alliance leader Mon Mothma undertook a funding mission for the Alliance there, and during her stay she was kidnapped by the Scarabi.",
+  "motivo": "\"the city of Uveron City\" doubles \"city\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09629",
+  "en_proposta": "Lonera was the homeworld of the Loneran species, in the Inner Rim and the Slice, along the Nanth'ri Trade Route between Antar and Gyndine. The fact that it was near the Expansion Region was met with derision by some.\n\nIn 3 BBY it was considered as the site of an Imperial aeronautical engineering and design academy; during the New Republic era it was represented in the Galactic Senate by Senator Varish Vicly.",
+  "motivo": "Italian source error (translator's doubt confirmed): the third paragraph duplicates the second, and with the wrong gender («dal senatore»; Varish Vicly is female on Wookieepedia). English proposed without the duplicate; Italian fix: delete «\\n\\nNel 3 BBY Lonera fu presa in considerazione come sede di un'accademia imperiale di ingegneria e progettazione aeronautica. Nell'era della Nuova Repubblica il pianeta era rappresentato nel Senato Galattico dal senatore Varish Vicly.» (keep the second paragraph with «dalla senatrice»).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09639",
+  "en_proposta": "The Sorca Retreat system was a binary star system in the Inner Rim that contained the Sorca Retreat space station. Around 1 ABY the archaeologist Chelli Aphra hosted an auction of the Rur crystal there; the auction became a skirmish when Eternal Rur took control of a droid and attacked the attendees.",
+  "motivo": "\"the Rur crystal there, which became a skirmish\": \"which\" should refer to the auction (Italian «un'asta …, che degenerò»).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l09656",
+  "en_proposta": "Cymoon 1 was the first moon of Cymoon, in the Corellian Industrial Cluster, a remainder of Corellia's industrial exploitation of nearby worlds. From space it appeared dirty brown, with an expansive cloud cover and an orbital debris ring. It housed Weapons Factory Alpha, the largest Imperial weapons factory in the galaxy and one of the most heavily guarded bases in the Empire: a complex of industrial buildings rising toward a rust-colored sky, surrounded by extensive refuse fields patrolled by automated sentries and inhabited by a native species. Machines worked nonstop to construct TIE fighters and other armaments; although Overseer Aggadeen claimed the factory was fully automated, it made use of slave labor and kept prisoners of multiple species on its lower levels.\n\nHistory\nIn the weeks after the Battle of Yavin the Rebel Alliance learned that the Empire was to enter negotiations with Jabba the Hutt: the rebel fleet intercepted Jabba's envoy and sent several of its heroes to assault Cymoon 1.",
+  "motivo": "Italian source error (translator's doubt confirmed): the heading «Caratteristiche» stands over the history paragraph (Wookieepedia's \"Characteristics\" section is the description, which comes before it). Proposed English heading \"History\"; Italian fix: replace «Caratteristiche» with «Storia».",
+  "gravita": "errore"
+ },
+ {
+  "id": "l09659",
+  "en_proposta": "Megalox Beta was a planet in the Megalox system, in the Bes Ber Bikade sector of the Expansion Region. Due to its enormous size and high density it had a gravity ten times standard: anyone walking on the surface outside the artificial grav-field dome was instantly crushed. The only settlement was the privately run Megalox prison, where some of the worst criminals in the galaxy were held, protected by a gravity shield generated by an orbiting space station; inside the prison stood the fortress of Grakkus the Hutt.\n\nHistory\nBy 34 ABY Grakkus, Kan Be, Papa Toren and Isin had been imprisoned there. The prisoners governed themselves, subsisting on supplies sent down from the station, which was administrated by Warden Luta, who could be bribed into admitting visitors. Following the Mission to Ovanis, Leia Organa bribed her so that Poe Dameron and Black Squadron could question Grakkus about Lor San Tekka, but the First Order Agent Terex offered more and the guards abandoned the squadron to the prisoners; Grakkus then offered to sell the information in exchange for his freedom, and Terex unleashed the gangs of Kan Be, Toren and Isin against Grakkus' fortress. BB-8 and the other astromech droids disabled the shield generator, crushing the prisoners under the gravity, and the squadron escaped with Grakkus; Terex damaged the station with the Carrion Spike, but Black Squadron attacked him, allowing the prisoners to be evacuated.",
+  "motivo": "Wrong attachment: \"an orbiting space station, where some of the worst criminals … were held\" puts the criminals on the station; they were held in the prison. Warden Luta is a female Twi'lek on Wookieepedia: \"bribed her\". Italian source error too: «amministrata dal direttore Luta» → «dalla direttrice Luta», «Leia Organa lo corruppe» → «la corruppe» (and in l09660 «dal direttore Luta» → «dalla direttrice Luta»).",
+  "gravita": "errore"
+ }
+]

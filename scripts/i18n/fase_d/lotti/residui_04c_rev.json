@@ -1,0 +1,30 @@
+[
+ {
+  "id": "r40516",
+  "en_proposta": "New Alderaan was a safeworld where, during the Galactic Civil War, the Alderaanian survivor Janray Tessime tended the civilian population, and where Winter's Heart was celebrated.",
+  "motivo": "English is correct (Wookieepedia, New Alderaan: the Alderaanian survivor Janray Tessime spent time there tending civilian populations; Winter's Heart was celebrated there). The Italian has the wrong gender (Janray Tessime is female: infobox gender=Female, “her homeworld”) and a doubled «dove … dove».",
+  "gravita": "errore",
+  "it_errore": "«New Alderaan fu un mondo rifugio dove, durante la Guerra Civile Galattica, il sopravvissuto alderaaniano Janray Tessime prestò assistenza alla popolazione civile, dove si celebrava il Winter's Heart.» → «New Alderaan fu un mondo rifugio dove, durante la Guerra Civile Galattica, la sopravvissuta alderaaniana Janray Tessime prestò assistenza alla popolazione civile e dove si celebrava il Winter's Heart.»"
+ },
+ {
+  "id": "r40595",
+  "en_proposta": "Fedovoi End, also known simply as Fedovoi, was a terrestrial planet in the system of the same name, in the Croynar sector, in an area shared by the Inner Rim and the Trailing Sectors, at coordinates M-14 of the Standard Galactic Grid. From space it appeared brown and green, orbited by three rose-colored moons; together with Dybbron III and Kortatka, it formed a near-straight line of travel. It possessed an atmosphere and polar ice caps beneath which pockets of toxic gases were trapped. Primarily a military outpost, it was home to over half a million troops and their families, a capital armed with planetary defenses, and a few military bases.\n\nUnder the control of the Galactic Empire during the Imperial era, after the defeat at Endor in 4 ABY it passed to the Yomo Council, a breakaway faction led by Governor Brashan and General Tuluh, among others, which refused to obey Grand Admiral Rae Sloane. Seen as treasonous by the loyalists, in 5 ABY the planet became the target of a renewed Operation: Cinder, the campaign to destroy worlds launched after Endor: the 204th Imperial Fighter Wing of Colonel Soran Keize was sent there.\n\nThe bulk freighter Yadeez and its escorts positioned themselves above the planet, repelling the enemy fire. Keize announced the planet's imminent destruction and urged anyone not loyal to the Council to abandon it; the Council did not reply and powered up its ion cannons. Commander Teso Broosh's TIEs, originally directed against the capital, were sent by Keize to the polar regions at the suggestion of Lieutenant Yrica Quell, who had returned from the New Republic with the secret intent of destroying the wing, and bombed the ice, releasing the gases that gradually poisoned the atmosphere until the population was wiped out.\n\nSome inhabitants, including Major Njock, escaped by accepting Keize's offer and joining the loyalists. Three days later, the New Republic discovered the recording of the colonel's message, and General Hera Syndulla decided to reroute the ships she had left at the Nythlide Array under Major Jaun to look for survivors.",
+  "motivo": "English is correct. The Italian still uses the masculine article for Yrica Quell (a woman; the same sentence has «rientrata», and other cards use «la tenente»).",
+  "gravita": "miglioramento",
+  "it_errore": "«su suggerimento del tenente Yrica Quell, rientrata» → «su suggerimento della tenente Yrica Quell, rientrata»"
+ },
+ {
+  "id": "r40567",
+  "en_proposta": "The Indrexu Spiral was a nebula in the Outer Rim and the Slice, located in grid square S-6 of the Standard Galactic Grid.",
+  "motivo": "English is correct. The Italian correction changed «sistema stellare» to «nebulosa» but left the participle masculine.",
+  "gravita": "miglioramento",
+  "it_errore": "«una nebulosa dell'Orlo Esterno e della Slice, situato nel quadrante S-6» → «…, situata nel quadrante S-6»"
+ },
+ {
+  "id": "r40610",
+  "en_proposta": "The Leonit system, in the Cyrillian Protectorate of the Expansion Region, contained the terrestrial astronomical object Leonit, known for its shifting sands, which the Jedi Indara considered endless. By around 161 BBY, during the High Republic era, the human Jedi Indara, then a Padawan, had spent time there and marveled at it.",
+  "motivo": "Wookieepedia (Leonit): “By around 161 BBY … Indara had spent time on Leonit when she was a Padawan” (date inferred as an upper bound, the novel is set c. 160 BBY). «Intorno al 161 BBY … vi soggiornò» states it as an exact date; past perfect with “by around” matches the source.",
+  "gravita": "miglioramento",
+  "it_errore": "«Intorno al 161 BBY, durante l'Alta Repubblica, la Jedi umana Indara, allora Padawan, vi soggiornò restandone affascinata.» → «Entro il 161 BBY circa, durante l'Alta Repubblica, la Jedi umana Indara, allora Padawan, vi aveva soggiornato restandone affascinata.»"
+ }
+]

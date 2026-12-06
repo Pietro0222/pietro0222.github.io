@@ -1,0 +1,284 @@
+[
+ {
+  "id": "c11405",
+  "en_proposta": "Devaronian",
+  "motivo": "Species singular; Italian lists singular+plural of the same species: keep one (shared decision)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12348",
+  "en_proposta": "Ithorian, Ottegan",
+  "motivo": "Species singular; duplicates removed (Ottega system infobox: Ithorian, Ottegan)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12366",
+  "en_proposta": "Ikkrukkian",
+  "motivo": "Species singular; duplicate removed",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12576",
+  "en_proposta": "Snivvian",
+  "motivo": "Species singular; duplicate removed (consistent with c13589, c13693)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12306",
+  "en_proposta": "Trandoshan, Wookiee, Trandoshan (Trandosha)",
+  "motivo": "Species singular in card rows (the parenthesis refers to the planet Trandosha)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13339",
+  "en_proposta": "Junker",
+  "motivo": "Species singular (Wookieepedia article «Junker»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12042",
+  "en_proposta": "Museum of the Battle over Bothawui",
+  "motivo": "Wookieepedia (Bothawui system infobox): «Museum of the Battle over Bothawui»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11166",
+  "en_proposta": "At least 3 · Chandra · Chandrakant · Chandrila's moon",
+  "motivo": "Glossary + Wookieepedia title «Chandrila's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11492",
+  "en_proposta": "Balmorra, Balmorra's moon",
+  "motivo": "Glossary + Wookieepedia title «Balmorra's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11494",
+  "en_proposta": "1 · Balmorra's moon",
+  "motivo": "Glossary + Wookieepedia title «Balmorra's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11652",
+  "en_proposta": "Taanab — Taanab's moon",
+  "motivo": "Wookieepedia title «Taanab's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11657",
+  "en_proposta": "1: Taanab's moon",
+  "motivo": "Wookieepedia title «Taanab's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11727",
+  "en_proposta": "Pijal — Pijal's moon",
+  "motivo": "Glossary + Wookieepedia title «Pijal's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11732",
+  "en_proposta": "1: Pijal's moon",
+  "motivo": "Glossary + Wookieepedia title «Pijal's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11749",
+  "en_proposta": "1: Neral's moon",
+  "motivo": "Glossary + Wookieepedia title «Neral's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11751",
+  "en_proposta": "1 · Neral's moon",
+  "motivo": "Glossary + Wookieepedia title «Neral's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12000",
+  "en_proposta": "Jarbanov — Jarbanov's moon",
+  "motivo": "Glossary + Wookieepedia title «Jarbanov's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12451",
+  "en_proposta": "Forrn — Forrn's moon",
+  "motivo": "Glossary + Wookieepedia title «Forrn's moon»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13264",
+  "en_proposta": "1 (Oba Diah moon)",
+  "motivo": "Glossary «Luna di Oba Diah» → Oba Diah moon (Wookieepedia title)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13298",
+  "en_proposta": "1 (Rishi Moon)",
+  "motivo": "Glossary «Luna di Rishi» → Rishi Moon (Wookieepedia title; fixed pattern example)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12039",
+  "en_proposta": "An uncatalogued pale-blue gas giant and the Ordo Moon",
+  "motivo": "Glossary «Luna di Ordo» → Ordo Moon (Wookieepedia title)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12676",
+  "en_proposta": "Black Rock, Varl's second moon, Varl's third moon",
+  "motivo": "Varl Prime infobox wording: «Varl's second moon», «Varl's third moon»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c12445",
+  "en_proposta": "Frigid, with a narrow temperate zone along the equator",
+  "motivo": "Shared decision Gelido → Frigid (note: Ro Mira infobox says «Freezing»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11466",
+  "en_proposta": "Medicine, technology",
+  "motivo": "Shared decision Medicinali → Medicine (note: Bardotta infobox says «Medicines»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12078",
+  "en_proposta": "Mountain ranges, mesas, plains, islands",
+  "motivo": "Shared decision Catene montuose → Mountain ranges (note: Ord Mantell infobox says «Mountain chains»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12206",
+  "en_proposta": "Savannas, plains, mountains, rock formations",
+  "motivo": "Shared decision Savane → Savannas (American spelling; Mapuzo infobox has «Savannahs»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13079",
+  "en_proposta": "Warm and humid, periods of torrential rain",
+  "motivo": "Shared decision Caldo e umido → Warm and humid (note: Dagobah infobox says «Hot and humid»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13517",
+  "en_proposta": "Warm and humid, frequent thunderstorms (mausim)",
+  "motivo": "Shared decision Caldo e umido → Warm and humid",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12485",
+  "en_proposta": "Trees, Grain",
+  "motivo": "Shared decision Grano → Grain (note: Banchii infobox says «Wheat»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13390",
+  "en_proposta": "Grain",
+  "motivo": "Shared decision Grano → Grain (note: Mina-Rau infobox says «Wheat»)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11409",
+  "en_proposta": "Technology, Consumables, Entertainment",
+  "motivo": "«Beni di consumo» unified as «Consumables» (3 of 4 occurrences; Toydaria and Tatooine infoboxes) — note Devaron infobox says «Consumer goods»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12128",
+  "en_proposta": "Grain, minerals, processed foods, technology, silk",
+  "motivo": "«minerali» unified as «minerals» (c09383, c12982, c13101); «minerale» (singular) = ore, as in Utapau c13101 «ore, minerals»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c12895",
+  "en_proposta": "Food, starships, technology, weaponry",
+  "motivo": "«armi» unified as «weaponry» (Atollon infobox «Weaponry»; Lessa-7 c10746 same)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11483",
+  "en_proposta": "Caverns, Frozen tundra",
+  "motivo": "«Tundra ghiacciata» unified as «Frozen tundra» (c08199, c09190, c10352 in corte_03; Caliban and Sakavi Tar infoboxes) — note Arkania infobox says «Icy tundra»",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11485",
+  "en_proposta": "Caverns, frozen tundra",
+  "motivo": "Same as c11483 (lowercase row)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13646",
+  "en_proposta": "Snowcapped mountains, caves",
+  "motivo": "Shared decision Montagne innevate → Snowcapped mountains",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13556",
+  "en_proposta": "Canyons, snowcapped mountains, glaciers",
+  "motivo": "Shared decision Montagne innevate → Snowcapped mountains (lowercase row)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13801",
+  "en_proposta": "Terrestrial, snowcapped mountains",
+  "motivo": "Shared decision Montagne innevate → Snowcapped mountains (lowercase row)",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11137",
+  "en_proposta": "12,500 km",
+  "motivo": "Space-grouped number left unchanged: «12 500 km» → 12,500 km",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11204",
+  "en_proposta": "11,000 km",
+  "motivo": "Space-grouped number left unchanged",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11232",
+  "en_proposta": "12,240 km",
+  "motivo": "Space-grouped number left unchanged",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11549",
+  "en_proposta": "15,190 km",
+  "motivo": "Space-grouped number left unchanged",
+  "gravita": "errore"
+ },
+ {
+  "id": "c11630",
+  "en_proposta": "6,400 km",
+  "motivo": "Space-grouped number left unchanged",
+  "gravita": "errore"
+ },
+ {
+  "id": "c13766",
+  "en_proposta": "Waterworld",
+  "motivo": "Chandel infobox class: «Waterworld»; same as «Pianeta oceanico» → Waterworld in c08084",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c13735",
+  "en_proposta": "Terrestrial (waterworld)",
+  "motivo": "Aynaboni infobox: «Terrestrial (waterworld)»",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c13301",
+  "en_proposta": "Rishi Station",
+  "motivo": "The listening station is the Wookieepedia article «Rishi Station» (Rishi Moon infobox)",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "c13833",
+  "en_proposta": "Tharnakan Story Stone",
+  "motivo": "Wookieepedia title «Tharnakan Story Stone» (proper name, no article)",
+  "gravita": "miglioramento"
+ }
+]

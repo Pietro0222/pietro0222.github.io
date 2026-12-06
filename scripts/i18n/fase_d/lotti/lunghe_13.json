@@ -1,0 +1,5675 @@
+[
+{
+"id": "l06328",
+"it": "Il sistema Argazda era un sistema stellare del settore Kanz, nell'Orlo Esterno, posto lungo la Rotta Commerciale Veragi, che conteneva il corpo celeste Argazda. All'apice della sua espansione lo Zygerrian Slave Empire raggiungeva il suo confine estremo proprio ad Argazda.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"argazda"
+],
+"file": "cards"
+},
+{
+"id": "l06329",
+"it": "Limite estremo dell'Impero schiavista zygerriano al suo apogeo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"argazda"
+],
+"file": "cards"
+},
+{
+"id": "l06330",
+"it": "Il sistema Atterra era un sistema stellare binario del settore Kanz, nell'Orlo Esterno, situato lungo la Rotta Commerciale Veragi e abitato da umani, che comprendeva almeno tre pianeti: Atterra Alpha, Atterra Bravo e il gigante gassoso Atterra Primo, e la Cintura di Atterra, un campo di asteroidi attorno ai due pianeti gemelli. Poco prima della distruzione del sistema Hosnian era controllato dal Primo Ordine, e la Resistenza vi inviò diversi bombardieri adibiti al trasporto di rifornimenti.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"atterra"
+],
+"file": "cards"
+},
+{
+"id": "l06331",
+"it": "Pianeta gemello di Atterra Bravo, circondato insieme a lui da una spessa fascia di asteroidi.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"atterra",
+"atterra-alpha"
+],
+"file": "cards"
+},
+{
+"id": "l06332",
+"it": "Atterra Bravo era il pianeta delle Firestone Islands, gemello di Atterra Alpha. Durante la guerra fredda fra Primo Ordine e Nuova Repubblica il sistema era controllato dal Primo Ordine e la Resistenza vi mandò bombardieri carichi di rifornimenti.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"atterra",
+"atterra-bravo"
+],
+"file": "cards"
+},
+{
+"id": "l06333",
+"it": "La Cintura di Atterra era un campo di asteroidi del sistema Atterra, nel settore Kanz dell'Orlo Esterno, lungo la Rotta Commerciale Veragi, che circondava i pianeti gemelli Atterra Alpha e Atterra Bravo. Durante la guerra fra il Primo Ordine e la Resistenza il bombardiere Cobalt Hammer la attraversò affrontando diversi caccia TIE. Dalla superficie di Atterra Bravo gli asteroidi più grandi erano visibili e apparivano più luminosi delle stelle.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"atterra",
+"cintura-di-atterra"
+],
+"file": "cards"
+},
+{
+"id": "l06334",
+"it": "Il sistema Ayceezee era un sistema stellare del settore Kanz, nell'Orlo Esterno e nei New Territories, situato nel quadrante N-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ayceezee"
+],
+"file": "cards"
+},
+{
+"id": "l06335",
+"it": "Il sistema Bimmiel era un sistema stellare del settore Kanz, nell'Orlo Esterno e nei New Territories, collegato tramite la Rotta Commerciale Veragi a Birgis e Chanceuxi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bimmiel"
+],
+"file": "cards"
+},
+{
+"id": "l06336",
+"it": "Il sistema Chanceuxi era un sistema stellare del settore Kanz, nell'Orlo Esterno e nei New Territories, che conteneva il corpo celeste Chanceuxi, collegato a Danzik e al sistema Atterra dalla Rotta Commerciale Veragi. Chanceuxi era il mondo natale dei fratelli Dodibin, Thodibin e Wodibin, giocatori d'azzardo di specie Suerton.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"chanceuxi"
+],
+"file": "cards"
+},
+{
+"id": "l06337",
+"it": "Chanceuxi era un corpo celeste del sistema omonimo, nel settore Kanz, fra l'Orlo Esterno e i New Territories, nel quadrante N-4 della Griglia Galattica Standard, collegato a Danzik e al sistema Atterra dalla Veragi Trade Route; era il mondo natale dei fratelli giocatori d'azzardo suerton Dodibin, Thodibin e Wodibin.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"chanceuxi"
+],
+"file": "cards"
+},
+{
+"id": "l06338",
+"it": "Il sistema Darnaburny era un sistema stellare del settore Kanz, nell'Orlo Esterno e nei New Territories. All'epoca dell'Alta Repubblica nei suoi dintorni si combatté la Darnaburny Civil War, alla quale partecipò la Jedi mirialan Vernestra Rwoh; intorno al 160 BBY la Jedi umana Indara, venuta a conoscenza del ruolo di Rwoh, considerava quel conflitto un evento storico e tragico.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"darnaburny"
+],
+"file": "cards"
+},
+{
+"id": "l06339",
+"it": "Il sistema Ereesus era un sistema stellare del settore Kanz, nell'Orlo Esterno, che conteneva il pianeta Ereesus, accompagnato da una luna e patria della specie degli Ereesi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ereesus"
+],
+"file": "cards"
+},
+{
+"id": "l06340",
+"it": "Il sistema Gortus era un sistema del settore Kanz, al confine tra l'Orlo Esterno e i New Territories, che conteneva la luna Gortus 4, sede di una colonia. Nel 3 ABY i coloni cedettero i diritti su Gortus 4 a Lady Domina Tagge della Casata Tagge, che intendeva costruirvi un impianto per la lavorazione del minerale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gortus"
+],
+"file": "cards"
+},
+{
+"id": "l06341",
+"it": "Il sistema Japeal era un sistema stellare del settore Kanz, nell'Orlo Esterno, situato lungo la Rotta Commerciale Veragi e considerato parte della Galactic Frontier nel tardo periodo dell'Alta Repubblica; conteneva Japeal, un pianeta terrestre dal clima temperato. Durante l'Alta Repubblica il clima mite e l'abbondanza d'acqua vi attirarono coloni di decine di specie, che costruirono insediamenti, attività commerciali e infrastrutture, tra cui tre stazioni spaziali orbitali.\n\nPoiché disponeva di apparecchiature di comunicazione in grado di raggiungere rapidamente Coruscant ed era lontano dalla stazione Starlight Beacon, Japeal fu scelto dall'Occhio dei Nihil Marchion Ro come uno dei quattro pianeti da attaccare per allontanare i Jedi di stanza su Starlight.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"japeal"
+],
+"file": "cards"
+},
+{
+"id": "l06342",
+"it": "Il sistema Jerne era un sistema stellare del settore Kanz, nell'Orlo Esterno e nei New Territories, situato nel quadrante N-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jerne"
+],
+"file": "cards"
+},
+{
+"id": "l06343",
+"it": "Il sistema Lorrd era un sistema stellare del settore Kanz, nei New Territories dell'Orlo Esterno, che conteneva il corpo celeste Lorrd ed era abitato dalla specie Lorrdian. Sotto il dominio dell'Impero Galattico Lorrd rientrava nello spazio imperiale.\n\nNel 4 BBY su Lorrd e nel Corporate Sector era attiva la Freemarch, una delle più grandi cellule ribelli dello spazio imperiale, guidata dall'umana Marilena Pet-and-Ella Alda Mattea. Davits Draven, generale della ribellione guidata segretamente dalla senatrice Mon Mothma, esaminò il gruppo e redasse su di esso e su altre importanti formazioni di resistenza un documento riservato per Mothma, nella speranza di convincerla ad allearsi con loro; il rapporto finì poi nella raccolta The Rebel Files dell'archivista Hendri Underholt.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lorrd"
+],
+"file": "cards"
+},
+{
+"id": "l06344",
+"it": "Il sistema Vernid era un sistema stellare del settore Kanz, in una zona in cui l'Orlo Esterno si sovrapponeva ai New Territories, e conteneva il pianeta Vernid, situato vicino alla Rotta Commerciale Veragi. Era un mondo terrestre con almeno due lune, la seconda delle quali in certe occasioni appariva rossa. Considerato da alcuni un misero cumulo di fango, aveva pianure fangose e un'atmosfera di tipo I respirabile; le sue piogge, violente e improvvise, potevano lasciare lividi sulla pelle nuda e allagavano ogni fessura del terreno.\n\nStoria\nI suoi abitanti, umani e alieni ritenuti barbari da alcuni, comprendevano allevatori di vermi che lavoravano sulle dig-rig. Nel 4 ABY vi trovò lavoro per alcune settimane Soran Keize, ex maggiore del 204ª Ala Caccia Imperiale che aveva disertato e viveva sotto il falso nome di «Devon Lhent».\n\nDopo uno sfogo da ubriaco contro la Nuova Repubblica in una cantina, alla notizia della sconfitta del suo vecchio reparto a Pandem Nai, Keize fu rintracciato dall'Intelligence della Nuova Repubblica: due agenti lo affrontarono nella città di Bakerstown durante il Red Moon Festival, ma lui li uccise con l'aiuto del collega Klevin. Convinto che la sua vita su Vernid fosse finita, Keize lasciò il pianeta per ricongiungersi al 204th.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vernid"
+],
+"file": "cards"
+},
+{
+"id": "l06345",
+"it": "Il sistema Zeffo era un sistema stellare isolato del settore Kanz, nell'Orlo Esterno e nei Nuovi Territori, nel quadrante M-3 della Griglia Galattica Standard, vicino alla Veragi Trade Route. Comprendeva il pianeta Zeffo, mondo natale degli zeffoniani.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zeffo"
+],
+"file": "cards"
+},
+{
+"id": "l06346",
+"it": "Il sistema Zhadalene si trovava nel settore Kanz, nella porzione dell'Orlo Esterno che rientrava nei New Territories, ed era collegato dalla Rotta Commerciale Veragi ai sistemi Sh'ung-tesk e Argazda. Conteneva il pianeta Zhadalene, che nel 5 ABY, durante la Guerra Civile Galattica tra l'Impero Galattico e la Nuova Repubblica, contribuiva alle forze armate imperiali. Quell'anno, in una riunione del suo nuovo Shadow Council, l'ammiraglio della flotta Gallius Rax citò Zhadalene, insieme a Belladoon e Korrus, tra i mondi dell'Orlo Esterno già sotto il controllo imperiale e vitali per lo sforzo bellico.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zhadalene"
+],
+"file": "cards"
+},
+{
+"id": "l06347",
+"it": "Il sistema Amaltanna era un sistema stellare del settore Kanz, nell'Orlo Esterno, che conteneva il pianeta Amaltanna, abitato da Umani. Secondo i suoi stessi abitanti il pianeta era lontano da qualsiasi luogo o persona di rilievo, ma durante le Guerre dei Cloni fu teatro della devastante battaglia di Amaltanna. La Repubblica Galattica prevalse sulla Confederazione dei Sistemi Indipendenti, ma i danni furono tali che gli abitanti dovettero essere trasferiti come rifugiati su mondi come Naboo e Alderaan.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"amaltanna"
+],
+"file": "cards"
+},
+{
+"id": "l06348",
+"it": "Secondo i suoi abitanti era lontano da tutto e da tutti, eppure vi si combatté una battaglia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"amaltanna"
+],
+"file": "cards"
+},
+{
+"id": "l06349",
+"it": "Il sistema Kol Atorn era un sistema stellare del settore Kanz, nell'Orlo Esterno e nei New Territories, situato nel quadrante N-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kol-atorn"
+],
+"file": "cards"
+},
+{
+"id": "l06350",
+"it": "Il sistema Kol Huro era un sistema stellare del settore Kanz, nell'Orlo Esterno, che conteneva il corpo celeste terrestre Kol Huro. Il giornalista Caern Adan fu arrestato e imprigionato dall'Impero Galattico dopo aver pubblicato un articolo sulle previsioni di produzione di droidi su Kol Huro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kol-huro"
+],
+"file": "cards"
+},
+{
+"id": "l06351",
+"it": "Il giornalista Caern Adan fu arrestato dall'Impero dopo un articolo sulla produzione di droidi di Kol Huro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kol-huro"
+],
+"file": "cards"
+},
+{
+"id": "l06352",
+"it": "Il sistema MZX32905 era un sistema stellare situato nel settore Kanz, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mzx32905"
+],
+"file": "cards"
+},
+{
+"id": "l06353",
+"it": "Il sistema Nord era un sistema stellare situato nel settore Kanz, parte dell'Orlo Esterno e dei New Territories.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nord"
+],
+"file": "cards"
+},
+{
+"id": "l06354",
+"it": "Il sistema Noremac era un sistema stellare del settore Kanz, nell'Orlo Esterno, che conteneva il pianeta Noremac.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"noremac"
+],
+"file": "cards"
+},
+{
+"id": "l06355",
+"it": "Il sistema Sipsk era un sistema stellare del settore Kanz, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sipsk"
+],
+"file": "cards"
+},
+{
+"id": "l06356",
+"it": "Il sistema Thovinack era un sistema stellare del settore Kanz, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thovinack"
+],
+"file": "cards"
+},
+{
+"id": "l06357",
+"it": "Il sistema Cerilia era un sistema stellare del settore Xappyh, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cerilia"
+],
+"file": "cards"
+},
+{
+"id": "l06358",
+"it": "Il sistema Morlani, noto anche come sistema Morlana, era un sistema stellare del settore Free Trade, nell'Orlo Esterno, nel quadrante Q-3 della Griglia Galattica Standard, sulla Via Hydiana. Comprendeva i pianeti Ferrix, Morlana One e Morlana Four. In epoca imperiale la Preox-Morlana amministrava Morlana One e controllava in modo blando Ferrix; dopo l'incidente di Ferrix il sistema passò sotto il controllo dell'Impero Galattico.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ferrix"
+],
+"file": "cards"
+},
+{
+"id": "l06359",
+"it": "Il sistema Kyoloria era un sistema stellare del settore Xappyh, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kyoloria"
+],
+"file": "cards"
+},
+{
+"id": "l06360",
+"it": "Il sistema Neelgaimon era un sistema stellare del settore Xappyh, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-3 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"neelgaimon"
+],
+"file": "cards"
+},
+{
+"id": "l06361",
+"it": "Il sistema Peragus era un sistema stellare del settore Xappyh, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"peragus"
+],
+"file": "cards"
+},
+{
+"id": "l06362",
+"it": "Il sistema Ruuria era un sistema stellare del settore Xappyh, nell'Orlo Esterno, situato lungo la Via Hydiana, che conteneva Ruuria, il mondo natale della specie Ruurian. Il pianeta era noto per i suoi fiumi rosa, lungo le cui rive i chroma-wing si nutrivano, volavano e si accoppiavano, e ospitava l'Università di Ruuria.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ruuria"
+],
+"file": "cards"
+},
+{
+"id": "l06363",
+"it": "Sulla Via Hydiana, patria dei Ruurian, famoso per i fiumi rosa.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ruuria"
+],
+"file": "cards"
+},
+{
+"id": "l06364",
+"it": "Il sistema Soco-Jarel era un sistema stellare del settore Xappyh, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"soco-jarel"
+],
+"file": "cards"
+},
+{
+"id": "l06365",
+"it": "Il sistema Sortuvia era un sistema stellare del settore Xappyh, nell'Orlo Esterno, da cui proveniva la Sortuvian brain moth.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sortuvia"
+],
+"file": "cards"
+},
+{
+"id": "l06366",
+"it": "Il sistema Stic era un sistema stellare del settore Xappyh, in una zona condivisa dall'Orlo Esterno e dai New Territories, che conteneva il pianeta Stic. Il pianeta era il mondo natale degli Xi'Dec, una specie senziente di insettoidi, e compariva in un compendio di sopravvivenza sulle specie compilato dal capitano della Nuova Repubblica Carson Teva.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"stic"
+],
+"file": "cards"
+},
+{
+"id": "l06367",
+"it": "Stic era un pianeta del sistema omonimo, nel settore Xappyh, fra l'Orlo Esterno e i New Territories, nel quadrante Q-3 della Griglia Galattica Standard, mondo natale degli insettoidi senzienti Xi'Dec; era citato nel compendio di sopravvivenza «Species From A to Z» del capitano Carson Teva.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"stic"
+],
+"file": "cards"
+},
+{
+"id": "l06368",
+"it": "Il sistema Thanta Zilbra era un sistema stellare del settore Xappyh, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thanta-zilbra"
+],
+"file": "cards"
+},
+{
+"id": "l06369",
+"it": "Il sistema Tiss'sharl era un sistema stellare del settore Xappyh, nell'Orlo Esterno e nei New Territories, che conteneva Tiss'sharl, un corpo celeste terrestre che era il mondo natale dei Tiss'shar, una specie rettile dalla cultura nota in tutta la galassia per la sua spietatezza. Le cinque famiglie Tiss'shar più potenti formavano insieme la Tiss'sharl League.\n\nTra il 22 e il 19 BBY, durante le Guerre dei Cloni, un'orfana di guerra umana fu adottata dal clan Ko, una di queste famiglie, e chiamata Quana-Li-Ko. Entro il 5 BBY era diventata una popolare cantante con il nome di Quanaliko, e sfruttava le sue tournée per aiutare la Tiss'sharl League a contrabbandare droghe, armi e altre merci illegali in tutta la galassia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tiss-sharl"
+],
+"file": "cards"
+},
+{
+"id": "l06370",
+"it": "Patria dei rettiliani Tiss'shar, noti per la loro cultura spietata.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tiss-sharl"
+],
+"file": "cards"
+},
+{
+"id": "l06371",
+"it": "Il sistema Tralfin era un sistema stellare del settore Xappyh, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-3 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tralfin"
+],
+"file": "cards"
+},
+{
+"id": "l06372",
+"it": "Il sistema Ueda era un sistema stellare delle Province Bosphiane non incorporate (settore Xappyh), nell'Orlo Esterno e nei Nuovi Territori, nel quadrante Q-3 della Griglia Galattica Standard. Comprendeva il pianeta Ueda, la sua luna Uedar e una stazione orbitale.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ueda"
+],
+"file": "cards"
+},
+{
+"id": "l06373",
+"it": "Il sistema Werma era un sistema stellare del settore Xappyh, nell'Orlo Esterno, che conteneva il corpo celeste Werma Lesser, detto anche semplicemente Werma, mondo natale della specie Wermal.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"werma"
+],
+"file": "cards"
+},
+{
+"id": "l06374",
+"it": "Il sistema Naran-Shiv, nel settore Tacuni della Regione di Espansione, conteneva Naran-Shiv, un corpo celeste terrestre. Tra il 32 e il 22 BBY il Cavaliere Jedi Obi-Wan Kenobi, il suo Padawan Anakin Skywalker e il Maestro Jedi Shaak Ti vi furono coinvolti in un incidente, che Kenobi ricordò nel 22 BBY come esempio di quanto le loro missioni tendessero a complicarsi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"naran-shiv"
+],
+"file": "cards"
+},
+{
+"id": "l06375",
+"it": "Fra il 32 e il 22 BBY vi furono coinvolti in un incidente Obi-Wan Kenobi, Anakin Skywalker e Shaak Ti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"naran-shiv"
+],
+"file": "cards"
+},
+{
+"id": "l06376",
+"it": "Il sistema Raamen era un sistema stellare situato nel settore Tacuni della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"raamen"
+],
+"file": "cards"
+},
+{
+"id": "l06377",
+"it": "Il sistema Absit era un sistema stellare del settore Tunka, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante I-19 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"absit"
+],
+"file": "cards"
+},
+{
+"id": "l06378",
+"it": "Il sistema Amaxine Station era un sistema stellare del settore Tunka, nell'Orlo Esterno, con un'unica stella morente, che all'epoca dell'Alta Repubblica stava vivendo i suoi ultimi millenni prima di diventare una supernova ed era soggetta a intense eruzioni solari. Attorno a essa orbitava l'Amaxine Space Station, un'antica stazione spaziale formata da una sfera centrale circondata da anelli e dotata di capsule iperspaziali dirette verso destinazioni prestabilite.\n\nStoria\nCostruita dai guerrieri Amaxine per le loro campagne, la stazione fu abbandonata quando venne infestata dai Drengir, piante senzienti legate al lato oscuro della Forza, che i Sith vi sigillarono in seguito. Durante l'Alta Repubblica alcuni Jedi, rimasti bloccati lì dopo il Great Hyperspace Disaster, risvegliarono i Drengir e si scontrarono con i Nihil; Reath Silas distrusse le capsule iperspaziali, ma il risveglio delle piante scatenò una crisi in tutto l'Orlo Esterno.\n\nTra il 3 e il 4 ABY Crimson Dawn vi portò la Fermata Cage per tendere una trappola a Darth Sidious e Darth Vader. La flotta di Qi'ra affrontò le forze imperiali, ma l'arrivo dei Cavalieri di Ren, che fecero fuoco sulla stazione facendo collassare la gabbia, mandò a monte il piano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"amaxine-station"
+],
+"file": "cards"
+},
+{
+"id": "l06379",
+"it": "Il sistema Arath era un sistema stellare del settore Tunka, nell'Orlo Esterno e nei Western Reaches, che conteneva la luna Shara'Tam. In un passato remoto ospitò una razza senziente, come testimoniava una statua presente sulla luna.\n\nDurante l'Alta Repubblica il sistema rientrava nella Galactic Frontier, la zona dell'Orlo Esterno abbastanza lontana dal centro della galassia da essere esplorata dai Republic Pathfinders. Una squadra di Pathfinders guidata dal Jedi Sturm Umbrik scoprì la statua e un tesoro, confermando la teoria di Umbrik sulla presenza della razza senziente; tuttavia i membri della spedizione furono uccisi in un'incursione di pirati e la posizione di Shara'Tam rimase ignota per secoli.\n\nNel 22 BBY il Mirialan Servit, discendente di uno dei Pathfinders, trovò in un vecchio droide EX un messaggio olografico di Umbrik con le coordinate della luna. Dopo uno scontro con la banda del Weequay Jarl nel Dex's Diner su Coruscant, Servit, Dexter Jettster e Jarl visionarono il messaggio, e Servit decise di partire alla ricerca della statua.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"arath"
+],
+"file": "cards"
+},
+{
+"id": "l06380",
+"it": "Il sistema Aubadas era un sistema stellare del settore Tunka, nell'Orlo Esterno, con una stella attorno a cui orbitavano i pianeti gemelli Aubadas e Gloam. Aubadas, un tempo un desolato mondo desertico povero di risorse, si trasformò col tempo in un pianeta rigoglioso e paludoso, ricco di laghi, valli, gole e montagne, abitato dai Katikoot e popolato da oltre tre milioni di individui. Nel 382 BBY la Maestra Jedi Silandra Sho e la sua squadra Pathfinder della Repubblica vi giunsero in cerca della spedizione Outer Rim Expedition Two-Five-Two, entrarono in contatto con i Katikoot e visitarono la loro capitale, Diurna.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aubadas"
+],
+"file": "cards"
+},
+{
+"id": "l06381",
+"it": "Stella attorno a cui orbitano i pianeti gemelli Aubadas e Gloam.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aubadas"
+],
+"file": "cards"
+},
+{
+"id": "l06382",
+"it": "Gemello di Gloam, un tempo deserto e poi diventato palude rigogliosa.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aubadas"
+],
+"file": "cards"
+},
+{
+"id": "l06383",
+"it": "Pianeta devastato, patria originaria dei Katikoot, fuggiti su Aubadas millenni prima dell'Alta Repubblica a causa delle miniere.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aubadas"
+],
+"file": "cards"
+},
+{
+"id": "l06384",
+"it": "Il sistema Borlov era un sistema stellare del settore Tunka, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante J-19 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"borlov"
+],
+"file": "cards"
+},
+{
+"id": "l06385",
+"it": "Il sistema Dalnan, noto anche come sistema Dalna, era un sistema stellare dell'Orlo Esterno, attraversato dalla rotta iperspaziale Dalna—Sump, che comprendeva una stella binaria, il pianeta Dalna e le sue due lune; nel sistema erano presenti anche degli Aqualish. Dalna era abitato dai Dalnan, una società di umani e pantorani che viveva in pace di agricoltura, ma che, dopo una guerra civile scoppiata un secolo prima del Great Hyperspace Disaster, aveva sviluppato anche una tradizione guerriera: molti imparavano a combattere in previsione di un nuovo conflitto o per respingere i pirati.\n\nI Dalnan, pur accoglienti con i visitatori, erano isolazionisti e restii ai viaggi spaziali, avversione che crebbe dopo quella catastrofe e i ripetuti attacchi dei pirati Nihil nella zona. I giovani erano considerati adulti solo dopo i Metamorphosis Trials, prove che verificavano le abilità richieste dal percorso di vita scelto. Una delegazione dalnan, con l'ambasciatore Weft, suo figlio Honesty e Janex, salì a bordo dell'incrociatore Steady Wing per assistere all'inaugurazione della stazione Starlight Beacon.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dalna"
+],
+"file": "cards"
+},
+{
+"id": "l06386",
+"it": "Boolsa, Flutterbug, Alligatore dei ghiacci, Snipe, Trappu, Wisp spider",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Fauna"
+],
+"dove": [
+"dalna"
+],
+"file": "cards"
+},
+{
+"id": "l06387",
+"it": "Aqualish, Chagriani, Gran, Umani, Mon Calamari, Ongree, Pantorani, Theelin, Trandoshani, Twi'lek, Weequay, Wookiee",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"dalna"
+],
+"file": "cards"
+},
+{
+"id": "l06388",
+"it": "Il sistema Eiram, detto anche sistema Eiram-E'ronoh, era un sistema stellare dell'Orlo Esterno, sulla Frontiera Galattica, nel settore Dalnan, nel quadrante I-19 della Griglia Galattica Standard, lungo l'iperrotta Dalna–Sump, con un solo sole. Comprendeva i pianeti gemelli Eiram ed E'ronoh: il sistema ospitava un passaggio che faceva da tappa nell'iperspazio, e gli abitanti dei due mondi se ne contesero il controllo, combattendo spesso fra loro. Eirie, una luna appartenuta in origine a Eiram o a E'ronoh, si staccò dalla sua orbita e si fermò nello spazio morto fra i due pianeti. Durante l'Alta Repubblica scoppiò una crisi quando il Direttorio rapì i sovrani dei due mondi; venticinque anni dopo il sistema ospitò la stazione Starlight Beacon.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"eiram"
+],
+"file": "cards"
+},
+{
+"id": "l06389",
+"it": "Il sistema Haileap era un sistema stellare binario del settore Dalnan, un sottosettore del settore Tunka, nell'Orlo Esterno. Comprendeva il pianeta terrestre Haileap e le due giganti gassose gemelle Neralus e Nixus, attorno alle quali orbitava la luna giungla Wevo.\n\nIl principale spazioporto di Haileap era l'avamposto di Port Haileap, che durante l'epoca dell'Alta Repubblica era sorvegliato da un Jedi con il ruolo di marshal. Da Haileap partì la nave Steady Wing, che fu poi distrutta più all'interno del sistema durante un attacco dei pirati Nihil.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"haileap"
+],
+"file": "cards"
+},
+{
+"id": "l06390",
+"it": "Haileap era un pianeta terrestre del sistema omonimo, nel subsettore Dalnan del settore Tunka, nell'Orlo Esterno, con lo spazioporto principale di Port Haileap, sorvegliato nell'Alta Repubblica da un marshal Jedi. Da Haileap partì la nave Steady Wing, distrutta dai Nihil più all'interno del sistema.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"haileap"
+],
+"file": "cards"
+},
+{
+"id": "l06391",
+"it": "Gigante gassoso che forma un pianeta doppio con Nixus; entrambi erano orbitati dalla luna di giungla Wevo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"haileap"
+],
+"file": "cards"
+},
+{
+"id": "l06392",
+"it": "Gigante gassoso gemello di Neralus, orbitato con esso dalla luna Wevo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"haileap"
+],
+"file": "cards"
+},
+{
+"id": "l06393",
+"it": "Luna coperta di giungla selvaggia e piogge acide, in orbita attorno ai giganti gassosi Neralus e Nixus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"haileap"
+],
+"file": "cards"
+},
+{
+"id": "l06394",
+"it": "Il sistema Lafete era un sistema stellare del settore Tunka, nell'Orlo Esterno, nel quadrante I-18 della Griglia Galattica Standard, lungo l'iperrotta Dalna–Sump. Comprendeva il pianeta desertico Lafete.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lafete"
+],
+"file": "cards"
+},
+{
+"id": "l06395",
+"it": "Il sistema Niran era un sistema stellare del settore Tunka, nell'Orlo Esterno, che conteneva il pianeta Niran.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"niran"
+],
+"file": "cards"
+},
+{
+"id": "l06396",
+"it": "Il sistema Orinca era un sistema stellare del settore Tunka, nell'Orlo Esterno, luogo d'origine della specie Orincan.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"orinca"
+],
+"file": "cards"
+},
+{
+"id": "l06397",
+"it": "Il sistema Rivoria era un sistema stellare del settore Tunka, situato nell'Orlo Esterno, in una zona appartenente anche ai Western Reaches.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rivoria"
+],
+"file": "cards"
+},
+{
+"id": "l06398",
+"it": "Il sistema Thakwaa era un sistema stellare del settore Tunka, nell'Orlo Esterno e nei Western Reaches, che conteneva Thakwaa, un oggetto astronomico di tipo terrestre. In una sua località, le Red Isles, il pilota dell'Alleanza Ribelle Nath Tensent e il suo droide astromeccanico T5 trascorsero una notte prima della battaglia di Endor del 4 ABY, difendendosi dalle mosche con un unguento ricavato da steli di piante che però provocava eruzioni cutanee; i due ripartirono qualche giorno dopo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thakwaa"
+],
+"file": "cards"
+},
+{
+"id": "l06399",
+"it": "Il sistema Usean era un sistema stellare del settore Tunka, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante I-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"usean"
+],
+"file": "cards"
+},
+{
+"id": "l06400",
+"it": "Il sistema Veccacopia era un sistema stellare del settore Tunka, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante I-19 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"veccacopia"
+],
+"file": "cards"
+},
+{
+"id": "l06401",
+"it": "Hesperys Station, detta anche semplicemente Hesperys, era uno spazioporto ricavato da un asteroide morto alla deriva nel settore Dalnan, un sottosettore del settore Tunka nell'Orlo Esterno, e ospitava il Rusty Rancor. Nel 382 BBY Axel Greylark e Gella Nattai vi fecero visita a Ney Madiine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hesperys-station"
+],
+"file": "cards"
+},
+{
+"id": "l06402",
+"it": "Nebulosa dello Spazio Selvaggio che racchiude uno dei campi di asteroidi più grandi e ricchi della galassia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"chiloon-rift"
+],
+"file": "cards"
+},
+{
+"id": "l06403",
+"it": "Il sistema Sarnus era un sistema stellare dello Spazio Selvaggio, situato nel quadrante O-3 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sarnus"
+],
+"file": "cards"
+},
+{
+"id": "l06404",
+"it": "Il sistema Serianan era un sistema stellare dello Spazio Selvaggio, situato nella zona dei New Territories.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"serianan"
+],
+"file": "cards"
+},
+{
+"id": "l06405",
+"it": "Il sistema Gulma era un sistema stellare dello Spazio Selvaggio, situato nel quadrante P-3 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gulma"
+],
+"file": "cards"
+},
+{
+"id": "l06406",
+"it": "Il sistema Insk era un sistema stellare dello Spazio Selvaggio che conteneva Insk, un pianeta a base di silicio. Dopo l'evacuazione del Grande Tempio su Yavin 4, il generale Jan Dodonna dell'Alleanza Ribelle lo valutò brevemente come sede di una nuova base, ma lo scartò subito perché era a base di silicio e non di carbonio e non offriva risorse da estrarre.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"insk"
+],
+"file": "cards"
+},
+{
+"id": "l06407",
+"it": "Pianeta a base di silicio, valutato da Jan Dodonna per una nuova base ribelle dopo Yavin.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"insk"
+],
+"file": "cards"
+},
+{
+"id": "l06408",
+"it": "Il sistema Soullex era un sistema stellare dello Spazio Selvaggio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"soullex"
+],
+"file": "cards"
+},
+{
+"id": "l06409",
+"it": "Il sistema Darie era un sistema stellare del settore Likasha dell'Orlo Intermedio, situato nel quadrante Q-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"darie"
+],
+"file": "cards"
+},
+{
+"id": "l06410",
+"it": "Il sistema Denubba era un sistema stellare del settore Likasha dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"denubba"
+],
+"file": "cards"
+},
+{
+"id": "l06411",
+"it": "Il sistema Kiamurr era un sistema stellare situato nel settore Likasha dell'Orlo Intermedio, nel quadrante Q-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kiamurr"
+],
+"file": "cards"
+},
+{
+"id": "l06412",
+"it": "Il sistema Likasha era un sistema stellare dell'Orlo Intermedio, situato nel settore Likasha e nel quadrante Q-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"likasha"
+],
+"file": "cards"
+},
+{
+"id": "l06413",
+"it": "Il sistema Melagawni, nel settore Likasha dell'Orlo Intermedio, conteneva il corpo roccioso Melagawni e almeno altri due corpi celesti, che dalla sua superficie apparivano uno arancione e l'altro grigio. Durante le Guerre dei Cloni Melagawni ospitava una città e un deposito d'armi della Confederazione dei Sistemi Indipendenti, che nel 22 BBY fu distrutto per conto della Repubblica Galattica da una squadra di ex cloni disertori guidata da Heater.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"melagawni"
+],
+"file": "cards"
+},
+{
+"id": "l06414",
+"it": "Pianeta roccioso con una città e un deposito d'armi separatista nelle Guerre dei Cloni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"melagawni"
+],
+"file": "cards"
+},
+{
+"id": "l06415",
+"it": "Il sistema Meshakia era un sistema stellare del settore Likasha dell'Orlo Intermedio, situato nel quadrante Q-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"meshakia"
+],
+"file": "cards"
+},
+{
+"id": "l06416",
+"it": "Il sistema Enferm era un sistema stellare del settore Mezeg dell'Orlo Intermedio, situato nel quadrante M-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"enferm"
+],
+"file": "cards"
+},
+{
+"id": "l06417",
+"it": "Il sistema Mezeg era un sistema stellare del settore Mezeg dell'Orlo Intermedio, nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mezeg"
+],
+"file": "cards"
+},
+{
+"id": "l06418",
+"it": "Il sistema Ossi era un sistema stellare del settore Mezeg dell'Orlo Intermedio, situato nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ossi"
+],
+"file": "cards"
+},
+{
+"id": "l06419",
+"it": "Il sistema Pleem's Nexus era un sistema stellare del settore Mezeg dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pleem-s-nexus"
+],
+"file": "cards"
+},
+{
+"id": "l06420",
+"it": "Il sistema Rumil era un sistema stellare situato nel settore Mezeg dell'Orlo Intermedio, nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rumil"
+],
+"file": "cards"
+},
+{
+"id": "l06421",
+"it": "Il sistema Sif'kric era un sistema stellare dell'Orlo Intermedio, situato nel settore Mezeg e nel quadrante M-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sif-kric"
+],
+"file": "cards"
+},
+{
+"id": "l06422",
+"it": "Il sistema Xorao si trovava nel settore Mezeg dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"xorao"
+],
+"file": "cards"
+},
+{
+"id": "l06423",
+"it": "Il sistema Almak, nel settore Almak dell'Orlo Intermedio, conteneva Almak, il mondo natale della specie senziente dei Leffingiti. Durante il dominio dell'Impero Galattico molti Leffingiti furono presi di mira dal governo e costretti a fuggire da Almak.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"almak"
+],
+"file": "cards"
+},
+{
+"id": "l06424",
+"it": "Il sistema Jiaan era un sistema stellare dell'Orlo Intermedio, situato nel settore Almak e nel quadrante J-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jiaan"
+],
+"file": "cards"
+},
+{
+"id": "l06425",
+"it": "Il sistema Adner era un sistema stellare situato nel settore Yataga della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"adner"
+],
+"file": "cards"
+},
+{
+"id": "l06426",
+"it": "Il sistema Jardeen era un sistema stellare situato nel settore Trans-Jardeen della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jardeen"
+],
+"file": "cards"
+},
+{
+"id": "l06427",
+"it": "Il sistema Pioku era un sistema stellare situato nel settore Trans-Jardeen della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pioku"
+],
+"file": "cards"
+},
+{
+"id": "l06428",
+"it": "Il sistema Arbooine si trovava nel settore Arboo, nei freestanding subsectors dell'Orlo Esterno e della Slice, e conteneva il corpo celeste terrestre Arbooine. La sua superficie era coperta di foreste popolate dal bearsloth, un grande predatore arboreo velenoso che rappresentava un costante pericolo per i visitatori e il cui veleno era usato dai cacciatori Sathari nelle loro armi diiro.\n\nStoria\nProprio il veleno dei bearsloth attirava molti individui: all'epoca della Guerra Civile Galattica un trafficante d'armi reclutò un gruppo per procurarsene, mentre Savas the Dreaded, dopo aver venduto spezia glitterstim su Arbooine, ne ottenne una partita che rivendette allo Hutt Mahon.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"arbooine"
+],
+"file": "cards"
+},
+{
+"id": "l06429",
+"it": "Il sistema Squan Station era un sistema stellare del settore Arboo, nell'Orlo Esterno e nella Slice, situato nel quadrante T-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"squan-station"
+],
+"file": "cards"
+},
+{
+"id": "l06430",
+"it": "Il sistema Lwhekk si trovava nello Ssi-ruuvi Space, all'interno delle Regioni Ignote.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lwhekk"
+],
+"file": "cards"
+},
+{
+"id": "l06431",
+"it": "Il sistema Drualkiin era un sistema stellare del settore Kessel, nell'Orlo Esterno e nella Slice, collegato ai sistemi Ku'Bakai e Formos dalla rotta iperspaziale Rotta Commerciale Triellus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"drualkiin"
+],
+"file": "cards"
+},
+{
+"id": "l06432",
+"it": "Il sistema Formos era un sistema stellare del settore Kessel, nell'Orlo Esterno e nella Slice, che conteneva il corpo celeste omonimo. Si trovava all'incrocio tra il Pabol Sleheyron, che lo collegava al sistema Prishella, e la Rotta Commerciale Triellus, che lo univa ai sistemi Eadu e Ku'Bakai.\n\nStoria\nSotto l'Impero Galattico Formos era il punto di lavorazione delle spedizioni di spezia in partenza da Kessel e godeva della protezione della Mining Guild imperiale; secondo Midnight, barista di origine corelliana, le navi dei contrabbandieri raggiungevano di solito Kessel partendo da lì, e i piloti in attesa di ingaggio passavano il tempo giocando a sabacc e cacciandosi nei guai. Dopo il crollo dell'Impero nel 5 ABY Formos divenne un facile bersaglio per le fazioni rivali del traffico di spezia e fu teatro di aspri combattimenti; operarvi divenne così pericoloso che la situazione portò infine all'ascesa della banda pirata Spice Runners of Kijimi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"formos"
+],
+"file": "cards"
+},
+{
+"id": "l06433",
+"it": "Il sistema Gloon era un sistema stellare del settore Kessel, nell'Orlo Esterno, che conteneva il pianeta Gloon, detto anche Gloova. Questo mondo caldo e umido era il pianeta natale della specie Gloovan, a cui appartenevano la pirata Muglan Tarantyne e suo marito Straan Valgar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gloon"
+],
+"file": "cards"
+},
+{
+"id": "l06434",
+"it": "Mondo caldo e umido, patria dei Gloovan come la pirata Muglan Tarantyne.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gloon"
+],
+"file": "cards"
+},
+{
+"id": "l06435",
+"it": "Il sistema Honoghr era un sistema stellare del settore Kessel, nell'Orlo Esterno, che conteneva Honoghr, un corpo celeste terrestre patria della specie Noghri. Durante le Guerre dei Cloni il 327th Star Corps della Repubblica Galattica combatté una battaglia su Honoghr.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"honoghr"
+],
+"file": "cards"
+},
+{
+"id": "l06436",
+"it": "Honoghr era il pianeta natale dei Noghri; durante le Guerre dei Cloni vi combatté il 327th Star Corps della Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"honoghr"
+],
+"file": "cards"
+},
+{
+"id": "l06437",
+"it": "Il sistema Injopan era un sistema stellare del settore Kessel, nell'Orlo Esterno, che conteneva il corpo celeste Injopan, situato sulla rotta iperspaziale Pabol Sleheyron.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"injopan"
+],
+"file": "cards"
+},
+{
+"id": "l06438",
+"it": "Il sistema Kessel, chiamato anche sistema Kessa, era un sistema stellare del settore Kessel, nell'Orlo Esterno e nella Slice, nel quadrante T-10 della Griglia Galattica Standard, raggiungibile con la Rotta di Kessel attraverso il Maelstrom di Akkadese. Comprendeva il pianeta Kessel, famoso per le miniere di spezia, e il pianeta di lava Senna. Vi erano attivi il Sindacato Pyke e l'Impero Galattico, e il sistema esportava coassio, kesselstone e spezia.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kessel"
+],
+"file": "cards"
+},
+{
+"id": "l06439",
+"it": "Il sistema Little Kessel era un sistema stellare del settore Kessel, nell'Orlo Esterno e nella Slice, situato nel quadrante T-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"little-kessel"
+],
+"file": "cards"
+},
+{
+"id": "l06440",
+"it": "Il sistema Mandrine era un sistema stellare del settore Kessel, nell'Orlo Esterno, situato lungo la rotta iperspaziale Pabol Sleheyron e contenente il corpo celeste Mandrine. Durante l'era dell'Alta Repubblica i Nihil attaccarono la stazione commerciale Kiapene che si trovava su Mandrine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mandrine"
+],
+"file": "cards"
+},
+{
+"id": "l06441",
+"it": "Nell'Alta Repubblica i Nihil vi attaccarono l'emporio Kiapene.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mandrine"
+],
+"file": "cards"
+},
+{
+"id": "l06442",
+"it": "Il sistema Oba Diah era un sistema stellare del settore Kessel, nell'Orlo Esterno e nella Slice, nel quadrante T-10 della Griglia Galattica Standard. Sulla Rotta di Kessel e sulla Rotta Commerciale Triellus, comprendeva il pianeta Oba Diah, mondo d'origine dei Pyke, e la sua luna.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oba-diah"
+],
+"file": "cards"
+},
+{
+"id": "l06443",
+"it": "Il sistema Prishella era un sistema stellare del settore Kessel, nell'Orlo Esterno e nella Slice, collegato dalla rotta iperspaziale Pabol Sleheyron ai sistemi Formos e Little Kessel.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"prishella"
+],
+"file": "cards"
+},
+{
+"id": "l06444",
+"it": "Il sistema Randa era un sistema stellare del settore Kessel, nell'Orlo Esterno, situato lungo la rotta iperspaziale Pabol Sleheyron.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"randa"
+],
+"file": "cards"
+},
+{
+"id": "l06445",
+"it": "Il sistema Rion era un sistema stellare del settore Kessel, nell'Orlo Esterno, situato lungo la Pabol Sleheyron, che conteneva Rion, un pianeta terrestre con atmosfera respirabile, oceani e spiagge, attorno al quale orbitavano numerose lune. Durante l'era dell'Alta Repubblica lo Skembo Ceeril fu ambasciatore di Rion.\n\nNei primi anni dell'Impero Galattico il Jedi Kanan Jarrus e la pilota twi'lek Hera Syndulla trascorsero del tempo insieme sulle lune del pianeta. Dopo la battaglia di Yavin l'Alleanza Ribelle vi inviò il Millennium Falcon per acquistare rifornimenti da Razian, e Han Solo rischiò di compromettere la missione iscrivendosi alla corsa Rion Swoop.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rion"
+],
+"file": "cards"
+},
+{
+"id": "l06446",
+"it": "Il sistema Tilurus era un sistema stellare del settore Kessel, nell'Orlo Esterno e nella Slice, che conteneva il corpo celeste terrestre Tilurus. Il sistema si trovava lungo la rotta iperspaziale Pabol Sleheyron, tra Aeneid e Mandrine.\n\nTilurus era uno dei luoghi lungo la Pabol Sleheyron che ospitavano raffinerie di coaxium o impianti di purificazione della spezia. I gestori di queste strutture inondavano lo spazio circostante di messaggi che pubblicizzavano i loro servizi a basso costo, rivolti ai piloti che trasportavano carichi dal vicino Kessel e uscivano dal turbolento Akkadese Maelstrom proprio sul tratto di rotta dove si trovava Tilurus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tilurus"
+],
+"file": "cards"
+},
+{
+"id": "l06447",
+"it": "Il sistema Zerm era un sistema stellare del settore Kessel, nell'Orlo Esterno, che conteneva l'oggetto astronomico Zerm, situato lungo la rotta iperspaziale Pabol Sleheyron.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zerm"
+],
+"file": "cards"
+},
+{
+"id": "l06448",
+"it": "Il sistema Aeneid era un sistema stellare del settore Kessel, nell'Orlo Esterno, attraversato dalla rotta iperspaziale Pabol Sleheyron.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aeneid"
+],
+"file": "cards"
+},
+{
+"id": "l06449",
+"it": "L'Akkadese Maelstrom, chiamato anche semplicemente Maelstrom, era un ammasso di materia del settore Kessel, nell'Orlo Esterno, composto da gas interstellare, carbonberg, blocchi di ghiaccio e altri grandi detriti, che circondava il pianeta Kessel. Al suo interno si trovavano il Maw Cluster e le gigantesche creature chiamate summa-verminoth; la Rotta di Kessel era un percorso tracciato attraverso il Maelstrom, che si trovava nei pressi di Oba Diah, base operativa del Pyke Syndicate.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"akkadese-maelstrom"
+],
+"file": "cards"
+},
+{
+"id": "l06450",
+"it": "Ashteri's Cloud era una nebulosa del settore Kessel, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ashteri-s-cloud"
+],
+"file": "cards"
+},
+{
+"id": "l06451",
+"it": "Il sistema Forome era un sistema stellare del settore Kessel, nell'Orlo Esterno e nella Slice. Zargo Anaximander, il reggente-capitano della stazione mineraria Nightside, lo considerava molto distante dal sistema Therezar. Nel 21 ABY l'assassino Sith Ochi si trovava nel sistema Forome quando Anaximander lo contattò per comunicargli di tenere prigioniera a bordo della stazione una famiglia sulla quale Ochi aveva posto una taglia. Non potendo raggiungere Nightside di persona, Ochi inviò al suo posto i Droid Crush Pirates of Bestoon.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"forome"
+],
+"file": "cards"
+},
+{
+"id": "l06452",
+"it": "Il Maw Cluster, o semplicemente Maw, era un ammasso di buchi neri vorticosi nell'Akkadese Maelstrom, capace di confondere i computer di navigazione; il più grande e temuto, The Maw, era evitato da ogni pilota prudente. Secondo alcune teorie la spezia di Kessel derivava dai detriti di queste singolarità e del Maelstrom, accumulatisi nel corso di ere a formare il pianeta.\n\nDopo che Han Solo compì la Rotta di Kessel in dodici parsec con il Millennium Falcon, Astrid Fenris sostenne che fosse passato fra due buchi neri del Maw e che il merito spettasse a Lando Calrissian, allora proprietario della nave e autore delle modifiche che le avevano permesso di resistere. Promise di ritrovare quella rotta, ma non riuscendo a capire quali buchi neri fossero stati usati finì per cambiare discorso ogni volta che al Lodge le chiedevano notizie.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"maw-cluster"
+],
+"file": "cards"
+},
+{
+"id": "l06453",
+"it": "Il sistema Lexas Prime era un sistema stellare del settore Kessel, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lexas-prime"
+],
+"file": "cards"
+},
+{
+"id": "l06454",
+"it": "Il sistema Rennokk era un sistema stellare situato nel settore Kessel, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rennokk"
+],
+"file": "cards"
+},
+{
+"id": "l06455",
+"it": "Il sistema Gerinia era un sistema stellare del settore Trans-Vulta, tra l'Orlo Intermedio e New Territories, situato nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gerinia"
+],
+"file": "cards"
+},
+{
+"id": "l06456",
+"it": "Il sistema Geris era un sistema stellare del settore Trans-Vulta dell'Orlo Intermedio e dei New Territories, nel quadrante O-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"geris"
+],
+"file": "cards"
+},
+{
+"id": "l06457",
+"it": "Il sistema Hortolo era un sistema stellare del settore Trans-Vulta dell'Orlo Intermedio, nel quadrante O-7 della Griglia Galattica Standard. Durante l'epoca imperiale Darth Vader incaricò l'ammiraglio Mummert di schierarvi delle astronavi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hortolo"
+],
+"file": "cards"
+},
+{
+"id": "l06458",
+"it": "Il sistema Null, nel settore Trans-Vulta dell'Orlo Intermedio, conteneva il corpo celeste Null, dove vivevano gli uccelli sussurranti, originari della luna Yavin 4. La loro presenza su Null era ricordata sia nel diario di un artista restaurato dal Graf Archive sia in quello di Ardis San Tekka, della Galactic Society of Creature Enthusiasts, scritto dopo la battaglia di Exegol.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"null"
+],
+"file": "cards"
+},
+{
+"id": "l06459",
+"it": "Vi si trovava anche l'uccello sussurrante, nativo di Yavin 4.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"null"
+],
+"file": "cards"
+},
+{
+"id": "l06460",
+"it": "Il sistema Orto Norwe era un sistema stellare situato nel settore Trans-Vulta dell'Orlo Intermedio e dei New Territories, nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"orto-norwe"
+],
+"file": "cards"
+},
+{
+"id": "l06461",
+"it": "Il sistema Skorrupon, nel settore Trans-Vulta dell'Orlo Intermedio, conteneva il corpo celeste Skorrupon, dove entro il 4 ABY i piloti della Nuova Repubblica Wyl Lark e Kamala incontrarono un Twi'lek.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"skorrupon"
+],
+"file": "cards"
+},
+{
+"id": "l06462",
+"it": "I piloti della Nuova Repubblica Wyl Lark e Kamala vi incontrarono un twi'lek.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"skorrupon"
+],
+"file": "cards"
+},
+{
+"id": "l06463",
+"it": "Il sistema Surcaris si trovava nel settore Trans-Vulta, parte dell'Orlo Intermedio e dei New Territories.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"surcaris"
+],
+"file": "cards"
+},
+{
+"id": "l06464",
+"it": "Il sistema Vulta era un sistema stellare del settore Trans-Vulta dell'Orlo Intermedio, situato nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vulta"
+],
+"file": "cards"
+},
+{
+"id": "l06465",
+"it": "La Ryyk Nebula era una nebulosa del settore Trans-Vulta, nell'Orlo Intermedio, situata nel quadrante N-7 della Griglia Galattica Standard. Il suo nome richiamava in parte quello della lama ryyk, un'arma dei Wookiee.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ryyk-nebula"
+],
+"file": "cards"
+},
+{
+"id": "l06466",
+"it": "Il sistema Lioaoi era un sistema stellare situato nel Lioaoin Space, nelle Regioni Ignote, e conteneva il Lioaoin heartworld. Da questo mondo proveniva la specie senziente dei Lioaoi, detti anche Lioaoin, alleati della Nikardun Destiny del generale Yiv.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lioaoi"
+],
+"file": "cards"
+},
+{
+"id": "l06467",
+"it": "Pianeta dei Lioaoi e capitale del loro Regime, vicino a un pozzo gravitazionale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lioaoi"
+],
+"file": "cards"
+},
+{
+"id": "l06468",
+"it": "Il sistema Andraven era un sistema stellare del settore Wazta, nell'Orlo Esterno, nel quadrante J-18 della Griglia Galattica Standard. Comprendeva il pianeta gelido Andraven.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"andraven"
+],
+"file": "cards"
+},
+{
+"id": "l06469",
+"it": "Il sistema Caranthanax era un sistema stellare del settore Wazta, nell'Orlo Esterno, situato lungo la Diramazione di Koda, che conteneva il pianeta Caranthanax B.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"caranthanax"
+],
+"file": "cards"
+},
+{
+"id": "l06470",
+"it": "Caranthanax B era un mondo dell'Orlo Esterno. Quando l'ex ancella Sabé si alleò con il ladro Warba Calip per trovare Luke Skywalker, Calip gli mandò un datacard che lo convocava al Polo Sud di Caranthanax B, dove Sabé voleva mettere alla prova il suo lato oscuro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"caranthanax"
+],
+"file": "cards"
+},
+{
+"id": "l06471",
+"it": "Il sistema Greyman's Planet era un sistema stellare del settore Wazta, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante J-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"greyman-s-planet"
+],
+"file": "cards"
+},
+{
+"id": "l06472",
+"it": "Il sistema Kaderin era un sistema stellare del settore Wazta, nell'Orlo Esterno, che conteneva Kaderin, un corpo celeste di tipo terrestre nei cui pressi si trovava un campo di asteroidi. In epoca imperiale il trafficante d'armi Ebann Drake vi gestiva una rete di contrabbando di armi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kaderin"
+],
+"file": "cards"
+},
+{
+"id": "l06473",
+"it": "Kaderin era un corpo celeste di tipo terrestre, arido con mari blu, nei cui pressi si trovava un campo di asteroidi; in epoca imperiale il trafficante Ebann Drake vi gestiva una rete di contrabbando di armi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kaderin"
+],
+"file": "cards"
+},
+{
+"id": "l06474",
+"it": "Il sistema Koda era un sistema stellare del settore Wazta, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante I-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"koda-space-station"
+],
+"file": "cards"
+},
+{
+"id": "l06475",
+"it": "Il sistema Lotho Minor era un sistema stellare del settore Wazta, nell'Orlo Esterno, nel quadrante I-17 della Griglia Galattica Standard, lungo la rotta iperspaziale Incrocio di Lutrillian. Comprendeva il sole Lotho e il pianeta Lotho Minor.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lotho-minor"
+],
+"file": "cards"
+},
+{
+"id": "l06476",
+"it": "Il sistema Nefitifi era un sistema stellare un tempo binario. Alcuni milioni di anni prima dell'epoca dell'Alta Repubblica una delle due stelle esplose in supernova, formando una grande nebulosa di gas viola e blu, opachi e radioattivi, che si insinuava fra i pianeti e avvolgeva l'intero sistema nelle sue nebbie, rendendolo un nascondiglio apprezzato dai contrabbandieri. Nell'epoca dell'Alta Repubblica una squadra d'assalto dell'Ordine Jedi vi inseguì alcuni predoni Nihil e li affrontò in battaglia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nefitifi"
+],
+"file": "cards"
+},
+{
+"id": "l06477",
+"it": "Nebulosa del sistema Nefitifi, nata milioni di anni prima dell'Alta Repubblica dalla supernova di una delle due stelle del sistema: gas viola e blu, opachi e radioattivi, che avvolgevano tutti i pianeti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nefitifi"
+],
+"file": "cards"
+},
+{
+"id": "l06478",
+"it": "Il sistema Remitik era un sistema stellare del settore Wazta, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante J-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"remitik"
+],
+"file": "cards"
+},
+{
+"id": "l06479",
+"it": "Il sistema Rex Strata era un sistema stellare del settore Wazta, nell'Orlo Esterno, nel quadrante J-18 della Griglia Galattica Standard. Comprendeva il pianeta Rex Strata.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rex-strata"
+],
+"file": "cards"
+},
+{
+"id": "l06480",
+"it": "Il sistema Ryoone era un sistema stellare del settore Wazta, nell'Orlo Esterno, situato lungo la rotta iperspaziale Diramazione di Koda.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ryoone"
+],
+"file": "cards"
+},
+{
+"id": "l06481",
+"it": "Il sistema Slotern era un sistema stellare del settore Wazta, nell'Orlo Esterno, che conteneva il mondo Slotern.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"slotern"
+],
+"file": "cards"
+},
+{
+"id": "l06482",
+"it": "Il sistema Thune era un sistema stellare del settore Wazta, nell'Orlo Esterno, attraversato dalla rotta iperspaziale Diramazione di Koda. Conteneva il pianeta Thune, un globo marrone e blu dall'atmosfera respirabile, la cui capitale, Thune City, era costruita interamente su canali.\n\nStoria\nSul pianeta vivevano numerose specie senzienti, tra cui Bith, Gran, Hutt, Ithoriani, Rodiani, Sullustani, Twi'lek e Wookiee, oltre alla famiglia Garbis; la fauna comprendeva sciami di insetti e il Thunian wart-hornet. Vi si recarono i giovani fratelli Milo e Lina Graf con Dil Pexton, amico e agente dei loro genitori scomparsi. Nel 3 BBY gli Spectre vi giunsero in cerca di rifornimenti per la loro nuova base, ma si scontrarono con la famiglia Garbis, che giurò loro vendetta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thune"
+],
+"file": "cards"
+},
+{
+"id": "l06483",
+"it": "Bith, Gran, Hutt, Ithoriani, Jablogiani, Klatooiniani, Mon Calamari, Onodone, Rodiani, Sullustani, Specie di Tomith Garbis, Twi'lek, Wookiee",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"thune"
+],
+"file": "cards"
+},
+{
+"id": "l06484",
+"it": "Il sistema Urn-Aram era un sistema stellare del settore Wazta, nell'Orlo Esterno e nei Western Reaches, situato lungo la rotta iperspaziale Diramazione di Koda tra i sistemi Koda e Ryoone. Ospitava la cosiddetta cintura di Urn-Aram, nei cui dintorni si manifestavano anomalie dai colori dell'arcobaleno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"urn-aram"
+],
+"file": "cards"
+},
+{
+"id": "l06485",
+"it": "Il sistema Vassek era un remoto sistema stellare del settore Wazta, nei Western Reaches dell'Orlo Esterno, nel quadrante I-17 della Griglia Galattica Standard, lontano dalla rotta Diramazione di Koda. Comprendeva il pianeta Vassek con le sue tre lune e diversi altri pianeti; sulla terza luna, Vassek 3, il generale separatista Grievous aveva la sua fortezza personale.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vassek"
+],
+"file": "cards"
+},
+{
+"id": "l06486",
+"it": "Il sistema Wazta era un sistema stellare del settore Wazta, nell'Orlo Esterno, attraversato dalla Diramazione di Koda e contenente il corpo celeste Wazta. All'epoca dell'Alta Repubblica vi avvenne l'Emersione di Wazta, nella quale rimasero feriti due Hassariani, poi trasferiti per le cure sulla stazione spaziale Starlight Beacon.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wazta"
+],
+"file": "cards"
+},
+{
+"id": "l06487",
+"it": "Teatro di un'Emergenza nell'Alta Repubblica; due hassariani feriti furono portati a Starlight Beacon.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wazta"
+],
+"file": "cards"
+},
+{
+"id": "l06488",
+"it": "La Bitmus Cloud era una nebulosa del settore Wazta, fra l'Orlo Esterno e i Western Reaches, nel quadrante J-18 della Griglia Galattica Standard, situata lungo la rotta Diramazione di Koda tra il pianeta Rex Strata e la nebulosa Nefitifi. Dopo la Grande Corsa all'Iperspazio del 383 BBY il clan di cercatori di rotte San Tekka vi tracciò nuovi e preziosi percorsi iperspaziali grazie alle doti della giovane Mari San Tekka. Nel 231 BBY la scienziata Chancey Yarrow, spiegando quelle capacità alla predona Nihil Nan, citò proprio le rotte mappate attraverso la nube.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bitmus-cloud"
+],
+"file": "cards"
+},
+{
+"id": "l06489",
+"it": "Il sistema Dorriella era un sistema stellare del settore Wazta, nell'Orlo Esterno, che conteneva il pianeta terrestre Dorriella.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dorriella"
+],
+"file": "cards"
+},
+{
+"id": "l06490",
+"it": "Il sistema Hassaria era un sistema stellare del settore Wazta, nell'Orlo Esterno, legato alla specie Hassarian.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hassaria"
+],
+"file": "cards"
+},
+{
+"id": "l06491",
+"it": "Il sistema Malpaz era un sistema stellare del settore Wazta, nell'Orlo Esterno, che conteneva il pianeta Malpaz. Durante le Guerre dei Cloni il pianeta, abitato da una specie aviaria, subì invasioni sia da parte della Repubblica Galattica sia della Confederazione dei Sistemi Indipendenti.\n\nNell'era imperiale il Project Celestial Power dell'Impero Galattico costruì un centro di ricerca su una collina che dominava la capitale di Malpaz. Un incidente distrusse la struttura e causò migliaia di vittime civili; la rete elettrica e la primitiva centrale nucleare della grande capitale andarono distrutte dalle fiamme.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"malpaz"
+],
+"file": "cards"
+},
+{
+"id": "l06492",
+"it": "Il sistema Uro era un sistema stellare del settore Wazta, nell'Orlo Esterno, che conteneva il pianeta Uro. Il pianeta era il mondo natale di una specie di aracnidi che divoravano i propri figli più deboli. Nel 40 BBY, quando il Maestro Jedi Qui-Gon Jinn chiese perché la Repubblica Galattica permettesse a compagnie come la Czerka Corporation di praticare la schiavitù, il Gran Maestro Yoda citò Uro e i suoi abitanti come esempio dei comportamenti immorali che la Repubblica non impediva.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"uro"
+],
+"file": "cards"
+},
+{
+"id": "l06493",
+"it": "Il sistema Cuthbern era un sistema stellare del settore Wazta, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cuthbern"
+],
+"file": "cards"
+},
+{
+"id": "l06494",
+"it": "Il sistema Fermic si trovava nel settore Wazta, nell'Orlo Esterno, e conteneva il pianeta omonimo. Fermic era un mondo terrestre industriale, situato in una zona dell'Orlo Esterno che rientrava anche nei Western Reaches. La sua atmosfera di tipo I era inquinata dalle numerose raffinerie di carburante e dagli impianti industriali, ma restava respirabile sia per gli umani sia per i porg.\n\nNel 34 ABY, alcuni mesi dopo la battaglia di Crait, gli agenti della Resistenza Poe Dameron, Rey e Rose Tico fecero tappa su Fermic come ultima sosta di un viaggio nell'Orlo Esterno alla ricerca di rifornimenti: caricarono diverse casse a bordo del Millennium Falcon e ripartirono per rispondere a un segnale di soccorso proveniente dal pianeta Minfar. All'epoca della loro visita il pianeta non era ancora stato toccato dal dominio che il Primo Ordine stava imponendo alla galassia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fermic"
+],
+"file": "cards"
+},
+{
+"id": "l06495",
+"it": "Il sistema Karinda era un sistema stellare del settore Wazta, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante J-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"karinda"
+],
+"file": "cards"
+},
+{
+"id": "l06496",
+"it": "Il sistema Oko E era un sistema stellare del settore Wazta, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante J-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oko-e"
+],
+"file": "cards"
+},
+{
+"id": "l06497",
+"it": "Il sistema Shard era un sistema stellare del settore Wazta, nell'Orlo Esterno, che conteneva Shard, una luna fredda controllata dall'Impero Galattico. Durante la Guerra Civile Galattica l'Alleanza Ribelle attaccò la base imperiale presente sulla luna.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shard"
+],
+"file": "cards"
+},
+{
+"id": "l06498",
+"it": "Pianeta del sistema Shard attorno al quale orbitava la luna Shard. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shard"
+],
+"file": "cards"
+},
+{
+"id": "l06499",
+"it": "Shard era una fredda luna dell'Orlo Esterno controllata dall'Impero, dove durante la Guerra Civile Galattica l'Alleanza Ribelle attaccò la base imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shard"
+],
+"file": "cards"
+},
+{
+"id": "l06500",
+"it": "Il sistema Zoph era un sistema stellare del settore Wazta, nell'Orlo Esterno, che conteneva il pianeta Zoph, noto per i cristalli Zophis, un tipo di cristallo kyber. Molto prima delle Guerre dei Cloni i Padawan dell'Ordine Jedi vi si recavano per procurarsi questi cristalli e completare le proprie spade laser, la cui lama era devastante ma instabile: poteva tagliare il durasteel, ma risentiva delle fluttuazioni di energia del nucleo dell'arma. Con la crescente importanza di Ilum e dei suoi cristalli kyber, le visite a Zoph si fecero sempre più rare, e durante le Guerre dei Cloni il pianeta era controllato dalla Confederazione dei Sistemi Indipendenti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zoph"
+],
+"file": "cards"
+},
+{
+"id": "l06501",
+"it": "Il sistema Alk'Lellish era un sistema stellare del settore Sumitra della Regione di Espansione, nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"alk-lellish"
+],
+"file": "cards"
+},
+{
+"id": "l06502",
+"it": "Il sistema Boordii era un sistema stellare del settore Sumitra della Regione di Espansione, nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"boordii"
+],
+"file": "cards"
+},
+{
+"id": "l06503",
+"it": "Il sistema Cvetaen era un sistema stellare del settore Sumitra, nella Regione di Espansione. Il sistema LCC-4-4-7 si trovava alla stessa distanza da Cvetaen e dal sistema Sumitra, come un sottufficiale delle comunicazioni riferì al Moff Wilhuff Tarkin quando la corvetta imperiale rubata Carrion Spike fu individuata in LCC-4-4-7.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cvetaen"
+],
+"file": "cards"
+},
+{
+"id": "l06504",
+"it": "Il sistema Flax era un sistema stellare situato nel settore Sumitra della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"flax"
+],
+"file": "cards"
+},
+{
+"id": "l06505",
+"it": "Il sistema Geedon era un sistema stellare del settore Sumitra della Regione di Espansione, nel quadrante N-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"geedon"
+],
+"file": "cards"
+},
+{
+"id": "l06506",
+"it": "Il sistema Reegian, nel settore Sumitra dei New Territories della Regione di Espansione, ospitava entro il 2 BBY un deposito nello spazio profondo della ribellione contro l'Impero Galattico guidata in segreto dalla senatrice Mon Mothma. Quell'anno fu incluso, collocato per errore nell'Orlo Esterno, in una mappa delle basi ribelli inviata a Mothma, poi conservata dall'archivista Hendri Underholt tra i documenti dei Rebel Files.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"reegian"
+],
+"file": "cards"
+},
+{
+"id": "l06507",
+"it": "Il sistema Sumitra era un sistema stellare del settore Sumitra della Regione di Espansione. Il sistema LCC-4-4-7 si trovava alla stessa distanza da Sumitra e dal sistema Cvetaen, come un ufficiale delle comunicazioni riferì al Moff Wilhuff Tarkin quando la corvetta imperiale rubata Carrion Spike si trovava in LCC-4-4-7.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sumitra"
+],
+"file": "cards"
+},
+{
+"id": "l06508",
+"it": "Il sistema Tierfon, nel settore Sumitra della Regione di Espansione, conteneva il pianeta terrestre Tierfon. Entro il 2 BBY il pianeta ospitava una base di lancio per caccia della ribellione guidata in segreto da Mon Mothma, con almeno un centinaio di piloti e la squadriglia di X-wing Tierfon Yellow Aces, di cui facevano parte Jek Porkins e Zal Dinnes, originario del pianeta.\n\nAbitanti\nL'attività dei ribelli attirò però l'attenzione dell'Impero Galattico sul settore: sotto la crescente pressione delle pattuglie imperiali la base fu abbandonata e gli Yellow Aces furono sciolti e riassegnati ad altri avamposti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tierfon"
+],
+"file": "cards"
+},
+{
+"id": "l06509",
+"it": "Tierfon era un pianeta terrestre del sistema omonimo, nel settore Sumitra, dove la Regione di Espansione si sovrapponeva ai New Territories, alle coordinate O-7 della Griglia Galattica Standard.\n\nEntro il 2 BBY vi sorgeva una base di lancio per caccia della ribellione guidata in segreto da Mon Mothma, segnalata come centro di caccia di livello cinque o superiore in una mappa dei mondi sicuri e delle basi ribelli inviata a Mothma. La base ospitava almeno un centinaio di piloti ed era il quartier generale dei Tierfon Yellow Aces, una piccola squadriglia di X-wing T-65B guidata dal capitano Dosmit Ræh, che la difendeva e da lì partiva per molte missioni nell'Orlo Intermedio; ne facevano parte Robich Duggsin, Vangos Grek, che guidò alcune incursioni, e i gregari Jek Porkins e il tenente Zal Dinnes, umano nativo del pianeta. Vi prestava servizio anche il pilota di Y-wing twi'lek Yendor Brethen. L'attività dei ribelli attirò però l'Impero sul settore e, sotto la pressione crescente delle pattuglie imperiali, entro l'1 BBY la base fu abbandonata e distrutta; gli Yellow Aces furono sciolti e Dinnes, Duggsin, Grek e Porkins furono trasferiti alla base di Yavin 4.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tierfon"
+],
+"file": "cards"
+},
+{
+"id": "l06510",
+"it": "Il sistema Tocan era un sistema stellare del settore Sumitra, nella parte della Regione di Espansione nota come New Territories. Entro l'1 BBY l'Alleanza Ribelle vi condusse un'operazione di esfiltrazione in cui i caccia da supporto UT-60D U-wing furono impiegati come cannoniere, come riferì il generale Antoc Merrick in un rapporto a Mon Mothma.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tocan"
+],
+"file": "cards"
+},
+{
+"id": "l06511",
+"it": "Il sistema Winnikk, nel settore Sumitra della Regione di Espansione, fu il luogo in cui, durante l'era imperiale, Darth Vader ordinò a un generale di schierare 50.000 soldati.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"winnikk"
+],
+"file": "cards"
+},
+{
+"id": "l06512",
+"it": "Pulsar molto luminosa del settore Sumitra, nella Regione di Espansione: una stella di neutroni che ruota velocissima.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oolex-pulsar"
+],
+"file": "cards"
+},
+{
+"id": "l06513",
+"it": "Il sistema Atollon era un sistema stellare del settore Lothal, nella Slice dell'Orlo Esterno, nel quadrante T-7 della Griglia Galattica Standard, lontano dalle grandi rotte iperspaziali: vi arrivava solo la rotta segreta della cellula Phoenix. Comprendeva la stella Ashbo e il pianeta Atollon, il suo mondo più noto, con una luna. Fu conteso fra l'Alleanza per la Restaurazione della Repubblica, che vi tenne una base nascosta, e l'Impero Galattico.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"atollon"
+],
+"file": "cards"
+},
+{
+"id": "l06514",
+"it": "Il sistema Baros era un sistema stellare del settore Lothal, nell'Orlo Esterno e nella Slice, situato nel quadrante U-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"baros"
+],
+"file": "cards"
+},
+{
+"id": "l06515",
+"it": "Il sistema Bri'n era un sistema stellare del settore Lothal, nell'Orlo Esterno e nella Slice, che conteneva il pianeta Bri'n, un mondo terrestre ricoperto di foreste, con un'atmosfera respirabile di Tipo I. Oltre ai grattacieli, sulla sua superficie sorgevano alberi molto apprezzati dagli abitanti, una specie umanoide cornuta, mentre la fauna comprendeva lucertole e reptavian.\n\nStoria\nNel 37 BBY l'Ordine Jedi inviò il maestro Qui-Gon Jinn e il suo Padawan Obi-Wan Kenobi a trovare una soluzione pacifica al conflitto tra la Priestess of Wood Th'er, che difendeva gli alberi del pianeta, e il Metal Clan, deciso a distruggerli. Fallite le trattative, i Jedi furono costretti a portare Th'er in salvo su Coruscant, dove Qui-Gon la convinse a cercare alleati su altri mondi, come aveva già fatto il Metal Clan.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bri-n"
+],
+"file": "cards"
+},
+{
+"id": "l06516",
+"it": "Il sistema Dizon, detto anche Dizon Fray, era un sistema stellare dell'Orlo Esterno, in una zona che si sovrapponeva alla Slice, e comprendeva la luna Dizon Fray. Questa era un mondo terrestre di terre emerse e oceani salati, la cui acqua conduceva molto bene l'elettricità; alcune coste e fondali custodivano depositi di materie prime trasformabili in carburante.\n\nLa luna era la patria dei Dizonite, una specie senziente semianfibia che viveva soprattutto in acqua, praticava una religione e comunicava con un «canto» sonar udibile fino a centinaia di chilometri.\n\nAttorno all'8 BBY l'Impero Galattico, scoperti quei giacimenti, decise di costruirvi una stazione di rifornimento. I Dizonite, adirati per la conquista e forse per la demolizione dei loro templi, sabotarono i lavori, e nel 6 BBY i comandanti imperiali ottennero il permesso di eliminarli: alcuni incrociatori Gozanti calarono in mare dei generatori ad arco pulsato che fulminarono la maggior parte degli indigeni, morti per ore tra canti di agonia.\n\nStoria\nLe registrazioni dello sterminio turbarono profondamente alcuni ufficiali delle comunicazioni e attirarono l'attenzione dell'Imperial Security Bureau: il dottor Gorst le rielaborò in un metodo di tortura che nel 5 BBY usò negli interrogatori di sospetti ribelli, tra cui Bix Caleen.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dizon-fray"
+],
+"file": "cards"
+},
+{
+"id": "l06517",
+"it": "Il sistema Dominus era un sistema stellare del settore Lothal, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dominus"
+],
+"file": "cards"
+},
+{
+"id": "l06518",
+"it": "Il sistema Dornea era un sistema stellare del settore Lothal, all'intersezione tra l'Orlo Esterno e The Slice, che conteneva il corpo celeste Dornea, mondo natale dei Dornean. Durante il dominio dell'Impero Galattico i Dornean progettarono le cannoniere di classe Braha'tok, costruite dalla Dornean Braha'ket Fleetworks Conglomerate per difendere il pianeta e pattugliare il sistema.\n\nStoria\nIn seguito a un trattato, alcune di queste navi entrarono al servizio della ribellione contro l'Impero già verso il 4 BBY, e dopo la vittoria dell'Alleanza Ribelle nella Battaglia di Yavin Dornea si unì alla sua causa portando altre cannoniere. Il pianeta continuò a impiegare le Braha'tok anche dopo la caduta dell'Impero: nel 34 ABY l'ammiraglio della Resistenza Gial Ackbar annotò che Dornea le usava ancora.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dornea"
+],
+"file": "cards"
+},
+{
+"id": "l06519",
+"it": "Il sistema Garel era un sistema stellare del settore Lothal, nella Slice dell'Orlo Esterno, nel quadrante U-7 della Griglia Galattica Standard, sulla Rotta commerciale dell'Orlo Esterno. Comprendeva almeno due pianeti, Garel e Tryth, ed era controllato dall'Impero Galattico; vi vivevano umani e Bith.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"garel"
+],
+"file": "cards"
+},
+{
+"id": "l06520",
+"it": "Il sistema Lothal era un sistema stellare dell'Orlo Esterno, nella Slice, con la stella Lothal e almeno un pianeta, Lothal. Negli anni dopo le Guerre dei Cloni l'Impero Galattico si espanse nell'Orlo Esterno e portò il sistema sotto il suo controllo: Lothal divenne un mondo importante per l'esercito imperiale, con industrie al servizio della macchina bellica e dell'espansione galattica. La presenza imperiale fece nascere su Lothal una cellula ribelle che colpì numerose operazioni dell'Impero per portare la libertà al pianeta e alla galassia.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "cards"
+},
+{
+"id": "l06521",
+"it": "Il sistema Moldour era un sistema stellare del settore Lothal, nell'Orlo Esterno, all'interno della Slice. Era illuminato da almeno un sole e comprendeva Moldour, un corpo celeste di tipo terrestre attorno al quale orbitavano diverse lune, tra cui Moldour 14.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moldour"
+],
+"file": "cards"
+},
+{
+"id": "l06522",
+"it": "Pianeta del sistema Moldour attorno al quale orbitava la luna Moldour 14. Non catalogato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moldour"
+],
+"file": "cards"
+},
+{
+"id": "l06523",
+"it": "Moldour 14 era una luna terrestre del corpo celeste Moldour, nel sistema omonimo del settore Lothal, fra l'Orlo Esterno e la Slice, nel quadrante U-7 della Griglia Galattica Standard. Dallo spazio appariva quasi tutta blu, punteggiata di isole, una delle quali aveva diverse doline, fra cui una in una zona sabbiosa.\n\nLa regina dei pirati Maz Kanata nascose in fondo a una di quelle doline una camera blindata piena di tesori, cristalli prismatici, gemme corusca, minerale di meleenium e minerali iperbaridi, e ne annotò la posizione nel suo diario, poi noto come Smuggler's Guide. Fra il 19 e il 10 BBY la capitana aqualish Gunda Mabin della flotta pirata Blazing Claw ottenne il libro e vi andò con la Bloody Bones: i droidi scavarono l'ingresso, i pirati superarono le trappole e saccheggiarono il tesoro, e Mabin annotò la visita nella Smuggler's Guide.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moldour",
+"moldour-14"
+],
+"file": "cards"
+},
+{
+"id": "l06524",
+"it": "Corpo celeste di tipo terrestre attorno al quale orbitavano diverse lune.\n\nDescrizione\nPer secoli le lune di Moldour vennero usate da vari individui per nascondere i propri beni. La regina dei pirati Maz Kanata seppellì un deposito di tesori su Moldour 14 e ne annotò la posizione su una mappa del diario di bordo che sarebbe poi stato conosciuto come Smuggler's Guide. Tra il 19 e il 10 BBY la capitana Aqualish Gunda Mabin, della flotta pirata Blazing Claw, entrò in possesso del libro e raggiunse Moldour con la sua nave, la Bloody Bones. Appena giunti in orbita, il pirata Patchwork Fiddich tentò un ammutinamento che fu però sventato; Mabin recuperò quindi di persona il tesoro di Kanata e fece appendere i resti di Fiddich a un cannone della Bloody Bones; in seguito ricordò la visita in una voce da lei aggiunta allo Smuggler's Guide.\n\nStoria\nNel 3 ABY su Moldour si producevano capi d'abbigliamento pensati per i criminali, come la cintura, i pantaloni e il gilet da ladro di Moldour, venduti anche su altri mondi.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moldour"
+],
+"file": "cards"
+},
+{
+"id": "l06525",
+"it": "La Nebulosa di Archeon era una nube stellare del settore Lothal, nell'Orlo Esterno: una culla di stelle dai gas altamente infiammabili, tanto che bastava un siluro protonico a incendiarli. La attraversava il Passo di Archeon, una rotta di contrabbando pericolosa ma utile per accorciare i viaggi.\n\nNel 2 BBY la capitana Hera Syndulla, al comando del Ghost, scelse il Passo di Archeon come scorciatoia mentre portava la senatrice Mon Mothma verso Dantooine, lasciando il settore Lothal.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"archeon-nebula"
+],
+"file": "cards"
+},
+{
+"id": "l06526",
+"it": "Il sistema Oon era un sistema stellare del settore Lothal, nell'Orlo Esterno, in cui era presente anche la specie Faleen e che conteneva Oon, un pianeta arido e desertico dall'atmosfera respirabile, con almeno un grande insediamento dotato di un'estesa zona industriale. Nel 4 BBY lo Zygerrian MaDall vi gestiva un traffico di schiavi. La combattente mandaloriana Sabine Wren si lasciò catturare dai suoi agenti per farsi condurre su Oon e contribuì a liberare i prigionieri.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oon"
+],
+"file": "cards"
+},
+{
+"id": "l06527",
+"it": "Oon era un pianeta arido e desertico con una grande città industriale; nel 4 BBY lo Zygerriano MaDall vi gestiva un traffico di schiavi, finché Sabine Wren non aiutò a liberare i prigionieri.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oon"
+],
+"file": "cards"
+},
+{
+"id": "l06528",
+"it": "Il sistema Ruac era un sistema stellare del settore Lothal, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ruac"
+],
+"file": "cards"
+},
+{
+"id": "l06529",
+"it": "Il sistema Solanus era un sistema stellare del settore Lothal, nell'Orlo Esterno e nella Slice, situato nel quadrante U-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"solanus"
+],
+"file": "cards"
+},
+{
+"id": "l06530",
+"it": "Il sistema Solay era un sistema stellare del settore Lothal, nell'Orlo Esterno, raro esempio di sistema decuplo con dieci soli che ruotavano attorno a un centro di massa comune.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"solay"
+],
+"file": "cards"
+},
+{
+"id": "l06531",
+"it": "Il sistema Synistahg era un sistema stellare del settore Lothal, nell'Orlo Esterno, che conteneva l'oggetto astronomico Synistahg. Nel 2 BBY l'Impero Galattico sottopose Synistahg a un blocco.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"synistahg"
+],
+"file": "cards"
+},
+{
+"id": "l06532",
+"it": "Synistahg era un oggetto astronomico del sistema omonimo, nel settore Lothal dell'Orlo Esterno, posto sotto blocco dall'Impero Galattico nel 2 BBY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"synistahg"
+],
+"file": "cards"
+},
+{
+"id": "l06533",
+"it": "Il sistema Trailia era un sistema stellare del settore Lothal, nell'Orlo Esterno e nella Slice, situato nel quadrante U-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"trailia"
+],
+"file": "cards"
+},
+{
+"id": "l06534",
+"it": "L'Archeon Pass era una pericolosa rotta iperspaziale usata dai contrabbandieri, che attraversava l'Archeon Nebula, una regione di formazione stellare.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"archeon-pass"
+],
+"file": "cards"
+},
+{
+"id": "l06535",
+"it": "Il sistema Ashas Ree era un sistema stellare del settore Esstran, fra i Mondi Sith dell'Orlo Esterno, nel quadrante R-5 della Griglia Galattica Standard. Comprendeva il pianeta boscoso Ashas Ree.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ashas-ree"
+],
+"file": "cards"
+},
+{
+"id": "l06536",
+"it": "Il sistema Ch'hodos era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ch-hodos"
+],
+"file": "cards"
+},
+{
+"id": "l06537",
+"it": "Il sistema Critoki era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, luogo d'origine della seta nota come Critokian silk.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"critoki"
+],
+"file": "cards"
+},
+{
+"id": "l06538",
+"it": "Il sistema Haffrin era un sistema stellare del settore Esstran, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"haffrin"
+],
+"file": "cards"
+},
+{
+"id": "l06539",
+"it": "Il sistema Jagomir era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jagomir"
+],
+"file": "cards"
+},
+{
+"id": "l06540",
+"it": "Il sistema Kalsunor era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kalsunor"
+],
+"file": "cards"
+},
+{
+"id": "l06541",
+"it": "Il sistema Marranis era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva il pianeta desertico Marranis.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"marranis"
+],
+"file": "cards"
+},
+{
+"id": "l06542",
+"it": "Il sistema Moraband era un sistema stellare dell'Orlo Esterno, con una stella non catalogata, che comprendeva il pianeta Moraband, l'antico Korriban, centro spirituale dei Sith.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moraband"
+],
+"file": "cards"
+},
+{
+"id": "l06543",
+"it": "Il sistema Odacer-Faustin era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"odacer-faustin"
+],
+"file": "cards"
+},
+{
+"id": "l06544",
+"it": "Il sistema Ord Radama era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva il corpo celeste omonimo. Ord Radama era il mondo natale della specie Devlikk, a cui apparteneva il pilota di podracer Wan Sandage.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ord-radama"
+],
+"file": "cards"
+},
+{
+"id": "l06545",
+"it": "Mondo natale dei Devlikk, fra cui il pilota di podracer Wan Sandage.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ord-radama"
+],
+"file": "cards"
+},
+{
+"id": "l06546",
+"it": "Il sistema Saarn era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva Saarn, un pianeta isolato e nascosto ricoperto da vaste praterie verdi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"saarn"
+],
+"file": "cards"
+},
+{
+"id": "l06547",
+"it": "Il sistema Thurra, noto anche come sistema Thule, era un sistema stellare del settore Esstran, nell'Orlo Esterno, nel quadrante Q-5 della Griglia Galattica Standard, e conteneva il pianeta Thule, un antico mondo dei Sith. Nel 22 BBY, durante le Guerre dei Cloni, l'esercito di droidi separatista vi impiantò una fabbrica di droidi, scoperta dall'Intelligence della Repubblica. L'Ordine Jedi vi mandò i Cavalieri Josk Nivar, Tualon Yaluna e Iskat Akaris con una compagnia di cloni del capitano Spider, a cui erano state date pochissime informazioni sul pianeta; Nivar e diversi cloni morirono nella missione, e i superstiti tornarono su Coruscant.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thule"
+],
+"file": "cards"
+},
+{
+"id": "l06548",
+"it": "Sith, Confederazione dei Sistemi Indipendenti, Impero Galattico",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Affiliazione"
+],
+"dove": [
+"thule"
+],
+"file": "cards"
+},
+{
+"id": "l06549",
+"it": "Il sistema Tirn era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva il corpo celeste Tirn III.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tirn"
+],
+"file": "cards"
+},
+{
+"id": "l06550",
+"it": "Qui si trovava Korin Aphra, padre della dottoressa Aphra, fra il 3 e il 4 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tirn"
+],
+"file": "cards"
+},
+{
+"id": "l06551",
+"it": "Il sistema Upekzar era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"upekzar"
+],
+"file": "cards"
+},
+{
+"id": "l06552",
+"it": "Il sistema Ziost si trovava nel settore Esstran, nell'Orlo Esterno, e conteneva Ziost, uno dei mondi più importanti degli antichi Sith. Secondo quanto scrisse lo scrittore Jedi Kli the Elder nel Rammahgon, un tempo il pianeta era fertile, finché i Sith non vi si stabilirono e lo devastarono, come avvenne per Moraband, Exegol e Asog.\n\nAi tempi della Repubblica Galattica Ziost fu posto in quarantena insieme a mondi come Malachor, Jaguada e Rhelg, e il suo legame con i Sith venne cancellato dalla storia. Proveniva da Ziost un antico altare rituale Sith che nel 19 BBY si trovava nel Grand Republic Medical Facility su Coruscant.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ziost"
+],
+"file": "cards"
+},
+{
+"id": "l06553",
+"it": "Il sistema Daluba era un sistema stellare del settore Esstran, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"daluba"
+],
+"file": "cards"
+},
+{
+"id": "l06554",
+"it": "Il sistema Antared era un sistema stellare del settore Esstran, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"antared"
+],
+"file": "cards"
+},
+{
+"id": "l06555",
+"it": "Il sistema Asog era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva il pianeta terrestre Asog, compreso anche nei New Territories. Un tempo Asog era un habitat fertile, ma alcuni seguaci della tradizione Sith lo resero sterile prima che fosse composto il libro jedi Rammahgon, risalente ad almeno cinquemila anni prima della battaglia di Yavin; il fatto fu annotato dal Jedi Kli the Elder in un capitolo dell'opera. Nel 34 ABY la Jedi Rey lesse il passo del Rammahgon dedicato ad Asog e lo trascrisse nel suo datapad personale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"asog"
+],
+"file": "cards"
+},
+{
+"id": "l06556",
+"it": "Asog era un pianeta terrestre del sistema omonimo, nel settore Esstran, fra l'Orlo Esterno e i New Territories, nel quadrante Q-4 della Griglia Galattica Standard. Un tempo fertile, fu reso sterile da seguaci della tradizione Sith almeno cinquemila anni prima della battaglia di Yavin, come annotò Kli il Vecchio nel Rammahgon; nel 34 ABY Rey lesse quel passo e lo copiò nel suo datapad.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"asog"
+],
+"file": "cards"
+},
+{
+"id": "l06557",
+"it": "Il sistema Buamlon Central era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva l'omonimo pianeta, un mondo pericoloso.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"buamlon-central"
+],
+"file": "cards"
+},
+{
+"id": "l06558",
+"it": "Il sistema Melldia era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva l'omonimo pianeta Melldia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"melldia"
+],
+"file": "cards"
+},
+{
+"id": "l06559",
+"it": "Il sistema Corbos era un sistema stellare del settore Esstran, nell'Orlo Esterno. Un tempo era protetto da un Jedi Watchman, che però si corruppe dopo aver ricevuto in dono anonimo un guanto forgiato dal Signore dei Sith Neer, e venne ucciso dagli altri Jedi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"corbos"
+],
+"file": "cards"
+},
+{
+"id": "l06560",
+"it": "Il sistema Drezzi era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva il pianeta Drezzi, governato da una monarchia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"drezzi"
+],
+"file": "cards"
+},
+{
+"id": "l06561",
+"it": "Il sistema Droxine era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"droxine"
+],
+"file": "cards"
+},
+{
+"id": "l06562",
+"it": "Il sistema Kursid era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kursid"
+],
+"file": "cards"
+},
+{
+"id": "l06563",
+"it": "Il sistema Lapez era un sistema stellare del settore Esstran, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lapez"
+],
+"file": "cards"
+},
+{
+"id": "l06564",
+"it": "La Lorattick Nebula era una nebulosa situata nel settore Esstran, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lorattick-nebula"
+],
+"file": "cards"
+},
+{
+"id": "l06565",
+"it": "Il Radama Void era una regione dello spazio situata nel settore Esstran, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"radama-void"
+],
+"file": "cards"
+},
+{
+"id": "l06566",
+"it": "Il sistema Ralgos era un sistema stellare del settore Esstran, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ralgos"
+],
+"file": "cards"
+},
+{
+"id": "l06567",
+"it": "Il sistema XV-344H era un sistema stellare del settore Esstran, nell'Orlo Esterno, legato alla nana rossa XV-344H.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"xv-344h"
+],
+"file": "cards"
+},
+{
+"id": "l06568",
+"it": "Il sistema Athiss era un sistema stellare del settore Esstran, nella zona dei Sith Worlds, compreso nell'Orlo Esterno e nei New Territories. Conteneva Athiss, un corpo celeste di tipo terrestre.\n\nDopo la battaglia di Kur del 232 BBY, il Reekrider Cartel inviò su Athiss un carico della droga ricreativa reedug, che però fu intercettato prima dell'arrivo da uno Strike dei Nihil appartenente alla Tempest del Tempest Runner Pan Eyta. Nel 231 BBY la Tempest Runner Lourna Dee ripensò a quel sequestro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"athiss"
+],
+"file": "cards"
+},
+{
+"id": "l06569",
+"it": "Il sistema Begeren era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"begeren"
+],
+"file": "cards"
+},
+{
+"id": "l06570",
+"it": "Il sistema Bhargebba era un sistema stellare del settore Esstran, nell'Orlo Esterno, situato all'interno della regione dei Sith Worlds.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bhargebba"
+],
+"file": "cards"
+},
+{
+"id": "l06571",
+"it": "Il sistema Korriz era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"korriz"
+],
+"file": "cards"
+},
+{
+"id": "l06572",
+"it": "Il sistema Nfolgai era un sistema stellare dei Sith Worlds, una zona del settore Esstran nell'Orlo Esterno, e ospitava il pianeta Nfolgai, posto lungo la rotta iperspaziale Descri Wris nello spazio Sith.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nfolgai"
+],
+"file": "cards"
+},
+{
+"id": "l06573",
+"it": "Il sistema Savek era un sistema stellare dei Sith Worlds, nel settore Esstran dell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"savek"
+],
+"file": "cards"
+},
+{
+"id": "l06574",
+"it": "Il sistema Svolten era un sistema stellare del settore Esstran, nell'Orlo Esterno, situato all'interno dei Sith Worlds.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"svolten"
+],
+"file": "cards"
+},
+{
+"id": "l06575",
+"it": "Il sistema Bosthirda era un sistema stellare del settore Esstran, nell'Orlo Esterno, che conteneva il corpo celeste terrestre Bosthirda, dalla superficie bruna e nera, situato nella regione dei Sith Worlds.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bosthirda"
+],
+"file": "cards"
+},
+{
+"id": "l06576",
+"it": "Bosthirda era un corpo celeste terrestre dalla superficie bruna e nera, nella regione dei Sith Worlds.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bosthirda"
+],
+"file": "cards"
+},
+{
+"id": "l06577",
+"it": "Il sistema Dromund Kaas era un sistema stellare dei Sith Worlds, nel settore Esstran dell'Orlo Esterno, che conteneva il pianeta Dromund Kaas. Come Moraband, un tempo quel mondo era ritenuto soltanto un mito.\n\nSecondo lo storico Beaumont Kin, Darth Sidious, durante il suo dominio come Signore Oscuro dei Sith, avrebbe visitato Dromund Kaas in cerca di reliquie Sith; Kin basava questa ipotesi sulle scoperte dell'Exegol Excavation Project sul pianeta Exegol e citò Dromund Kaas nel suo libro The Rise and Fall of the Galactic Empire, nel 35 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dromund-kaas"
+],
+"file": "cards"
+},
+{
+"id": "l06578",
+"it": "Il sistema Hallion era un sistema stellare dei Sith Worlds, nel settore Esstran dell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hallion"
+],
+"file": "cards"
+},
+{
+"id": "l06579",
+"it": "Il sistema Jaguada era un sistema stellare situato nella regione dei Mondi Sith del settore Esstran, nell'Orlo Esterno, e conteneva il pianeta desertico Jaguada. Secondo la leggenda, la Signora dei Sith Darth Noctyss vi condusse ricerche che la portarono al perduto mondo Sith di Exegol nella sua ricerca dell'immortalità; all'epoca della Repubblica Galattica il pianeta fu messo in quarantena insieme a mondi come Malachor, Ziost e Rhelg, e il suo legame con i Sith fu tenuto nascosto alla storia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jaguada"
+],
+"file": "cards"
+},
+{
+"id": "l06580",
+"it": "Mondo desertico dei Sith antichi; secondo la leggenda Darth Noctyss vi trovò la strada per Exegol cercando l'immortalità.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jaguada"
+],
+"file": "cards"
+},
+{
+"id": "l06581",
+"it": "Il sistema Khar Delba era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"khar-delba"
+],
+"file": "cards"
+},
+{
+"id": "l06582",
+"it": "Il sistema Krayiss era un sistema stellare del settore Esstran, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"krayiss"
+],
+"file": "cards"
+},
+{
+"id": "l06583",
+"it": "Il sistema Nicht Ka era un sistema stellare dei Mondi Sith, una zona del settore Esstran nell'Orlo Esterno, nel quadrante R-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nicht-ka"
+],
+"file": "cards"
+},
+{
+"id": "l06584",
+"it": "Il sistema Rhelg era un sistema stellare del settore Esstran, nell'Orlo Esterno, situato nella regione dei Sith Worlds, che conteneva il pianeta Rhelg, un mondo legato ai Sith. Ai tempi della Repubblica Galattica il pianeta fu messo in quarantena insieme ad altri mondi come Malachor, Ziost e Jaguada, e la sua storia e il suo legame con i Sith vennero tenuti nascosti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rhelg"
+],
+"file": "cards"
+},
+{
+"id": "l06585",
+"it": "Mondo legato ai Sith, messo in quarantena dalla Repubblica come Malachor, Ziost e Jaguada.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rhelg"
+],
+"file": "cards"
+},
+{
+"id": "l06586",
+"it": "La Stygian Caldera si trovava nel sottosettore dei Mondi Sith, nel settore Esstran, fra l'Orlo Esterno e i New Territories, nel quadrante R-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"stygian-caldera"
+],
+"file": "cards"
+},
+{
+"id": "l06587",
+"it": "Il sistema Dom-Bradden si trovava nel settore Lol, all'intersezione tra l'Orlo Esterno e i Trailing Sectors, e nel 9 ABY faceva parte dei territori della Nuova Repubblica. Un gruppo di predoni Klatooinian vi recuperò un All Terrain Scout Transport, usandolo poi per razziare la regione circostante.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dom-bradden"
+],
+"file": "cards"
+},
+{
+"id": "l06588",
+"it": "Il sistema Drexel era un sistema stellare del settore Lol, nell'Orlo Esterno e nei Trailing Sectors, che conteneva il corpo celeste Drexel. A questo mondo erano legati i Drexelian shell-digger, che vestivano spesso abiti logori.\n\nNel 40 BBY il Maestro Jedi Qui-Gon Jinn, incontrando il Cavaliere Jedi Rael Averross, allora lord reggente del pianeta Pijal, ne paragonò tra sé l'abbigliamento a quello di un Drexelian shell-digger. Tra il 4 e il 5 ABY l'agente ribelle Jaxxon, infiltratosi travestito da ufficiale imperiale nella stazione spaziale Archivio di Palpatine, sostenne davanti a un droide imperiale di portare reperti provenienti da luoghi come Drexel o Deltron.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"drexel"
+],
+"file": "cards"
+},
+{
+"id": "l06589",
+"it": "Il sistema Kendamar era un sistema stellare del settore Lol, nell'Orlo Esterno e nei Trailing Sectors, situato nel quadrante Q-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kendamar"
+],
+"file": "cards"
+},
+{
+"id": "l06590",
+"it": "Il sistema Kindosorn era un sistema stellare del settore Lol, nell'Orlo Esterno, che conteneva il pianeta Kindosorn, un mondo terrestre ricoperto di giungla e dall'atmosfera respirabile. Durante l'Alta Repubblica vi sorgeva un avamposto della Repubblica Galattica, ma quando i Nihil eressero il Muro Tempesta il pianeta finì all'interno della loro Zona di Occlusione.\n\nI Jedi OrbaLin e Goonral Monshi, rimasti intrappolati oltre il Muro Tempesta, si stabilirono su Kindosorn, dove furono attaccati dal Maestro Jedi Sskeer, ormai fuori di sé, dai Figli della Tempesta dei Nihil e dai Nameless. Dopo che la Zona di Occlusione fu violata, la Maestra Jedi Keeve Trennis captò il loro segnale di soccorso e atterrò sul pianeta insieme ai Cavalieri Ceret e Terec e alla prigioniera Lourna Dee, per poi cercare Sskeer tra le rovine di Tadneer nella giungla.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kindosorn"
+],
+"file": "cards"
+},
+{
+"id": "l06591",
+"it": "Avamposto della Repubblica di Kindosorn, Nirne Jungle, Rovine di Tadneer",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"kindosorn"
+],
+"file": "cards"
+},
+{
+"id": "l06592",
+"it": "Il sistema Kiszo era un sistema stellare del settore Lol, nell'Orlo Esterno, che conteneva il piccolo pianeta terrestre Kiszo, caratterizzato da geyser e canyon. Durante l'Alta Repubblica, tra il 170 BBY e il 160 BBY circa, il pianeta, considerato un mondo fuori mano, era abitato da membri della Chiesa della Forza. In quel periodo la Maestra Jedi mirialan Vernestra Rwoh lo visitò durante i suoi viaggi da Wayseeker, ammirandone geyser e canyon e imparando un'espressione diffusa tra gli abitanti: «partecipiamo della generosità della Forza». Intorno al 160 BBY, al Tempio Jedi, Rwoh pronunciò quella frase davanti alla Maestra Yaddle, che la riconobbe e le chiese dei geyser del pianeta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kiszo"
+],
+"file": "cards"
+},
+{
+"id": "l06593",
+"it": "Il sistema Lol era un sistema stellare del settore Lol, appartenente all'Orlo Esterno e ai Trailing Sectors.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lol"
+],
+"file": "cards"
+},
+{
+"id": "l06594",
+"it": "Il sistema Majilop si trovava nel settore Lol, parte dell'Orlo Esterno e dei Trailing Sectors, e conteneva il mondo omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"majilop"
+],
+"file": "cards"
+},
+{
+"id": "l06595",
+"it": "Il sistema Sil Gohtta era un sistema stellare del settore Lol, nell'Orlo Esterno e nei Trailing Sectors, nel quadrante Q-18 della Griglia Galattica Standard. Comprendeva il corpo celeste Sil Gohtta.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sil-gohtta"
+],
+"file": "cards"
+},
+{
+"id": "l06596",
+"it": "Il sistema Vianax era un sistema stellare del settore Lol, in una zona in cui l'Orlo Esterno si sovrapponeva ai Trailing Sectors, e conteneva il mondo terrestre Vianax, con almeno tre lune e un'atmosfera di tipo I respirabile da diverse specie. Tra i suoi abitanti c'erano umani, Elomin e membri di un'altra specie umanoide; sul pianeta sorgeva un insediamento dagli edifici grigi.\n\nStoria\nNel 230 BBY i Nihil crearono la Zona di Occlusione, racchiudendo il settore Lol e altri nove settori dietro la barriera iperspaziale del Muro Tempesta. Nel 229 BBY il Maestro Jedi wookiee Kelnacca e il suo Padawan Yarzion Vell combatterono i Nihil su Vianax, poi aiutarono a riparare l'insediamento e a sgomberare le macerie. Alcuni bambini, colpiti dalla forza di Kelnacca e dal suo uso della Forza, interrogarono Vell sul maestro, che parlava solo se necessario, e sui tatuaggi che riportavano il nome del suo precedente maestro, Lulad; Vell però eluse le domande tornando al lavoro.\n\nNel 228 BBY, dopo la caduta del Muro Tempesta, i Nihil si arresero alla Repubblica Galattica e la Zona di Occlusione si dissolse. Intorno al 149 BBY, ormai in punto di morte, Vell raccontò quell'esperienza a Ordea, di cui era maestro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vianax"
+],
+"file": "cards"
+},
+{
+"id": "l06597",
+"it": "Il sistema Daivak era un sistema stellare del settore Karthakk, nell'Orlo Esterno, che conteneva Daivak, un pianeta terrestre arido e roccioso, con atmosfera respirabile e almeno due lune. All'epoca dell'Alta Repubblica faceva parte della Galactic Frontier ed era abitato da coloni, finché, alcuni mesi dopo l'inizio della loro diffusione lungo la frontiera, fu invaso dai Drengir, piante carnivore senzienti; per respingerli vi fu inviata una forza congiunta dell'Ordine Jedi e dello Hutt Clan.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"daivak"
+],
+"file": "cards"
+},
+{
+"id": "l06598",
+"it": "Daivak era un pianeta terrestre arido e roccioso con almeno due lune, colonizzato ai tempi della Galactic Frontier; fu invaso dai Drengir e liberato da una forza congiunta dei Jedi e dello Hutt Clan.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"daivak"
+],
+"file": "cards"
+},
+{
+"id": "l06599",
+"it": "Il sistema Fair Hollis si trovava nel settore Karthakk, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fair-hollis"
+],
+"file": "cards"
+},
+{
+"id": "l06600",
+"it": "Il sistema Gorgaria era un sistema stellare situato nel settore Karthakk, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gorgaria"
+],
+"file": "cards"
+},
+{
+"id": "l06601",
+"it": "Il sistema Hismaul era un sistema stellare del settore Karthakk, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hismaul"
+],
+"file": "cards"
+},
+{
+"id": "l06602",
+"it": "Il sistema Llanic era un sistema stellare del settore Karthakk, nell'Orlo Esterno, posto all'incrocio tra la Rotta della Spezia di Llanic e la Rotta Commerciale Triellus, che conteneva il pianeta Llanic. Questo mondo, brulicante di contrabbandieri e loschi individui, era considerato simile a Mos Eisley, e l'Impero Galattico lo teneva sotto osservazione per i crediti illeciti che vi circolavano.\n\nLuke Skywalker, diretto a Rodia, combatté nei cieli di Llanic per difendere una nave Kupohan dalle forze imperiali.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"llanic"
+],
+"file": "cards"
+},
+{
+"id": "l06603",
+"it": "Il sistema Lokori era un sistema stellare del settore Karthakk, nell'Orlo Esterno, che conteneva il pianeta Lokori, mondo d'origine dell'omonima specie. Il pianeta, collinare e dotato di almeno due lune, aveva un'atmosfera gradevole e una stagione delle piogge; la capitale Fucallpa ospitava la sede di Helical HyperCom, produttrice di comunicatori personali.\n\nDurante le Guerre dei Cloni, nonostante la vicinanza a Ryloth, teatro di una battaglia devastante, Galen Erso accettò l'impiego offertogli da Orson Krennic presso Helical HyperCom e vi si trasferì con la famiglia. Poco dopo su Lokori si combatté una battaglia tra la Repubblica Galattica e la Confederazione dei Sistemi Indipendenti, che distrusse gran parte di Fucallpa e uccise migliaia di civili, spingendo gli Erso a lasciare il pianeta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lokori"
+],
+"file": "cards"
+},
+{
+"id": "l06604",
+"it": "Il sistema Magravia era un sistema stellare del settore Karthakk, nell'Orlo Esterno e nei Trailing Sectors, situato nel quadrante Q-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"magravia"
+],
+"file": "cards"
+},
+{
+"id": "l06605",
+"it": "Il sistema Maramere era un sistema stellare del settore Karthakk, nell'Orlo Esterno, che conteneva Lok. Il pianeta omonimo Maramere, mondo oceanico dello stesso settore che orbitava attorno alla stella Karthakk, era il pianeta natale della specie senziente dei Mere e contava circa 900 milioni di abitanti.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"maramere"
+],
+"file": "cards"
+},
+{
+"id": "l06606",
+"it": "Il sistema Musson era un sistema stellare situato nel settore Karthakk, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"musson"
+],
+"file": "cards"
+},
+{
+"id": "l06607",
+"it": "Il sistema Ningoth era un sistema stellare del settore Karthakk, nell'Orlo Esterno, che conteneva Ningoth, un pianeta oceanico. Il droide R0-GR prese parte a un evento su questo mondo, che in seguito raccontò nella sua autobiografia From Trenches to Wrenches: The Roger Story.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ningoth"
+],
+"file": "cards"
+},
+{
+"id": "l06608",
+"it": "Mondo oceanico dove R0-GR visse un episodio narrato nella sua autobiografia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ningoth"
+],
+"file": "cards"
+},
+{
+"id": "l06609",
+"it": "Il sistema Ord Celbus era un sistema stellare del settore Karthakk, nei Trailing Sectors dell'Orlo Esterno, che conteneva il mondo omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ord-celbus"
+],
+"file": "cards"
+},
+{
+"id": "l06610",
+"it": "Il sistema Ragmar era un sistema stellare del settore Karthakk, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ragmar"
+],
+"file": "cards"
+},
+{
+"id": "l06611",
+"it": "Il sistema Sorgan era un sistema stellare del settore Karthakk, nell'Orlo Esterno e nei Settori di Coda, nel quadrante Q-17 della Griglia Galattica Standard. Comprendeva il pianeta Sorgan, unico corpo abitabile del sistema, con le sue due lune.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sorgan"
+],
+"file": "cards"
+},
+{
+"id": "l06612",
+"it": "Il sistema Tarkenia era un sistema stellare situato nel settore Karthakk, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tarkenia"
+],
+"file": "cards"
+},
+{
+"id": "l06613",
+"it": "Il sistema Zobbera era un sistema stellare del settore Karthakk, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zobbera"
+],
+"file": "cards"
+},
+{
+"id": "l06614",
+"it": "Il sistema Chargona si trovava nel settore Citlik della Regione di Espansione, nel quadrante O-15 della Griglia Galattica Standard. Nei suoi pressi si svolse, non oltre il 3 ABY, la campagna di Chargona, che vide impiegata la 61ª Fanteria Mobile dell'Alleanza Ribelle.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"chargona"
+],
+"file": "cards"
+},
+{
+"id": "l06615",
+"it": "Il sistema Citlik era un sistema stellare del settore Citlik della Regione di Espansione, nel quadrante O-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"citlik"
+],
+"file": "cards"
+},
+{
+"id": "l06616",
+"it": "Il sistema Kragis era un sistema stellare situato nel settore Citlik della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kragis"
+],
+"file": "cards"
+},
+{
+"id": "l06617",
+"it": "Il sistema Muzzli era un sistema stellare situato nel settore Citlik della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"muzzli"
+],
+"file": "cards"
+},
+{
+"id": "l06618",
+"it": "Il sistema Nivek era un sistema stellare del settore Citlik della Regione di Espansione, nel quadrante O-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nivek"
+],
+"file": "cards"
+},
+{
+"id": "l06619",
+"it": "Il sistema Copperline era un sistema stellare situato nel settore Vatha della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"copperline"
+],
+"file": "cards"
+},
+{
+"id": "l06620",
+"it": "Il sistema Edatha era un sistema stellare del settore Vatha della Regione di Espansione, nel quadrante K-16 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"edatha"
+],
+"file": "cards"
+},
+{
+"id": "l06621",
+"it": "La Vulpinus Nebula era una nebulosa del settore Vatha della Regione di Espansione, solcata da bande rosse luminose e nubi cremisi. Poco prima della battaglia di Endor l'Imperatore Palpatine vi inviò l'Ammiraglio Gallius Rax a bordo del Super Star Destroyer Ravager, e Rax vi rimase anche dopo la ribellione su Akiva, ormai promosso Ammiraglio della Flotta.\n\nStoria\nNel 5 ABY la nebulosa ospitava una grande flotta imperiale guidata dal Grand'Ammiraglio Rae Sloane, figura di facciata per Rax; qui i due riunirono per la prima volta il Consiglio Ombra. Dopo l'attacco a Chandrila Rax prese il comando della flotta e la radunò con le altre sopra Jakku; dopo la caduta dell'Impero Galattico la nebulosa servì da rifugio ai superstiti imperiali.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vulpinus-nebula"
+],
+"file": "cards"
+},
+{
+"id": "l06622",
+"it": "Il sistema Nettehi era un sistema stellare delle Regioni Ignote, nello spazio sacro dei Paataatus (Holy Paataatus space), che conteneva il pianeta terrestre Nettehi, mondo natale e alveare della specie senziente dei Paataatus e sede del loro governo, il Paataatus Hiveborn. Intorno al 19 BBY il pianeta fu soggiogato dal Nikardun Destiny, l'egemonia dei Nikardun, che si servì delle forze paataatus per attaccare Csilla, capitale dell'Ascendenza Chiss. L'attacco fallì e i Chiss inviarono a Nettehi una task force al comando dell'ammiraglio Ar'alani, che colpì il mondo-alveare per rappresaglia.\n\nCirca un anno dopo una forza nikardun controllava ancora Nettehi. Il capo dei Paataatus, il Prince Militaire, si alleò allora con Thrawn, giunto sul pianeta in cerca di informazioni sui pirati Vagaari, e insieme sconfissero i Nikardun nello spazio sopra il pianeta; i Paataatus uccisero poi gli schiavisti nikardun rimasti a terra.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nettehi"
+],
+"file": "cards"
+},
+{
+"id": "l06623",
+"it": "Il sistema Gavryn era un sistema stellare del settore Romintine dell'Orlo Intermedio, nel quadrante Q-8 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gavryn"
+],
+"file": "cards"
+},
+{
+"id": "l06624",
+"it": "Il sistema Kostra era un sistema stellare del settore Romintine dell'Orlo Intermedio, situato nel quadrante Q-8 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kostra"
+],
+"file": "cards"
+},
+{
+"id": "l06625",
+"it": "Il sistema Low'n era un sistema stellare del settore Romintine dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"low-n"
+],
+"file": "cards"
+},
+{
+"id": "l06626",
+"it": "Il sistema Romin era un sistema stellare situato nel settore Romintine dell'Orlo Intermedio, nel quadrante Q-8 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"romin"
+],
+"file": "cards"
+},
+{
+"id": "l06627",
+"it": "Il sistema Cirilia, nel settore Lannik Space dell'Orlo Intermedio e della Slice, si trovava nel quadrante R-13 della Griglia Galattica Standard. Dava il nome alla bevanda Cirilian Sour Paste e al piatto Cirilian Noodle Salad, entrambi creati dalla Gilliand Z'Vk'Thkrkza, detta «Aunt Z».",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cirilia"
+],
+"file": "cards"
+},
+{
+"id": "l06628",
+"it": "Il sistema Croluthe Zenj, nel Lannik Space dell'Orlo Intermedio, conteneva il corpo celeste terrestre Croluthe Zenj, dove le forze di sicurezza private della Guavian Death Gang registrarono riprese olografiche durante le loro operazioni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"croluthe-zenj"
+],
+"file": "cards"
+},
+{
+"id": "l06629",
+"it": "Le forze di sicurezza della Guavian Death Gang vi registrarono olofilmati durante le loro operazioni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"croluthe-zenj"
+],
+"file": "cards"
+},
+{
+"id": "l06630",
+"it": "Il sistema Demiloch, nello Spazio Lannik dell'Orlo Intermedio, era collegato dalla Rotta di Bothan ai sistemi Lannik e Daalang e conteneva il corpo celeste terrestre Demiloch.\n\nEntro il 3 ABY la 61ª Fanteria Mobile dell'Alleanza Ribelle vi tenne una campagna di reclutamento, interrotta quando una spia imperiale travestita da recluta sparò al capitano Micha Evon, che rimase privo di sensi per due giorni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"demiloch"
+],
+"file": "cards"
+},
+{
+"id": "l06631",
+"it": "Il sistema Dorajan era un sistema stellare situato nello Spazio Lannik dell'Orlo Intermedio, nel quadrante Q-12 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dorajan"
+],
+"file": "cards"
+},
+{
+"id": "l06632",
+"it": "Il sistema Dractu era un sistema stellare dell'Orlo Intermedio, situato nello Spazio Lannik e nel quadrante Q-13 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dractu"
+],
+"file": "cards"
+},
+{
+"id": "l06633",
+"it": "Il sistema Imram si trovava nello Spazio Lannik, nell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"imram"
+],
+"file": "cards"
+},
+{
+"id": "l06634",
+"it": "Il sistema Lannik, nel Lannik Space dell'Orlo Intermedio, conteneva il pianeta Lannik, un mondo dalla lunga storia di guerre e luogo d'origine della specie Lannik.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lannik"
+],
+"file": "cards"
+},
+{
+"id": "l06635",
+"it": "Deserti rocciosi e inospitali (all'equatore), Altopiani montuosi e vaste foreste (a nord e a sud)",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Terreno"
+],
+"dove": [
+"lannik"
+],
+"file": "cards"
+},
+{
+"id": "l06636",
+"it": "Un sistema gerarchico di vassallaggio con a capo un principe ereditario",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Governo"
+],
+"dove": [
+"lannik"
+],
+"file": "cards"
+},
+{
+"id": "l06637",
+"it": "Il sistema Oktaro, nello Spazio Lannik dell'Orlo Intermedio, conteneva il pianeta Oktaro, patria della cultura umana degli Oktariani. Durante le Guerre dei Cloni fu invaso dalla Confederazione dei Sistemi Indipendenti e poi liberato dalla Repubblica Galattica.\n\nTre anni dopo il pianeta passò sotto il controllo dell'Impero Galattico, che lo ribattezzò G3-477 e spinse gli Oktariani dalle zone costiere verso i deserti per condurre i propri scavi. Il periodo tra la battaglia delle Guerre dei Cloni e l'occupazione imperiale fu ricordato come «Dennig-Far».",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oktaro"
+],
+"file": "cards"
+},
+{
+"id": "l06638",
+"it": "Patria della cultura umana degli Oktariani; invaso dai Separatisti e liberato dalla Repubblica nelle Guerre dei Cloni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oktaro"
+],
+"file": "cards"
+},
+{
+"id": "l06639",
+"it": "Il sistema Grehollo era un sistema stellare del settore Manoe dell'Orlo Intermedio, situato nel quadrante K-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"grehollo"
+],
+"file": "cards"
+},
+{
+"id": "l06640",
+"it": "Il sistema Manoe era un sistema stellare del settore Manoe dell'Orlo Intermedio, nel quadrante K-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"manoe"
+],
+"file": "cards"
+},
+{
+"id": "l06641",
+"it": "Il sistema Aguarl era un sistema stellare del settore Mbandamonte, parte della Regione di Espansione e dei Trailing Sectors, nel quadrante N-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aguarl"
+],
+"file": "cards"
+},
+{
+"id": "l06642",
+"it": "Il sistema Cerenia era un sistema stellare del settore Mbandamonte della Regione di Espansione, nel quadrante N-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cerenia"
+],
+"file": "cards"
+},
+{
+"id": "l06643",
+"it": "Il sistema Cuirilla era un sistema stellare situato nel settore Mbandamonte della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cuirilla"
+],
+"file": "cards"
+},
+{
+"id": "l06644",
+"it": "Il sistema Moloskia era un sistema stellare situato nel settore Mbandamonte della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moloskia"
+],
+"file": "cards"
+},
+{
+"id": "l06645",
+"it": "Il sistema Old Mankoo era un sistema stellare dell'Orlo Intermedio, situato nel settore Quess e nel quadrante N-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"old-mankoo"
+],
+"file": "cards"
+},
+{
+"id": "l06646",
+"it": "Il sistema Sayblohn si trovava nel settore Quess dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sayblohn"
+],
+"file": "cards"
+},
+{
+"id": "l06647",
+"it": "Il sistema Tendo era un sistema stellare del settore Quess dell'Orlo Intermedio, situato nel quadrante N-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tendo"
+],
+"file": "cards"
+},
+{
+"id": "l06648",
+"it": "Il sistema Trevi era un sistema stellare del settore Quess, nell'Orlo Intermedio, situato nel quadrante N-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"trevi"
+],
+"file": "cards"
+},
+{
+"id": "l06649",
+"it": "Il sistema Alzar era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"alzar"
+],
+"file": "cards"
+},
+{
+"id": "l06650",
+"it": "Il sistema Elerion era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"elerion"
+],
+"file": "cards"
+},
+{
+"id": "l06651",
+"it": "Il sistema Falang Minor era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"falang-minor"
+],
+"file": "cards"
+},
+{
+"id": "l06652",
+"it": "Il sistema Felucia era un sistema stellare del settore Thanium, nella zona Trans-Hydian dell'Orlo Esterno, nel quadrante R-6 della Griglia Galattica Standard. Comprendeva la stella Felix e il pianeta Felucia con le sue otto lune; in orbita si trovava la stazione medica Felucia HCTFF2. Vi vivevano Feluciani e Feluciani della giungla, oltre a Gossam, Kyuzo e tee-muss; importava carburante, cibo e attrezzi agricoli ed esportava nysillin. Fu legato alla Confederazione dei Sistemi Indipendenti e poi all'Impero Galattico, che in epoca imperiale vi mantenne una grande guarnigione.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"felucia"
+],
+"file": "cards"
+},
+{
+"id": "l06653",
+"it": "Il sistema Fikari era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva Fikari, un mondo terrestre con atmosfera respirabile.\n\nDurante l'era imperiale sul pianeta operavano alcuni membri del sindacato criminale Hidden Hand. Darth Vader, venuto a conoscenza di un complotto per assassinarlo, giunse su Fikari, eliminò gran parte dei membri dell'organizzazione e interrogò uno di loro, Holaq, che poi uccise perché insoddisfatto delle sue risposte. In seguito Vader riferì all'Imperatore, che si mostrò deluso e ribadì l'importanza di distruggere il sindacato; senza che il Signore dei Sith se ne accorgesse, era stato spiato da Gwi, un altro affiliato della Hidden Hand.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fikari"
+],
+"file": "cards"
+},
+{
+"id": "l06654",
+"it": "Il sistema Five Points era un sistema stellare del settore Thanium, nell'Orlo Esterno, con un'unica stella attorno alla quale orbitavano cinque piccoli pianeti abitabili: Hirara, Rumitaka, Satotai, Uchinao e Watassay. Prendeva nome dalla stazione spaziale Five Points, posta al centro del sistema tra Rumitaka e Satotai, da cui era facile raggiungere tutti e cinque i mondi. Il sistema era disseminato di asteroidi e detriti, che costringevano le navi a spostarsi tra i pianeti con brevi e scomodi tragitti a velocità sub-luce.\n\nVerso il 4 BBY la stazione ospitava una presenza imperiale guidata dal comandante Lucka Solange, ma l'influenza reale era nelle mani di signori del gioco d'azzardo come Allehander Pso. Era una meta turistica piena di case da gioco, con un fiorente mercato nero, e attirava cacciatori di taglie in cerca di ingaggi. Nel sistema fu catturata Jyn Erso, sotto il falso nome di Liana Hallik, prima di essere internata nel campo di lavoro imperiale di Wobani.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"five-points"
+],
+"file": "cards"
+},
+{
+"id": "l06655",
+"it": "Uno dei cinque piccoli pianeti abitabili del sistema, collegati da brevi tratte subluce fra i detriti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"five-points"
+],
+"file": "cards"
+},
+{
+"id": "l06656",
+"it": "Uno dei cinque pianeti abitabili; la stazione Five Points sta nello spazio fra Rumitaka e Satotai.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"five-points"
+],
+"file": "cards"
+},
+{
+"id": "l06657",
+"it": "Uno dei cinque pianeti abitabili; la stazione Five Points sta nello spazio fra Satotai e Rumitaka.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"five-points"
+],
+"file": "cards"
+},
+{
+"id": "l06658",
+"it": "Uchinao era uno dei cinque piccoli pianeti abitati del sistema Five Points: la sua superficie era un liquido pallido diverso dall'acqua, con iceberg scuri venati di giallo su cui sorgevano enormi impianti metallici, e città dalle strade strette e piene di rifiuti. Una missione dei partigiani di Blue vi andò male e l'Impero catturò il rayeth Bardbee; la comandante imperiale Lucka Solange vi aveva affari, e il pianeta compariva sull'antica mappa stellare del tempio Jedi sulla luna di Harkrova I.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"five-points"
+],
+"file": "cards"
+},
+{
+"id": "l06659",
+"it": "Watassay era un piccolo pianeta abitabile del sistema Five Points, che l'Impero mise sotto blocco per impadronirsi delle sue risorse cercando di affamarne gli abitanti. Nell'1 BBY i partigiani di Blue vi portarono casse di viveri, distribuite in una piccola città improvvisata.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"five-points"
+],
+"file": "cards"
+},
+{
+"id": "l06660",
+"it": "Stazione al centro del sistema fra Rumitaka e Satotai; verso il 4 BBY vi era una presenza imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"five-points"
+],
+"file": "cards"
+},
+{
+"id": "l06661",
+"it": "Il sistema Galidraan era un sistema stellare del settore Thanium, nell'Orlo Esterno, affiliato all'Impero Galattico. Comprendeva i pianeti Galidraan, Galidraan III e Galidraan IV; su Galidraan III si trovava la Galidraan Station, mentre Galidraan ospitava creature chiamate batarikan.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galidraan"
+],
+"file": "cards"
+},
+{
+"id": "l06662",
+"it": "Galidraan era un pianeta freddo di montagne innevate e laghi gelati, dove vivevano i batarikan.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galidraan"
+],
+"file": "cards"
+},
+{
+"id": "l06663",
+"it": "Il sistema Khuteb era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva Khuteb, un arretrato avamposto coloniale antico-tionese dove le stazioni sanitarie erano una rarità. Nel 3 ABY l'ex governatrice imperiale Everi Chalis chiese al sergente maggiore ribelle Hazram Namir se, a giudicare dalla sua parlata, provenisse da un mondo arretrato come Khuteb.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"khuteb"
+],
+"file": "cards"
+},
+{
+"id": "l06664",
+"it": "Il sistema Mossak era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mossak"
+],
+"file": "cards"
+},
+{
+"id": "l06665",
+"it": "Il sistema Phoebus era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"phoebus"
+],
+"file": "cards"
+},
+{
+"id": "l06666",
+"it": "Il sistema Shaltin era un sistema stellare del settore Thanium, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shaltin"
+],
+"file": "cards"
+},
+{
+"id": "l06667",
+"it": "Il sistema Sikkem era un sistema stellare del settore Thanium, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sikkem"
+],
+"file": "cards"
+},
+{
+"id": "l06668",
+"it": "Il sistema Tahlboor era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tahlboor"
+],
+"file": "cards"
+},
+{
+"id": "l06669",
+"it": "Il sistema Tamsye Prime era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva il pianeta omonimo, sede di uno spazioporto. Durante le Guerre dei Cloni il pianeta produceva munizioni per la Repubblica Galattica, e nel 5 BBY Saw Gerrera vi abbandonò Jyn Erso nel corso di una missione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tamsye-prime"
+],
+"file": "cards"
+},
+{
+"id": "l06670",
+"it": "Nelle Guerre dei Cloni produceva munizioni per la Repubblica; nel 5 BBY Saw Gerrera vi abbandonò Jyn Erso.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tamsye-prime"
+],
+"file": "cards"
+},
+{
+"id": "l06671",
+"it": "Il sistema Thanium era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva il pianeta omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thanium"
+],
+"file": "cards"
+},
+{
+"id": "l06672",
+"it": "Il sistema Benetage era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva il pianeta Benetage, ormai disabitato, che era stato abbandonato quasi 30.000 anni prima della Guerra Civile Galattica. Si riteneva che la Corona della Verità fosse stata il simbolo dei magistrati del pianeta prima del suo abbandono; la corona finì poi nelle mani dell'Ordine Jedi e fu in seguito portata su Auratera dal Maestro Jedi Tobar Ka-Teen.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"benetage"
+],
+"file": "cards"
+},
+{
+"id": "l06673",
+"it": "Abbandonato quasi 30.000 anni prima della Guerra Civile; si credeva vi fosse stata usata la Corona della Verità.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"benetage"
+],
+"file": "cards"
+},
+{
+"id": "l06674",
+"it": "Il sistema Draukyze era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva il pianeta Draukyze, un mondo terrestre privo di lune che orbitava attorno a un'unica stella.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"draukyze"
+],
+"file": "cards"
+},
+{
+"id": "l06675",
+"it": "Il sistema Kadril era un sistema stellare del settore Thanium, nell'Orlo Esterno, patria della specie dei Kadrillian.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kadril"
+],
+"file": "cards"
+},
+{
+"id": "l06676",
+"it": "Il sistema Rhen Var era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva Rhen Var, un pianeta dal clima gelido situato vicino al sistema Galidraan. Durante le Guerre dei Cloni la Repubblica Galattica vi schierò cloni d'assalto equipaggiati per gli ambienti freddi.\n\nStoria\nAi tempi dell'Impero Galattico sul pianeta sorgeva un avamposto imperiale. Dopo gli attacchi della corvetta rubata Carrion Spike alle installazioni imperiali del sistema Galidraan, il Moff Wilhuff Tarkin considerò l'avamposto un possibile bersaglio, ma lo giudicò troppo poco importante e ritenne più probabile un attacco a Nam Chorios. Anche il disertore Sardis Ramsin ricordò Rhen Var in un rapporto imperiale, lamentandosi del caldo di Tatooine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rhen-var"
+],
+"file": "cards"
+},
+{
+"id": "l06677",
+"it": "Il sistema Sooma era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sooma"
+],
+"file": "cards"
+},
+{
+"id": "l06678",
+"it": "Il sistema Tharkos era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tharkos"
+],
+"file": "cards"
+},
+{
+"id": "l06679",
+"it": "Il sistema Barundi era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva Barundi, il mondo natale della specie omonima.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"barundi"
+],
+"file": "cards"
+},
+{
+"id": "l06680",
+"it": "Il sistema Promencius era un sistema stellare del settore Thanium, nell'Orlo Esterno, che conteneva Promencius Four, un'arretrata colonia degli Old Tionese.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"promencius"
+],
+"file": "cards"
+},
+{
+"id": "l06681",
+"it": "Colonia arretrata dell'antica Tion, dove era raro vedere una stazione sanitaria.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"promencius"
+],
+"file": "cards"
+},
+{
+"id": "l06682",
+"it": "Il sistema Vornax era un sistema stellare del settore Thanium, nell'Orlo Esterno e nei New Territories, situato nel quadrante S-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vornax"
+],
+"file": "cards"
+},
+{
+"id": "l06683",
+"it": "Il sistema Boranda, nel settore Manda dell'Orlo Intermedio, conteneva il corpo terrestre Boranda, ambita meta di vacanza: quando Merei Spanjaf lo improvvisò come premio di una lotteria, una donna comprò subito cinque biglietti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"boranda"
+],
+"file": "cards"
+},
+{
+"id": "l06684",
+"it": "Ambita meta di vacanze, tanto che quando Merei Spanjaf lo inventò come premio di una lotteria una donna comprò cinque biglietti.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"boranda"
+],
+"file": "cards"
+},
+{
+"id": "l06685",
+"it": "Il sistema Cornesia era un sistema stellare del settore Manda dell'Orlo Intermedio, situato nel quadrante R-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cornesia"
+],
+"file": "cards"
+},
+{
+"id": "l06686",
+"it": "Il sistema Dennaskar era un sistema stellare del settore Manda, nell'Orlo Intermedio, situato nel quadrante R-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dennaskar"
+],
+"file": "cards"
+},
+{
+"id": "l06687",
+"it": "Il sistema Devros era un sistema stellare del settore Manda dell'Orlo Intermedio, nel quadrante R-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"devros"
+],
+"file": "cards"
+},
+{
+"id": "l06688",
+"it": "Il sistema Gansett era un sistema stellare del settore Manda dell'Orlo Intermedio, situato nel quadrante R-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gansett"
+],
+"file": "cards"
+},
+{
+"id": "l06689",
+"it": "Il sistema Holess era un sistema stellare del settore Manda dell'Orlo Intermedio, nel quadrante R-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"holess"
+],
+"file": "cards"
+},
+{
+"id": "l06690",
+"it": "Il sistema Krystar era un sistema stellare del settore Manda, nell'Orlo Intermedio e nella Slice, situato nel quadrante R-14 della Griglia Galattica Standard. Conteneva il pianeta Krystar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"krystar"
+],
+"file": "cards"
+},
+{
+"id": "l06691",
+"it": "Krystar era un pianeta terrestre dell'omonimo sistema, nel settore Manda dell'Orlo Intermedio, abitato da una popolazione di Ovissiani. Durante le Guerre dei Cloni faceva parte della Repubblica Galattica, rappresentato da Vishar Koss e governato dal reggente Queb, che teneva segretamente prigionieri dei cloni della Repubblica sul pianeta per venderli a un cacciatore trandoshano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"krystar"
+],
+"file": "cards"
+},
+{
+"id": "l06692",
+"it": "Il sistema Mis-Tenek era un sistema stellare del settore Manda dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mis-tenek"
+],
+"file": "cards"
+},
+{
+"id": "l06693",
+"it": "Il sistema Ovissi, nel settore Manda dell'Orlo Intermedio (quadrante R-14 della Griglia Galattica Standard), era il luogo d'origine della specie degli Ovissiani.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ovissi"
+],
+"file": "cards"
+},
+{
+"id": "l06694",
+"it": "Il sistema Tao-Grant era un sistema stellare dell'Orlo Intermedio, situato nel settore Manda e nel quadrante R-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tao-grant"
+],
+"file": "cards"
+},
+{
+"id": "l06695",
+"it": "Il sistema Velossia si trovava nel settore Manda dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"velossia"
+],
+"file": "cards"
+},
+{
+"id": "l06696",
+"it": "Il sistema Vintrus era un sistema stellare del settore Manda dell'Orlo Intermedio, situato nel quadrante R-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vintrus"
+],
+"file": "cards"
+},
+{
+"id": "l06697",
+"it": "Il sistema Zygia era un sistema stellare del settore Manda, nell'Orlo Intermedio, situato nel quadrante R-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zygia"
+],
+"file": "cards"
+},
+{
+"id": "l06698",
+"it": "Il sistema Enthi era un sistema stellare dell'Orlo Intermedio, da cui proveniva l'Enthian mob, un'organizzazione criminale guidata da Boss Voss. Entro il 4 ABY Voss fu assassinato dall'umano Rik Duel su ordine di Jabba Desilijic Tiure.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"enthi"
+],
+"file": "cards"
+},
+{
+"id": "l06699",
+"it": "Il sistema Balfron, nel settore Dolomar dei Mondi del Nucleo, al quadrante K-9, conteneva Balfron, raggiungibile con i trasporti in partenza dal Coruscant Eastern Spaceport.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balfron"
+],
+"file": "cards"
+},
+{
+"id": "l06700",
+"it": "Dallo spazioporto orientale di Coruscant partivano trasporti per Balfron.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"balfron"
+],
+"file": "cards"
+},
+{
+"id": "l06701",
+"it": "Il sistema Caprioril era un sistema stellare del settore Dolomar, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"caprioril"
+],
+"file": "cards"
+},
+{
+"id": "l06702",
+"it": "Il sistema Dolomar era un sistema stellare del settore Dolomar, nei Mondi del Nucleo, nel quadrante K-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dolomar"
+],
+"file": "cards"
+},
+{
+"id": "l06703",
+"it": "Il sistema Kamparas era un sistema stellare del settore Dolomar, nei Mondi del Nucleo, al quadrante K-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kamparas"
+],
+"file": "cards"
+},
+{
+"id": "l06704",
+"it": "Il sistema Pantolomin si trovava nel settore Dolomar, tra i Mondi del Nucleo e l'Interior, nel quadrante K-9 della Griglia Galattica Standard, ed era collegato dal Corridoio Namadii al vicino Borleias e a Coruscant. Da qui avevano origine gli incrociatori Pantolomin, navi di lusso usate dal sindacato criminale Sole Nero. Nel 9 ABY il sistema faceva parte dei territori della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pantolomin"
+],
+"file": "cards"
+},
+{
+"id": "l06705",
+"it": "Il sistema Phorliss era un sistema stellare del settore Dolomar, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"phorliss"
+],
+"file": "cards"
+},
+{
+"id": "l06706",
+"it": "Il sistema Wor Tandell era un sistema stellare del settore Dolomar, nei Mondi del Nucleo, situato nel quadrante K-9 della Griglia Galattica Standard. Conteneva l'oggetto astronomico Wor Tandell, che commerciava con l'Impero Galattico. Durante il conflitto di Gorse Kanan Jarrus propose a Hera Syndulla di portarla lì, descrivendolo come un bel posto; il capitano imperiale Rae Sloane immaginò in seguito che il personale cyborg del conte Denetrius Vidian sul deposito di Calcoraan si occupasse, tra l'altro, degli scambi con Wor Tandell.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wor-tandell"
+],
+"file": "cards"
+},
+{
+"id": "l06707",
+"it": "Mondo che commerciava con l'Impero Galattico. Durante il conflitto di Gorse Kanan Jarrus propose a Hera Syndulla di portarla lì, dicendo che era un bel posto. Nell'Alta Repubblica era in lite territoriale con Voon.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wor-tandell"
+],
+"file": "cards"
+},
+{
+"id": "l06708",
+"it": "Il sistema Pakrik era un sistema stellare del settore Kanchen, nei Mondi del Nucleo, situato nel quadrante K-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pakrik"
+],
+"file": "cards"
+},
+{
+"id": "l06709",
+"it": "Il sistema Dasoor, nel settore Agarix dell'Orlo Intermedio, conteneva il pianeta Dasoor, noto come un mondo infestato da ladri e bande di schiavisti. Alcuni mesi dopo la battaglia di Endor il contrabbandiere Han Solo e il suo copilota wookiee Chewbacca vi erano diretti, prima di cambiare rotta verso Kashyyyk, il pianeta natale di Chewbacca.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dasoor"
+],
+"file": "cards"
+},
+{
+"id": "l06710",
+"it": "Mondo infestato da ladri e bande di schiavisti; dopo Endor Han Solo e Chewbacca erano diretti lì.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dasoor"
+],
+"file": "cards"
+},
+{
+"id": "l06711",
+"it": "Il sistema Feris era un sistema stellare del settore Agarix dell'Orlo Intermedio, situato nel quadrante K-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"feris"
+],
+"file": "cards"
+},
+{
+"id": "l06712",
+"it": "Il sistema Ishbix era un sistema stellare del settore Agarix, fra l'Orlo Intermedio e le Western Reaches, nel quadrante K-17 della Griglia Galattica Standard. Durante l'epoca dell'Alta Repubblica diversi membri del clan Janikki vi erano ricercati per i loro crimini. Nel 230 BBY Thaya Ferr, assistente dell'Occhio dei Nihil Marchion Ro, affidò ai Janikki, ormai entrati nei Nihil, il coordinamento delle operazioni nel sistema, sperando che la loro condizione di ricercati li rendesse nervosi e inclini all'errore; Ro approvò la scelta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ishbix"
+],
+"file": "cards"
+},
+{
+"id": "l06713",
+"it": "Il sistema Ixzinia era un sistema stellare del settore Agarix, nell'Orlo Intermedio, situato nel quadrante K-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ixzinia"
+],
+"file": "cards"
+},
+{
+"id": "l06714",
+"it": "Il sistema Pellastrallas era un sistema stellare del settore Agarix dell'Orlo Intermedio, nel quadrante K-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pellastrallas"
+],
+"file": "cards"
+},
+{
+"id": "l06715",
+"it": "Il sistema Pyjridj era un sistema stellare del settore Agarix dell'Orlo Intermedio, situato nel quadrante K-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pyjridj"
+],
+"file": "cards"
+},
+{
+"id": "l06716",
+"it": "Il sistema Upell era un sistema stellare del settore Agarix dell'Orlo Intermedio, nel quadrante K-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"upell"
+],
+"file": "cards"
+},
+{
+"id": "l06717",
+"it": "Il sistema Uthor era un sistema stellare del settore Agarix dell'Orlo Intermedio, situato nel quadrante K-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"uthor"
+],
+"file": "cards"
+},
+{
+"id": "l06718",
+"it": "Il sistema Frisal era un sistema stellare dell'Atrisian Commonwealth, nei Mondi del Nucleo e nell'Interior, situato nel quadrante J-12 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"frisal"
+],
+"file": "cards"
+},
+{
+"id": "l06719",
+"it": "Il sistema Kiliea era un sistema stellare dell'Atrisian Commonwealth, un settore dei Mondi del Nucleo e dell'Interior, situato nel quadrante J-12 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kiliea"
+],
+"file": "cards"
+},
+{
+"id": "l06720",
+"it": "Il sistema Asternin era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva il pianeta Asternin, un mondo terrestre di montagne rocciose frastagliate e scogliere, abitato da umani.\n\nAll'epoca dell'Alta Repubblica il pianeta si trovava nei pressi della Zona di Occlusione dei Nihil. Nove mesi dopo la distruzione dello Starlight Beacon, i Nihil attaccarono l'insediamento di Solunus e le forze della Repubblica Galattica accorsero in aiuto dei coloni insieme al Gran Maestro Jedi Pra-Tre Veter e ai Cavalieri Jedi Bell Zettifar e Burryaga Agaburry. Gli esploratori Nihil riconobbero il Gran Maestro e avvisarono Melis Shryke, a bordo della Stormship Cacophony; i Nihil giunsero rapidamente con il loro dispositivo per neutralizzare le spade laser, lasciando i Jedi disarmati. Mentre Zettifar e Agaburry mettevano in salvo gli abitanti, Veter tenne a bada i Nihil con i suoi poteri della Forza, finché non venne catturato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"asternin"
+],
+"file": "cards"
+},
+{
+"id": "l06721",
+"it": "Il sistema Baffop era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva il pianeta Baffop.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"baffop"
+],
+"file": "cards"
+},
+{
+"id": "l06722",
+"it": "Il sistema Bartokan era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva il pianeta Bartokan V, mondo natale della specie senziente Bonbrak.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bartokan"
+],
+"file": "cards"
+},
+{
+"id": "l06723",
+"it": "Bartokan V era un pianeta terrestre in quinta posizione orbitale nel sistema Bartokan, nel settore Tamarin dell'Orlo Esterno, mondo natale della specie senziente dei Bonbrak. Il clan Svor che viveva sul pianeta li venerava come dèi, chiamandoli «barat-karabak», e chiese alla Repubblica di dichiararli specie protetta. Nel 230 BBY la cantante shani Crufeela ne parlò al Padawan Ram Jomaram; due anni dopo il pianeta entrò nella Zona di Occlusione dei Nihil, dissolta lo stesso anno con la caduta dello Stormwall.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bartokan"
+],
+"file": "cards"
+},
+{
+"id": "l06724",
+"it": "Il sistema Bengely era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva il pianeta Bengely, un mondo malfamato la cui malavita aveva fama di essere pericolosa.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bengely"
+],
+"file": "cards"
+},
+{
+"id": "l06725",
+"it": "Il sistema DeGerrillion era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva il pianeta DeGerrillion.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"degerrillion"
+],
+"file": "cards"
+},
+{
+"id": "l06726",
+"it": "Il sistema Kirdo era un sistema stellare del settore Tamarin, nell'Orlo Esterno, attraversato dalla rotta iperspaziale Sanrafsix–Cotellier e contenente Kirdo III, mondo d'origine dei Kitonak, tra le cui piante native c'era il chindinkalu. Di ritorno da Rodia, Luke Skywalker tracciò una nuova rotta tra Kirdo e Orto Plutonia, mentre il musicista kitonak Droopy McCool suonò nel 4 ABY, nel palazzo di Jabba, un flauto ricavato da un chindinkalu cavo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kirdo"
+],
+"file": "cards"
+},
+{
+"id": "l06727",
+"it": "Mondo natale dei Kitonak; Luke Skywalker vi tracciò una nuova rotta iperspaziale tornando da Rodia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kirdo"
+],
+"file": "cards"
+},
+{
+"id": "l06728",
+"it": "Il sistema Langsha-Raang era un sistema stellare del settore Tamarin, nell'Orlo Esterno e nella Zona di Occlusione, nel quadrante N-18 della Griglia Galattica Standard, lungo l'iperrotta Sanrafsix–Cotellier. Comprendeva il pianeta Langsha-Raang.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"langsha-raang"
+],
+"file": "cards"
+},
+{
+"id": "l06729",
+"it": "Il sistema Luj era un sistema stellare situato nel settore Tamarin, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luj"
+],
+"file": "cards"
+},
+{
+"id": "l06730",
+"it": "Il sistema Ringlite era un sistema stellare del settore Tamarin, nell'Orlo Esterno e nei Western Reaches, collegato da una rotta iperspaziale ai sistemi Sevarcos e Valo. Nel 232 BBY, durante il Great Hyperspace Disaster, il sistema fu colpito da una Emergence, cioè il ritorno nello spazio reale dei detriti del cargo distrutto Legacy Run, che causò la morte di diverse migliaia di persone, anche se le squadre di sicurezza locali evitarono vittime ulteriori. La tragedia spinse la Cancelliera Suprema Lina Soh ad ampliare il divieto sulla maggior parte dei viaggi nell'iperspazio, e il senatore Izzet Noor rinunciò a opporvisi.\n\nStoria\nNel 228 BBY l'espansione del Muro Tempesta dei Nihil incluse Ringlite nella Zona di Occlusione, che però si dissolse lo stesso anno con la caduta della barriera e la resa dei Nihil alla Repubblica Galattica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ringlite"
+],
+"file": "cards"
+},
+{
+"id": "l06731",
+"it": "Il sistema Rior era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva il pianeta Rior, situato su una rotta iperspaziale che lo collegava ai sistemi Kabal e Sevarcos. Rior era il mondo natale di Loje Nella, un Riorian che faceva parte della corte del signore del crimine hutt Jabba Desilijic Tiure.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rior"
+],
+"file": "cards"
+},
+{
+"id": "l06732",
+"it": "Rior era un pianeta del sistema omonimo, nel settore Tamarin dell'Orlo Esterno, nel quadrante N-18 della Griglia Galattica Standard, su una rotta che lo collegava ai sistemi Kabal e Sevarcos; era il mondo natale di Loje Nella, rioriana della corte di Jabba.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rior"
+],
+"file": "cards"
+},
+{
+"id": "l06733",
+"it": "Il sistema Sag Kemper era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva Sag Kemper, un corpo celeste di tipo terrestre. Il sistema si trovava lungo la rotta iperspaziale Iperrotta Sanrafsix–Cotellier, e una rotta collegava Sag Kemper ai sistemi Kabal e Zallo.\n\nStoria\nDurante l'era dell'Alta Repubblica Sag Kemper ospitava un tempio dell'Ordine Jedi, il cui primo marshal fu, entro il 431 BBY, l'Ubdurian Sherche La Plenn, Jedi e artista. La Plenn realizzò un grande arazzo raffigurante uno scontro tra Jedi e Sith, che l'Ordine credeva perduto; nel 231 BBY la Repubblica Galattica lo donò ai Jedi come ringraziamento per il loro aiuto durante il Grande Disastro Iperspaziale, e l'opera fu appesa sopra l'ingresso del Tempio Jedi di Coruscant.\n\nNel 228 BBY i predoni Nihil ampliarono la barriera iperspaziale del Muro Tempesta dopo un fallito assalto della Repubblica e dei Jedi, e Sag Kemper finì all'interno della Zona di Occlusione. Più tardi in quello stesso anno la caduta del Muro Tempesta portò alla resa dei Nihil e allo scioglimento della zona: i mondi che ne avevano fatto parte poterono rientrare nella Repubblica, anche se alcuni scelsero l'indipendenza e altri rimasero sotto il controllo di signori della guerra Nihil.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sag-kemper"
+],
+"file": "cards"
+},
+{
+"id": "l06734",
+"it": "Il sistema Sevarcos era un sistema stellare del settore Tamarin, nell'Orlo Esterno, lungo la rotta iperspaziale Sanrafsix–Cotellier, che conteneva il pianeta Sevarcos. Nel 4 ABY, nei mesi successivi alla battaglia di Endor, il pianeta fu teatro di uno scontro in cui la Nuova Repubblica liberò almeno una miniera di spezia gestita dall'Impero Galattico con il lavoro di schiavi, situata in una zona arida e polverosa circondata da canyon, dove almeno uno dei sorveglianti era uno Zygerriano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sevarcos"
+],
+"file": "cards"
+},
+{
+"id": "l06735",
+"it": "Teatro di una battaglia nel 4 ABY, mesi dopo Endor, vinta dalla Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sevarcos"
+],
+"file": "cards"
+},
+{
+"id": "l06736",
+"it": "Il sistema Tertiary Fujar era un sistema stellare del settore Tamarin, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tertiary-fujar"
+],
+"file": "cards"
+},
+{
+"id": "l06737",
+"it": "Il sistema Turrak era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva il pianeta Turrak, illuminato da due soli, con un'atmosfera di Tipo I e oceani, una flora che comprendeva frutti e una fauna che includeva uccelli. Turrak era il pianeta natale della specie Scalvi e ospitava anche i Crulkon; durante l'Alta Repubblica fu visitato dal Gran Maestro Jedi Yoda, giunto in risposta a una richiesta d'aiuto degli Scalvi.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"turrak"
+],
+"file": "cards"
+},
+{
+"id": "l06738",
+"it": "Turrak era un pianeta illuminato da due soli, con oceani, isole, giungle e montagne, patria degli Scalvi e abitato anche dai Crulkon. Durante l'Alta Repubblica vi giunse il Gran Maestro Yoda in risposta a una richiesta d'aiuto degli Scalvi.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"turrak"
+],
+"file": "cards"
+},
+{
+"id": "l06739",
+"it": "Il sistema Zallo si trovava nel settore Tamarin, nell'Orlo Esterno, e conteneva l'oggetto astronomico omonimo, collegato da una rotta iperspaziale ai sistemi Langsha-Raang e Sag Kemper lungo l'Iperrotta Sanrafsix–Cotellier.\n\nStoria\nNel 231 BBY, dopo che la squadra di sicurezza di Ghal Tarpfen sulla stazione Starlight Beacon ebbe intercettato informazioni su un raduno dei pirati Nihil nel sistema Soola, la marshal Jedi Avar Kriss chiese al membro del Consiglio Jedi Stellan Gios di guidare una squadra a Zallo, ma la richiesta fu respinta. Nel 228 BBY l'espansione del Muro Tempesta fece ricadere Zallo all'interno della Zona di Occlusione dei Nihil; lo stesso anno, con il crollo della barriera e la resa dei pirati, la zona fu dissolta e i suoi mondi poterono rientrare nella Repubblica Galattica, restare indipendenti o, in alcuni casi, rimanere sotto il controllo dei signori della guerra Nihil.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zallo"
+],
+"file": "cards"
+},
+{
+"id": "l06740",
+"it": "Il sistema Alis Point era un sistema stellare del settore Tamarin, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"alis-point"
+],
+"file": "cards"
+},
+{
+"id": "l06741",
+"it": "Il sistema Camen era un sistema stellare del settore Tamarin, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"camen"
+],
+"file": "cards"
+},
+{
+"id": "l06742",
+"it": "Il sistema Denbo era un sistema stellare del settore Tamarin, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"denbo"
+],
+"file": "cards"
+},
+{
+"id": "l06743",
+"it": "Il sistema Dravian Starport era un sistema stellare del settore Tamarin, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dravian-starport"
+],
+"file": "cards"
+},
+{
+"id": "l06744",
+"it": "Il sistema Garis era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che conteneva il pianeta Garis.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"garis"
+],
+"file": "cards"
+},
+{
+"id": "l06745",
+"it": "Il sistema Paucris, noto anche come sistema Paucris Major, era un sistema stellare del settore Tamarin, nell'Orlo Esterno, che comprendeva una stella e il pianeta Paucris Major, sede di una base ribelle. Nel 3 BBY la principessa Leia Organa vi scoprì una flotta di navi da battaglia e da trasporto in fase di ammodernamento in orbita, e in seguito tornò ad avvertire la base di evacuare perché l'Impero Galattico intendeva «portare la pace» sul pianeta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"paucris-major"
+],
+"file": "cards"
+},
+{
+"id": "l06746",
+"it": "Il sistema Saruwen Station era un sistema stellare del settore Tamarin, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"saruwen-station"
+],
+"file": "cards"
+},
+{
+"id": "l06747",
+"it": "Il sistema Z'trop era un sistema stellare del settore Tamarin, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"z-trop"
+],
+"file": "cards"
+},
+{
+"id": "l06748",
+"it": "La Rantine Space Station era una stazione spaziale del settore Tamarin, nell'Orlo Esterno, che non apparteneva ad alcun sistema stellare.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rantine-space-station"
+],
+"file": "cards"
+},
+{
+"id": "l06749",
+"it": "Il sistema Utrica era un sistema stellare del settore Tamarin, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"utrica"
+],
+"file": "cards"
+},
+{
+"id": "l06750",
+"it": "Il sistema Yrrna era un sistema stellare del settore Tamarin, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yrrna"
+],
+"file": "cards"
+},
+{
+"id": "l06751",
+"it": "Il sistema Avenelle era un sistema stellare dell'Orlo Intermedio, situato nel settore Lantillian e nel quadrante P-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"avenelle"
+],
+"file": "cards"
+},
+{
+"id": "l06752",
+"it": "Il sistema Bynarria si trovava nel settore Lantillian dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bynarria"
+],
+"file": "cards"
+},
+{
+"id": "l06753",
+"it": "Il sistema Dulathia, nel settore Lantillian dell'Orlo Intermedio, comprendeva Dulathia, un corpo celeste che diede i natali a Kaydel Ko Connix, un'umana tenente della Resistenza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dulathia"
+],
+"file": "cards"
+},
+{
+"id": "l06754",
+"it": "Il sistema Gizer, nel settore Lantillian dell'Orlo Intermedio, conteneva il corpo celeste Gizer. Gizer si trovava sulla Rotta Commerciale Perlemiana, che lo collegava a Taanab e Lantillies, ed era un capolinea del Vaathkree Trade Corridor, che lo univa al pianeta Montross.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gizer"
+],
+"file": "cards"
+},
+{
+"id": "l06755",
+"it": "Sulla Rotta Commerciale Perlemiana fra Taanab e Lantillies, capolinea del Vaathkree Trade Corridor verso Montross.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gizer"
+],
+"file": "cards"
+},
+{
+"id": "l06756",
+"it": "Il sistema Nazzri, nel settore Lantillian dell'Orlo Intermedio, nel quadrante P-9 della Griglia Galattica Standard, era collegato dalla Lesser Lantillian Route al sistema Togoria e al sistema Vena della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nazzri"
+],
+"file": "cards"
+},
+{
+"id": "l06757",
+"it": "Il sistema New Ralltiir era un sistema stellare del settore Lantillian dell'Orlo Intermedio, situato nel quadrante P-8 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"new-ralltiir"
+],
+"file": "cards"
+},
+{
+"id": "l06758",
+"it": "Il sistema Ondara era un sistema stellare del settore Lantillian dell'Orlo Intermedio, nel quadrante P-8 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ondara"
+],
+"file": "cards"
+},
+{
+"id": "l06759",
+"it": "Il sistema Phaseera era un sistema stellare del settore Lantillian dell'Orlo Intermedio, situato nel quadrante P-8 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"phaseera"
+],
+"file": "cards"
+},
+{
+"id": "l06760",
+"it": "Il sistema Tarivo era un sistema stellare del settore Lantillian dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tarivo"
+],
+"file": "cards"
+},
+{
+"id": "l06761",
+"it": "Il sistema Temesher era un sistema stellare situato nel settore Lantillian dell'Orlo Intermedio, nel quadrante P-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"temesher"
+],
+"file": "cards"
+},
+{
+"id": "l06762",
+"it": "Lo Zero Drift era un luogo del settore Lantillian, nell'Orlo Intermedio, pieno di cargo leggeri YT-2400 dismessi. Platt Okeefe, elencando i cargo più affidabili, citava lo YT-2400 e osservava che se ne poteva rubare uno allo Zero Drift, a patto di sfuggire ai droidi del vuoto che lo sorvegliavano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zero-drift"
+],
+"file": "cards"
+}
+]

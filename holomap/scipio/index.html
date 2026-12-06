@@ -6,8 +6,12 @@
 <title>Scipio · HOLOMAP, mappa della galassia di Star Wars</title>
 <meta name="description" content="Il sistema Scipio era un sistema stellare del settore Albarrio, nel quadrante K-5 della Griglia Galattica Standard. Comprendeva una stella e il pianeta…">
 <link rel="canonical" href="https://cambusadelfalcon.it/holomap/scipio/">
+<link rel="alternate" hreflang="it" href="https://cambusadelfalcon.it/holomap/scipio/">
+<link rel="alternate" hreflang="en" href="https://cambusadelfalcon.it/en/holomap/scipio/">
+<link rel="alternate" hreflang="x-default" href="https://cambusadelfalcon.it/en/holomap/scipio/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
+<meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Scipio · HOLOMAP">
 <meta property="og:description" content="Il sistema Scipio era un sistema stellare del settore Albarrio, nel quadrante K-5 della Griglia Galattica Standard. Comprendeva una stella e il pianeta…">
 <meta property="og:url" content="https://cambusadelfalcon.it/holomap/scipio/">
@@ -19,16 +23,16 @@
 </head>
 <body>
 <div class="carica">Accensione del proiettore…</div>
-<article class="porta"><h1>Scipio</h1><p>Scipio si trova nell&#x27;Orlo Esterno, nel settore Albarrio, nel quadrante K-5 della Griglia Galattica Standard.</p><p>Il sistema Scipio era un sistema stellare del settore Albarrio, nel quadrante K-5 della Griglia Galattica Standard. Comprendeva una stella e il pianeta ghiacciato Scipio, sede del Clan Bancario InterGalattico.</p><p><a href="../#scipio">Apri Scipio nella mappa di HOLOMAP</a></p></article>
+<article class="porta"><h1>Scipio</h1><p>Scipio si trova nell&#x27;Orlo Esterno, nel settore Albarrio, nel quadrante K-5 della Griglia Galattica Standard.</p><p>Il sistema Scipio era un sistema stellare del settore Albarrio, nel quadrante K-5 della Griglia Galattica Standard. Comprendeva una stella e il pianeta ghiacciato Scipio, sede del Clan Bancario Intergalattico.</p><p><a href="../#scipio">Apri Scipio nella mappa di HOLOMAP</a></p></article>
 <script>
 /* carica la mappa normale di HOLOMAP gia' su questo sistema (la scheda si apre come con un clic) */
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
-     .replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
+     .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
+     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="../">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();

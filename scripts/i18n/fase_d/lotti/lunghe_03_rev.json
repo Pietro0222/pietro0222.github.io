@@ -1,0 +1,212 @@
+[
+ {
+  "id": "l01272",
+  "en_proposta": "The Pansha system was located in the Core Worlds and the Interior, in grid square K-12 of the Standard Galactic Grid. It was situated on the Nexus Route, which connected it to the Abregado and Botor systems.\n\nThe Panshan blossom came from the Pansha system, which was the home of the Panshan blossom tree, also called the Panshan tree.",
+  "motivo": "Wookieepedia (Pansha system) capitalizes Panshan blossom / Panshan blossom tree / Panshan tree.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01295",
+  "en_proposta": "The Belgaroth system, in the Core Worlds, contained the Belgaroth asteroid field, known for its ore deposits, mined with DLC-13 mining droids. During the Imperial era the B1 battle droid R0-GR visited it and in his autobiography, From Trenches to Wrenches: The Roger Story, described it as a horrible Hutt hideaway.",
+  "motivo": "Shared rule: \"era\" lowercase (\"the Imperial era\"). Also source wording (Belgaroth asteroid field): \"horrible hutt hideaway\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01296",
+  "en_proposta": "Mineral-rich asteroid field, exploited with DLC-13 mining droids; the battle droid R0-GR called it a horrible Hutt hideaway.",
+  "motivo": "Source wording (Belgaroth asteroid field): \"horrible hutt hideaway\"; consistent with l01295.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01342",
+  "en_proposta": "The Balaria system was a star system in the Core Worlds and the Interior, located in grid square M-12 of the Standard Galactic Grid. It was the place of origin of a type of pie, Balarian pie.",
+  "motivo": "Source (Balaria system): \"the origin point of a type of pie, Balarian pie\"; the Italian «dolce … torta» says the same.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01374",
+  "en_proposta": "The Unox system was a star system in the Astal sector, in an area where the Outer Rim overlapped the Trailing Sectors, and contained the terrestrial astronomical object Unox. Its rocky surface was dotted with geysers that released steam into a Type I atmosphere, breathable for Humans, and from the ground the sky appeared yellow; an abandoned spice mine was located there.\n\nHistory\nIn 3 ABY the archaeologist Chelli Aphra and her ward Vulaada Klam stopped there before the heist at the Slinani Migration Shrine Red Mist, leaving the qaberworm Gurtyl there. On their return with the Farkiller, the ancient weapon of Oo'ob, they were tracked down by the Rebel Alliance's Strike Team Misericorde: Captain Magna Tolvan stunned Aphra and took her, along with Klam, to the space station Trading Post Sh'ung-tesk.",
+  "motivo": "\"were caught up with by\" is clumsy; source (Unox): \"tracked to Unox by\", \"her young ward\", \"the space station Trading Post Sh'ung-tesk\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01376",
+  "en_proposta": "The Zyzar system was a star system in the Astal sector, in the Outer Rim, which included the mountainous planet Zyzar. The planet, rocky and covered in deserts, had a breathable atmosphere and was sometimes struck by sand rains; brambles grew there. During the Imperial era it hosted the headquarters of the Varluk Organization, and in 4 BBY Lando Calrissian's puffer pig discovered a mineral vein there that the organization could mine for years.",
+  "motivo": "Shared rule: \"Imperial era\" lowercase. \"could have exploited\" wrongly implies it did not happen (Italian «avrebbe potuto sfruttare» = future-in-the-past; source: \"that the Organization could mine for years\"). \"Bramble was found\" in source.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01397",
+  "en_proposta": "The Cardekkia system was located in the Corellian sector of the Core Worlds, in grid square M-11 of the Standard Galactic Grid, and was the place of origin of Cardekkia cheese.",
+  "motivo": "Wookieepedia: \"Cardekkia cheese\" (capitalized).",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01412",
+  "en_proposta": "The Sileria system was a star system in the Corellian sector, in the Core Worlds, located in grid square M-11 of the Standard Galactic Grid. It included the Sileria asteroid field and gave its name to the starfighter maneuver known as the “Silerian stall”.",
+  "motivo": "Italian and Wookieepedia (Sileria system): \"Silerian stall\", lowercase \"stall\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01425",
+  "en_proposta": "Site of a district of the Unbroken Clan crime syndicate, bombed by the rival Mourner's Wail Syndicate.",
+  "motivo": "\"Unbroken Clan criminal clan\" is a tautology; l01424 already uses \"Unbroken Clan crime syndicate\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01460",
+  "en_proposta": "The Lenahra system was a star system in the Velcar sector, in the Outer Rim, which contained the terrestrial planet Lenahra, located on the most distant reaches of the Outer Rim, in the Unknown Regions. The planet was charged with life energy and had a degree of sentience, and its entire biosphere was bound together by a substance called the Power.\n\nKnown to the Jedi Order even before the High Republic and depicted on a map carved in the library of the Jedi Temple on Coruscant, it was visited by the Wayseeker Orla Jareni, who discovered there the ruins of an ancient civilization that had destroyed itself by abusing the Power. Later a group of colonists who had crash-landed on the planet in turn discovered the Power, provoking the planet's reaction: most of them left again, but some stayed, and the abuse of the stolen energy meant that, of the original thirty-eight, only twelve children and teenagers survived. In 41 BBY the Padawan Obi-Wan Kenobi reached Lenahra and met the Lenahrans, shortly before the Mikkian Loegrib returned to seize the Power.",
+  "motivo": "Align with the source (Lenahra): \"most distant reaches\", \"a degree of sentience\", colonists \"crash-landed\", \"children and teenagers\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01464",
+  "en_proposta": "The Routh system was a star system in the Velcar sector, in the Outer Rim, which contained the planet Routh. Achinios weed grew there, a plant from which a poison was extracted that Ambassador Slokin reportedly procured to kill his superior, Gorson.",
+  "motivo": "Italian «avrebbe procurato» is the hearsay conditional (reportedly), not a future-in-the-past; source (Routh): \"Slokin supposedly acquired a poison\". Consistent with l01465 \"was said to have used it\".",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01465",
+  "en_proposta": "Routh was a planet where Achinios weed grew, from which a poison was extracted; Ambassador Slokin was said to have used it to kill his superior Gorson.",
+  "motivo": "Wookieepedia: \"Achinios weed\" (capitalized); consistent with l01464.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01487",
+  "en_proposta": "OR-Kappa-2722 was a star system in the Lahara sector, in the Outer Rim, so desolate that the explorers who discovered it gave it no name other than its alphanumeric designation. In the New Republic era, some time after the Battle of Endor and the Resistance's split from the New Republic, it was used as a staging area by First Order fleet units, including several Resurgent-class Star Destroyers. While investigating the disappearance of several ships and the death of the Rapier Squadron pilot Muran, the New Republic ace Poe Dameron pursued the freighter responsible to OR-Kappa-2722 and clashed with First Order TIE/sf and TIE/fo fighters, shooting down four of them. This episode, together with the New Republic's inaction in the face of the death of one of its own, drove Dameron to leave the fleet and join the Resistance led by Leia Organa.",
+  "motivo": "Shared rule: \"era\" lowercase (\"the New Republic era\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01497",
+  "en_proposta": "The Nurasenti system was a star system in the Abrion sector, in the Outer Rim, crossed by the Triellus Trade Route, which contained the terrestrial celestial body Nurasenti. It had a spaceport with a nearby bar, where Karter tended bar: here the Twi'lek mercenary Lourna Dee fought in Mandalorian armor while Sneef collected the bets, and it was also there that her former partner Bala Waleen unwittingly hired her.",
+  "motivo": "Natural idiom; source (Nurasenti): \"Karter tended the bar\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01499",
+  "en_proposta": "The Pastil system was a star system in the Abrion sector, in the Outer Rim, which contained Pastil, a terrestrial-type celestial body. During the Clone Wars the Galactic Republic maintained a tracking station there, which in 22 BBY was inspected by Clone Commander Cody and Clone Captain Rex during a round of checks at various Republic stations, before the two continued on to Rishi Station in the Rishi system. Decades later, during the Galactic Civil War, the Rebel Alliance also maintained a listening station on Pastil.",
+  "motivo": "Ranks before names are capitalized; source (Pastil): \"Clone Commander Cody and Clone Captain Rex\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01506",
+  "en_proposta": "The Abrion Major system was a star system in the Abrion sector, in the Outer Rim, which contained the planet of the same name. Abrion Major was a terrestrial world covered in islands, lit by a single sun, and was one of the roughly two hundred agricultural worlds of the Abrion sector, considered the breadbasket of the galaxy; its main export was foodstuffs.\n\nHistory\nShortly after the outbreak of the Clone Wars, under the leadership of Senator Esu Rotsino, Abrion Major and the rest of the sector seceded from the Galactic Republic to join the Confederacy of Independent Systems, and Rotsino represented them in the Separatist Senate. The planet became a key point for Separatist offensives along the Corellian Run, and the Separatists counted on exploiting its role to provoke food crises in Republic sectors.\n\nAround 22 BBY, after discovering that a new mega-ion cannon was being produced in a weapons factory on an island of the planet, Jedi General Obi-Wan Kenobi and the 212th Attack Battalion led the Republic attack on the Abrion Bridge, the only access to the facility. The clones managed to steal the weapon's plans, but during the retreat they were trapped on the bridge by IG-series assassin droids and Hailfire droid tanks and suffered heavy losses.",
+  "motivo": "Wookieepedia (Abrion Major): \"Mega-ion cannon\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01507",
+  "en_proposta": "The Camson system was a star system in the Abrion sector, in the Outer Rim, which contained Camson, a rocky desert planet with a breathable atmosphere and at least one large city with a spaceport. In 4 BBY, after a clash with the Imperial commander Earll, the Spectres brought Senator Nadea Tural to safety on Camson.",
+  "motivo": "More natural; source (Camson): \"a rocky desert planet\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01508",
+  "en_proposta": "Camson was a rocky desert planet in the system of the same name, in the Abrion sector of the Outer Rim, with a breathable atmosphere and clouds, and at least one large city with a spaceport. In 4 BBY, after a clash with the Imperial commander Earll, the Spectres brought Senator Nadea Tural to safety there.",
+  "motivo": "As l01507; source: \"a rocky desert planet\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01509",
+  "en_proposta": "The Galpos system was a star system in the Abrion sector, in the Outer Rim, which contained the planet Galpos II, a den of Thalassian enslavers. The 291st Legion cleared the planet of the enslavers with the help of the new AT-DPs.",
+  "motivo": "Shared rule (ISTRUZIONI, English originals section): «schiavisti» → enslavers (the source article also says \"cleared out the enslavers\").",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01510",
+  "en_proposta": "Galpos II was a gray, desolate planet, a den of Thalassian enslavers, until the 291st Legion cleared it with the help of the new AT-DPs.",
+  "motivo": "Shared rule: «schiavisti» → enslavers.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01511",
+  "en_proposta": "The Gibad system was a star system in the Abrion sector, in the Outer Rim and the Slice, which contained the planet Gibad, one of the hundreds of agricultural worlds of the sector and an exporter of food products.\n\nAt the outbreak of the Clone Wars, Senator Esu Rotsino, who represented Gibad and the rest of the sector in the Galactic Senate, led the sector in defecting from the Galactic Republic to the Separatists. The Confederacy aimed to exploit Gibad's food resources to force starving systems to join; in the Separatist Senate the planet continued to be represented by Rotsino together with the other worlds of the sector.",
+  "motivo": "\"secession … to the Separatists\" is unidiomatic; source (Gibad): \"led the sector and its worlds in defection from the Republic to the Separatist Alliance\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01519",
+  "en_proposta": "The Cloak of the Sith was a region of the Abrion sector, between the Outer Rim and the Slice, at coordinates S-15, crossed by the Death Wind Corridor that connected Ryloth and Roon in the Spice Triangle; the name recalls the ancient order of the Sith.\n\nHistory\nBy 10 BBY the illicit trade of the Triangle was in the hands of the Pyke Syndicate, as Maz Kanata noted in the future Smuggler's Guide. Tryphon Leo, who stole the book, wrote their own plan to block the trade in it, with a map on which the Cloak marked the Death Wind Corridor, but they died searching for one of Kanata's treasures.",
+  "motivo": "Wookieepedia uses they/them for Tryphon Leo (Cloak of the Sith: \"they planned…\", \"they died\"); the Italian is gender-neutral.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01537",
+  "en_proposta": "The Dreighton Nebula was a nebula in the Dantus sector, located in the Outer Rim and the New Territories. In 231 BBY, during the High Republic era, the Republic Defense Coalition and the Nihil marauders clashed there as part of Operation: Counterstrike, the campaign with which the Galactic Republic and the Jedi Order intended to defeat the Nihil after the Valo Atrocity. Later, during a Republic Defense Coalition briefing on the space station Starlight Beacon, shortly before the Battle of Galov, Jedi Master Avar Kriss cited the clash with the Nihil on Magaveene as proof of the operation's continuing successes.",
+  "motivo": "Shared rule: \"High Republic era\" lowercase. Official Wookieepedia title is \"Operation: Counterstrike\" (with colon).",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01543",
+  "en_proposta": "The Imdaar system was a star system in the Dantus sector, in the Outer Rim, which contained the terrestrial world Imdaar. During the Imperial era the planet hosted a supply base of the Galactic Empire.\n\nIn 0 ABY, after the destruction of the Death Star, the Rebel Alliance bombed the base. Later that same year, during a meeting of the rebel leaders, Admiral Gial Ackbar cited the attack on Imdaar as an example of the Alliance's action, replying to Princess Leia Organa, who held that the rebels were not doing enough against the Empire.",
+  "motivo": "Shared rule: \"era\" lowercase.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01556",
+  "en_proposta": "The Lan Barell system was located in the Hook Nebula, in the Outer Rim and the Trailing Sectors, and contained the terrestrial celestial body Lan Barell, where during the High Republic era a hive of Qieg lived. In 382 BBY the Jedi Knight Gella Nattai, visiting the cemetery of the Rook, the capital of the planet E'ronoh, mentally compared the tall structures of the place to that Qieg hive on Lan Barell.",
+  "motivo": "Shared rule: \"era\" lowercase.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01577",
+  "en_proposta": "The Ferona Vivaros system was a star system in the Colonies and the Slice, located in grid square N-10 of the Standard Galactic Grid. The Ferona Vivaros stood there, a dedicated casino where by 21 ABY the gambler Lando Calrissian had made one of his biggest wins; that year, playing at Sennifer's Beam and Balance on Boxer Point Station, Calrissian judged his winnings good but not among his best, observing that Sennifer's, unlike the Ferona Vivaros, was not a dedicated casino.",
+  "motivo": "Source (Ferona Vivaros): \"a dedicated casino\", \"Boxer Point Station\" (official name); «casinò vero e proprio» = dedicated casino.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01593",
+  "en_proposta": "The Uquine system was a star system in the Colonies and the Slice, located in grid square N-10 of the Standard Galactic Grid. It contained Uquine, a quiet planet where the agricultural scientist Tepha Leonis gave birth to her second child, Zare Leonis; the family later left the planet and lived in several places, including the space station Hosk Station and the planet Lothal.\n\nUquine was also the homeworld of the rebel pilot Col Takbright, who watched with anger as the Galactic Empire expanded, devouring worlds for their minerals and killing those who opposed it; determined not to stand idle a day longer, he left the planet with a few credits, a duffel bag and an oath to avenge those who had suffered the Empire's wrongs.",
+  "motivo": "Official name is \"Hosk Station\" (source: \"the space station Hosk Station and the planet Lothal\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01599",
+  "en_proposta": "Kaifo was under the control of the Galactic Empire during the Imperial era. Although considered a quiet place, between 5 and 3 BBY it saw convictions rise by eighteen percent as a result of the Public Order Resentencing Directive; in 3 BBY Senator Mon Mothma used these figures to persuade a colleague to vote with her against a recent extension of the directive.",
+  "motivo": "Shared rule: \"era\" lowercase.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01606",
+  "en_proposta": "The Lew'el system was a star system in Wild Space that contained the planet Lew'el. It was a water world covered in oceans, whose name meant “deluge”, colonized long before by Humans who lived by the sea, from which they drew everything they needed; its inhabitants were called Lew'elans. The planet remained a world largely forgotten by those who aspired to power. On Lew'el Luke Skywalker learned to spearfish, a skill that would help him survive during his stay on Ahch-To.",
+  "motivo": "English plural as in Wookieepedia (Lew'el): \"Lew'elans\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01634",
+  "en_proposta": "The Primus Cabru system was a star system in the Allied Tion sector, in the Outer Rim and the Slice, which contained the terrestrial celestial body Primus Cabru, the site of a library. By 21 ABY the Sith assassin Ochi of Bestoon had broken into the library, killed a scholar and seized his droid D-O, a data storage and retrieval unit.",
+  "motivo": "\"By 21 ABY\" requires the past perfect (source: \"had raided the library\").",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01653",
+  "en_proposta": "The Boiyuh system was located at the intersection of the Colonies and the Interior region, at coordinates J-9 of the Standard Galactic Grid. It contained the planet Boiyuh, homeworld of the Human twins Lyttan and Tamu Dree, who, reduced to starvation, left the planet to enlist in the Galactic Empire's navy and joined the Imperial Naval Academy on Carida by 10 BBY.",
+  "motivo": "Source (Boiyuh) says literally \"joining the Imperial Naval Academy on the planet Carida\", which matches «Accademia Navale Imperiale di Carida». \"Carida Academy\" is also official (Wookieepedia title, aka Imperial Naval Academy), so this is a closeness-to-source improvement, not an error.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01705",
+  "en_proposta": "The Nux system, in the Endocray sector of the Mid Rim, was the place of origin of the sentient Nuxan species.",
+  "motivo": "Wookieepedia (Nux system): \"The sentient Nuxan species\"; \"Nuxani\" is the Italian form.",
+  "gravita": "errore"
+ },
+ {
+  "id": "l01710",
+  "en_proposta": "The Lupal system was a star system in Wild Space, centered on a dying star, which contained the terrestrial moon Lupal. Once home to an advanced and refined civilization, the moon had been made inhospitable by its star's solar flares and finally abandoned: the surface, deserted and arid, was covered in the ruins of the once-glorious cities that had been built all over it, among them Thrass.\n\nIts ancient glories attracted many explorers, but it was said that their expeditions ended in tragedy because of the star's red light. According to legend, the group led by Fionn Tucat, convinced that it was safe from the flares, saw that light darken their spirits until the Shistavanen Kordus Vrak went mad and attacked his companions; only Romina Foss, the Lasat Borzul and the droid RF-U5 managed to escape with their ship, abandoning Vrak.",
+  "motivo": "\"covered by … that had once covered it\" is repetitive; source (Lupal): \"covered in the debris of the once glorious cities that had been constructed all around the globe\".",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01717",
+  "en_proposta": "The Bavva system was a star system in the Javin sector, in the Outer Rim, also placed in the Anoat sector, which contained the planet Bavva, located along the Gerrenthum–Eriadu hyperlane.\n\nDuring the Iron Blockade imposed on the sector by the Galactic Empire, a merchant from Bavva suffered repeated thefts over the course of several months and offered a reward to anyone with the necessary experience who would act as their personal escort. A young smuggler linked to the Trade Spine League sent the merchant a member of their crew in exchange for the reward and, when the Rebels launched a surprise attack against the Imperial outpost on the planet, also sent some of their hardest-hitting crew members to help them.",
+  "motivo": "The Smuggler (Star Wars: Uprising player character) is gender-neutral in Wookieepedia (source Bavva: \"their crew\", \"their hard-hitting crew\"); the Italian possessives are neutral.",
+  "gravita": "miglioramento"
+ },
+ {
+  "id": "l01723",
+  "en_proposta": "The Mijos system was a star system in the Outer Rim that included the planet of the same name. Mijos was a world covered in swamps, populated by ferocious beasts.\n\nAt the time of the Iron Blockade, imposed by the Galactic Empire to prevent news of its defeat at the Battle of Endor against the Rebel Alliance from reaching the inhabitants of the Anoat sector, the Smuggler sent a member of their crew to Mijos to recover a cargo ship that had crashed on the planet and was in danger of being swallowed by the swamps.",
+  "motivo": "The Smuggler is gender-neutral in Wookieepedia (Mijos: \"one of their crew members\").",
+  "gravita": "miglioramento"
+ }
+]

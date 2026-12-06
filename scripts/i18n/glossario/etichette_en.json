@@ -1,0 +1,686 @@
+[
+ {
+  "it": "Regione",
+  "en": "Region",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Griglia galattica",
+  "en": "Grid square",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox; matches UI 'Quadrante' -> 'Grid square'"
+ },
+ {
+  "it": "Macroregione",
+  "en": "Macro-region",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox System template label 'Quadrants/regions' (values: The Slice, New Territories, Trailing Sectors)"
+ },
+ {
+  "it": "Settore",
+  "en": "Sector",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Rotte",
+  "en": "Routes",
+  "certezza": "media",
+  "nota": "scelto «Routes» per coerenza con l'interfaccia (coordinatore)"
+ },
+ {
+  "it": "Classe",
+  "en": "Class",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Corpi in orbita",
+  "en": "Orbiting bodies",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox (System/Star)"
+ },
+ {
+  "it": "Luoghi d’interesse",
+  "en": "Points of interest",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Affiliazione",
+  "en": "Affiliation",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Terreno",
+  "en": "Terrain",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox (current label 'Terrain')"
+ },
+ {
+  "it": "Mondo natale di",
+  "en": "Homeworld of",
+  "certezza": "media",
+  "nota": "values are characters born there (e.g. Needle, Yarael Poof); no Wookieepedia field"
+ },
+ {
+  "it": "Atmosfera",
+  "en": "Atmosphere",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Specie native",
+  "en": "Native species",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Sistema",
+  "en": "System",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Fauna",
+  "en": "Fauna",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Specie presenti",
+  "en": "Species",
+  "certezza": "media",
+  "nota": "species found on the world (sometimes incl. natives); Wookieepedia has only Native/Other species"
+ },
+ {
+  "it": "Lune",
+  "en": "Moons",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Stelle",
+  "en": "Stars",
+  "certezza": "alta",
+  "nota": "Wookieepedia uses 'Suns'; kept distinct from 'Soli'"
+ },
+ {
+  "it": "Città principali",
+  "en": "Major cities",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Clima",
+  "en": "Climate",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Tipo",
+  "en": "Type",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Flora",
+  "en": "Flora",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Sottosettore",
+  "en": "Subsector",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Esportazioni",
+  "en": "Major exports",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Orbita attorno a",
+  "en": "Orbits",
+  "certezza": "alta",
+  "nota": "Wookieepedia 'Orbited body'/'Orbit(s)'; values are the orbited body"
+ },
+ {
+  "it": "Lingue",
+  "en": "Primary languages",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox 'Primary language(s)'"
+ },
+ {
+  "it": "Abitanti",
+  "en": "Inhabitants",
+  "certezza": "alta",
+  "nota": "values are peoples/demonyms (Theljani)"
+ },
+ {
+  "it": "Governo",
+  "en": "Government",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Acqua in superficie",
+  "en": "Surface water",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Popolazione",
+  "en": "Population",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Altre specie",
+  "en": "Other species",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Griglia",
+  "en": "Grid square",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Corpi documentati",
+  "en": "Known bodies",
+  "certezza": "alta",
+  "nota": "value is a count"
+ },
+ {
+  "it": "Diametro",
+  "en": "Diameter",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Aspetto",
+  "en": "Appearance",
+  "certezza": "alta",
+  "nota": "values like 'Stimato' (estimated appearance)"
+ },
+ {
+  "it": "Pianeta",
+  "en": "Planet",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Stazioni spaziali",
+  "en": "Space stations",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Durata dell’anno",
+  "en": "Orbital period",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Importazioni",
+  "en": "Major imports",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Gruppi",
+  "en": "Socio-cultural groups",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox 'Socio-cultural group(s)'"
+ },
+ {
+  "it": "Durata del giorno",
+  "en": "Rotation period",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Posizione",
+  "en": "Position",
+  "certezza": "media",
+  "nota": "mixed values: 'Quinto pianeta', 'Centro della galassia', 'Margine della Ringali Nebula'"
+ },
+ {
+  "it": "Gravità",
+  "en": "Gravity",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Lune documentate",
+  "en": "Known moons",
+  "certezza": "alta",
+  "nota": "value is a count"
+ },
+ {
+  "it": "Asteroidi",
+  "en": "Asteroids",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Soli",
+  "en": "Suns",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Altre forme di vita",
+  "en": "Other lifeforms",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Rotte documentate",
+  "en": "Known routes",
+  "certezza": "media",
+  "nota": "coerente con Routes (coordinatore)"
+ },
+ {
+  "it": "Altri oggetti",
+  "en": "Other objects",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Campi di asteroidi",
+  "en": "Asteroid fields",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Risorse",
+  "en": "Resources",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Acqua",
+  "en": "Water",
+  "certezza": "alta",
+  "nota": "values like 'Oceano', 'Mari calmi'"
+ },
+ {
+  "it": "Altri nomi",
+  "en": "Other names",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Demonimo",
+  "en": "Demonym",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Battaglie",
+  "en": "Battles",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Eventi",
+  "en": "Events",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Nebulose",
+  "en": "Nebulae",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Nome e aspetto",
+  "en": "Name and appearance",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Origine",
+  "en": "Origin",
+  "certezza": "alta",
+  "nota": "Wookieepedia nebula field is 'Formed from'"
+ },
+ {
+  "it": "Colore",
+  "en": "Color",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Coordinate",
+  "en": "Coordinates",
+  "certezza": "alta",
+  "nota": "value is a grid square (L-9)"
+ },
+ {
+  "it": "Nebulosa",
+  "en": "Nebula",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Posizione orbitale",
+  "en": "Orbital position",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Armamento",
+  "en": "Armament",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Ruolo",
+  "en": "Role",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Proprietario",
+  "en": "Owner",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Altri luoghi",
+  "en": "Other locations",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Distruzione",
+  "en": "Destroyed",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox (values: 'Battaglia di Yavin, 0 ABY')"
+ },
+ {
+  "it": "Comandante",
+  "en": "Commander",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Dove",
+  "en": "Location",
+  "certezza": "alta",
+  "nota": "values like 'Fra Wroona e Calus'"
+ },
+ {
+  "it": "Storia",
+  "en": "History",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Pianeti",
+  "en": "Planets",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Uso",
+  "en": "Use",
+  "certezza": "alta",
+  "nota": "value 'Pianeta prigione'"
+ },
+ {
+  "it": "Satelliti del pianeta",
+  "en": "Moons of the planet",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Formazione",
+  "en": "Formed",
+  "certezza": "alta",
+  "nota": "values are dates (debris fields formed 1 BBY, 34 ABY)"
+ },
+ {
+  "it": "Scudi",
+  "en": "Shielding",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Hangar",
+  "en": "Hangars",
+  "certezza": "alta",
+  "nota": "Wookieepedia 'Docking bays'; value 'Presenti'"
+ },
+ {
+  "it": "Dotazione",
+  "en": "Complement",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox (value 'Flotta di Nadiri')"
+ },
+ {
+  "it": "Comandanti",
+  "en": "Commanders",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Anelli",
+  "en": "Rings",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Superficie abitabile",
+  "en": "Habitable surface",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Stazioni",
+  "en": "Stations",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Strutture",
+  "en": "Facilities",
+  "certezza": "media",
+  "nota": "value 'Almeno diciannove bacini a ruota con hangar...'; 'Structures' also possible"
+ },
+ {
+  "it": "Stazioni in orbita",
+  "en": "Orbiting stations",
+  "certezza": "alta",
+  "nota": "value is a count"
+ },
+ {
+  "it": "Contenuto",
+  "en": "Contents",
+  "certezza": "alta",
+  "nota": "value 'Baradium-357'"
+ },
+ {
+  "it": "Collegamento",
+  "en": "Access",
+  "certezza": "media",
+  "nota": "value 'Turboascensori verso le caverne del pianeta'; literal 'Connection'"
+ },
+ {
+  "it": "Moto",
+  "en": "Motion",
+  "certezza": "alta",
+  "nota": "value 'Ruota insieme al pianeta, sopra lo stesso punto'"
+ },
+ {
+  "it": "Costo",
+  "en": "Cost",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Energia",
+  "en": "Power plant",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox (values are reactors)"
+ },
+ {
+  "it": "Scafo",
+  "en": "Hull",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Costruttori",
+  "en": "Manufacturers",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox 'Manufacturer'"
+ },
+ {
+  "it": "Equipaggio",
+  "en": "Crew",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Visitatori noti",
+  "en": "Notable visitors",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Caratteristiche",
+  "en": "Characteristics",
+  "certezza": "alta",
+  "nota": "value 'Protostella'"
+ },
+ {
+  "it": "Atmosfera di Nacon",
+  "en": "Atmosphere of Nacon",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Comete",
+  "en": "Comets",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Esportazioni principali",
+  "en": "Major exports",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Centro del sistema",
+  "en": "System center",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Oggetti",
+  "en": "Objects",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Stato",
+  "en": "Status",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Distanza di Coruscant",
+  "en": "Distance from Coruscant",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Collocazione",
+  "en": "Location",
+  "certezza": "alta",
+  "nota": "value 'Circonda la piccola stella del sistema Glavis'"
+ },
+ {
+  "it": "Superficie",
+  "en": "Surface",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Orbita",
+  "en": "Orbit",
+  "certezza": "alta",
+  "nota": "value 'Ellittica'"
+ },
+ {
+  "it": "Posizione di Bestine IV",
+  "en": "Position of Bestine IV",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Iperguida",
+  "en": "Hyperdrive rating",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox (value 'Classe 4 (riserva classe 20)')"
+ },
+ {
+  "it": "In orbita attorno a",
+  "en": "Orbits",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Distrutta",
+  "en": "Destroyed",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Scudo",
+  "en": "Shielding",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Progettista",
+  "en": "Designer",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ },
+ {
+  "it": "Dimensioni",
+  "en": "Dimensions",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Comparsa",
+  "en": "Appeared",
+  "certezza": "media",
+  "nota": "value 'Guerre dei Cloni (poi scomparso)'; avoids clash with Aspetto -> Appearance"
+ },
+ {
+  "it": "Nel sistema",
+  "en": "In the system",
+  "certezza": "alta",
+  "nota": ""
+ },
+ {
+  "it": "Costruzione",
+  "en": "Constructed",
+  "certezza": "alta",
+  "nota": "Wookieepedia infobox"
+ }
+]

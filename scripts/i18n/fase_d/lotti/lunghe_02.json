@@ -1,0 +1,7484 @@
+[
+{
+"id": "l00640",
+"it": "Nel 4 BBY gli Spectre, alleati per l'occasione con il pirata Hondo Ohnaka, si scontrarono con il boss criminale Azmorigan e i suoi uomini allo snodo Nixus 218 e vinsero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nixus"
+],
+"file": "eras"
+},
+{
+"id": "l00641",
+"it": "Nella fascia di rottami di Mesulan il cyborg Fyzen Gor e i suoi droidi si scontrarono con dei caccia TIE imperiali. Il Millennium Falcon di Lando e L3-37, arrivato seguendo un segnale di soccorso, rimase coinvolto ma riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mesula"
+],
+"file": "eras"
+},
+{
+"id": "l00642",
+"it": "Vittoria imperiale: la Seconda Sorella sconfisse il finto Jedi e apprese dell'esistenza di un tempio su Ontotho.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ontotho"
+],
+"file": "eras"
+},
+{
+"id": "l00643",
+"it": "Su Ontotho l'Impero combatté contro una cellula di insorti. Un assaltatore riferì di aver visto una spada laser: arrivarono la Seconda Sorella e gli assaltatori della Purga, e gli imperiali ebbero la meglio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ontotho"
+],
+"file": "eras"
+},
+{
+"id": "l00644",
+"it": "Nel 19 BBY l'Impero, dopo aver portato via il personale e le attrezzature che gli servivano, distrusse tutte le città di Kamino, compresa Tipoca City. Il primo ministro Lama Su fu arrestato e il governo kaminoano cessò di esistere.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kamino"
+],
+"file": "eras"
+},
+{
+"id": "l00645",
+"it": "Nel 3 ABY il sindacato Alba Cremisi attaccò la fortezza del sindacato Mourner's Wail su Dotharian, perché il suo capo Khamdek si era rifiutato di unirsi a loro. Il Mourner's Wail fu decimato, ma Khamdek e la cacciatrice T'onga respinsero gli assalitori.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dotharian"
+],
+"file": "eras"
+},
+{
+"id": "l00646",
+"it": "Intorno al 18 BBY l'ammiraglia Ar'alani e il capitano Xodlak'in'daro dell'Ascendenza Chiss attaccarono le basi del Destino Nikardun sparse nelle Regioni Ignote, dopo la sua caduta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"rapacc"
+],
+"file": "eras"
+},
+{
+"id": "l00647",
+"it": "Tra il 3 e il 4 ABY il gangster pyke Omel Sampak fece bombardare una scuola di combattimento del Kanjiklub su Nar Kanji, uccidendo diversi studenti nel sonno.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nar-kanji"
+],
+"file": "eras"
+},
+{
+"id": "l00648",
+"it": "Nel 3 ABY i cacciatori di taglie 4-LOM e Zuckuss raggiunsero Beilert Valance in una base ribelle su Lowik, dove proteggeva la piccola Cadeliah. Dopo lo scontro Valance fece un patto con loro per toglierseli di torno e affidò Cadeliah a Yuralla Vega.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lowik"
+],
+"file": "eras"
+},
+{
+"id": "l00649",
+"it": "Nel 0 ABY Darth Vader attaccò il covo del Branco Son-tuul sul pianeta giungla Son-tuul. Il capo e la sua banda furono uccisi e l'Impero si impadronì del loro tesoro.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"son-tuul"
+],
+"file": "eras"
+},
+{
+"id": "l00650",
+"it": "Poco dopo l'infiltrazione di Hivebase-1 l'ispettrice imperiale Magna Tolvan attaccò il Branco Son-tuul. Quasi tutti i mercenari furono uccisi o catturati e la dottoressa Aphra fu rinchiusa nella prigione Accresker.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"son-tuul"
+],
+"file": "eras"
+},
+{
+"id": "l00651",
+"it": "Durante un'asta della dottoressa Aphra a bordo della Sorca Retreat, l'entità di Rur prese il controllo di un droide e scoppiò uno scontro. Alla fine Vader si prese il cristallo di Rur.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sorca-retreat"
+],
+"file": "eras"
+},
+{
+"id": "l00652",
+"it": "Nella nebulosa del Recluso la flotta ribelle subì perdite in uno scontro di cui il generale Baccam Grafis fece un rapporto dettagliato a Mon Mothma, voce per voce.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"recluse-s-nebula"
+],
+"file": "eras"
+},
+{
+"id": "l00653",
+"it": "Entro il 4 ABY lo Star Destroyer Overseer combatté a Pothor, nell'Orlo Intermedio, distinguendosi nella battaglia.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"pothor"
+],
+"file": "eras"
+},
+{
+"id": "l00654",
+"it": "Syril Karn guidò la sicurezza della Pre-Mor su Ferrix per arrestare Cassian Andor, accusato dell'uccisione di due agenti. L'operazione finì nel caos: Andor fuggì con Luthen Rael.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ferrix"
+],
+"file": "eras"
+},
+{
+"id": "l00655",
+"it": "I cloni ribelli liberarono Howzer e i suoi uomini e sottrassero dati che rivelarono l'esistenza della Divisione Scientifica Avanzata.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"balmorra"
+],
+"file": "eras"
+},
+{
+"id": "l00656",
+"it": "Durante o dopo il 18 BBY la Resistenza dei cloni attaccò una nave imperiale che trasportava prigionieri nel sistema Balmorra. I cloni prigionieri furono liberati ed Echo recuperò parte dei dati della Divisione Scienze Avanzate.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"balmorra"
+],
+"file": "eras"
+},
+{
+"id": "l00657",
+"it": "Tra il 3 e il 4 ABY la squadra della cacciatrice di taglie T'onga si scontrò con Boba Fett sulla luna di Rishi; alla fine Fett accettò di lavorare con loro.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"rishi"
+],
+"file": "eras"
+},
+{
+"id": "l00658",
+"it": "Durante o dopo il 18 BBY la Bad Batch si infiltrò nella base Tantiss su Wayland per liberare Omega e i cloni prigionieri. Ci riuscì: morirono il dottor Hemlock e il comandante Scorch.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"wayland"
+],
+"file": "eras"
+},
+{
+"id": "l00659",
+"it": "Durante o dopo il 18 BBY l'Impero fece irruzione sull'isola di Pabu per prendere Omega. Ci riuscì, arrestò il sindaco Shep Hazard e la Bad Batch non riuscì a piazzare un localizzatore sulla nave imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"pabu"
+],
+"file": "eras"
+},
+{
+"id": "l00660",
+"it": "Nel 2 BBY un attacco incendiario colpì il terminal navale imperiale di Palmo, su Ghorman, presentato come un atto di terrorismo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ghorman"
+],
+"file": "eras"
+},
+{
+"id": "l00661",
+"it": "La Carrion Spike danneggiò gravemente la stazione e mise fuori uso la nave di Vader e Tarkin prima di fuggire.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"galidraan"
+],
+"file": "eras"
+},
+{
+"id": "l00662",
+"it": "La cellula ribelle di Berch Teller, con la corvetta Carrion Spike rubata a Tarkin, attaccò la stazione imperiale in orbita attorno a Galidraan III. Grazie all'occultamento la danneggiò gravemente, poi Tarkin e Vader arrivarono e la inseguirono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"galidraan"
+],
+"file": "eras"
+},
+{
+"id": "l00663",
+"it": "Vittoria imperiale: Tarkin respinse l'imboscata al convoglio della Morte Nera, ma Berch Teller riuscì a fuggire e a nascondersi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"gulf-of-tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00664",
+"it": "Berch Teller tese un agguato, vicino al golfo di Tatooine, a un convoglio imperiale che trasportava l'iperguida per la Morte Nera. Tarkin conosceva il piano e sconfisse i ribelli con i rinforzi; Teller riuscì però a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"gulf-of-tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00665",
+"it": "I ribelli devastarono l'impianto minerario della TaggeCo e diffusero le immagini dell'attacco sull'HoloNet imperiale.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"lucazec"
+],
+"file": "eras"
+},
+{
+"id": "l00666",
+"it": "Nel 14 BBY la cellula di Berch Teller attaccò l'impianto minerario TaggeCo su Lucazec e diffuse le immagini dell'attacco sull'HoloNet imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lucazec"
+],
+"file": "eras"
+},
+{
+"id": "l00667",
+"it": "La Carrion Spike riuscì a fuggire nell'iperspazio, mentre l'esplosione della petroliera distrusse diversi caccia.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"phindar"
+],
+"file": "eras"
+},
+{
+"id": "l00668",
+"it": "Nel 14 BBY Tarkin e Vader intercettarono la Carrion Spike rubata mentre si riforniva sopra Phindar. Lo squadrone Yellow attaccò la corvetta, ma la cellula di Berch Teller riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"phindar"
+],
+"file": "eras"
+},
+{
+"id": "l00669",
+"it": "I ribelli furono respinti e capirono di essere stati traditi da Rancit, che fu poi giustiziato da Vader.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nouane"
+],
+"file": "eras"
+},
+{
+"id": "l00670",
+"it": "Verso la fine della campagna di Berch Teller, nel 14 BBY, i ribelli attaccarono un impianto imperiale nel sistema Nouane. Il viceammiraglio Rancit l'aveva fortificato: nonostante l'occultamento della Carrion Spike, i ribelli dovettero ritirarsi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nouane"
+],
+"file": "eras"
+},
+{
+"id": "l00671",
+"it": "Negli anni prima della nascita dell'Alleanza i Cloud-Rider di Enfys Nest fecero irruzione su Gargon e rubarono spezia per uso medico da un deposito imperiale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"gargon"
+],
+"file": "eras"
+},
+{
+"id": "l00672",
+"it": "Vittoria dei Partigiani: la fabbrica imperiale di metalli fu distrutta e fu sottratto il cilindro codificato del capitano Engels.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"dooma"
+],
+"file": "eras"
+},
+{
+"id": "l00673",
+"it": "Nel 1 BBY i Partigiani di Saw Gerrera assaltarono la fabbrica metallurgica imperiale di Dooma 4, difesa dal capitano Engels. La fabbrica fu distrutta e i Partigiani si presero il cilindro dei codici di Engels.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dooma"
+],
+"file": "eras"
+},
+{
+"id": "l00674",
+"it": "Tra il 19 e il 5 BBY Saw Gerrera e i suoi Partigiani fecero irruzione in un magazzino Incom su Fresia e rubarono otto caccia X-wing, con cui formarono lo squadrone Cavern Angels.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"fresia"
+],
+"file": "eras"
+},
+{
+"id": "l00675",
+"it": "L'Impero distrusse il quartier generale del Clone Underground, ma non riuscì a catturare Omega e i cloni ribelli fuggirono da Teth.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"teth"
+],
+"file": "eras"
+},
+{
+"id": "l00676",
+"it": "Intorno al 18 BBY un clone della divisione Clone X scoprì il quartier generale della Resistenza dei cloni nel monastero B'omarr di Teth e chiamò una squadra d'assalto. L'Impero distrusse la base e i cloni ribelli si dispersero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"teth"
+],
+"file": "eras"
+},
+{
+"id": "l00677",
+"it": "Nel 4 ABY, dopo Endor, la Nuova Repubblica combatté su Yinchorr, nella Regione di Espansione, e la battaglia si trasformò in un assedio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"yinchorr"
+],
+"file": "eras"
+},
+{
+"id": "l00678",
+"it": "Saw Gerrera, i suoi guerriglieri e Bail Organa riuscirono a fuggire, mentre l'agente Haki Zeophrine fu giustiziata dai cloni.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"eyo-dajuritz"
+],
+"file": "eras"
+},
+{
+"id": "l00679",
+"it": "Nel 19 BBY i cloni attaccarono Saw Gerrera e i suoi guerriglieri su Eyo-Dajuritz per proteggere un deposito segreto separatista con dati per falsificare documenti Jedi. Saw, Soujen e Bail Organa fuggirono e l'episodio fu falsamente attribuito a un complotto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"eyo-dajuritz"
+],
+"file": "eras"
+},
+{
+"id": "l00680",
+"it": "Gli assalitori eliminarono le forze imperiali e il commando Baker poté disertare unendosi al Clone Underground.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"umbara"
+],
+"file": "eras"
+},
+{
+"id": "l00681",
+"it": "Dopo il primo Giorno dell'Impero il clone commando Baker chiese di disertare. La Resistenza dei cloni, la resistenza umbarana e la Zero Company tesero un agguato alla sua squadra di reclute su Umbara: l'azione riuscì e Baker passò con i ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"umbara"
+],
+"file": "eras"
+},
+{
+"id": "l00682",
+"it": "Durante la campagna di Nightswan una battaglia scoppiò sopra Umbara tra la marina imperiale e i droidi di Nightswan. Il capitano Thrawn indicò alle navi dove colpire, l'Impero vinse e Umbara perse la sua residua autonomia.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"umbara"
+],
+"file": "eras"
+},
+{
+"id": "l00683",
+"it": "La rivolta fu schiacciata, ma l'intera popolazione di Raada fu evacuata e Ahsoka Tano si unì alla ribellione come agente Fulcrum.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"raada"
+],
+"file": "eras"
+},
+{
+"id": "l00684",
+"it": "Un anno dopo le Guerre dei Cloni i contadini della luna agricola Raada si ribellarono all'Impero, che imponeva colture che distruggevano il suolo, guidati in segreto da Ahsoka Tano. Un attacco non autorizzato fece precipitare la situazione; alla fine l'intera popolazione fu evacuata e Ahsoka entrò nella ribellione come agente Fulcrum.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"raada"
+],
+"file": "eras"
+},
+{
+"id": "l00685",
+"it": "Nel 5 BBY, durante la ribellione armata nel settore Atrivis, i Liberatori conquistarono la guarnigione imperiale di Mantooine. Poco dopo la marina imperiale contrattaccò e li sconfisse; i ribelli usarono gli U-wing come trasporti truppe.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mantooine"
+],
+"file": "eras"
+},
+{
+"id": "l00686",
+"it": "Vittoria di Luthen Rael, che distrusse l'emettitore del raggio traente e i caccia imperiali e fuggì nell'iperspazio.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"segra-milo"
+],
+"file": "eras"
+},
+{
+"id": "l00687",
+"it": "Lasciando Segra Milo, la nave di Luthen Rael fu attaccata dall'incrociatore imperiale del capitano Elk. Luthen usò le armi nascoste della sua nave e riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"segra-milo"
+],
+"file": "eras"
+},
+{
+"id": "l00688",
+"it": "Cassian Andor riuscì a portare via Wilmon Paak e Bix Caleen, ma Brasso fu ferito a morte durante la fuga.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mina-rau"
+],
+"file": "eras"
+},
+{
+"id": "l00689",
+"it": "Nel 4 BBY l'Impero avviò un censimento su Mina-Rau, isolando i rifugiati senza documenti tra cui Bix Caleen, Brasso e Wilmon Paak. Quando il tenente Krole prese di mira Bix, Cassian Andor intervenne e riuscì a fuggire con Wilmon e Bix.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mina-rau"
+],
+"file": "eras"
+},
+{
+"id": "l00690",
+"it": "Nel 18 BBY l'inquisitrice Seconda Sorella tese un'imboscata ai Jedi sopravvissuti su Dantooine. La Zero Company la sconfisse, uccise tutti gli assaltatori clone presenti e riuscì a fuggire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dantooine"
+],
+"file": "eras"
+},
+{
+"id": "l00691",
+"it": "Tra il 3 e il 4 ABY, durante la guerra dei sindacati, gli Orfani assoldati da Qi'ra di Alba Cremisi distrussero un laboratorio del Sole Nero su Dantooine che rendeva più potente la droga smash. Il Sole Nero non scoprì chi fosse stato e ne incolpò un altro sindacato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"dantooine"
+],
+"file": "eras"
+},
+{
+"id": "l00692",
+"it": "Nel 5 BBY il Grande Inquisitore cercava Kanan Jarrus, accolto dagli abitanti di un villaggio su Vyndal. Il protettore del villaggio mentì e gli imperiali diedero fuoco alle case, ma alla fine lasciarono il pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vyndal"
+],
+"file": "eras"
+},
+{
+"id": "l00693",
+"it": "Negli ultimi giorni delle Guerre dei Cloni, quando arrivò l'Ordine 66, i cloni del 13° battaglione si rivoltarono contro il Maestro Jaro Tapal sullo Star Destroyer Albedo Brave. Tapal morì proteggendo il suo padawan Cal Kestis, che riuscì a fuggire; la nave fu distrutta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bracca"
+],
+"file": "eras"
+},
+{
+"id": "l00694",
+"it": "Durante la Grande Purga il cavaliere Jedi Tensu Run combatté contro i TIE e si infiltrò in un avamposto imperiale sul roccioso Regis Kor per liberare i prigionieri. L'Impero chiamò l'operazione «conquista di Regis Kor».",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"regis-kor"
+],
+"file": "eras"
+},
+{
+"id": "l00695",
+"it": "Subito dopo la nascita dell'Impero il capitano clone Corvo cercò di arrestare tutti gli agenti della Zero Company nell'Anello di Kafrene. I mercenari rifiutarono e si batterono: Corvo morì e i suoi uomini dovettero ritirarsi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ring-of-kafrene"
+],
+"file": "eras"
+},
+{
+"id": "l00696",
+"it": "L'ultima grande battaglia delle Guerre dei Cloni: Obi-Wan Kenobi trovò Grievous su Utapau e lo uccise, mentre i cloni di Cody liberavano il pianeta dai droidi. Durante la battaglia scattò l'Ordine 66 e Kenobi fu abbattuto dai suoi stessi uomini, salvandosi per miracolo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"utapau"
+],
+"file": "eras"
+},
+{
+"id": "l00697",
+"it": "Kaller era caduto in mano ai Separatisti del generale Kleeve. La Maestra Depa Billaba lo liberò con il suo battaglione, ma con l'Ordine 66 i cloni la uccisero; il suo padawan Caleb Dume riuscì a fuggire, con l'aiuto della Bad Batch.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kaller"
+],
+"file": "eras"
+},
+{
+"id": "l00698",
+"it": "Nel 14 BBY una pattuglia di Mustafariani mandata da Padre Kkkt affrontò Darth Vader appena arrivato. Vader ne uccise due e, con la maschera di Lord Momin, si impossessò del mustafariano Sssp; un terzo fuggì a dare l'allarme.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mustafar"
+],
+"file": "eras"
+},
+{
+"id": "l00699",
+"it": "Durante il regno dell'Impero un esercito di Mustafariani guidato da Padre Kkkt insorse per salvare il proprio pianeta, ferito dalla costruzione della Fortezza Vader. I capi usarono la Forza per inondare di lava il campo: la guarnigione e l'esercito furono annientati, ma la fortezza rimase in piedi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mustafar"
+],
+"file": "eras"
+},
+{
+"id": "l00700",
+"it": "Nel 12 BBY, poco dopo la costruzione della Fortezza Vader, Criakan e un gruppo di Mustafariani del sud vi fecero irruzione e catturarono Vaneé, ma furono tutti uccisi da Darth Vader.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mustafar"
+],
+"file": "eras"
+},
+{
+"id": "l00701",
+"it": "Intorno al 12 BBY un esercito di Mustafariani contagiati, controllati mentalmente dalla Madre Sssl del clan Rrrt, attaccò la Fortezza Vader. Vader prese il controllo dei pensieri di Sssl e trascinò lei e la sua orda in un fiume di lava.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mustafar"
+],
+"file": "eras"
+},
+{
+"id": "l00702",
+"it": "Su Mustafar i Mustafariani e l'Orda in Marcia, guidati da una contrabbandiera della stirpe di Lady Corvax, combatterono contro l'Impero per impedire a Vader di attivare la Stella Brillante. La Stella e il Motore Aeon furono distrutti e il pianeta iniziò lentamente a guarire.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mustafar"
+],
+"file": "eras"
+},
+{
+"id": "l00703",
+"it": "Intorno al 3 ABY il Flagello attaccò la Fortezza Vader su Mustafar per impossessarsi di Vader e della sua conoscenza della Forza. Il tentativo fallì perché Vader impedì di essere infettato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mustafar"
+],
+"file": "eras"
+},
+{
+"id": "l00704",
+"it": "Tra il 3 e il 4 ABY il Flagello, un'intelligenza che corrompeva i droidi, prese il controllo di ZED-6-7 e di un tri-droide nella vecchia fabbrica dell'Unione Tecnocratica su Mustafar e attaccò Vader. Il Sith distrusse i droidi e riprese il controllo della Forza.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mustafar"
+],
+"file": "eras"
+},
+{
+"id": "l00705",
+"it": "Nel 19 BBY, con l'Ordine 66, i cloni dell'ormai Impero diedero la caccia ai Jedi Chiata e Marseph su Zeffo, dopo una battaglia navale, e li uccisero entrambi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"zeffo"
+],
+"file": "eras"
+},
+{
+"id": "l00706",
+"it": "Ultimo atto della campagna triennale per Mygeeto, negli ultimi giorni delle Guerre dei Cloni. Durante la battaglia scattò l'Ordine 66 e il Maestro Ki-Adi-Mundi fu ucciso dai suoi cloni; il pianeta passò all'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mygeeto"
+],
+"file": "eras"
+},
+{
+"id": "l00707",
+"it": "Nel 9 BBY, sul mondo minerario di Mapuzo, Obi-Wan Kenobi e Leia Organa furono raggiunti dagli Inquisitori. Kenobi rimase ustionato ma fuggì; la Terza Sorella catturò Leia.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mapuzo"
+],
+"file": "eras"
+},
+{
+"id": "l00708",
+"it": "Vader attaccò dall'orbita la base del Sentiero Nascosto su Jabiim, mentre a terra comandava la Terza Sorella, che voleva tradirlo per vendicare i suoi compagni d'infanzia. Obi-Wan e i membri del Sentiero fuggirono e Vader ferì la Terza Sorella abbandonandola.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jabiim"
+],
+"file": "eras"
+},
+{
+"id": "l00709",
+"it": "Vittoria dei ribelli e del Clan Wren: i Super Commando furono sconfitti, Gar Saxon fu ucciso da Ursa Wren e Sabine restò con la famiglia per riunire i mandaloriani.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"krownest"
+],
+"file": "eras"
+},
+{
+"id": "l00710",
+"it": "Nel 2 BBY Sabine Wren, Kanan ed Ezra andarono su Krownest per portare il clan Wren nella ribellione. Il viceré Gar Saxon e i suoi supercommando attaccarono il clan; Saxon morì e Sabine restò con la sua famiglia: iniziava la guerra civile mandaloriana.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"krownest"
+],
+"file": "eras"
+},
+{
+"id": "l00711",
+"it": "Negli anni prima di Yavin la 96ª task force imperiale della comandante Karyn Faro, agli ordini di Thrawn, sconfisse gli insorti di Sammun: due navi distrutte, quattro catturate e molte armi sequestrate.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sammun"
+],
+"file": "eras"
+},
+{
+"id": "l00712",
+"it": "Negli anni prima di Yavin la 125ª task force dell'ammiraglio Kinshara attaccò gli insorti di Denash, che però avevano già portato quasi tutte le loro navi su Batonn.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"denash"
+],
+"file": "eras"
+},
+{
+"id": "l00713",
+"it": "Gli insorti di Batonn conquistarono la guarnigione imperiale di Scrim Island. L'ammiraglio Durril fu mandato a riprenderla e subì gravi danni, finché Thrawn ed Eli Vanto si infiltrarono sull'isola e la riconquistarono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"batonn"
+],
+"file": "eras"
+},
+{
+"id": "l00714",
+"it": "Dopo Scrim Island gli insorti di Nightswan si rifugiarono nel complesso minerario Creekpath, su Batonn. Thrawn cercò una soluzione pacifica, ma Nightswan la rifiutò; il complesso fu distrutto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"batonn"
+],
+"file": "eras"
+},
+{
+"id": "l00715",
+"it": "Dopo un attacco al trasporto Sempre, insorti e Wookiee liberati assaltarono la stazione Lansend Ventisei per liberare i compagni. Il commodoro Thrawn aveva previsto l'attacco: con la Chimaera sconfisse i ribelli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lansend"
+],
+"file": "eras"
+},
+{
+"id": "l00716",
+"it": "Una delle battaglie più sanguinose della campagna imperiale su Mimban. La banda di Beckett vi si infiltrò per rubare un trasporto blindato per il colpo su Vandor, e Han Solo e Chewbacca fuggirono con loro.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"circarpous"
+],
+"file": "eras"
+},
+{
+"id": "l00717",
+"it": "Dopo la fuga dalla Chimaera, l'Impero trovò l'Egemonia Grysk che colonizzava le lune di Mokivj. Vader guidò la 1ª legione nella vecchia fabbrica di droidi e Thrawn la flotta: otto bambine chiss sensibili alla Forza furono salvate.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mokivj"
+],
+"file": "eras"
+},
+{
+"id": "l00718",
+"it": "Entro il 3 ABY una squadra del sindacato Mourner's Wail bombardò Chorgad durante la guerra con il rivale Clan Inviolato, uccidendo diversi suoi soldati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"chorgad"
+],
+"file": "eras"
+},
+{
+"id": "l00719",
+"it": "Durante le campagne contro i Nikardun la flotta chiss arrivò sopra Nettehi, il mondo dei Paataatus. I Paataatus, invece di attaccarla, si allearono con i Chiss contro i resti del Destino Nikardun e si liberarono dal loro dominio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nettehi"
+],
+"file": "eras"
+},
+{
+"id": "l00720",
+"it": "Anni prima del 13 BBY le forze imperiali del capitano Tarl Sokoli liberarono Chorin City, sul mondo minerario Chorin, dai pirati che la controllavano.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"chorin"
+],
+"file": "eras"
+},
+{
+"id": "l00721",
+"it": "Nel 3 ABY il sindacato Mourner's Wail fece esplodere una bomba in un quartiere di Caviness IV controllato dal Clan Inviolato: ventisette adulti morirono e diversi bambini rimasero feriti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"caviness"
+],
+"file": "eras"
+},
+{
+"id": "l00722",
+"it": "Tra il 3 e il 4 ABY l'Inferno Squad tese un agguato all'equipaggio della cacciatrice T'onga nello spazioporto di Depatar. Iden Versio si finse T'onga, sconfisse i cacciatori, catturò Beilert Valance e gli cancellò la memoria.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"depatar"
+],
+"file": "eras"
+},
+{
+"id": "l00723",
+"it": "Vittoria imperiale: Darth Vader, rimasto solo dopo il ritiro delle truppe ordinato da Ahr, sconfisse gli insorti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"phelzepham"
+],
+"file": "eras"
+},
+{
+"id": "l00724",
+"it": "Intorno al 2 BBY le forze del moff Ahr attaccarono gli insorti sulla luna Phelzepham, nel settore Esuain. Vader, costretto da Palpatine a obbedire alla lettera agli ordini di Ahr, guidava gli assaltatori.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"phelzepham"
+],
+"file": "eras"
+},
+{
+"id": "l00725",
+"it": "Nel 9 BBY i predoni Bedlam assaltarono gli imperiali all'Osservatorio sulla montagna di Koboh. Cal Kestis e l'equipaggio della Mantis vi affrontarono il loro capo, il Jedi caduto Dagan Gera, e lo uccisero, recuperando la bussola dell'Abisso.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"koboh"
+],
+"file": "eras"
+},
+{
+"id": "l00726",
+"it": "Intorno al 3 ABY, durante la crisi del Flagello dei droidi, Lando e i suoi compagni combatterono su Epikonia per salvare Lobot.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"epikonia"
+],
+"file": "eras"
+},
+{
+"id": "l00727",
+"it": "Vittoria imperiale: la cittadella fu annientata con droni esplosivi, con orrore della regina Trios.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "eras"
+},
+{
+"id": "l00728",
+"it": "Durante la guerra di Shu-Torun, su ordine di Vader, il cyborg Tulon Voidgazer distrusse con droni esplosivi una cittadella mineraria dei duchi ribelli, con orrore della regina Trios.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "eras"
+},
+{
+"id": "l00729",
+"it": "L'attacco fallì: Darth Vader affondò da solo la nave dei duchi, il Lava Leviathan.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "eras"
+},
+{
+"id": "l00730",
+"it": "Durante la guerra di Shu-Torun i duchi minerari ribelli attaccarono la regina Trios e i suoi alleati imperiali nella residenza ancestrale dei reali. Vader salì da solo sul loro mezzo, il Leviatano di Lava, e lo affondò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "eras"
+},
+{
+"id": "l00731",
+"it": "Vittoria lealista e imperiale: Rubix si arrese e fu giustiziato, e la figlia Bixene ne prese il posto.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "eras"
+},
+{
+"id": "l00732",
+"it": "Nell'ultima battaglia della guerra di Shu-Torun la regina Trios attaccò la cittadella mineraria del duca ribelle Rubix, e Vader con l'Impero intervenne decidendo la vittoria. Rubix si arrese e fu giustiziato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"shu-torun"
+],
+"file": "eras"
+},
+{
+"id": "l00733",
+"it": "Vader e la sua squadra attaccarono la base secondaria del sindacato Alba Cremisi su Laecor. Nei loro archivi Vader scoprì fino a che punto il sindacato si era infiltrato nell'Impero.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"laecor"
+],
+"file": "eras"
+},
+{
+"id": "l00734",
+"it": "Vittoria di Vader e dei Revengers: Cygnus Anton fu ucciso e i Revengers finirono al servizio del Signore dei Sith.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"calior"
+],
+"file": "eras"
+},
+{
+"id": "l00735",
+"it": "Nel 3 ABY i Vendicatori di Ankala Sahm attaccarono su Calior le forze di Cygnus Anton, revisore di Alba Cremisi che voleva prendersi gli impianti idrici. Anton fu ucciso e Vader reclutò i Vendicatori.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"calior"
+],
+"file": "eras"
+},
+{
+"id": "l00736",
+"it": "Nel 3 ABY, su Oro Sankeria, Vader e la sua squadra affrontarono truppe di Alba Cremisi e forze imperiali del generale Romodi. Sia i soldati di Alba Cremisi sia gli imperiali furono annientati.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"oro-sankeria"
+],
+"file": "eras"
+},
+{
+"id": "l00737",
+"it": "Nel 3 ABY Vader e la tenente comandante Sabé attaccarono la colonia scientifica di Gabredor III per salvare un gruppo di profughi, fra cui gli amici d'infanzia di Vader Kitster e Wald, dalla governatrice Tauntaza, alleata di Alba Cremisi. La governatrice riuscì a fuggire, ma i due scoprirono la nuova tecnologia che stava sviluppando.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"gabredor"
+],
+"file": "eras"
+},
+{
+"id": "l00738",
+"it": "Tra il 3 e il 4 ABY Qi'ra, capo di Alba Cremisi, attirò Palpatine e Vader nella stazione Amaxine per intrappolarli nella Gabbia di Fermata e distruggerli. L'Impero contrattaccò e i Cavalieri di Ren distrussero la gabbia, salvando i due Sith.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"amaxine-station"
+],
+"file": "eras"
+},
+{
+"id": "l00739",
+"it": "Nuova Repubblica: dopo la Concordanza Galattica i resti imperiali fuggono nelle Regioni Ignote",
+"n": 1,
+"chiavi": [
+"text"
+],
+"etichette": [],
+"dove": [],
+"file": "eras"
+},
+{
+"id": "l00740",
+"it": "Guerra fredda: i mondi centristi passano al Primo Ordine, fino alla distruzione di Hosnian Prime",
+"n": 1,
+"chiavi": [
+"text"
+],
+"etichette": [],
+"dove": [],
+"file": "eras"
+},
+{
+"id": "l00741",
+"it": "Guerra fra il Primo Ordine e la Resistenza: la Nuova Repubblica non c’è più e non restano confini stabili",
+"n": 1,
+"chiavi": [
+"text"
+],
+"etichette": [],
+"dove": [],
+"file": "eras"
+},
+{
+"id": "l00742",
+"it": "Il Primo Ordine stroncò lo sciopero giustiziando i negoziatori dei minatori; FN-2187 si rifiutò di sparare.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"pressylla"
+],
+"file": "eras"
+},
+{
+"id": "l00743",
+"it": "Nella colonia mineraria del Primo Ordine a Pressy's Tumble, un campo di asteroidi artificiale dell'Orlo Esterno, i minatori scioperarono per le condizioni di vita durissime. Il capitano Phasma arrivò con gli assaltatori e giustiziò i negoziatori; FN-2187 era presente ma non sparò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"pressylla"
+],
+"file": "eras"
+},
+{
+"id": "l00744",
+"it": "Il Primo Ordine scoprì la base della Resistenza su Batuu e la costrinse a ritirarsi su Pacara, ma lo Star Destroyer Finalizer fu messo fuori uso.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"batuu"
+],
+"file": "eras"
+},
+{
+"id": "l00745",
+"it": "Nel 34 ABY, durante la missione della Resistenza nell'Orlo Esterno, Vi Moradi e i suoi cercarono su Batuu, nell'avamposto di Black Spire, alleati, rifugio e armi. Il Primo Ordine occupò il villaggio e ne seguirono scontri fra le due parti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"batuu"
+],
+"file": "eras"
+},
+{
+"id": "l00746",
+"it": "Alla fattoria di Kat Saka, la banda di Ana Tolla venne scoperta mentre cercava di sabotare i raccolti e ne nacque uno scontro: il sabotaggio fu sventato.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"batuu"
+],
+"file": "eras"
+},
+{
+"id": "l00747",
+"it": "Vittoria del Colossus: la Squadriglia Asso distrusse gran parte delle navi guaviane e la stazione fuggì nell'iperspazio.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"guavian-drift"
+],
+"file": "eras"
+},
+{
+"id": "l00748",
+"it": "Durante la guerra fra Primo Ordine e Resistenza la stazione di rifornimento Colossus attraversò un campo di asteroidi per uscire di nascosto dallo spazio dei Guaviani. Scoperta, venne fermata e le fu chiesto un pedaggio di un milione di crediti; i difensori distrussero gran parte delle navi guaviane e la stazione fuggì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"guavian-drift"
+],
+"file": "eras"
+},
+{
+"id": "l00749",
+"it": "La Compagnia 77 del Primo Ordine, guidata dal capitano Shikra, fu mandata sull'isola di Ansett, sul pianeta Epo, a recuperare carichi di armi che erano invece bambini orfani. Quando arrivò l'ordine di sparare sui contrabbandieri disarmati, TZ-1719 e tutta la compagnia gettarono le armi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"epo"
+],
+"file": "eras"
+},
+{
+"id": "l00750",
+"it": "Vittoria dei difensori: i pirati si ritirarono dopo che Kazuda Xiono ne aveva disturbato le comunicazioni, ma il suo contributo rimase ignorato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"barabesh"
+],
+"file": "eras"
+},
+{
+"id": "l00751",
+"it": "Per conto del Primo Ordine, i pirati di Kragan Gorr attaccarono la Colossus approfittando di una tempesta che azzerava la visibilità. Gli Ace della piattaforma erano in inferiorità, ma la spia della Resistenza Kazuda Xiono mandò un rumore assordante nelle comunicazioni dei pirati e l'attacco fu respinto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"barabesh"
+],
+"file": "eras"
+},
+{
+"id": "l00752",
+"it": "I pirati furono respinti, ma i danni spinsero il capitano Doza a riconsiderare l'offerta di protezione del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"barabesh"
+],
+"file": "eras"
+},
+{
+"id": "l00753",
+"it": "In un nuovo assalto alla Colossus, Kragan Gorr sfruttò la spia Synara San, che lo avvertì che gli Ace erano lontani e il puntamento delle torrette era fuori uso. I pirati fecero molti danni prima che Yeager e Kaz riattivassero le difese e li costringessero alla ritirata.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"barabesh"
+],
+"file": "eras"
+},
+{
+"id": "l00754",
+"it": "Vittoria del Team Colossus: i pirati Warbird non riuscirono a impadronirsi della stazione e furono lasciati partire dopo aver perso droidi, armi e navi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"barabesh"
+],
+"file": "eras"
+},
+{
+"id": "l00755",
+"it": "Il pirata quarren Kragan Gorr e la sua banda Warbird cercarono di impadronirsi con un ammutinamento della stazione di rifornimento Colossus. Fallirono e fu loro permesso di andarsene in cambio della promessa di non tornare, ma persero droidi e armi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"barabesh"
+],
+"file": "eras"
+},
+{
+"id": "l00756",
+"it": "Vittoria della Resistenza: Tamara Ryvora fu salvata, la Thunderer fu distrutta con Pyre a bordo e Kylo Ren giustiziò l'agente Tierny, ponendo fine alla caccia al Colossus.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"barabesh"
+],
+"file": "eras"
+},
+{
+"id": "l00757",
+"it": "Dopo il tentativo fallito di recuperare Tam Ryvora, delusa dal Primo Ordine, su Castilon, Yeager e Kaz furono inseguiti dall'agente Tierny e dalla Thunderer fino a Barabesh. Catturati, riuscirono a fuggire con Tam e CB-23; Tierny fu poi giustiziata da Kylo Ren per il fallimento.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"barabesh"
+],
+"file": "eras"
+},
+{
+"id": "l00758",
+"it": "Il Primo Ordine distrusse un villaggio aeosiano, costringendo gli abitanti a rifugiarsi sottoterra; in seguito gli Aeosiani accolsero il Colossus.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"aeos"
+],
+"file": "eras"
+},
+{
+"id": "l00759",
+"it": "Uno Star Destroyer del Primo Ordine distrusse un villaggio aeosiano per negare alla Resistenza le vecchie basi ribelli. Quando la Colossus arrivò cercando rifugio, la regina aeosiana ordinò di attaccarla, finché Kaz non la convinse che erano dalla stessa parte.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"aeos"
+],
+"file": "eras"
+},
+{
+"id": "l00760",
+"it": "Vittoria della Resistenza: il Colossus fuggì nell'iperspazio, ma il regno aeosiano rimase esposto agli attacchi del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"aeos"
+],
+"file": "eras"
+},
+{
+"id": "l00761",
+"it": "Dopo mesi di ricerca di un nuovo pianeta, la Colossus si era stabilita sul mondo oceanico di Aeos Prime con il permesso della regina. Il Primo Ordine la scoprì e attaccò; la piattaforma riuscì a fuggire nell'iperspazio, ma il regno aeosiano restò esposto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"aeos"
+],
+"file": "eras"
+},
+{
+"id": "l00762",
+"it": "Il Primo Ordine bombardò dall'orbita il villaggio aeosiano e i dintorni, uccidendo molti civili; la strage spinse Tamara Ryvora a disertare.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"aeos"
+],
+"file": "eras"
+},
+{
+"id": "l00763",
+"it": "Dopo la fuga della Colossus, il comandante Pyre e il Primo Ordine punirono Aeos Prime: un villaggio aeosiano e la zona intorno furono distrutti insieme agli abitanti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"aeos"
+],
+"file": "eras"
+},
+{
+"id": "l00764",
+"it": "Zorii Bliss e Poe Dameron sfuggirono all'agguato e liberarono diversi schiavi tenuti a bordo del Vondel.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ankot-station"
+],
+"file": "eras"
+},
+{
+"id": "l00765",
+"it": "Intorno al 18 ABY, pochi mesi dopo essere entrato negli Spice Runners di Kijimi, Poe Dameron si trovò coinvolto in uno scontro presso la stazione Ankot durante una delle missioni della banda.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ankot-station"
+],
+"file": "eras"
+},
+{
+"id": "l00766",
+"it": "Gli imperiali massacrarono quasi tutti i mandaloriani; l'Armaiola rimase per recuperarne i resti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00767",
+"it": "Dopo l'incidente su Nevarro, il resto imperiale del moff Gideon attaccò la Tribù, il gruppo segreto di Mandaloriani che aveva aiutato a salvare Grogu. Quasi tutti i guerrieri furono massacrati; l'Armaiola rimase a recuperare ciò che restava.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00768",
+"it": "Djarin e i suoi alleati liberarono Nevarro dai resti imperiali, ma Kuiil e IG-11 morirono e Moff Gideon sopravvisse.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00769",
+"it": "Din Djarin, che aveva rubato Grogu al resto imperiale dopo averlo consegnato, tornò su Nevarro con Greef Karga, Cara Dune, Kuiil e IG-11 per cacciare gli imperiali. Morirono il Cliente, Kuiil e IG-11; Nevarro fu liberato, ma il moff Gideon sopravvisse.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00770",
+"it": "La base imperiale fu distrutta e i resti dell'Impero cacciati da Nevarro, ma una spia piazzò un localizzatore sulla Razor Crest.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00771",
+"it": "Nel 9 ABY il magistrato Greef Karga, Din Djarin, Cara Dune e un Mythrol si infiltrarono nell'ultima base imperiale di Nevarro, la distrussero e fuggirono con un blindato Trexler. Finì così la presenza imperiale sul pianeta, anche se una spia mise un localizzatore sulla Razor Crest.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00772",
+"it": "Vittoria di Din Djarin, che abbatté diversi caccia pirati e sfuggì alla nave di Gorian Shard.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00773",
+"it": "Nel 9 ABY, in un campo di asteroidi ai margini del sistema di Nevarro, Din Djarin ingaggiò un duello aereo con i caccia di Gorian Shard e riuscì a sfuggirgli.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00774",
+"it": "Vittoria di Nevarro e dei mandaloriani: Gorian Shard morì e la città cedette alcune terre alla Tribù.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00775",
+"it": "Nel 9 ABY il re dei pirati Gorian Shard e i suoi uomini assediarono Nevarro. Bo-Katan Kryze e i Mandaloriani della Tribù liberarono il pianeta: Shard morì e la città cedette terre alla Tribù.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nevarro"
+],
+"file": "eras"
+},
+{
+"id": "l00776",
+"it": "Fett annientò la banda senza lasciare superstiti, vendicando la tribù Tusken.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00777",
+"it": "Nel 9 ABY Boba Fett e Fennec Shand attaccarono dall'alto con la Slave I una quindicina di motojet dei Kintan Striders nel deserto di Tatooine. Nessuno sopravvisse: Fett credeva così di vendicare la tribù di Tusken che lo aveva accolto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00778",
+"it": "Nel 9 ABY Boba Fett e Fennec Shand assaltarono l'antico palazzo di Jabba, ora di Bib Fortuna. Fennec uccise tutti tranne Fortuna, poi Fett entrò, lo uccise e si sedette sul trono, fondando la sua famiglia criminale.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00779",
+"it": "Nel 9 ABY un gruppo di assassini Night Wind tese un agguato a Boba Fett e Fennec Shand fuori dal Santuario di Mos Espa. Fallirono e Fennec ne catturò uno.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00780",
+"it": "Vittoria della gotra di Fett: i Pyke decisero di lasciare Tatooine e i loro capi furono eliminati da Fennec Shand.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00781",
+"it": "Lo scontro finale fra la banda di Boba Fett e il sindacato Pyke per il controllo di Mos Espa. La città fu in parte distrutta, Cad Bane morì e i Pyke si ritirarono; Grogu ritrovò Din Djarin.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tatooine"
+],
+"file": "eras"
+},
+{
+"id": "l00782",
+"it": "Vittoria mandaloriana: Moff Gideon e i suoi cloni morirono, i mandaloriani ripopolarono Mandalore e riaccesero la Grande Forgia, ma la Spada Oscura andò distrutta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mandalore"
+],
+"file": "eras"
+},
+{
+"id": "l00783",
+"it": "I Mandaloriani esiliati, guidati da Bo-Katan e Din Djarin, tornarono sul pianeta Mandalore e lo riconquistarono dal resto imperiale di Gideon. Gideon e i suoi cloni sensibili alla Forza morirono e Din adottò Grogu come figlio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mandalore"
+],
+"file": "eras"
+},
+{
+"id": "l00784",
+"it": "Vittoria di Elsbeth: l'ambasciatrice Nadura e la sua scorta furono uccise, Corvus non aderì alla Nuova Repubblica e le sue foreste furono date alle fiamme.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"corvus"
+],
+"file": "eras"
+},
+{
+"id": "l00785",
+"it": "Fra il 7 e il 9 ABY la Nuova Repubblica cercò di far entrare Corvus fra i suoi membri e convincere Morgan Elsbeth a cedere il potere. Elsbeth fece uccidere l'ambasciatore Nadura e tutte le forze della Repubblica e ordinò di abbattere le foreste del pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"corvus"
+],
+"file": "eras"
+},
+{
+"id": "l00786",
+"it": "Ahsoka Tano e Din Djarin liberarono Calodan e Ahsoka sconfisse Morgan Elsbeth in duello.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"corvus"
+],
+"file": "eras"
+},
+{
+"id": "l00787",
+"it": "Nel 9 ABY, cercando Ezra Bridger e Thrawn, Ahsoka Tano liberò la città di Calodan, sul pianeta Corvus, dal magistrato Morgan Elsbeth e dalle sue guardie, con l'aiuto di Din Djarin. Elsbeth fu arrestata e Wing divenne governatore.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"corvus"
+],
+"file": "eras"
+},
+{
+"id": "l00788",
+"it": "Il Primo Ordine si ritirò da Naboo, ma Kylo Ren, che aveva creato in segreto la resistenza locale, la sterminò al termine dello scontro.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00789",
+"it": "Nel 34 ABY il Primo Ordine di Kylo Ren occupò Naboo, dove Ren cercava notizie sul passato di Vader. La resistenza locale costrinse il Primo Ordine a ritirarsi, ma Ren ne fece uccidere segretamente i capi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00790",
+"it": "Nel 35 ABY, dopo la battaglia di Exegol e la morte di Palpatine, anche Naboo, il suo mondo natale, insorse contro il Primo Ordine come molti altri pianeti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"naboo"
+],
+"file": "eras"
+},
+{
+"id": "l00791",
+"it": "Vittoria del Primo Ordine: i capi corelliani si arresero e il Primo Ordine occupò i cantieri navali e le fabbriche del pianeta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"corellia"
+],
+"file": "eras"
+},
+{
+"id": "l00792",
+"it": "Durante la guerra fra Primo Ordine e Resistenza, Corellia, con i suoi cantieri e le sue fabbriche, cadde in mano al Primo Ordine. I governanti si arresero e iniziò un'occupazione che gran parte dei Corelliani accettò in fretta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"corellia"
+],
+"file": "eras"
+},
+{
+"id": "l00793",
+"it": "Nel 35 ABY, dopo la vittoria di Exegol e la morte di Palpatine, i Corelliani si sollevarono contro l'occupazione del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"corellia"
+],
+"file": "eras"
+},
+{
+"id": "l00794",
+"it": "Vittoria della Nuova Repubblica: i Gemelli e le loro forze furono annientati e l'hutt Rotta si schierò con la Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nal-hutta"
+],
+"file": "eras"
+},
+{
+"id": "l00795",
+"it": "Nel 14 ABY, dopo che Grogu salvò Din Djarin, i due attaccarono il palazzo dei Gemelli Hutt su Nal Hutta con i Ranger di Adelphi del colonnello Ward. I Gemelli furono uccisi, le loro forze distrutte, e Rotta l'Hutt si schierò con la Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nal-hutta"
+],
+"file": "eras"
+},
+{
+"id": "l00796",
+"it": "Nel 35 ABY, dopo la battaglia di Exegol e la morte di Palpatine, anche Coruscant insorse contro il Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"coruscant"
+],
+"file": "eras"
+},
+{
+"id": "l00797",
+"it": "Vittoria degli Hetzaliani: il Primo Ordine si ritirò e si preparò a un secondo attacco.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hetzal"
+],
+"file": "eras"
+},
+{
+"id": "l00798",
+"it": "Il primo scontro per Hetzal Prime fra il Primo Ordine e gli abitanti, nel 34 ABY. Gli Hetzaliani resistettero e il Primo Ordine si ritirò per preparare un secondo attacco.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hetzal"
+],
+"file": "eras"
+},
+{
+"id": "l00799",
+"it": "Poco dopo il primo scontro il Primo Ordine tornò su Hetzal Prime e vinse in modo netto, prendendo il pianeta e le sue risorse. Gli Hetzaliani sopravvissuti dovettero ritirarsi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hetzal"
+],
+"file": "eras"
+},
+{
+"id": "l00800",
+"it": "Nel sistema Didyma un droide assassino, che dava la caccia ai Cavalieri di Ren, attaccò lo Star Destroyer Steadfast.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"didyma"
+],
+"file": "eras"
+},
+{
+"id": "l00801",
+"it": "Il Primo Ordine bombardò più volte dall'orbita il pianeta Didyma V. Nel mezzo dell'attacco un droide assassino salì a bordo dello Steadfast per uccidere i Cavalieri di Ren.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"didyma"
+],
+"file": "eras"
+},
+{
+"id": "l00802",
+"it": "Vittoria del Primo Ordine: Lor San Tekka fu ucciso, Poe Dameron catturato e il villaggio sterminato, ma BB-8 fuggì con la mappa.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"jakku"
+],
+"file": "eras"
+},
+{
+"id": "l00803",
+"it": "Kylo Ren guidò il Primo Ordine contro Tuanul, villaggio spirituale di Jakku, per recuperare la mappa che portava a Luke Skywalker. Lor San Tekka fu ucciso, Poe Dameron catturato e gli abitanti massacrati, ma BB-8 sfuggì con la mappa.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jakku"
+],
+"file": "eras"
+},
+{
+"id": "l00804",
+"it": "Nel 35 ABY anche Jakku insorse contro il Primo Ordine, rispondendo all'appello di Lando Calrissian lanciato su Exegol; Finn ne vide le notizie dalla console del Millennium Falcon.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"jakku"
+],
+"file": "eras"
+},
+{
+"id": "l00805",
+"it": "Vittoria decisiva della Resistenza: la Base Starkiller e Ilum furono distrutti, ma Han Solo morì e Kylo Ren e il generale Hux si salvarono.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ilum"
+],
+"file": "eras"
+},
+{
+"id": "l00806",
+"it": "La prima grande battaglia fra Resistenza e Primo Ordine: gli X-wing attaccarono la Base Starkiller, l'arma ricavata da Ilum che aveva appena distrutto il sistema Hosnian. Finn e Han Solo abbassarono gli scudi e la base fu distrutta; Han morì per mano del figlio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ilum"
+],
+"file": "eras"
+},
+{
+"id": "l00807",
+"it": "L'edificio fu semidistrutto ma evacuato in tempo grazie a Leia Organa; l'attentato accrebbe la discordia tra centristi e populisti nel Senato.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "eras"
+},
+{
+"id": "l00808",
+"it": "Gli Amaxine fecero esplodere una sala congressi del Senato della Nuova Repubblica su Hosnian Prime, su ordine della senatrice traditrice Carise Sindian, per distrarre mentre il Primo Ordine si preparava a uscire dalle Regioni Ignote. Il nome viene dall'avviso lasciato su un tovagliolo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"hosnian"
+],
+"file": "eras"
+},
+{
+"id": "l00809",
+"it": "Poe Dameron localizzò lo Yissira Zyde e sfuggì alla flotta nemica; la sua missione non autorizzata lo portò a entrare nella Resistenza.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"or-kappa-2722"
+],
+"file": "eras"
+},
+{
+"id": "l00810",
+"it": "Nel 31 ABY Poe Dameron, in una missione non autorizzata per ritrovare il cargo rapito Yissira Zyde, scatenò uno scontro presso OR-Kappa-2722. Ne seguì l'incontro con Leia Organa, che fece entrare lui e lo squadrone Rapier nella Resistenza.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"or-kappa-2722"
+],
+"file": "eras"
+},
+{
+"id": "l00811",
+"it": "Successo parziale della Nuova Repubblica: i caccia nemici furono distrutti, ma il cargo dirottato fuggì e il pilota Muran morì.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"suraz"
+],
+"file": "eras"
+},
+{
+"id": "l00812",
+"it": "Nel 31 ABY lo squadrone Rapier di Poe Dameron rispose alla richiesta d'aiuto del cargo Yissira Zyde sopra Suraz 4 e distrusse una navetta e otto TIE. Il Primo Ordine riuscì comunque a impadronirsi del cargo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"suraz"
+],
+"file": "eras"
+},
+{
+"id": "l00813",
+"it": "Durante la Guerra Fredda, prima del conflitto aperto, ci fu uno scontro sul pianeta Pheryon, nell'Orlo Interno.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"pheryon"
+],
+"file": "eras"
+},
+{
+"id": "l00814",
+"it": "La banda Ranc fu annientata e Terex arrestato dal Primo Ordine, ma la Resistenza perse L'ulo L'ampar e il droide N1-ZX.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"fjor"
+],
+"file": "eras"
+},
+{
+"id": "l00815",
+"it": "Per non far scoprire la base della Resistenza, Poe Dameron uscì dall'iperspazio sopra un remoto pianeta desertico del sistema Fjor, inseguito dall'agente Terex e dalla banda Ranc. Dopo l'atterraggio di fortuna di Poe la battaglia distrusse la banda; Terex fu preso in custodia dal Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"fjor"
+],
+"file": "eras"
+},
+{
+"id": "l00816",
+"it": "Il Primo Ordine annientò la Sicurezza di Jinata, ma Iden Versio scoprì la sorte di Del Meeko e con Zay e Shriv salì a bordo della Retribution, unendosi alla Resistenza.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"vardos"
+],
+"file": "eras"
+},
+{
+"id": "l00817",
+"it": "Dopo la distruzione del sistema Hosnian, nel 34 ABY, scoppiò una battaglia a Kestro City, capitale di Vardos. Iden Versio vi scoprì la sorte di Del Meeko e, con Shriv e la figlia Zay, salì sulla Retribution; la Sicurezza Jinata fu distrutta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vardos"
+],
+"file": "eras"
+},
+{
+"id": "l00818",
+"it": "Vittoria della Resistenza: Zay Versio e Shriv Suurgav fuggirono con i piani della Mandator IV, ma Iden Versio e Gideon Hask morirono.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"vardos"
+],
+"file": "eras"
+},
+{
+"id": "l00819",
+"it": "Saputo della morte di Del Meeko, Iden Versio guidò Zay e Shriv a bordo della Retribution di Gideon Hask per rubare informazioni sul Primo Ordine e vendicarsi. Iden e Hask morirono, ma Zay e Shriv fuggirono con i dati sul Progetto Resurrezione e sulle corazzate d'assedio Mandator IV.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vardos"
+],
+"file": "eras"
+},
+{
+"id": "l00820",
+"it": "Il testo disponibile non ne riporta l'esito; l'obiettivo della Resistenza era distruggere uno spazioporto controllato dai pirati.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mamkoda"
+],
+"file": "eras"
+},
+{
+"id": "l00821",
+"it": "Nel 34 ABY la Resistenza scoprì che il Primo Ordine armava i pirati per prendere il controllo del settore Cassander. Il primo obiettivo fu lo spazioporto dei pirati su Mamkoda, che fu distrutto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mamkoda"
+],
+"file": "eras"
+},
+{
+"id": "l00822",
+"it": "Nel 34 ABY, nella stessa campagna contro i pirati del settore Cassander armati dal Primo Ordine, la Resistenza attaccò e distrusse la loro base su Sheh Soahi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sheh-soahi"
+],
+"file": "eras"
+},
+{
+"id": "l00823",
+"it": "Il Primo Ordine massacrò il villaggio; sopravvissero solo i fratelli Kel ed Eila, che riuscirono a nascondersi.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tehar"
+],
+"file": "eras"
+},
+{
+"id": "l00824",
+"it": "Nel 34 ABY il Primo Ordine di Kylo Ren massacrò un villaggio del pianeta Tehar. Sopravvissero solo i fratellini Kel ed Eila, che fuggirono nascosti su un cargo fino alla Colossus, inseguiti da una taglia.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tehar"
+],
+"file": "eras"
+},
+{
+"id": "l00825",
+"it": "Vittoria della Resistenza: il Colossus si liberò dall'occupazione del Primo Ordine e lasciò Castilon, mentre Tamara Ryvora passò al nemico.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"castilon"
+],
+"file": "eras"
+},
+{
+"id": "l00826",
+"it": "Una delle prime battaglie della guerra: la Colossus, vecchia stazione di rifornimento imperiale occupata dal Primo Ordine su Castilon, riuscì a decollare grazie a Kaz Xiono e Neeku, che ne avevano scoperto i motori, e a fuggire dal pianeta, ponendo fine all'occupazione.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"castilon"
+],
+"file": "eras"
+},
+{
+"id": "l00827",
+"it": "Vittoria del Primo Ordine: Kylo Ren uccise il dio dei Benathy, uno Zillo Beast, e il popolo si sottomise al Primo Ordine.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"benath"
+],
+"file": "eras"
+},
+{
+"id": "l00828",
+"it": "Nel 33 ABY Kylo Ren e le sue truppe combatterono i Benathy sul loro pianeta Benath per impedire al re Kristoff di espandersi. I Benathy furono sconfitti e si sottomisero al Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"benath"
+],
+"file": "eras"
+},
+{
+"id": "l00829",
+"it": "Vittoria del villaggio: l'AT-ST dei predoni fu distrutto e i Klatooiniani furono respinti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"sorgan"
+],
+"file": "eras"
+},
+{
+"id": "l00830",
+"it": "Nel 9 ABY un villaggio di Sorgan assoldò Din Djarin e Cara Dune contro i predoni klatooiniani che lo saccheggiavano. I due addestrarono gli abitanti e prepararono le difese e le trappole; i predoni e il loro AT-ST furono sconfitti.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sorgan"
+],
+"file": "eras"
+},
+{
+"id": "l00831",
+"it": "Gli Spice Runners fuggirono su una nave rubata; lo scontro costò la vita alla famiglia di Sela Trune.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"yungbrii"
+],
+"file": "eras"
+},
+{
+"id": "l00832",
+"it": "Su Yungbrii un gruppo di Spice Runners di Kijimi, fra cui il Klatooiniano Vigilch, inseguito dalla Nuova Repubblica, si barricò nella fattoria della famiglia Trune usando gli abitanti come scudi. La sparatoria fece vittime da entrambe le parti e i contrabbandieri fuggirono con una nave rubata.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"yungbrii"
+],
+"file": "eras"
+},
+{
+"id": "l00833",
+"it": "Vittoria della Resistenza: BB-8 fu recuperato e il Primo Ordine si ritirò, ma Kylo Ren catturò Rey e il castello di Maz Kanata fu distrutto.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"takodana"
+],
+"file": "eras"
+},
+{
+"id": "l00834",
+"it": "Subito dopo la distruzione del sistema Hosnian, il Primo Ordine attaccò il castello di Maz Kanata su Takodana per prendere BB-8. Gli X-wing della Resistenza lo respinsero e recuperarono il droide, ma Kylo Ren catturò Rey e il castello fu distrutto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"takodana"
+],
+"file": "eras"
+},
+{
+"id": "l00835",
+"it": "Vittoria di Pirro della Resistenza: la Fulminatrix fu distrutta e la flotta riuscì a fuggire, ma con la perdita di tutti i bombardieri.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"d-qar"
+],
+"file": "eras"
+},
+{
+"id": "l00836",
+"it": "Distruggendo la Base Starkiller, la Resistenza aveva rivelato la posizione della sua base. Il Primo Ordine attaccò D'Qar durante l'evacuazione: la Resistenza riuscì a fuggire e Poe distrusse la corazzata Fulminatrix, ma a caro prezzo, perdendo la base e tutti i bombardieri.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"d-qar"
+],
+"file": "eras"
+},
+{
+"id": "l00837",
+"it": "Successo della Resistenza: il coassio fu recuperato dal relitto della Fulminatrix, anche se il Colossus subì gravi danni.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"d-qar"
+],
+"file": "eras"
+},
+{
+"id": "l00838",
+"it": "Dopo la battaglia di D'Qar la Resistenza tornò sui rottami della corazzata Fulminatrix per recuperarne il coassio, scontrandosi con il Primo Ordine, e ci riuscì.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"d-qar"
+],
+"file": "eras"
+},
+{
+"id": "l00839",
+"it": "Il Primo Ordine conquistò l'avamposto, ma i superstiti della Resistenza fuggirono sul Millennium Falcon grazie al sacrificio di Luke Skywalker, ispirando la ribellione in tutta la galassia.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"crait"
+],
+"file": "eras"
+},
+{
+"id": "l00840",
+"it": "Inseguita dal Primo Ordine, la Resistenza si rifugiò nella vecchia base ribelle sul pianeta salato di Crait. Fu quasi annientata, ma Luke Skywalker affrontò Kylo Ren a distanza per dare tempo ai sopravvissuti di fuggire, morendo subito dopo.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"crait"
+],
+"file": "eras"
+},
+{
+"id": "l00841",
+"it": "Vittoria di Pirro del Primo Ordine: la flotta della Resistenza fu distrutta e i superstiti fuggirono su Crait, ma la Supremacy fu gravemente danneggiata e Snoke e Phasma morirono.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"oetchi"
+],
+"file": "eras"
+},
+{
+"id": "l00842",
+"it": "Grazie a un sistema per seguire le navi nell'iperspazio, il Primo Ordine raggiunse e incalzò la flotta della Resistenza nel sistema Oetchi. Morì quasi tutto il comando della Resistenza; la manovra suicida di Holdo distrusse però la Supremacy, e i superstiti fuggirono verso Crait.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"oetchi"
+],
+"file": "eras"
+},
+{
+"id": "l00843",
+"it": "Le forze di re Siroc distrussero il trasporto del suo principale rivale, uccidendolo, e la Resistenza lasciò Pastoria senza ottenerne l'alleanza.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"pastoria"
+],
+"file": "eras"
+},
+{
+"id": "l00844",
+"it": "Dopo Starkiller lo squadrone Nero di Temmin Wexley andò su Pastoria per convincere il re Siroc ad allearsi con la Resistenza. Il re li ingannò, facendo uccidere con il loro aiuto il suo principale rivale, e non si alleò.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"pastoria"
+],
+"file": "eras"
+},
+{
+"id": "l00845",
+"it": "Vittoria della Resistenza: Grail City fu salvata e l'incrociatore Fortitude distrutto, ma il governo di Ikkrukk ritirò presto la promessa di aiuto.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ikkrukk"
+],
+"file": "eras"
+},
+{
+"id": "l00846",
+"it": "Quando il Primo Ordine dichiarò che Ikkrukk era sotto il suo controllo, lo squadrone Nero, con Poe Dameron tornato dopo Crait, difese Grail City. La città fu salvata, anche se alcuni suoi centri culturali furono distrutti da simpatizzanti del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ikkrukk"
+],
+"file": "eras"
+},
+{
+"id": "l00847",
+"it": "Durante la guerra, nel Giorno della Vita, la cacciatrice di taglie Mwarr Ja'Randa cercò di catturare Rey. Fu sconfitta e decise di lasciarla andare.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"kashyyyk"
+],
+"file": "eras"
+},
+{
+"id": "l00848",
+"it": "La Resistenza riuscì a fuggire da Ryloth, ma perse la base e Hahnee Brethen, figlia dell'ambasciatore Yendor, cadde nei combattimenti.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00849",
+"it": "La Resistenza si era nascosta in una caverna della Difesa di Ryloth grazie all'ambasciatore Yendor, vecchio amico di Leia. Qualcuno a Lessu la tradì e il Primo Ordine la attaccò, costringendola a ritirarsi dal pianeta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"ryloth"
+],
+"file": "eras"
+},
+{
+"id": "l00850",
+"it": "Vittoria decisiva della Resistenza: Darth Sidious morì definitivamente, la flotta dell'Ordine Finale fu distrutta e la galassia insorse contro il Primo Ordine, ponendo fine alla guerra.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"exegol"
+],
+"file": "eras"
+},
+{
+"id": "l00851",
+"it": "La battaglia decisiva della guerra: la Resistenza e la Flotta dei Cittadini distrussero sul pianeta nascosto Exegol la flotta di Star Destroyer della Final Order. Rey sconfisse definitivamente Palpatine, i Cavalieri di Ren caddero e la vittoria fece insorgere la galassia.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"exegol"
+],
+"file": "eras"
+},
+{
+"id": "l00852",
+"it": "La Resistenza sfuggì agli assaltatori e, pur senza ottenere un'alleanza immediata, ricevette dagli Oruani la promessa di aiuto quando fosse necessario.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"horizon-base"
+],
+"file": "eras"
+},
+{
+"id": "l00853",
+"it": "Fra il 34 e il 35 ABY la Resistenza combatté presso la Base Horizon per portare dalla sua parte gli Oruani.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"horizon-base"
+],
+"file": "eras"
+},
+{
+"id": "l00854",
+"it": "Gli assaltatori furono respinti, ma subito dopo i Dark Trooper di Moff Gideon rapirono Grogu.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"tython"
+],
+"file": "eras"
+},
+{
+"id": "l00855",
+"it": "Su Tython, dove Grogu cercava di contattare un Jedi, Din Djarin, Boba Fett e Fennec Shand affrontarono il resto imperiale di Gideon. Gli imperiali catturarono Grogu e distrussero la Razor Crest; Fett recuperò la sua armatura.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"tython"
+],
+"file": "eras"
+},
+{
+"id": "l00856",
+"it": "La famiglia ricercata fuggì a bordo della Bestoon Legacy; il viceré Exim Panshard fu sconfitto e la sua maschera distrutta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"taw-provode"
+],
+"file": "eras"
+},
+{
+"id": "l00857",
+"it": "Nel 21 ABY su Taw Provode Luke Skywalker affrontò le forze dell'Autorità del Settore Corporativo e la banda di Ochi di Bestoon, mentre il viceré sith Exim Panshard, impossessatosi del corpo di Kiza, combatteva contro tutti. La famiglia fuggì sulla Bestoon Legacy e la maschera di Panshard fu distrutta.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"taw-provode"
+],
+"file": "eras"
+},
+{
+"id": "l00858",
+"it": "Lando Calrissian e R2-D2 aiutarono la famiglia ricercata a fuggire da Nightside a bordo della Goldstone.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"nightside"
+],
+"file": "eras"
+},
+{
+"id": "l00859",
+"it": "Nel 21 ABY i Pirati Droid Crush di Bestoon e l'ex accolita del Beyond Kiza attaccarono la stazione Nightside in orbita su Therezar. Luke Skywalker e Lando Calrissian, che cercavano una famiglia in fuga dai Sith e dal cacciatore di Jedi Ochi, li affrontarono.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"nightside"
+],
+"file": "eras"
+},
+{
+"id": "l00860",
+"it": "Vittoria della Nuova Repubblica e della Skeleton Crew: i pirati furono sconfitti e dispersi, il Supervisore disattivato e la Barriera di At Attin distrutta.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"at-attin"
+],
+"file": "eras"
+},
+{
+"id": "l00861",
+"it": "Il capitano pirata Jod Na Nawood cercò di saccheggiare la Zecca della Vecchia Repubblica sul pianeta At Attin. I ragazzi dello Skeleton Crew e i loro genitori avvertirono la Nuova Repubblica, i cui X-wing e B-wing sconfissero i pirati; la barriera intorno al pianeta cadde.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"at-attin"
+],
+"file": "eras"
+},
+{
+"id": "l00862",
+"it": "Nel 6 ABY una banda di pirati assalì le navi mercantili che portavano rifornimenti della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"sullust"
+],
+"file": "eras"
+},
+{
+"id": "l00863",
+"it": "Dopo aver provocato una grossa esplosione, Solo e Valance sfuggirono alla banda a bordo del Millennium Falcon.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"guat-a"
+],
+"file": "eras"
+},
+{
+"id": "l00864",
+"it": "Su Guat'a la banda Zantarrk cacciò Beilert Valance da un bar e lo affrontò fuori. Han Solo intervenne, nacque una sparatoria e, dopo una grossa esplosione, i due agenti della Nuova Repubblica fuggirono sul Millennium Falcon.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"guat-a"
+],
+"file": "eras"
+},
+{
+"id": "l00865",
+"it": "Calrissian distrusse il Trasmettitore Phylanx Redux e Solo uccise Fyzen Gor.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"mesula"
+],
+"file": "eras"
+},
+{
+"id": "l00866",
+"it": "Dopo la fuga di Fyzen Gor, Han Solo e Lando inseguirono il trasmettitore Phylanx Redux nella Cintura dei Resti di Mesulan per impedirgli di attivarlo. Gor aveva dirottato la Vermillion, ma nello scontro fu ucciso e il trasmettitore distrutto.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"mesula"
+],
+"file": "eras"
+},
+{
+"id": "l00867",
+"it": "Ahsoka Tano e Sabine Wren sfuggirono agli inseguitori, che persero i loro gregari.",
+"n": 1,
+"chiavi": [
+"e"
+],
+"etichette": [],
+"dove": [
+"seatos"
+],
+"file": "eras"
+},
+{
+"id": "l00868",
+"it": "Nel 9 ABY, nel sistema Denab, Ahsoka Tano e Sabine Wren trovarono l'Occhio di Sion e furono attaccate dai caccia di Shin Hati e Marrok, al servizio di Morgan Elsbeth. Il droide Huyang riuscì a scansionare la nave; Ahsoka e Sabine si nascosero su Seatos.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"seatos"
+],
+"file": "eras"
+},
+{
+"id": "l00869",
+"it": "Missione della Resistenza per portare rifornimenti agli abitanti del sistema Atterra, che si trasformò in una crisi con il Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"atterra"
+],
+"file": "eras"
+},
+{
+"id": "l00870",
+"it": "Nel 35 ABY, dopo la vittoria di Exegol, anche la luna boscosa di Endor insorse contro il Primo Ordine. Un cargo della Resistenza distrusse uno Star Destroyer con la manovra Holdo, sotto gli occhi dell'Ewok Wicket e di suo figlio.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"endor"
+],
+"file": "eras"
+},
+{
+"id": "l00871",
+"it": "Nel 35 ABY, dopo la vittoria di Exegol, Cloud City, su Bespin, insorse contro il Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"bespin"
+],
+"file": "eras"
+},
+{
+"id": "l00872",
+"it": "Nel 35 ABY, dopo la battaglia di Exegol e la morte di Palpatine, anche Lothal insorse contro il Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"lothal"
+],
+"file": "eras"
+},
+{
+"id": "l00873",
+"it": "Nel 34 ABY i Cavalieri di Ren, guidati da Tava Ren, fecero irruzione su Vandor per trovare e aprire un'antica cripta custodita da un ordine di monaci. Molti monaci morirono, ma i Cavalieri dovettero ritirarsi.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"vandor"
+],
+"file": "eras"
+},
+{
+"id": "l00874",
+"it": "Nel 35 ABY, dopo la battaglia di Exegol e la morte di Palpatine, anche Thyferra insorse contro il Primo Ordine.",
+"n": 1,
+"chiavi": [
+"x"
+],
+"etichette": [],
+"dove": [
+"thyferra"
+],
+"file": "eras"
+},
+{
+"id": "l00875",
+"it": "Alderaan, Bormea, Corellia, Corusca, Duro, Koornacht Cluster, Kuat, Tangenine",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Settori"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00876",
+"it": "Abednedo, Carida, Uquine, Devaron, Castell, Cato Neimoidia, Halcyon",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Mondi noti"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00877",
+"it": "Circarpous, Ghost Nebula, LCC-4-4-7, Narvath, Ombakond, Thand",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Settori"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00878",
+"it": "Naboo, Kashyyyk, Malastare, Ithor, Bothawui, Takodana, Jedha, Kijimi",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Mondi noti"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00879",
+"it": "Oltre l’Orlo Intermedio, fino allo Spazio Selvaggio e alle Regioni Ignote",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Posizione"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00880",
+"it": "Corporate Sector Authority, Impero Schiavista Zygerriano e altre",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Fazioni"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00881",
+"it": "Regioni Ignote (ovest), New Territories (nord), Slice (est), Western Reaches e Trailing Sectors (sud)",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Confini"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00882",
+"it": "Cuneo dal Nucleo all’Orlo Esterno, fra la Rotta Commerciale Perlemiana e la Rotta Corelliana",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Forma"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00883",
+"it": "Interior (ovest), New Territories (nord), Trailing Sectors (sud)",
+"n": 1,
+"chiavi": [
+"f"
+],
+"etichette": [
+"Confini"
+],
+"dove": [],
+"file": "core"
+},
+{
+"id": "l00884",
+"it": "Il sistema Malagarr era un sistema stellare situato nello Spazio Selvaggio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"malagarr"
+],
+"file": "cards"
+},
+{
+"id": "l00885",
+"it": "Il sistema Pluthan era un sistema stellare dello Spazio Selvaggio, non appartenente ad alcun settore.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pluthan"
+],
+"file": "cards"
+},
+{
+"id": "l00886",
+"it": "Il sistema Retta era un sistema stellare dello Spazio Selvaggio che conteneva Retta, un pianeta giungla con atmosfera respirabile. Durante le Guerre dei Cloni Kreeda vi nascose un gruppo di individui in fuga dalla guerra sfruttando la sua capacità di rendersi invisibile; il generale separatista Flebek, incaricato di scoprire il segreto dell'invisibilità, fu indotto con l'inganno ad andarsene dai generali Jedi Anakin Skywalker e Yoda.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"retta"
+],
+"file": "cards"
+},
+{
+"id": "l00887",
+"it": "Chevin, Gozzo, Ishi Tib, Kyuzo, Mon Calamari, Quermiano, Segredo, Wookiee, Yuzzum",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Specie presenti"
+],
+"dove": [
+"retta"
+],
+"file": "cards"
+},
+{
+"id": "l00888",
+"it": "Pianeta di giungla dove nelle Guerre dei Cloni Kreeda nascondeva chi voleva sfuggire alla guerra.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"retta"
+],
+"file": "cards"
+},
+{
+"id": "l00889",
+"it": "Il sistema Bampa'k era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bampa-k"
+],
+"file": "cards"
+},
+{
+"id": "l00890",
+"it": "Il sistema Borosk era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, attraversato dalla rotta iperspaziale Entralla Route.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"borosk"
+],
+"file": "cards"
+},
+{
+"id": "l00891",
+"it": "Entralla Route, Iperrotta Garqi–Borosk, Iperrotta Marquarra–Borosk",
+"n": 1,
+"chiavi": [
+"astro"
+],
+"etichette": [
+"Rotte"
+],
+"dove": [
+"borosk"
+],
+"file": "cards"
+},
+{
+"id": "l00892",
+"it": "Il sistema Carlac era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, nel quadrante K-5 della Griglia Galattica Standard, lungo la Entralla Route. Comprendeva il pianeta gelido Carlac, circondato da un anello sparso di asteroidi.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"carlac"
+],
+"file": "cards"
+},
+{
+"id": "l00893",
+"it": "Il sistema Comra era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva l'oggetto astronomico Comra. Nel 28 ABY Comra era rappresentato nel Senato della Nuova Repubblica dal centrista Mortan.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"comra"
+],
+"file": "cards"
+},
+{
+"id": "l00894",
+"it": "Rappresentato nel Senato della Nuova Repubblica dal centrista Mortan nel 28 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"comra"
+],
+"file": "cards"
+},
+{
+"id": "l00895",
+"it": "Il sistema Drompani era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"drompani"
+],
+"file": "cards"
+},
+{
+"id": "l00896",
+"it": "Il sistema Hadros era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva il pianeta omonimo, ricco di giacimenti di minerale, ed era il luogo d'origine della squadra sportiva degli Hadros Vipers. Si diceva che, in un momento successivo al 29 ABY, l'ambasciatore Slokin avesse ricattato l'ambasciatore di Hadros per ottenere l'accesso a quei giacimenti, non ancora rivendicati dal Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hadros"
+],
+"file": "cards"
+},
+{
+"id": "l00897",
+"it": "Ricco di giacimenti di minerali; l'ambasciatore Slokin avrebbe ricattato il suo ambasciatore per ottenerli.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hadros"
+],
+"file": "cards"
+},
+{
+"id": "l00898",
+"it": "Il sistema Khonji era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"khonji"
+],
+"file": "cards"
+},
+{
+"id": "l00899",
+"it": "Il sistema Marquarra era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva il pianeta Marquarra, sede di un deposito di armi dell'Ubiqtorate e alleato del Residuo Imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"marquarra"
+],
+"file": "cards"
+},
+{
+"id": "l00900",
+"it": "Il sistema Ompersan era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno e nei New Territories, situato nel quadrante K-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ompersan"
+],
+"file": "cards"
+},
+{
+"id": "l00901",
+"it": "Il sistema Ord Mynock era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno e nei New Territories, che conteneva il pianeta omonimo. Ord Mynock era il mondo d'origine dei mynock, creature parassite simili a pipistrelli, a base di silicio, capaci di respirare nel vuoto e di nutrirsi di energia; alcuni di essi lasciarono il pianeta per stabilirsi su asteroidi e planetoidi vicini, e il settore Prefsbelt era noto come la culla della specie. Nel 34 ABY il Creature Stall di Black Spire Outpost, su Batuu, vendeva mynock giocattolo con etichette che indicavano Ord Mynock come loro pianeta natale, e dopo la battaglia di Exegol del 35 ABY Ardis San Tekka, della Galactic Society of Creature Enthusiasts, lo citò nel suo diario parlando di queste creature.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ord-mynock"
+],
+"file": "cards"
+},
+{
+"id": "l00902",
+"it": "Il sistema Otomok, chiamato anche semplicemente Otomok, era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva i pianeti Hays Major e Hays Minor ed esportava minerale cristallino e Haysian smelt. Nel 10 ABY vi nacque il futuro jet trooper del Primo Ordine CS-9147; in seguito il Primo Ordine impose un blocco all'intero sistema per impadronirsi dei suoi minerali e vi distrusse una base della Resistenza.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"otomok"
+],
+"file": "cards"
+},
+{
+"id": "l00903",
+"it": "Hays Minor era il pianeta natale di Rose e Paige Tico, ricco di ghiaccio e di cristalli. Il Primo Ordine lo spogliò dello Haysian smelt, vi collaudò armi e vi rapì bambini da addestrare come assaltatori.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hays-minor",
+"otomok"
+],
+"file": "cards"
+},
+{
+"id": "l00904",
+"it": "Il sistema Prefsbelt era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva il pianeta Prefsbelt IV, chiamato anche semplicemente Prefsbelt, sede di un'accademia navale.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"prefsbelt"
+],
+"file": "cards"
+},
+{
+"id": "l00905",
+"it": "Prefsbelt IV, chiamato anche Prefsbelt, era sede di un'accademia navale e del campo della flotta di Prefsbelt.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"prefsbelt",
+"prefsbelt-iv"
+],
+"file": "cards"
+},
+{
+"id": "l00906",
+"it": "Il sistema Tevel era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva Tevel, un pianeta di praterie con una luna e un'atmosfera respirabile, patria della specie Tevellan e sede di un impianto di produzione di bacta della Nuova Repubblica. Dopo che il Primo Ordine ebbe annesso il pianeta, i Tevellan chiesero aiuto alla Resistenza, che inviò Finn e Poe Dameron: i due liberarono l'impianto e la Resistenza ottenne una scorta di bacta, poi consegnata altrove da Finn e Chewbacca.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tevel"
+],
+"file": "cards"
+},
+{
+"id": "l00907",
+"it": "Pianeta di praterie, patria dei Tevellani, con un impianto di bacta della Nuova Repubblica annesso dal Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tevel"
+],
+"file": "cards"
+},
+{
+"id": "l00908",
+"it": "Il sistema Yaga Minor era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva il pianeta industrializzato Yaga Minor, situato in una zona in cui l'Orlo Esterno si sovrapponeva a New Territories e collegato dalla Entralla Route ai sistemi Borosk ed Entralla. Durante l'epoca dell'Impero Galattico il pianeta ospitava cantieri navali e una base dell'Ubiqtorate, il servizio di intelligence militare imperiale, che conservava i registri degli Star Destroyer della Kuat Drive Yards lì basati.\n\nStoria\nNel 14 BBY i ribelli del Free Ryloth Movement guidati dal Twi'lek Pok rubarono un carico di armi imperiali nei cantieri di Yaga Minor, ma furono inseguiti e massacrati da Darth Vader. Nel 5 ABY, durante la Guerra Civile Galattica, il pianeta fu teatro di combattimenti; in seguito entrò a far parte del territorio ufficiale del Primo Ordine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yaga-minor"
+],
+"file": "cards"
+},
+{
+"id": "l00909",
+"it": "Il sistema Yan Korelda era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva l'omonimo corpo celeste di tipo terrestre. Su Yan Korelda Rae Sloane, quando era ancora una recluta dell'Impero Galattico, sfuggì a una banda di ribelli dopo aver rifornito la sua speeder bike.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yan-korelda"
+],
+"file": "cards"
+},
+{
+"id": "l00910",
+"it": "Da recluta imperiale Rae Sloane vi sfuggì a una banda di ribelli.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yan-korelda"
+],
+"file": "cards"
+},
+{
+"id": "l00911",
+"it": "Il sistema Bid'jerma era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno e nei New Territories, situato nel quadrante J-5 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bid-jerma"
+],
+"file": "cards"
+},
+{
+"id": "l00912",
+"it": "Il sistema Brunet era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"brunet"
+],
+"file": "cards"
+},
+{
+"id": "l00913",
+"it": "Il sistema Nosken era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva il gigante gassoso Nosken.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nosken"
+],
+"file": "cards"
+},
+{
+"id": "l00914",
+"it": "La Kitaros Nebula era una nebulosa situata nel settore Prefsbelt, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kitaros-nebula"
+],
+"file": "cards"
+},
+{
+"id": "l00915",
+"it": "Il sistema Yorgraxx era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva il pianeta Yorgraxx, un mondo montuoso dal clima subartico.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yorgraxx"
+],
+"file": "cards"
+},
+{
+"id": "l00916",
+"it": "Il sistema Ywllandr era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ywllandr"
+],
+"file": "cards"
+},
+{
+"id": "l00917",
+"it": "Il sistema Domgrin era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno e nei New Territories, situato nel quadrante K-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"domgrin"
+],
+"file": "cards"
+},
+{
+"id": "l00918",
+"it": "Il sistema Kareas era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, da cui era originario il Kareas brandy, una bevanda.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kareas"
+],
+"file": "cards"
+},
+{
+"id": "l00919",
+"it": "Il sistema Magaveene era un sistema stellare del settore Prefsbelt, compreso nell'Orlo Esterno e nei New Territories, che conteneva Magaveene, un oggetto astronomico di tipo terrestre.\n\nNel 231 BBY, all'epoca dell'Alta Repubblica, Magaveene fu uno dei teatri dell'Operazione Counterstrike, l'offensiva con cui la Repubblica Galattica e l'Ordine Jedi risposero ai Nihil dopo l'attacco alla Republic Fair su Valo. Le forze della Republic Defense Coalition, guidate dalla maresciallo Jedi Avar Kriss, si scontrarono con i pirati nel sistema; durante la battaglia l'amministratore Velko Jahen inviò dalla stazione Starlight Beacon un gruppo di Jedi Vector agli ordini del Cavaliere Jedi frozian Nooranbakarakana in aiuto di Kriss. Lo scontro si concluse con la vittoria della Repubblica e dei Jedi, e Kriss lo citò in seguito come esempio dei successi dell'operazione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"magaveene"
+],
+"file": "cards"
+},
+{
+"id": "l00920",
+"it": "Il sistema Sparth era un sistema stellare del settore Prefsbelt, nell'Orlo Esterno, che conteneva l'oggetto astronomico Sparth. All'epoca del Primo Ordine questo mondo ospitava una città sotterranea in cui operavano bande criminali.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sparth"
+],
+"file": "cards"
+},
+{
+"id": "l00921",
+"it": "All'epoca del Primo Ordine aveva una città sotterranea infestata da bande.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sparth"
+],
+"file": "cards"
+},
+{
+"id": "l00922",
+"it": "Arkax Station era una stazione spaziale dell'Orlo Interno, nel quadrante M-14 della Griglia Galattica Standard, non legata ad alcun sistema stellare. Durante le Guerre dei Cloni vi si combatté una battaglia tra i droidi da battaglia della Confederazione dei Sistemi Indipendenti e i Jedi: nello scontro morirono i genitori di Wuher, che da allora odiò i droidi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"arkax-station"
+],
+"file": "cards"
+},
+{
+"id": "l00923",
+"it": "Il sistema Patrolia era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard. Conteneva il pianeta Patrolia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"patrolia"
+],
+"file": "cards"
+},
+{
+"id": "l00924",
+"it": "Patrolia era un pianeta acquatico dell'Orlo Interno, mondo natale della specie Patrolian. Da Patrolia proveniva il cacciatore di taglie Patrolian Robonino, attivo durante le Guerre dei Cloni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"patrolia"
+],
+"file": "cards"
+},
+{
+"id": "l00925",
+"it": "Il sistema Wroona era un sistema stellare dell'Orlo Interno, alle coordinate L-15 della Griglia Galattica Standard, che ospitava il pianeta Wroona, mondo natale dei Wroonian.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wroona"
+],
+"file": "cards"
+},
+{
+"id": "l00926",
+"it": "Il sistema Alion era un sistema stellare nell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"alion"
+],
+"file": "cards"
+},
+{
+"id": "l00927",
+"it": "Il sistema Bernilla, nell'Orlo Interno e nell'Interior, al quadrante L-14, conteneva il pianeta Bernilla, che dava il nome alla seta bernillana. Nel 34 ABY Bernilla compariva su una mappa inclusa nella Traveler's Guide to Batuu, opera dello storico e scrittore Eloc Throno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bernilla"
+],
+"file": "cards"
+},
+{
+"id": "l00928",
+"it": "Il sistema Caulbon era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"caulbon"
+],
+"file": "cards"
+},
+{
+"id": "l00929",
+"it": "Il sistema Dalastine era un sistema stellare dell'Orlo Interno, non compreso in alcun settore.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dalastine"
+],
+"file": "cards"
+},
+{
+"id": "l00930",
+"it": "Il sistema Denbar si trovava nell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"denbar"
+],
+"file": "cards"
+},
+{
+"id": "l00931",
+"it": "Il sistema Deryvia era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"deryvia"
+],
+"file": "cards"
+},
+{
+"id": "l00932",
+"it": "Il sistema Graddus Rex era un sistema stellare situato nell'Orlo Interno, al quadrante L-14 della Griglia Galattica Standard. Conteneva Graddus Rex, un corpo terrestre dove la regina pirata Maz Kanata nascose parte del bottino accumulato durante il suo regno, in una cripta sepolta protetta da un allarme subspaziale antimanomissione. Quando Maz cominciò a scrivere il libro che sarebbe diventato la Smuggler's Guide, quell'allarme non era ancora mai scattato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"graddus-rex"
+],
+"file": "cards"
+},
+{
+"id": "l00933",
+"it": "Maz Kanata vi nascose parte del suo bottino in una camera sepolta protetta da un allarme.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"graddus-rex"
+],
+"file": "cards"
+},
+{
+"id": "l00934",
+"it": "Il sistema Janara era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"janara"
+],
+"file": "cards"
+},
+{
+"id": "l00935",
+"it": "Il sistema Kedra era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kedra"
+],
+"file": "cards"
+},
+{
+"id": "l00936",
+"it": "Il sistema Ketal era un sistema stellare dell'Orlo Interno che conteneva il pianeta Ketal.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ketal"
+],
+"file": "cards"
+},
+{
+"id": "l00937",
+"it": "Il sistema Kuliquo era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard, e conteneva la cintura di Kuliquo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kuliquo"
+],
+"file": "cards"
+},
+{
+"id": "l00938",
+"it": "Il sistema Laertos era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"laertos"
+],
+"file": "cards"
+},
+{
+"id": "l00939",
+"it": "Il sistema Malsuum era un sistema stellare dell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"malsuum"
+],
+"file": "cards"
+},
+{
+"id": "l00940",
+"it": "Il sistema Mantarran era un sistema stellare situato nell'Orlo Interno, al quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mantarran"
+],
+"file": "cards"
+},
+{
+"id": "l00941",
+"it": "Il sistema Norah era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"norah"
+],
+"file": "cards"
+},
+{
+"id": "l00942",
+"it": "Il sistema Penegelen era un sistema stellare nell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"penegelen"
+],
+"file": "cards"
+},
+{
+"id": "l00943",
+"it": "Il sistema Rashfond, nell'Orlo Interno (quadrante L-14), fu teatro delle Battles of Rashfond, che videro coinvolto l'Ordine Jedi. Durante le Guerre dei Cloni il droide architetto Huyang ricordava ancora quegli scontri.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rashfond"
+],
+"file": "cards"
+},
+{
+"id": "l00944",
+"it": "Il sistema Renillis era un sistema stellare dell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"renillis"
+],
+"file": "cards"
+},
+{
+"id": "l00945",
+"it": "Il sistema Sewalia era un sistema stellare dell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sewalia"
+],
+"file": "cards"
+},
+{
+"id": "l00946",
+"it": "Il sistema Simik era un sistema stellare nell'Orlo Interno, nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"simik"
+],
+"file": "cards"
+},
+{
+"id": "l00947",
+"it": "Il sistema Sukkult era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sukkult"
+],
+"file": "cards"
+},
+{
+"id": "l00948",
+"it": "Il sistema Tahini, nell'Orlo Interno (quadrante L-14), conteneva l'oggetto astronomico Tahini, luogo di nascita fittizio di Varian Skye, identità di copertura usata da Cassian Andor nel 3 BBY. Secondo la storia inventata, Skye e il fratello Patrio si erano trasferiti su Coruscant quando Skye aveva dodici anni, ma Patrio era presto tornato su Tahini.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tahini"
+],
+"file": "cards"
+},
+{
+"id": "l00949",
+"it": "Luogo di nascita inventato di Varian Skye, falso nome di Cassian Andor nel 3 BBY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tahini"
+],
+"file": "cards"
+},
+{
+"id": "l00950",
+"it": "Il sistema Teklos era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"teklos"
+],
+"file": "cards"
+},
+{
+"id": "l00951",
+"it": "Il sistema Terrelia, nell'Orlo Interno, al quadrante L-14, conteneva Terrelia, mondo natale di due Terrelian Jango Jumper: l'Ottavo Fratello, Inquisitore ed ex Jedi, e Cassilyda Cryar, una criminale che viveva nei bassifondi di Coruscant.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"terrelia"
+],
+"file": "cards"
+},
+{
+"id": "l00952",
+"it": "Mondo natale dell'Ottavo Fratello, Inquisitore terreliano, e della criminale Cassilyda Cryar.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"terrelia"
+],
+"file": "cards"
+},
+{
+"id": "l00953",
+"it": "Il sistema Tomo-Reth era un sistema stellare dell'Orlo Interno, situato nel quadrante L-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tomo-reth"
+],
+"file": "cards"
+},
+{
+"id": "l00954",
+"it": "Il sistema Vanik era un sistema stellare dell'Orlo Interno che conteneva il mondo omonimo, Vanik, situato lungo la Rotta Commerciale Rimma.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vanik"
+],
+"file": "cards"
+},
+{
+"id": "l00955",
+"it": "Il sistema Bivoli era un sistema stellare dell'Orlo Interno, nel quadrante L-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bivoli"
+],
+"file": "cards"
+},
+{
+"id": "l00956",
+"it": "Il sistema Calus era un sistema stellare dell'Orlo Interno, situato nel quadrante L-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"calus"
+],
+"file": "cards"
+},
+{
+"id": "l00957",
+"it": "Jindau Station era una località dell'Orlo Interno, nel quadrante L-15 della Griglia Galattica Standard. Dopo l'attacco a Chandrila, Norra Wexley e la sua squadra la visitarono durante una missione a bordo del Moth, il loro mercantile MK-4. Prima del viaggio verso Jakku, Temmin Wexley la ricordò alla madre come uno dei posti che non aveva potuto vedere, perché lei gli aveva ordinato di restare a bordo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jindau-station"
+],
+"file": "cards"
+},
+{
+"id": "l00958",
+"it": "Keller's Void era un oggetto astronomico dell'Orlo Interno, nel quadrante L-15 della Griglia Galattica Standard. Sulla carta era una zona di spazio vuoto fra Wroona e Calus.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"keller-s-void"
+],
+"file": "cards"
+},
+{
+"id": "l00959",
+"it": "Il sistema Moorja era un sistema stellare dell'Orlo Interno, situato nel quadrante L-15 della Griglia Galattica Standard. Conteneva il pianeta Moorja.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moorja"
+],
+"file": "cards"
+},
+{
+"id": "l00960",
+"it": "Moorja era un pianeta dell'Orlo Interno su cui un tempo aveva vissuto Zare Leonis con la sua famiglia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"moorja"
+],
+"file": "cards"
+},
+{
+"id": "l00961",
+"it": "Il sistema Qretu era un sistema stellare dell'Orlo Interno, nel quadrante L-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"qretu"
+],
+"file": "cards"
+},
+{
+"id": "l00962",
+"it": "Il sistema Rodaj era un sistema stellare dell'Orlo Interno, situato nel quadrante L-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rodaj"
+],
+"file": "cards"
+},
+{
+"id": "l00963",
+"it": "Il sistema Themis era un sistema stellare situato nell'Orlo Interno, al quadrante L-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"themis"
+],
+"file": "cards"
+},
+{
+"id": "l00964",
+"it": "Il sistema Ukatis era un sistema stellare dell'Orlo Interno, situato nel quadrante L-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ukatis"
+],
+"file": "cards"
+},
+{
+"id": "l00965",
+"it": "Il sistema Utor era un sistema stellare dell'Orlo Interno, situato nel quadrante L-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"utor"
+],
+"file": "cards"
+},
+{
+"id": "l00966",
+"it": "Il sistema Udine era un sistema stellare dell'Orlo Interno, nel quadrante M-15 della Griglia Galattica Standard, fra i luoghi in cui vennero dispiegati droidi sonda viper nell'ambito di Project Swarm.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"udine"
+],
+"file": "cards"
+},
+{
+"id": "l00967",
+"it": "Lo Yordain Core fu teatro di un evento legato alla benedizione di un re-sacerdote. Intorno al 5 ABY Zab, sergente della 61ª Fanteria Mobile della Nuova Repubblica, ripensò a quell'episodio dopo aver assistito a un incidente sul pianeta Catadra, e ne raccontò la storia ad altri membri della Nuova Repubblica sul pianeta Troithe.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yordain-core"
+],
+"file": "cards"
+},
+{
+"id": "l00968",
+"it": "Teatro di un evento con la benedizione di un re-sacerdote, ricordato verso il 5 ABY dal sergente Zab della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yordain-core"
+],
+"file": "cards"
+},
+{
+"id": "l00969",
+"it": "Il sistema Aldin era un sistema stellare del settore Aldino dell'Orlo Intermedio, nel quadrante J-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aldin"
+],
+"file": "cards"
+},
+{
+"id": "l00970",
+"it": "Il sistema Dallenor era un sistema stellare del settore Aldino, nell'Orlo Intermedio e nei Western Reaches, situato nel quadrante J-17 della Griglia Galattica Standard. Conteneva il pianeta Dallenor.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dallenor"
+],
+"file": "cards"
+},
+{
+"id": "l00971",
+"it": "Dallenor era un pianeta desertico del settore Aldino dell'Orlo Intermedio, unico corpo nominato dell'omonimo sistema. Durante gli scavi archeologici guidati da Clatriffe vi fu rinvenuto un holocron Jedi: avvertito l'Ordine Jedi, il Consiglio Jedi inviò Obi-Wan Kenobi e Anakin Skywalker a esaminarlo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dallenor"
+],
+"file": "cards"
+},
+{
+"id": "l00972",
+"it": "Il sistema Iast era un sistema stellare del settore Aldino dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"iast"
+],
+"file": "cards"
+},
+{
+"id": "l00973",
+"it": "Il sistema Garfin era un sistema stellare del settore Immeria della Regione di Espansione, nel quadrante O-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"garfin"
+],
+"file": "cards"
+},
+{
+"id": "l00974",
+"it": "Il sistema Imerria era un sistema stellare del settore Immeria della Regione di Espansione, nel quadrante O-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"imerria"
+],
+"file": "cards"
+},
+{
+"id": "l00975",
+"it": "Il sistema Terra Sool era un sistema stellare situato nel settore Immeria della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"terra-sool"
+],
+"file": "cards"
+},
+{
+"id": "l00976",
+"it": "Il sistema Avery era un sistema stellare del settore Belderone, nell'Orlo Esterno, che conteneva un pianeta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"avery"
+],
+"file": "cards"
+},
+{
+"id": "l00977",
+"it": "Il sistema Belderone era un sistema stellare del settore Belderone, in una zona in cui l'Orlo Esterno si sovrapponeva alla Slice, e conteneva i pianeti Belderone e Karolia. Si trovava vicino al sistema Fial, nel Tion Cluster, e il pianeta Belderone, un mondo terrestre, era situato lungo la rotta iperspaziale Corridoio Salin, tra i sistemi Trogan e Columex.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"belderone"
+],
+"file": "cards"
+},
+{
+"id": "l00978",
+"it": "Mondo terrestre lungo il Corridoio Salin; durante l'Impero ospitò una base navale imperiale e il cantiere R/M Facility Four Deepdock.\n\nStoria\nDurante il regno dell'Impero Galattico il pianeta ospitava una base navale imperiale e il cantiere R/M Facility Four Deepdock. Per i soldati dell'esercito imperiale, data la grande distanza da Coruscant, esservi assegnati equivaleva a una punizione o a una retrocessione. Poiché il Corridoio Salin offriva un accesso poco sorvegliato al Cron Drift, unica via nota verso il leggendario Ossus, su Belderone fiorirono piccole attività al servizio dei cacciatori di tesori.\n\nNel 14 BBY, dopo il furto della corvetta Carrion Spike di Wilhuff Tarkin da parte della cellula ribelle di Berch Teller, Tarkin e Darth Vader valutarono le navi di stanza al cantiere, tra cui corvette CR90, incrociatori Carrack, due Star Destroyer classe Victory e lo Star Destroyer classe Venator Liberator, che fu poi inviato a Nam Chorios. Nel 3 ABY il generale Crix Madine, ispirato dall'Operazione Ringbreaker condotta dalla 61ª Fanteria Mobile, indicò Belderone come possibile obiettivo dell'Alleanza Ribelle.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"belderone"
+],
+"file": "cards"
+},
+{
+"id": "l00979",
+"it": "Karolia era un pianeta coperto di fitte foreste; in epoca imperiale vi fu usato il congegno del governatore Tauntaza, capace di prosciugare l'energia degli esseri viventi.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"belderone",
+"karolia"
+],
+"file": "cards"
+},
+{
+"id": "l00980",
+"it": "Il sistema Bragkis era un sistema stellare del settore Belderone, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bragkis"
+],
+"file": "cards"
+},
+{
+"id": "l00981",
+"it": "Il sistema Damanos era un sistema stellare del settore Belderone, nell'Orlo Esterno, che conteneva Damanos, un pianeta grigio cenere su cui sorgeva un castello Sith. Durante l'era imperiale l'ex Signore dei Sith Maul, divenuto un boss del crimine, visitò il pianeta e scoprì i segreti custoditi nel castello.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"damanos"
+],
+"file": "cards"
+},
+{
+"id": "l00982",
+"it": "Pianeta grigio cenere con un castello Sith, visitato da Maul diventato signore del crimine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"damanos"
+],
+"file": "cards"
+},
+{
+"id": "l00983",
+"it": "Il sistema Dandrian era un sistema stellare del settore Belderone, nell'Orlo Esterno, che conteneva il pianeta omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dandrian"
+],
+"file": "cards"
+},
+{
+"id": "l00984",
+"it": "Il sistema Galsol era un sistema stellare del settore Belderone, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galsol"
+],
+"file": "cards"
+},
+{
+"id": "l00985",
+"it": "Il sistema Keyorin era un sistema stellare del settore Belderone, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"keyorin"
+],
+"file": "cards"
+},
+{
+"id": "l00986",
+"it": "Il sistema Kodai era un sistema stellare del settore Belderone, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kodai"
+],
+"file": "cards"
+},
+{
+"id": "l00987",
+"it": "Il sistema Lola Sayu era un sistema stellare del settore Belderone, nell'Orlo Esterno (la Slice), nel quadrante R-6 della Griglia Galattica Standard. Comprendeva una stella e il pianeta vulcanico Lola Sayu, sede della prigione della Cittadella.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lola-sayu"
+],
+"file": "cards"
+},
+{
+"id": "l00988",
+"it": "Il sistema Mek-Sha era un sistema stellare del settore Belderone, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mek-sha"
+],
+"file": "cards"
+},
+{
+"id": "l00989",
+"it": "Il sistema Ord Marsax era un sistema stellare del settore Belderone, nella zona Trans-Hydian dell'Orlo Esterno, che conteneva il pianeta terrestre Ord Marsax.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ord-marsax"
+],
+"file": "cards"
+},
+{
+"id": "l00990",
+"it": "Il sistema Tiems era un sistema stellare del settore Belderone, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-6 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tiems"
+],
+"file": "cards"
+},
+{
+"id": "l00991",
+"it": "Il sistema Tranchar era un sistema stellare del settore Belderone, nell'Orlo Esterno, che conteneva Tranchar, un oggetto astronomico di tipo terrestre. Tra il 3 e il 4 ABY vi operava, da una struttura, il tenente imperiale Grapa, legata anche all'organizzazione criminale Crimson Dawn.\n\nQuando il suo legame con Crimson Dawn venne scoperto, alcuni membri di una squadra guidata dal Signore dei Sith Darth Vader furono inviati a catturarla. Giunti sul posto, trovarono gli Imperiali intenti a torturare un gruppo di persone e due di loro li uccisero; prima che potessero eliminare anche Grapa, arrivò Vader, che la interrogò sugli Amidalans, un gruppo di simpatizzanti ribelli che lei aveva massacrato mesi prima.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tranchar"
+],
+"file": "cards"
+},
+{
+"id": "l00992",
+"it": "Il sistema Troglofa era un sistema stellare del settore Belderone, nell'Orlo Esterno, che conteneva l'oggetto astronomico Troglofa, mondo d'origine dei Troglof. Da lì proveniva Thamm, un croupier Troglof del Canto Casino sul pianeta Cantonica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"troglofa"
+],
+"file": "cards"
+},
+{
+"id": "l00993",
+"it": "Mondo natale di Thamm, croupier troglof del casinò di Canto Bight.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"troglofa"
+],
+"file": "cards"
+},
+{
+"id": "l00994",
+"it": "Il sistema Ychthyton era un sistema stellare del settore Belderone, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ychthyton"
+],
+"file": "cards"
+},
+{
+"id": "l00995",
+"it": "Il sistema Fallex era un sistema stellare del settore Belderone, nell'Orlo Esterno, che conteneva il pianeta Fallex, esportatore di carburante.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fallex"
+],
+"file": "cards"
+},
+{
+"id": "l00996",
+"it": "Il sistema Livorno era un sistema stellare del settore Belderone, nell'Orlo Esterno, che conteneva Livorno, un mondo terrestre patria dell'omonima specie. Era governato dalla regina Prizzi, che tra lo 0 ABY e il 3 ABY circa si alleò con l'Alleanza Ribelle per salvare le ultime uova della sua specie.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"livorno"
+],
+"file": "cards"
+},
+{
+"id": "l00997",
+"it": "Il sistema Randorn era un sistema stellare del settore Belderone, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"randorn"
+],
+"file": "cards"
+},
+{
+"id": "l00998",
+"it": "Il sistema Belukat era un sistema stellare del settore Corpheli della Regione di Espansione, nel quadrante M-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"belukat"
+],
+"file": "cards"
+},
+{
+"id": "l00999",
+"it": "Il sistema Corphelion era un sistema stellare del settore Corpheli della Regione di Espansione, nel quadrante M-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"corphelion"
+],
+"file": "cards"
+},
+{
+"id": "l01000",
+"it": "Il sistema Hindasar era un sistema stellare situato nel settore Corpheli della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hindasar"
+],
+"file": "cards"
+},
+{
+"id": "l01001",
+"it": "Il sistema Jestan era un sistema stellare situato nel settore Corpheli della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jestan"
+],
+"file": "cards"
+},
+{
+"id": "l01002",
+"it": "Il sistema Kayuk era un sistema stellare del settore Sepan della Regione di Espansione, nel quadrante P-13 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kayuk"
+],
+"file": "cards"
+},
+{
+"id": "l01003",
+"it": "Il sistema Raskane era un sistema stellare situato nel settore Sepan della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"raskane"
+],
+"file": "cards"
+},
+{
+"id": "l01004",
+"it": "Il sistema Wann Tsir era un sistema stellare situato nel settore Sepan della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wann-tsir"
+],
+"file": "cards"
+},
+{
+"id": "l01005",
+"it": "Il sistema Rapacc era un sistema stellare delle Regioni Ignote che conteneva il pianeta terrestre Rapacc, mondo natale dei Paccosh e sede della Paccian Governance, con capitale Boropacc, attorno al quale orbitavano numerose stazioni spaziali. Era un cosiddetto «sistema a scatola»: forti flussi elettromagnetici lo rendevano ancora più insidioso del resto del Chaos per le navi in entrata o in uscita dall'iperspazio, e un cataclisma avvenuto millenni prima della prima visita dei Chiss lo aveva disseminato di meteore, rendendo pericolosa la navigazione al suo interno.\n\nDurante le conquiste dei Nikardun il generale Yiv del Nikardun Destiny sottopose Rapacc a un blocco perché il pianeta aveva accolto i profughi di un popolo in fuga da una catastrofica guerra civile. Quel conflitto era stato orchestrato dall'Agbui Haplif, che convinse i Nikardun che i rifugiati volessero radunare un esercito contro Yiv il Benevolente.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rapacc"
+],
+"file": "cards"
+},
+{
+"id": "l01006",
+"it": "Il sistema Kerensik era un sistema stellare della Botor Enclave, nei Mondi del Nucleo, nel quadrante K-12 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kerensik"
+],
+"file": "cards"
+},
+{
+"id": "l01007",
+"it": "Il sistema Sarko era un sistema stellare del settore Venzeiia della Regione di Espansione, nel quadrante O-12 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sarko"
+],
+"file": "cards"
+},
+{
+"id": "l01008",
+"it": "Il sistema Terrijo era un sistema stellare situato nel settore Venzeiia della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"terrijo"
+],
+"file": "cards"
+},
+{
+"id": "l01009",
+"it": "Il sistema Venzeiia era un sistema stellare situato nel settore Venzeiia della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"venzeiia"
+],
+"file": "cards"
+},
+{
+"id": "l01010",
+"it": "Il sistema Vinth era un sistema stellare del settore Venzeiia della Regione di Espansione, nel quadrante O-13 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vinth"
+],
+"file": "cards"
+},
+{
+"id": "l01011",
+"it": "Il sistema Zenn-La, nel settore Venzeiia della Regione di Espansione e di The Slice, conteneva la località di Zenn-La, mondo natale di Jlibbous, uno chef già famoso nel 146 BBY. Nel 34 ABY lo chef artiodac Strono Tuggs citò Zenn-La nel suo primo libro di cucina, accanto a una ricetta di zuchii fritto.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zenn-la"
+],
+"file": "cards"
+},
+{
+"id": "l01012",
+"it": "Il sistema Er'stacia era un sistema stellare dello Spazio Selvaggio, nella Slice, situato nel quadrante V-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"er-stacia"
+],
+"file": "cards"
+},
+{
+"id": "l01013",
+"it": "Il sistema Hurikane era un sistema stellare dello Spazio Selvaggio, nella Slice, situato nel quadrante V-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hurikane"
+],
+"file": "cards"
+},
+{
+"id": "l01014",
+"it": "Nebulosa dello Spazio Selvaggio con un sistema stellare al centro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yoon-cloud"
+],
+"file": "cards"
+},
+{
+"id": "l01015",
+"it": "Il sistema Altor era un sistema stellare del settore Zoraster, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"altor"
+],
+"file": "cards"
+},
+{
+"id": "l01016",
+"it": "Il sistema Dodz era un sistema stellare del settore Zoraster, nell'Orlo Esterno e nella Slice, situato nel quadrante U-13 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dodz"
+],
+"file": "cards"
+},
+{
+"id": "l01017",
+"it": "Il sistema Zoraster era un sistema stellare del settore Zoraster, nella Slice dell'Orlo Esterno, che conteneva il pianeta omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zoraster"
+],
+"file": "cards"
+},
+{
+"id": "l01018",
+"it": "Il sistema Apgar era un sistema stellare situato nel settore Hilo della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"apgar"
+],
+"file": "cards"
+},
+{
+"id": "l01019",
+"it": "Il sistema Gruvia, nel settore Hilo della Regione di Espansione, nel quadrante P-13 della Griglia Galattica Standard, era il luogo d'origine del Gruvian spice-ice.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gruvia"
+],
+"file": "cards"
+},
+{
+"id": "l01020",
+"it": "Il sistema Hilo era un sistema stellare del settore Hilo della Regione di Espansione, nel quadrante O-13 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hilo"
+],
+"file": "cards"
+},
+{
+"id": "l01021",
+"it": "Il sistema Caphexdis, nel settore Homon dell'Orlo Intermedio, conteneva il corpo celeste Caphexdis, mondo natale della specie Caphex. Vi era nata la spia della Resistenza Seossra Thwisp, come risultava da un avviso di taglia emesso al tempo dell'occupazione di Batuu da parte del Primo Ordine nel 34 ABY.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"caphexdis"
+],
+"file": "cards"
+},
+{
+"id": "l01022",
+"it": "Mondo natale di Seossra Thwisp, spia caphex della Resistenza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"caphexdis"
+],
+"file": "cards"
+},
+{
+"id": "l01023",
+"it": "Il sistema Pendal era un sistema stellare situato nel settore Homon dell'Orlo Intermedio, nel quadrante M-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pendal"
+],
+"file": "cards"
+},
+{
+"id": "l01024",
+"it": "Il sistema Triewahl era un sistema stellare dell'Orlo Intermedio, situato nel settore Homon e nel quadrante M-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"triewahl"
+],
+"file": "cards"
+},
+{
+"id": "l01025",
+"it": "Il sistema Wyveral si trovava nel settore Homon dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wyveral"
+],
+"file": "cards"
+},
+{
+"id": "l01026",
+"it": "Il sistema Arami si trovava nel settore Galov, nell'Orlo Esterno e nella Slice, lungo la Rotta Commerciale Triellus, che lo collegava ai sistemi Gamorr e Syvris. Ospitava il pianeta terrestre Arami, che rientrava nella sfera d'influenza degli Hutt.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"arami"
+],
+"file": "cards"
+},
+{
+"id": "l01027",
+"it": "Il sistema Durgeon era un sistema stellare del settore Galov, nella Slice dell'Orlo Esterno, che conteneva Durgeon, un corpo celeste di tipo terrestre.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"durgeon"
+],
+"file": "cards"
+},
+{
+"id": "l01028",
+"it": "Il sistema Fuacha era un sistema stellare del settore Galov, nell'Orlo Esterno, che conteneva Fuacha, un mondo terrestre paludoso con atmosfera respirabile. Vi viveva una famiglia di gamorreani, tra cui Honnah: durante l'epoca imperiale gli stormtrooper dell'Impero Galattico ne uccisero i familiari, e Honnah ne trovò i corpi al suo ritorno a casa.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fuacha"
+],
+"file": "cards"
+},
+{
+"id": "l01029",
+"it": "Mondo paludoso dove gli assaltatori imperiali sterminarono la famiglia della gamorreana Honnah.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"fuacha"
+],
+"file": "cards"
+},
+{
+"id": "l01030",
+"it": "Il sistema Galov era un sistema stellare del settore Galov, nell'Orlo Esterno, lungo la Rotta Commerciale Triellus, che durante l'era dell'Alta Repubblica ospitava la stazione spaziale Relay Post Epsilon One. Per ordine dell'Occhio dei Nihil Marchion Ro, la Tempest Runner Lourna Dee tentò di impadronirsi della stazione, provocando l'intervento della Repubblica Galattica e dell'Ordine Jedi e una battaglia nel sistema.\n\nPoiché le loro squadre d'abbordaggio non erano riuscite a catturarla, i Nihil distrussero la stazione, e solo due membri dell'equipaggio sopravvissero; la Repubblica e i Jedi riuscirono però ad abbordare l'ammiraglia di Dee, la Lourna Dee, catturando diversi Nihil.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galov"
+],
+"file": "cards"
+},
+{
+"id": "l01031",
+"it": "Il sistema Gamorr era un sistema stellare del settore Galov, nell'Orlo Esterno, lungo la Rotta Commerciale Triellus, che conteneva il pianeta Gamorr. Ricco di vegetazione e situato a est di Kupoh, era il mondo natale dei Gamorreani, una specie senziente dall'aspetto suino che abbatteva le foreste per ricavarne terreni agricoli.\n\nPoco dopo la battaglia di Yavin, mentre fuggiva da Kupoh con gli agenti ribelli Luke Skywalker e Nakari Kelen, la Givin Drusil Bephorin propose di dirigersi a est; Skywalker si chiese se usasse il lontano Gamorr come punto di riferimento, ma in realtà lei si orientava su una stella teorica di cui aveva calcolato l'esistenza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gamorr"
+],
+"file": "cards"
+},
+{
+"id": "l01032",
+"it": "Il sistema Romar era un sistema stellare del settore Galov, nell'Orlo Esterno, che conteneva il pianeta Romar, capitale del settore.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"romar"
+],
+"file": "cards"
+},
+{
+"id": "l01033",
+"it": "Il sistema Thorat era un sistema stellare del settore Galov, nell'Orlo Esterno, che conteneva il pianeta Thorat IX.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thorat"
+],
+"file": "cards"
+},
+{
+"id": "l01034",
+"it": "Visitato da Rey durante la guerra fra Primo Ordine e Resistenza.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thorat"
+],
+"file": "cards"
+},
+{
+"id": "l01035",
+"it": "Il sistema Arbra era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno, che conteneva il pianeta Arbra, un mondo ricoperto di boschi.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"arbra"
+],
+"file": "cards"
+},
+{
+"id": "l01036",
+"it": "Arbra era un pianeta coperto di boschi e foreste, con mari, sul quale sorgeva un insediamento principale abitato.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"arbra"
+],
+"file": "cards"
+},
+{
+"id": "l01037",
+"it": "Il sistema Cerroban era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno, che conteneva Cerroban, un mondo terrestre roccioso, privo d'acqua e d'ossigeno e regolarmente bombardato da asteroidi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cerroban"
+],
+"file": "cards"
+},
+{
+"id": "l01038",
+"it": "Il sistema Crait, noto anche come Sistema PZ-43 Gamma, era un sistema stellare dell'Orlo Esterno, nel settore Bon'nyuw-Luq, nel quadrante N-17 della Griglia Galattica Standard. Comprendeva la stella Crait e il pianeta omonimo, ricco di minerali, sale, sodio e rodocrosite.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"crait"
+],
+"file": "cards"
+},
+{
+"id": "l01039",
+"it": "Il sistema Destreg era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"destreg"
+],
+"file": "cards"
+},
+{
+"id": "l01040",
+"it": "Il sistema Felne era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno, con una sola stella, un pianeta e la luna Felne 6. Confinava con il sistema Oanne e distava appena due salti iperspaziali da un sistema di medie dimensioni che ospitava il pianeta agricolo Ronaphaven. Felne 6, detta anche Felne Six o sesta luna di Felne, era una luna temperata, dall'atmosfera respirabile e ricoperta di foresta pluviale: priva di risorse da esportare, era però adatta, grazie all'atmosfera, a certi esperimenti scientifici di lungo periodo. Nel 228 BBY il responsabile di un avamposto scientifico sulla luna contattò la Republic Defense Coalition e i Jedi per segnalare un'infestazione di Drengir.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"felne"
+],
+"file": "cards"
+},
+{
+"id": "l01041",
+"it": "Il sistema Gonda era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno, che conteneva il pianeta terrestre Gonda. Su questo mondo il contrabbandiere Lando Calrissian, dopo una scommessa sbagliata a sabacc, rischiò di perdere la sua compagna droide L3-37 a favore di uno Hutt; nel 34 ABY il pianeta compariva su una mappa del Traveler's Guide to Batuu, opera dello storico Eloc Throno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gonda"
+],
+"file": "cards"
+},
+{
+"id": "l01042",
+"it": "Qui Lando Calrissian rischiò di perdere L3-37 per mano di uno hutt.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gonda"
+],
+"file": "cards"
+},
+{
+"id": "l01043",
+"it": "Il sistema Luxiar era un sistema stellare situato nel settore Bon'nyuw-Luq, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"luxiar"
+],
+"file": "cards"
+},
+{
+"id": "l01044",
+"it": "Il sistema Nellac Kram era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante N-18 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nellac-kram"
+],
+"file": "cards"
+},
+{
+"id": "l01045",
+"it": "Il sistema Oanne era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno, il cui unico pianeta abitato era Oanne, un mondo coperto di foreste e patria degli Elia-An, che parlavano la lingua An-An. Gli Elia-An avevano una gestazione simbiotica con gli alberi della natività del pianeta, sulle cui radici cresceva un fungo utilizzabile come efficiente elettroconduttore.\n\nDurante l'Alta Repubblica la Repubblica Galattica stipulò con gli Elia-An un accordo commerciale per il fungo e li accolse al suo interno, in cambio della possibilità per i suoi scienziati di studiarne il legame con gli alberi, così da permettere loro di viaggiare fuori dal pianeta. Quando la Zona di Occlusione dei Nihil si espanse fino a portare la sua barriera, il Muro Tempesta, nei pressi di Oanne, una squadra di evacuazione della Republic Defense Coalition e i Cavalieri Jedi Burryaga Agaburry e Bell Zettifar partirono in missione per salvare gli Elia-An nel caso il confine si fosse spinto oltre.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oanne"
+],
+"file": "cards"
+},
+{
+"id": "l01046",
+"it": "Il sistema Oetchi era un remoto sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno, nel quadrante N-17 della Griglia Galattica Standard. Nel 34 ABY vi si diede appuntamento la flotta della Resistenza dopo l'evacuazione della base di D'Qar; poco dopo l'arrivo nel sistema fu attaccata dal Primo Ordine, che aveva seguito la flotta attraverso l'iperspazio.",
+"n": 2,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"oetchi"
+],
+"file": "cards"
+},
+{
+"id": "l01047",
+"it": "Il sistema Sharlissia era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno e nei Trailing Sectors, collegato al sistema Kabal da una rotta iperspaziale.\n\nNel 228 BBY l'espansione del Muro Tempesta dei predoni Nihil inglobò il sistema nella Zona di Occlusione, un territorio da cui era impossibile viaggiare nell'iperspazio verso il resto della Repubblica Galattica. Nello stesso anno, dopo la caduta del Muro Tempesta, i Nihil si arresero e la Zona di Occlusione si dissolse. Nel 9 ABY il sistema rientrava nei confini della Nuova Repubblica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sharlissia"
+],
+"file": "cards"
+},
+{
+"id": "l01048",
+"it": "Il sistema Speco era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno, che ospitava il pianeta Speco.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"speco"
+],
+"file": "cards"
+},
+{
+"id": "l01049",
+"it": "Il sistema Verdanth era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno e nei Trailing Sectors, situato nel quadrante N-17 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"verdanth"
+],
+"file": "cards"
+},
+{
+"id": "l01050",
+"it": "Il sistema Yethra era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno, dotato di un sole e del corpo celeste terrestre Yethra, la cui superficie era formata da distese di ghiaccio. La pilota di TIE fighter Yrica Quell sorvolò Yethra mentre prestava servizio nel 204ª Ala Caccia Imperiale dell'Impero Galattico, insieme ai compagni Xion e al maggiore Soran Keize. Durante la missione Quell rimase temporaneamente accecata dal riflesso del sole sui ghiacci, e Xion la guidò avvertendola dei nemici che tentavano di inseguirla. Nel 5 ABY Quell, passata nel frattempo alla Nuova Repubblica, rivisse mentalmente quell'esperienza mentre combatteva nel distretto della capitale del pianeta Troithe.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yethra"
+],
+"file": "cards"
+},
+{
+"id": "l01051",
+"it": "Il sistema Zairona era un sistema stellare del settore Bon'nyuw-Luq, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zairona"
+],
+"file": "cards"
+},
+{
+"id": "l01052",
+"it": "La Beetle Nebula era una nebulosa situata nel settore Bon'nyuw-Luq, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"beetle-nebula"
+],
+"file": "cards"
+},
+{
+"id": "l01053",
+"it": "Il sistema Aiqin era un sistema stellare del settore Airam, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aiqin"
+],
+"file": "cards"
+},
+{
+"id": "l01054",
+"it": "Il sistema Bes era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il mondo Bes.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bes"
+],
+"file": "cards"
+},
+{
+"id": "l01055",
+"it": "Il sistema Elbra era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il mondo omonimo, Elbra.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"elbra"
+],
+"file": "cards"
+},
+{
+"id": "l01056",
+"it": "Il sistema Essebra era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva Essebra, un corpo celeste illuminato da due soli.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"essebra"
+],
+"file": "cards"
+},
+{
+"id": "l01057",
+"it": "Il sistema Ghalla era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il corpo celeste terrestre Ghalla. Il pianeta fu teatro dei Roundelay Trials, una guerra civile e una pulizia etnica mascherate da procedimento legale, durante le quali la popolazione fu rinchiusa in campi di lavoro, compresi alcuni familiari del senatore Jakob Garn, finché la Jedi Vernestra Rwoh contribuì a liberarli. La Repubblica Galattica reagì con lentezza alla tragedia, ma in seguito approvò numerose leggi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ghalla"
+],
+"file": "cards"
+},
+{
+"id": "l01058",
+"it": "Teatro delle Prove di Roundelay, guerra civile e pulizia etnica mascherata da processo; la popolazione fu internata in campi di lavoro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ghalla"
+],
+"file": "cards"
+},
+{
+"id": "l01059",
+"it": "Il sistema Goff era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il mondo omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"goff"
+],
+"file": "cards"
+},
+{
+"id": "l01060",
+"it": "Il sistema Klaatu era un sistema stellare situato nel settore Airam, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"klaatu"
+],
+"file": "cards"
+},
+{
+"id": "l01061",
+"it": "Il sistema Mobetta era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il mondo omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mobetta"
+],
+"file": "cards"
+},
+{
+"id": "l01062",
+"it": "Il sistema Nocto era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il pianeta Nocto.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nocto"
+],
+"file": "cards"
+},
+{
+"id": "l01063",
+"it": "Il sistema Nodgra era un sistema stellare situato nel settore Airam, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nodgra"
+],
+"file": "cards"
+},
+{
+"id": "l01064",
+"it": "Il sistema Ochotl era un sistema stellare del settore Airam, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante L-20 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ochotl"
+],
+"file": "cards"
+},
+{
+"id": "l01065",
+"it": "Il sistema Paradise era un sistema stellare del settore Airam, situato nell'Orlo Esterno e nei Western Reaches.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"paradise"
+],
+"file": "cards"
+},
+{
+"id": "l01066",
+"it": "Il sistema Thelj era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il pianeta Thelj, situato a quattro settori di distanza da Dalna. Era un mondo gelido, con distese d'acqua ghiacciata color verde smeraldo, sotto le quali vivevano le Theljan whale; la vita in superficie era possibile solo in zone temperate artificiali, dove sorgevano l'unica città, Bhatiqu, e il complesso della famiglia Graf. Vi abitava una popolazione mista di umani e Duros.\n\nStoria\nCirca trecento anni prima del 382 BBY Thelj fu colonizzato dalla Repubblica Galattica, ma poco dopo il suo sole si spense e collassò: il pianeta si congelò e molti coloni morirono, finché scienziati della Repubblica sfruttarono il calore del nucleo per creare sfiati d'aria calda. Verso il 382 BBY Yana Ro, Kor Plouth e Treze dei Figli del Sentiero tentarono di violare il complesso dei Graf per impadronirsi delle Jedi Tears, ma la missione fallì; nel 230 BBY il pianeta fu attaccato dai pirati Nihil.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thelj"
+],
+"file": "cards"
+},
+{
+"id": "l01067",
+"it": "Il sistema Tortali era un sistema stellare del settore Airam, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tortali"
+],
+"file": "cards"
+},
+{
+"id": "l01068",
+"it": "Il sistema Wadi Raffa era un sistema stellare del settore Airam, nei Western Reaches dell'Orlo Esterno, che conteneva il pianeta Wadi Raffa. Era un mondo di grande bellezza, con foreste verdi e gialle, montagne coniche tra cui un vulcano, fiumi che sfociavano in estuari e mari blu punteggiati di insenature sabbiose e isolotti rocciosi. Nel 258 BBY Cohmac Vitus, Simmix, Orla Jareni e Laret Soveral vi si recarono per fermare la banda di predoni di Fixian Wrak.\n\nIn quanto mondo protetto con status di Legacy, non aveva grandi insediamenti, ma solo un villaggio di qualche centinaio di lavoratori della Turlin/Benthic Extraction, che estraevano legalmente minerali sottomarini come kammris e meleenium dalle bocche idrotermali. L'Impero Galattico fece trasportare sul pianeta da Ranos Yalli e Has Obitt dei vecchi cannoni ionici separatisti, per poterli «scoprire» e revocare così lo status di Legacy; il piano riuscì e l'Impero, rilevate le attività della Turlin/Benthic, disboscò il pianeta e lo sfruttò a fondo per estrarre doonium e dolovite, necessari alla costruzione della prima Morte Nera.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wadi-raffa"
+],
+"file": "cards"
+},
+{
+"id": "l01069",
+"it": "Il sistema Elliirad era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il mondo omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"elliirad"
+],
+"file": "cards"
+},
+{
+"id": "l01070",
+"it": "Il sistema Hinda era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il mondo omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"hinda"
+],
+"file": "cards"
+},
+{
+"id": "l01071",
+"it": "Il sistema Mylok era un sistema stellare del settore Airam, nell'Orlo Esterno e nei Western Reaches, situato nel quadrante L-20 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mylok"
+],
+"file": "cards"
+},
+{
+"id": "l01072",
+"it": "The Pangarees era una zona del settore Airam, nell'Orlo Esterno, nel quadrante L-20 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pangarees-the"
+],
+"file": "cards"
+},
+{
+"id": "l01073",
+"it": "Il sistema Swellen era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il mondo Swellen.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"swellen"
+],
+"file": "cards"
+},
+{
+"id": "l01074",
+"it": "Il sistema Rocrin era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il corpo celeste Rocrin, illuminato da due soli.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rocrin"
+],
+"file": "cards"
+},
+{
+"id": "l01075",
+"it": "Il sistema Skor era un sistema stellare del settore Airam, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"skor"
+],
+"file": "cards"
+},
+{
+"id": "l01076",
+"it": "Il sistema Udnil era un sistema stellare che si trovava nel settore Airam, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"udnil"
+],
+"file": "cards"
+},
+{
+"id": "l01077",
+"it": "Il sistema Yoberra era un sistema stellare del settore Airam, nell'Orlo Esterno, che conteneva il corpo celeste Yoberra.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"yoberra"
+],
+"file": "cards"
+},
+{
+"id": "l01078",
+"it": "Il sistema Anarak era un sistema stellare del settore Wyl, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"anarak"
+],
+"file": "cards"
+},
+{
+"id": "l01079",
+"it": "Il sistema Basta Core era un sistema stellare del settore Wyl, nell'Orlo Esterno, attraversato dalla Rotta di Listehol, che conteneva il pianeta Basta Core, un mondo gelido con tre soli, coperto di praterie e sterpaglie dalla vegetazione blu. Nel 21 ABY Enric Pryde, il Viceprex Coromun e un gruppo di soldati della CSA vi condussero una missione per eliminare un sindacato di insorti e impadronirsi di un deposito di armi.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"basta-core"
+],
+"file": "cards"
+},
+{
+"id": "l01080",
+"it": "Pianeta gelido di sterpaglie dalla vegetazione blu; nel 21 ABY vi operò Enric Pryde.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"basta-core"
+],
+"file": "cards"
+},
+{
+"id": "l01081",
+"it": "Il sistema Beta Olikark era un sistema stellare del settore Wyl, nell'Orlo Esterno e nei New Territories, situato nel quadrante S-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"beta-olikark"
+],
+"file": "cards"
+},
+{
+"id": "l01082",
+"it": "Il sistema Corus era un sistema stellare del settore Wyl, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"corus"
+],
+"file": "cards"
+},
+{
+"id": "l01083",
+"it": "Il sistema Dra era un sistema stellare del settore Wyl, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dra"
+],
+"file": "cards"
+},
+{
+"id": "l01084",
+"it": "Il sistema Glakka era un sistema stellare del settore Wyl, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"glakka"
+],
+"file": "cards"
+},
+{
+"id": "l01085",
+"it": "Il sistema Irudiru era un sistema stellare del settore Wyl, nell'Orlo Esterno, vicino allo Spazio Selvaggio, che conteneva il pianeta Irudiru. Il pianeta, con almeno due lune e la città di Kai Pompos, era in gran parte coperto da thirstgrass, cespugli di ki-a-ki e altre piccole piante, e aveva una popolazione relativamente ridotta. Negli ultimi anni della Guerra Civile Galattica vi abitava, in un complesso, Golas Aram, architetto Siniteen che aveva progettato prigioni per l'Impero Galattico, il Kanjiklub, il Junihar Cartel e Splugorra the Hutt. Su richiesta di Leia Organa, Norra e Temmin Wexley, Sinjir Rath Velus, Jas Emari e Jom Barell lo interrogarono ritrovando Han Solo, e le informazioni ottenute portarono alla liberazione di Chewbacca, di molti Wookiee e di numerosi ex membri della Ribellione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"irudiru"
+],
+"file": "cards"
+},
+{
+"id": "l01086",
+"it": "Il sistema Kormoran era un sistema stellare del settore Wyl, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kormoran"
+],
+"file": "cards"
+},
+{
+"id": "l01087",
+"it": "Il sistema Lafra era un sistema stellare del settore Wyl, nell'Orlo Esterno e nei New Territories, situato nel quadrante R-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lafra"
+],
+"file": "cards"
+},
+{
+"id": "l01088",
+"it": "Il sistema Melm era un sistema stellare del settore Wyl, nell'Orlo Esterno, che conteneva Melm, un corpo celeste di tipo terrestre. Era il mondo natale di Dezmoont, un umanoide di sesso maschile.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"melm"
+],
+"file": "cards"
+},
+{
+"id": "l01089",
+"it": "Melm era un oggetto astronomico terrestre del sistema omonimo, nel settore Wyl dell'Orlo Esterno, mondo natale dell'umanoide Dezmoont.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"melm"
+],
+"file": "cards"
+},
+{
+"id": "l01090",
+"it": "Il sistema Thosa era un sistema stellare situato nel settore Wyl, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thosa"
+],
+"file": "cards"
+},
+{
+"id": "l01091",
+"it": "Il sistema Xanlanner era un sistema stellare del settore Wyl, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"xanlanner"
+],
+"file": "cards"
+},
+{
+"id": "l01092",
+"it": "Il sistema Esaga era un sistema stellare del settore Esaga dell'Orlo Intermedio, nel quadrante R-11 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"esaga"
+],
+"file": "cards"
+},
+{
+"id": "l01093",
+"it": "Il sistema Freda era un sistema stellare del settore Esaga dell'Orlo Intermedio, situato nel quadrante Q-11 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"freda"
+],
+"file": "cards"
+},
+{
+"id": "l01094",
+"it": "Il sistema Jante era un sistema stellare del settore Esaga dell'Orlo Intermedio, nel quadrante Q-11 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"jante"
+],
+"file": "cards"
+},
+{
+"id": "l01095",
+"it": "Il sistema Miko era un sistema stellare del settore Esaga dell'Orlo Intermedio, situato nel quadrante Q-11 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"miko"
+],
+"file": "cards"
+},
+{
+"id": "l01096",
+"it": "Il sistema Ord Yndar era un sistema stellare del settore Esaga dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ord-yndar"
+],
+"file": "cards"
+},
+{
+"id": "l01097",
+"it": "Il sistema Peridon's Folly era un sistema stellare situato nel settore Esaga dell'Orlo Intermedio, nel quadrante Q-11 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"peridon-s-folly"
+],
+"file": "cards"
+},
+{
+"id": "l01098",
+"it": "Il sistema Rettna era un sistema stellare dell'Orlo Intermedio, situato nel settore Esaga e nel quadrante Q-11 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rettna"
+],
+"file": "cards"
+},
+{
+"id": "l01099",
+"it": "Il sistema Aldivy era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"aldivy"
+],
+"file": "cards"
+},
+{
+"id": "l01100",
+"it": "Il sistema Camus era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"camus"
+],
+"file": "cards"
+},
+{
+"id": "l01101",
+"it": "Il sistema CeSai era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno e nei New Territories, che comprendeva il pianeta CeSai, abitato da umani. Il pianeta, controllato dall'Impero Galattico, aveva tratto vantaggio dalla presenza imperiale; quando la Nuova Repubblica cacciò l'Impero rimase senza guida e cadde nel caos.\n\nDurante l'era della Nuova Repubblica vi abitava la ricca famiglia Raynshi, finché nel 32 ABY Vroc Raynshi, ufficiale del Primo Ordine, la trasferì su Merokia per ragioni di servizio. La figlia di Vroc e Anaya, Maize Raynshi, per metà mirialana e per metà umana, dovette così lasciare i suoi amici di CeSai, sentendosi sola e infelice.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"cesai"
+],
+"file": "cards"
+},
+{
+"id": "l01102",
+"it": "Il sistema Ferro era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno, che conteneva il pianeta Ferro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ferro"
+],
+"file": "cards"
+},
+{
+"id": "l01103",
+"it": "Il sistema Grumwall era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno. Nei suoi pressi si combatté la Battaglia di Grumwall, durante la quale la 204ª Ala Caccia Imperiale si rese responsabile di massacri; il generale dell'Alleanza Ribelle Jan Dodonna redasse in seguito un rapporto sullo scontro.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"grumwall"
+],
+"file": "cards"
+},
+{
+"id": "l01104",
+"it": "Il sistema Lubang Minor era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lubang-minor"
+],
+"file": "cards"
+},
+{
+"id": "l01105",
+"it": "Il sistema Mirial era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno, collegato a Listehol dalla rotta iperspaziale Rotta di Listehol. Comprendeva almeno due pianeti, tra cui Mirial, mondo d'origine della specie quasi umana dei Mirialan.\n\nStoria\nMirial era un pianeta desertico freddo e arido, dal paesaggio rosa e verde. I Mirialan somigliavano molto agli Umani, ma avevano la pelle verde o viola. Era tradizione che i Jedi mirialan scegliessero apprendisti della propria specie, come fece Luminara Unduli con Barriss Offee, entrambe originarie del pianeta; altri, come Vernestra Rwoh e Cyslin Myr, istruirono invece membri di altre specie. Da Mirial provenivano anche Keo Venzee, pilota della Nuova Repubblica, e Synara San, pirata dell'era della Nuova Repubblica.\n\nIntorno all'1 BBY un piccolo gruppo di miliziani ribelli dei pianeti del sistema fu incarcerato dall'Impero Galattico in prigioni diverse per dividerlo. Il mirialan Yalla, detenuto su Wobani, riuscì però a mettersi in contatto con altri membri del gruppo rinchiusi lì; il loro tentativo di fuga fallì e Yalla fu ucciso.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mirial"
+],
+"file": "cards"
+},
+{
+"id": "l01106",
+"it": "Abediah Viess, Barriss Offee, Keo Venzee, Luminara Unduli, Mete Janvaren, Seventh Sister, Synara San, Vot Integrity",
+"n": 1,
+"chiavi": [
+"sociali"
+],
+"etichette": [
+"Mondo natale di"
+],
+"dove": [
+"mirial"
+],
+"file": "cards"
+},
+{
+"id": "l01107",
+"it": "Il sistema Mordal era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno, che comprendeva Mordal, un mondo terrestre con un'atmosfera respirabile di tipo I e almeno una città, Maborn. Nel 4 ABY, durante la Guerra Civile Galattica, l'Impero Galattico e l'Alleanza Ribelle si scontrarono a Maborn; il civile Corwin Ballast rimase intrappolato tra i due schieramenti e perse la moglie Lynnta e la figlia, uccise dal fuoco indiscriminato dei blaster. Lo scontro si concluse senza un vincitore netto e Ballast, in lutto, lasciò Mordal per trasferirsi su Jakku, lontano dalla guerra.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mordal"
+],
+"file": "cards"
+},
+{
+"id": "l01108",
+"it": "Il sistema Notonia era un sistema stellare situato nel settore Illisurevimurasi, nell'Orlo Esterno.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"notonia"
+],
+"file": "cards"
+},
+{
+"id": "l01109",
+"it": "Il sistema Pippip era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno, attraversato dalla Rotta di Listehol, che conteneva il pianeta Pippip 3.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pippip"
+],
+"file": "cards"
+},
+{
+"id": "l01110",
+"it": "Il sistema Sagma era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno. Durante la Guerra Civile Galattica fu teatro di una battaglia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sagma"
+],
+"file": "cards"
+},
+{
+"id": "l01111",
+"it": "Il sistema Sathiemon era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sathiemon"
+],
+"file": "cards"
+},
+{
+"id": "l01112",
+"it": "Il sistema Serpine era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno e nei New Territories, situato nel quadrante Q-4 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"serpine"
+],
+"file": "cards"
+},
+{
+"id": "l01113",
+"it": "Il sistema Sídi era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno, che conteneva Sídi, un planetoide grigio e freddo dove prosperavano soltanto gli umani e gli ash-beetle. Durante le Guerre dei Cloni vi sorgevano una vecchia torre di comunicazione militare abbandonata e la locanda di Rank e Leera, e quando il vento soffiava da est il planetoide odorava di uova marce.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"s-di"
+],
+"file": "cards"
+},
+{
+"id": "l01114",
+"it": "Torre di collegamento militare abbandonata, Locanda non identificata",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"s-di"
+],
+"file": "cards"
+},
+{
+"id": "l01115",
+"it": "Planetoide grigio e freddo dove prosperavano solo umani e scarafaggi della cenere; nelle Guerre dei Cloni vi sorgeva la locanda di Rank e Leera.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"s-di"
+],
+"file": "cards"
+},
+{
+"id": "l01116",
+"it": "Il sistema Thila era un sistema stellare del settore Illisurevimurasi, nell'Orlo Esterno, che conteneva l'oggetto astronomico Thila. Durante l'era imperiale l'Alleanza Ribelle effettuò il rinforzo di Thila, episodio che, insieme alla battaglia di Scarif e all'evacuazione di Hoth, era tra i racconti preferiti con cui i veterani della Resistenza impressionavano le nuove reclute.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thila"
+],
+"file": "cards"
+},
+{
+"id": "l01117",
+"it": "Il suo rinforzo da parte dell'Alleanza avvenne nello stesso periodo della battaglia di Scarif.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thila"
+],
+"file": "cards"
+},
+{
+"id": "l01118",
+"it": "Il sistema Bunka era un sistema stellare abitato del settore Illisurevimurasi, nell'Orlo Esterno, che ruotava attorno ad almeno una stella. Qualche tempo prima del 41 BBY la stella collassò, provocando evacuazioni di massa che trattennero una divisione di truppe della Repubblica Galattica diretta al pianeta Ontotho.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bunka"
+],
+"file": "cards"
+},
+{
+"id": "l01119",
+"it": "Il sistema Sagar era un sistema stellare dei Wentrion Gaps, nell'Orlo Interno, situato nel quadrante N-13 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sagar"
+],
+"file": "cards"
+},
+{
+"id": "l01120",
+"it": "Il sistema Bresnia era un sistema stellare del settore Tandon dell'Orlo Intermedio, nel quadrante Q-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bresnia"
+],
+"file": "cards"
+},
+{
+"id": "l01121",
+"it": "Il sistema Lanos era un sistema stellare del settore Tandon dell'Orlo Intermedio, situato nel quadrante Q-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lanos"
+],
+"file": "cards"
+},
+{
+"id": "l01122",
+"it": "Il sistema Malthor era un sistema stellare del settore Tandon dell'Orlo Intermedio, nel quadrante Q-14 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"malthor"
+],
+"file": "cards"
+},
+{
+"id": "l01123",
+"it": "Il sistema Meedis Minor era un sistema stellare del settore Tandon dell'Orlo Intermedio, situato nel quadrante Q-13 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"meedis-minor"
+],
+"file": "cards"
+},
+{
+"id": "l01124",
+"it": "Il sistema Spirador era un sistema stellare del settore Tandon dell'Orlo Intermedio.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"spirador"
+],
+"file": "cards"
+},
+{
+"id": "l01125",
+"it": "Il sistema Urch era un sistema stellare delle Regioni Ignote, a nord dei territori dell'Ascendenza Chiss, che conteneva il pianeta Urch. Questo mondo terrestre, azzurro e bianco, era il pianeta natale della specie senziente degli Urchiv-ki e la capitale della loro nazione, la Tower Dimension e ospitava gallerie d'arte, vanto degli Urchiv-ki. Il traffico spaziale attorno al pianeta era regolato dall'Urch Planetary and Space Control.\n\nStoria\nLa Tower Dimension aveva stretto con l'Ascendenza Chiss un trattato che consentiva rapporti e incontri diplomatici, ma nel 19 BBY fu sottomessa dalla Nikardun Destiny, l'egemonia della specie Nikardun, che intendeva distruggere l'Ascendancy conquistando le nazioni che la circondavano. Dopo che i Chiss sottrassero ai Nikardun una fregata da blocco nel sistema Rapacc, la Destiny invitò su Urch l'ambasciatore Boadil'par'gasoi, detto «Ilparg», come esca per impadronirsi di una nave chiss per ritorsione.\n\nIlparg giunse a bordo della nave da guerra Nightdragon Vigilant, comandata dall'ammiraglio Ar'alani, ma un controllore di volo urchiv-ki gli negò il permesso di sbarcare, mentre una fregata Nikardun e sette navi del Lioaoin Regime e della Tower Dimension tentavano di circondare la Vigilant. L'astronave chiss sfiorò il bordo dell'atmosfera del pianeta e fuggì nell'iperspazio; in seguito i Lioaoi negarono qualsiasi coinvolgimento nell'incidente.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"urch"
+],
+"file": "cards"
+},
+{
+"id": "l01126",
+"it": "Il sistema Galantos era un sistema stellare del settore Farlax, nei Mondi del Nucleo, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"galantos"
+],
+"file": "cards"
+},
+{
+"id": "l01127",
+"it": "Il sistema Gotoma era un sistema stellare del settore Farlax, nei Mondi del Nucleo, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gotoma"
+],
+"file": "cards"
+},
+{
+"id": "l01128",
+"it": "Il sistema Joruna era un sistema stellare del settore Farlax, nei Mondi del Nucleo, nella zona che rientra anche nell'Interior, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"joruna"
+],
+"file": "cards"
+},
+{
+"id": "l01129",
+"it": "Il sistema Kojash era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kojash"
+],
+"file": "cards"
+},
+{
+"id": "l01130",
+"it": "Il sistema N'zoth era un sistema stellare del Koornacht Cluster, nel settore Farlax dei Mondi del Nucleo. Conteneva il pianeta N'Zoth, ai margini del Nucleo Profondo, collegato da una rotta iperspaziale a Jedha e a Coruscant, e Y'ness, una luna dove si trovavano pietre kimber.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"n-zoth"
+],
+"file": "cards"
+},
+{
+"id": "l01131",
+"it": "N'Zoth era un pianeta del sistema N'zoth, nel Koornacht Cluster dei Mondi del Nucleo, ai margini del Nucleo Profondo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"n-zoth"
+],
+"file": "cards"
+},
+{
+"id": "l01132",
+"it": "Y'ness era una luna del sistema N'zoth, nel Koornacht Cluster dei Mondi del Nucleo, nel quadrante K-10 della Griglia Galattica Standard. Vi si trovavano le pietre kimber, una varietà di cristalli kyber.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"n-zoth"
+],
+"file": "cards"
+},
+{
+"id": "l01133",
+"it": "Il sistema Nanta-Ri era un sistema stellare del settore Farlax, nei Mondi del Nucleo, che conteneva il pianeta omonimo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nanta-ri"
+],
+"file": "cards"
+},
+{
+"id": "l01134",
+"it": "Il sistema New Brigia era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"new-brigia"
+],
+"file": "cards"
+},
+{
+"id": "l01135",
+"it": "Il sistema Norat era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"norat"
+],
+"file": "cards"
+},
+{
+"id": "l01136",
+"it": "Il sistema Orooturoo era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, al quadrante K-10 della Griglia Galattica Standard. Era la patria della specie Orooturooian.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"orooturoo"
+],
+"file": "cards"
+},
+{
+"id": "l01137",
+"it": "Il sistema Pirol era un sistema stellare del settore Farlax, nei Mondi del Nucleo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"pirol"
+],
+"file": "cards"
+},
+{
+"id": "l01138",
+"it": "Il sistema Tholaz era un sistema stellare del settore Farlax, fra i Mondi del Nucleo e la regione The Interior, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tholaz"
+],
+"file": "cards"
+},
+{
+"id": "l01139",
+"it": "Il sistema Tizon era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tizon"
+],
+"file": "cards"
+},
+{
+"id": "l01140",
+"it": "Il sistema Wakiza era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, al quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wakiza"
+],
+"file": "cards"
+},
+{
+"id": "l01141",
+"it": "Il sistema Widek era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"widek"
+],
+"file": "cards"
+},
+{
+"id": "l01142",
+"it": "Il sistema Dandalas era un sistema stellare del settore Farlax, fra i Mondi del Nucleo e la regione The Interior, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dandalas"
+],
+"file": "cards"
+},
+{
+"id": "l01143",
+"it": "Il sistema Doornik-207 era un sistema stellare del settore Farlax, fra i Mondi del Nucleo e la regione The Interior, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"doornik-207"
+],
+"file": "cards"
+},
+{
+"id": "l01144",
+"it": "Il sistema Elcorth era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"elcorth"
+],
+"file": "cards"
+},
+{
+"id": "l01145",
+"it": "Faz era un corpo terrestre estremamente freddo dove potevano essere di stanza truppe d'assalto imperiali. Il disertore Sardis Ramsin lo nominò in un rapporto d'incidente imperiale, lamentandosi del caldo del pianeta Tatooine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"faz"
+],
+"file": "cards"
+},
+{
+"id": "l01146",
+"it": "Mondo gelido dove potevano essere destinati gli assaltatori imperiali; il disertore Sardis Ramsin lo citò lamentandosi del caldo di Tatooine.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"faz"
+],
+"file": "cards"
+},
+{
+"id": "l01147",
+"it": "Il sistema J't'p'tan era un sistema stellare del settore Farlax, nei Mondi del Nucleo, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"j-t-p-tan"
+],
+"file": "cards"
+},
+{
+"id": "l01148",
+"it": "Il sistema Kktkt era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kktkt"
+],
+"file": "cards"
+},
+{
+"id": "l01149",
+"it": "Il sistema Kutag era un sistema stellare situato nel settore Farlax dei Mondi del Nucleo, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kutag"
+],
+"file": "cards"
+},
+{
+"id": "l01150",
+"it": "Il sistema Morning's Bell era un sistema stellare del settore Farlax, nei Mondi del Nucleo, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"morning-s-bell"
+],
+"file": "cards"
+},
+{
+"id": "l01151",
+"it": "Il sistema Polneye era un sistema stellare del settore Farlax, nei Mondi del Nucleo, nella zona che rientra anche nell'Interior, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"polneye"
+],
+"file": "cards"
+},
+{
+"id": "l01152",
+"it": "Il sistema Prildaz era un sistema stellare del settore Farlax, nei Mondi del Nucleo, al quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"prildaz"
+],
+"file": "cards"
+},
+{
+"id": "l01153",
+"it": "Il sistema Thobek era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"thobek"
+],
+"file": "cards"
+},
+{
+"id": "l01154",
+"it": "Il sistema Tran Mariel era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tran-mariel"
+],
+"file": "cards"
+},
+{
+"id": "l01155",
+"it": "Il sistema Wehttam era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, al quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"wehttam"
+],
+"file": "cards"
+},
+{
+"id": "l01156",
+"it": "Il sistema Z'fell era un sistema stellare del settore Farlax, fra i Mondi del Nucleo e la regione The Interior, nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"z-fell"
+],
+"file": "cards"
+},
+{
+"id": "l01157",
+"it": "Il sistema Zhina era un sistema stellare del settore Farlax, nei Mondi del Nucleo e nell'Interior, situato nel quadrante K-10 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"zhina"
+],
+"file": "cards"
+},
+{
+"id": "l01158",
+"it": "Il sistema Bezim era un sistema stellare del settore Vorc dell'Orlo Intermedio, situato nel quadrante J-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bezim"
+],
+"file": "cards"
+},
+{
+"id": "l01159",
+"it": "Il sistema Junction era un sistema stellare del settore Vorc, nell'Orlo Intermedio, situato nel quadrante J-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"junction-vorc"
+],
+"file": "cards"
+},
+{
+"id": "l01160",
+"it": "Il sistema Station 88 era un sistema stellare del settore Vorc dell'Orlo Intermedio, nel quadrante J-7 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"station-88"
+],
+"file": "cards"
+},
+{
+"id": "l01161",
+"it": "Il sistema Vicondor era un sistema stellare del settore Vorc dell'Orlo Intermedio, nel quadrante J-7 della Griglia Galattica Standard, collegato a Vortex e Dorin dall'iperrotta Celanon Spur.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"vicondor"
+],
+"file": "cards"
+},
+{
+"id": "l01162",
+"it": "Il sistema Anukara, nel settore Prackla della Regione di Espansione, conteneva Anukara, un mondo che ospitava una fabbrica di munizioni dell'Impero Galattico. Dopo la battaglia di Yavin i Dreamers Sadori Vushan e Seyn Marana vi condussero una missione per bombardare la fabbrica.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"anukara"
+],
+"file": "cards"
+},
+{
+"id": "l01163",
+"it": "Dopo Yavin i Dreamers Sadori Vushan e Seyn Marana vi bombardarono una fabbrica di munizioni.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"anukara"
+],
+"file": "cards"
+},
+{
+"id": "l01164",
+"it": "Boxer Point Station era una stazione spaziale in orbita attorno al gigante gassoso Janx II, nel sistema Janx del settore Prackla della Regione di Espansione. Ospitava il locale Sennifer's Beam and Balance.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"boxer-point-station"
+],
+"file": "cards"
+},
+{
+"id": "l01165",
+"it": "Il sistema Gavriza, nel settore Prackla della Regione di Espansione, conteneva il corpo celeste terrestre Gavriza. Entro il 35 ABY Lazu Lirona vi era una campionessa di atletica, finché un'epidemia di pneumogray non interruppe la sua carriera; divenne poi corriere e in seguito contrabbandiera.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gavriza"
+],
+"file": "cards"
+},
+{
+"id": "l01166",
+"it": "Il sistema Lerct, nel settore Prackla della Regione di Espansione, conteneva Lerct, un corpo celeste terrestre sede della Arhul Hextrophon School of Embedded Journalism e del Lerct Historical Institute. Vi era nato l'umano Beaumont Kin, che fu professore al Lerct Historical Institute prima di unirsi alla Resistenza dopo il Cataclisma Hosniano.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lerct"
+],
+"file": "cards"
+},
+{
+"id": "l01167",
+"it": "Arhul Hextrophon School of Embedded Journalism, Lerct Historical Institute",
+"n": 1,
+"chiavi": [
+"fisiche"
+],
+"etichette": [
+"Luoghi d’interesse"
+],
+"dove": [
+"lerct"
+],
+"file": "cards"
+},
+{
+"id": "l01168",
+"it": "Sede della scuola di giornalismo Arhul Hextrophon e dell'Istituto Storico di Lerct, dove insegnò Beaumont Kin.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lerct"
+],
+"file": "cards"
+},
+{
+"id": "l01169",
+"it": "Il sistema Nephryn, nel settore Prackla della Regione di Espansione, conteneva il pianeta Nephryn, dai cui gas stratosferici raffinati si ricavava il pane nuvola di Nephryn. Intorno al 32 BBY lo chef Ru Annlord lo servì a un banchetto sul pianeta Metagos.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nephryn"
+],
+"file": "cards"
+},
+{
+"id": "l01170",
+"it": "Il pane di nuvola di Nephryn si faceva con i gas della sua stratosfera.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nephryn"
+],
+"file": "cards"
+},
+{
+"id": "l01171",
+"it": "Il sistema Nexer era un sistema stellare del settore Prackla della Regione di Espansione, nel quadrante O-8 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"nexer"
+],
+"file": "cards"
+},
+{
+"id": "l01172",
+"it": "Il sistema Tormin era un sistema stellare del settore Prackla della Regione di Espansione, nel quadrante O-8 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tormin"
+],
+"file": "cards"
+},
+{
+"id": "l01173",
+"it": "Il sistema Rystan era un sistema stellare dello Spazio Selvaggio e dei Western Reaches, formato da una debole stella, dal pianeta Rystan, in rotazione sincrona, da una cometa e dalla pericoloso campo di asteroidi ghiacciati Rystan Badlands. Rystan era un mondo gelido e inospitale, con campi polverosi e le distese ghiacciate di Golamaran, ma conservava una fascia abitabile in cui viveva qualche forma di vita, come gli slarga.\n\nDopo il 500 BBY il sistema divenne un luogo d'incontro per gli Evereni, come Velya Faer rivelò alla pirata Marda Ro, che lo menzionò nel diario lasciato ai discendenti. In seguito il Great Leveler, una creatura che si nutriva della Forza vivente, finì in un santuario sotto i ghiacci di Golamaran, meta di pellegrinaggi poi abbandonati.\n\nNel 231 BBY Marchion Ro, trisnipote di Marda e Occhio dei Nihil, raggiunse Rystan sulla Squall Spider pilotata dal navigatore Talortai Udi Dis, attraversando le Badlands disseminate di relitti. Guidati da Kufa, cugina di Ro, i due giunsero al santuario: ottenuto il Leveler, Ro uccise Kufa e Dis e portò la creatura sul planetoide Grizal. Nel 230 BBY il sistema, inizialmente ritenuto isolato, rimase in realtà fuori dal Muro Tempesta eretta dai Nihil.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rystan"
+],
+"file": "cards"
+},
+{
+"id": "l01174",
+"it": "Stella attorno a cui Rystan ruota sempre con la stessa faccia rivolta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rystan"
+],
+"file": "cards"
+},
+{
+"id": "l01175",
+"it": "Pianeta gelido e ostile con una fascia abitabile dove viveva lo slarga; qui Marchion Ro incontrò la cugina Kufa.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rystan"
+],
+"file": "cards"
+},
+{
+"id": "l01176",
+"it": "Il sistema Gavens era un sistema stellare del settore Tregillis della Regione di Espansione, nel quadrante M-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gavens"
+],
+"file": "cards"
+},
+{
+"id": "l01177",
+"it": "Il sistema Gom era un sistema stellare situato nel settore Tregillis della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"gom"
+],
+"file": "cards"
+},
+{
+"id": "l01178",
+"it": "Il sistema Karatha era un sistema stellare situato nel settore Tregillis della Regione di Espansione.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"karatha"
+],
+"file": "cards"
+},
+{
+"id": "l01179",
+"it": "Il sistema Leyaki, nel settore Tregillis della Regione di Espansione, nel quadrante M-15 della Griglia Galattica Standard, era il luogo d'origine della specie dei Leyakiani.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"leyaki"
+],
+"file": "cards"
+},
+{
+"id": "l01180",
+"it": "Il sistema Ramodi era un sistema stellare del settore Tregillis della Regione di Espansione, nel quadrante M-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"ramodi"
+],
+"file": "cards"
+},
+{
+"id": "l01181",
+"it": "Il sistema Tregillis era un sistema stellare del settore Tregillis della Regione di Espansione, nel quadrante M-15 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tregillis"
+],
+"file": "cards"
+},
+{
+"id": "l01182",
+"it": "Il sistema Bilzen era un sistema stellare dello Spazio Selvaggio che conteneva Bilzen, un pianeta terrestre dall'atmosfera di tipo I, con montagne e almeno una caverna ghiacciata piena di enormi stalattiti di ghiaccio. Nel 3 BBY il Jedi Kanan Jarrus e il suo Padawan Ezra Bridger, membri della cellula ribelle degli Spectres, vi si recarono a bordo della navetta Phantom per proseguire l'addestramento di Ezra nella Forza.\n\nL'allenamento fu interrotto dall'arrivo degli Inquisitori Fifth Brother e Seventh Sister dell'Inquisitorius imperiale, che davano la caccia ai due Jedi. Questi fuggirono sul Phantom e chiesero aiuto a Hera Syndulla, che giunse con il Ghost, intrappolò gli Inquisitori provocando un crollo nella caverna e agganciò il Phantom con il suo blocco magnetico prima di lasciare il sistema; gli Inquisitori riuscirono in seguito a liberarsi e ad andarsene a loro volta.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bilzen"
+],
+"file": "cards"
+},
+{
+"id": "l01183",
+"it": "Il sistema Clear View era un sistema stellare dello Spazio Selvaggio che ospitava Clear View, una colonia di dissidenti fuggiti dall'ira dell'Impero Galattico e stabilitisi su un pianeta remoto e quasi disabitato.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"clear-view"
+],
+"file": "cards"
+},
+{
+"id": "l01184",
+"it": "Il sistema Adamastor era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"adamastor"
+],
+"file": "cards"
+},
+{
+"id": "l01185",
+"it": "Il sistema Albecus era un sistema stellare dei Mondi del Nucleo.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"albecus"
+],
+"file": "cards"
+},
+{
+"id": "l01186",
+"it": "Il sistema Axtria era un sistema stellare nei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"axtria"
+],
+"file": "cards"
+},
+{
+"id": "l01187",
+"it": "Il sistema Basilisk era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard. Condivideva il nome con il droide da guerra Basilisk.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"basilisk"
+],
+"file": "cards"
+},
+{
+"id": "l01188",
+"it": "Il sistema Bessimir era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"bessimir"
+],
+"file": "cards"
+},
+{
+"id": "l01189",
+"it": "Il sistema Calabar era un sistema stellare nei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"calabar"
+],
+"file": "cards"
+},
+{
+"id": "l01190",
+"it": "Il sistema Challon era un sistema stellare dei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"challon"
+],
+"file": "cards"
+},
+{
+"id": "l01191",
+"it": "Il sistema Dervdis era un sistema stellare dei Mondi del Nucleo, alle coordinate L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dervdis"
+],
+"file": "cards"
+},
+{
+"id": "l01192",
+"it": "Il sistema Dorax era un sistema stellare dei Mondi del Nucleo, alle coordinate L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"dorax"
+],
+"file": "cards"
+},
+{
+"id": "l01193",
+"it": "Il sistema Erigorm era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"erigorm"
+],
+"file": "cards"
+},
+{
+"id": "l01194",
+"it": "Il sistema Filby era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"filby"
+],
+"file": "cards"
+},
+{
+"id": "l01195",
+"it": "Il sistema Grizmallt, nei Mondi del Nucleo, al quadrante L-9, conteneva il pianeta Grizmallt, mondo dilaniato dalla guerra da cui provenivano gli umani che colonizzarono Naboo: intorno al 3900 BBY una guerra civile spinse un gruppo di Grizmallti a fuggire su navi coloniali e a stabilirsi su Naboo, dove atterrarono di fortuna. Sul pianeta esisteva la carica di commissario.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"grizmallt"
+],
+"file": "cards"
+},
+{
+"id": "l01196",
+"it": "Pianeta segnato dalla guerra, da cui partirono gli umani che colonizzarono Naboo: intorno al 3900 BBY una guerra civile spinse un gruppo di Grizmallti a fuggire su navi coloniali.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"grizmallt"
+],
+"file": "cards"
+},
+{
+"id": "l01197",
+"it": "Itapi Prime era un pianeta prospero dei Mondi del Nucleo, vicino a Coruscant. Nel 3 BBY era saldamente fedele all'Impero Galattico, e un tempo buona parte dei suoi commerci passava per Calderos Station.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"itapi-prime"
+],
+"file": "cards"
+},
+{
+"id": "l01198",
+"it": "Pianeta prospero vicino a Coruscant, nel 3 BBY fedele all'Impero; buona parte dei suoi commerci passava per la stazione Calderos.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"itapi-prime"
+],
+"file": "cards"
+},
+{
+"id": "l01199",
+"it": "Il sistema Keltria era un sistema stellare dei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard, ed era il luogo d'origine della specie dei Keltrian.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"keltria"
+],
+"file": "cards"
+},
+{
+"id": "l01200",
+"it": "Il sistema Kes era un sistema stellare situato nei Mondi del Nucleo, al quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kes"
+],
+"file": "cards"
+},
+{
+"id": "l01201",
+"it": "Il sistema Kidiet Olgo era un sistema stellare dei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"kidiet-olgo"
+],
+"file": "cards"
+},
+{
+"id": "l01202",
+"it": "Il sistema Lovetus era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"lovetus"
+],
+"file": "cards"
+},
+{
+"id": "l01203",
+"it": "Il sistema Markon era un sistema stellare dei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"markon"
+],
+"file": "cards"
+},
+{
+"id": "l01204",
+"it": "Il sistema Melinz era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"melinz"
+],
+"file": "cards"
+},
+{
+"id": "l01205",
+"it": "Il sistema Miele Nova era un sistema stellare dei Mondi del Nucleo e dell'Interior, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"miele-nova"
+],
+"file": "cards"
+},
+{
+"id": "l01206",
+"it": "Il sistema Mirshaf era un sistema stellare dei Mondi del Nucleo che conteneva il pianeta Mirshaf, sede di un'antica cultura venerata in tutta la galassia.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"mirshaf"
+],
+"file": "cards"
+},
+{
+"id": "l01207",
+"it": "Il sistema Myrenia era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"myrenia"
+],
+"file": "cards"
+},
+{
+"id": "l01208",
+"it": "Il sistema Perlemia era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"perlemia"
+],
+"file": "cards"
+},
+{
+"id": "l01209",
+"it": "Il sistema Quian era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"quian"
+],
+"file": "cards"
+},
+{
+"id": "l01210",
+"it": "Il sistema Rine-cathe era un sistema stellare dei Mondi del Nucleo e dell'Interior, nel quadrante L-9 della Griglia Galattica Standard. Conteneva Rine-cathe 111, mondo natale del generale umano Sotorus Ramda dell'Impero Galattico.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rine-cathe"
+],
+"file": "cards"
+},
+{
+"id": "l01211",
+"it": "Il sistema Rubogea era un sistema stellare situato nei Mondi del Nucleo, al quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"rubogea"
+],
+"file": "cards"
+},
+{
+"id": "l01212",
+"it": "Il sistema Shawken era un sistema stellare dei Mondi del Nucleo, situato nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"shawken"
+],
+"file": "cards"
+},
+{
+"id": "l01213",
+"it": "Il sistema Sittana era un sistema stellare nei Mondi del Nucleo, nel quadrante L-9 della Griglia Galattica Standard.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"sittana"
+],
+"file": "cards"
+},
+{
+"id": "l01214",
+"it": "Il sistema Tarlandia era un sistema stellare tra i Mondi del Nucleo e l'Interior, situato nel quadrante L-9 della Griglia Galattica Standard. Condivideva il nome con la Pride of Tarlandia, un incrociatore da battaglia della flotta imperiale.",
+"n": 1,
+"chiavi": [
+"desc"
+],
+"etichette": [],
+"dove": [
+"tarlandia"
+],
+"file": "cards"
+}
+]
