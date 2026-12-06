@@ -65,6 +65,34 @@ def dove_en(s_it, s_en, card_en, view_en):
     if s_it.get('grid'): p.append(f'in grid square {s_it["grid"]} of the Standard Galactic Grid')
     return f'{s_en["name"]} is located ' + ', '.join(p) + '.' if p else ''
 
+def _slug(t):
+    import unicodedata
+    return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower()).strip('-')
+
+def principale(sid, view):
+    """il corpo che dà il nome alla pagina (Tatooine nel sistema Tatoo, Corellia nel sistema Corellian), se diverso dal sistema"""
+    def giro(bs):
+        for b in bs or []:
+            if sid in (_slug(b.get('name', '')), _slug(b.get('nit', '') or '')): return b.get('name')
+            r = giro(b.get('moons'))
+            if r: return r
+    return giro(view.get('bodies'))
+
+def corto(s, card):
+    """«Coruscant: Mondi del Nucleo, settore Corusca, quadrante L-9.» per l'inizio della descrizione nei risultati"""
+    vi = VIEWS[s['id']].get('info')
+    reg = info_val(card.get('info'), 'Regione') or info_val(vi, 'Regione') or next((n for k, n in REG_FLAG if s.get(k) is True), None)
+    sett = info_val(card.get('info'), 'Settore') or info_val(vi, 'Settore') or SETT.get(s.get('sector'))
+    p = [x for x in (reg, sett and f'settore {sett}', s.get('grid') and f'quadrante {s["grid"]}') if x]
+    return f'{s["name"]}: ' + ', '.join(p) + '.' if p else ''
+
+def corto_en(s_it, s_en, card_en, view_en):
+    vi = view_en.get('info')
+    reg = info_val(card_en.get('info'), 'Region') or info_val(vi, 'Region') or (REG_EN.get(next((n for k, n in REG_FLAG if s_it.get(k) is True), None)) or '').replace('the ', '', 1) or None
+    sett = info_val(card_en.get('info'), 'Sector') or info_val(vi, 'Sector')
+    p = [x for x in (reg, sett and (sett if 'sector' in sett.lower() else f'{sett} sector'), s_it.get('grid') and f'grid square {s_it["grid"]}') if x]
+    return f'{s_en["name"]}: ' + ', '.join(p) + '.' if p else ''
+
 def breve(t, n=158):
     t = re.sub(r'\s+', ' ', (t or '').split('\n')[0]).strip()
     return t if len(t) <= n else t[:n][:t[:n].rfind(' ')].rstrip(',;:') + '…'
@@ -81,10 +109,10 @@ CARICA_IT = r'''<script>
 (function(){var id=document.documentElement.dataset.sistema;
  if(!location.hash)try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'/ferma')}catch(e){}
  fetch('../index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"]'),function(x){return x.outerHTML}).join('');
+  var tieni=[].map.call(document.head.querySelectorAll('title,meta[name=description],meta[name=robots],link[rel=canonical],link[rel=alternate],meta[property^="og:"],meta[name^="twitter:"],script[type="application/ld+json"]'),function(x){return x.outerHTML}).join('');
   h=h.replace(/<title>[\s\S]*?<\/title>/i,'').replace(/<link rel="canonical"[^>]*>/gi,'').replace(/<meta name="description"[^>]*>/gi,'')
      .replace(/<link rel="alternate"[^>]*>/gi,'').replace(/<meta property="og:[^"]*"[^>]*>/gi,'').replace(/<meta name="twitter:[^"]*"[^>]*>/gi,'')
-     .replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="BASE">'+tieni});
+     .replace(/<meta name="robots"[^>]*>/gi,'').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi,'').replace(/<base[^>]*>/gi,'').replace(/<html[^>]*>/i,function(m){return m+'<base href="BASE">'+tieni});
   document.open();document.write(h);document.close();
  }).catch(function(){location.replace('../#'+id)});
 })();
@@ -96,9 +124,9 @@ def alternate(sid):
             f'<link rel="alternate" hreflang="en" href="{SITO}/en/holomap/{sid}/">\n'
             f'<link rel="alternate" hreflang="x-default" href="{SITO}/en/holomap/{sid}/">')
 
-TESTI = {'it': dict(lang='it', titolo='{n} · HOLOMAP, mappa della galassia di Star Wars', carica='Accensione del proiettore…',
+TESTI = {'it': dict(lang='it', titolo='{n}: dove si trova nella galassia di Star Wars · HOLOMAP', mappa='Mappa della galassia di Star Wars', home='{s}/holomap/', carica='Accensione del proiettore…',
                     apri='Apri {n} nella mappa di HOLOMAP', url='{s}/holomap/{i}/', og_locale='it_IT'),
-         'en': dict(lang='en', titolo='{n} · HOLOMAP, Star Wars galaxy map', carica='Powering up the holoprojector…',
+         'en': dict(lang='en', titolo='{n}: location on the Star Wars galaxy map · HOLOMAP', mappa='Star Wars Galaxy Map', home='{s}/en/holomap/', carica='Powering up the holoprojector…',
                     apri='Open {n} in the HOLOMAP galaxy map', url='{s}/en/holomap/{i}/', og_locale='en_US')}
 
 def porta(s, lingua='it'):
@@ -108,14 +136,33 @@ def porta(s, lingua='it'):
         s_en = next(x for x in core_en['systems'] if x['id'] == s['id'])
         card = cards_en.get(s['id']) or {}
         sid, nome = s['id'], s_en['name']
+        pr = principale(sid, views_en[sid])
+        if pr and _slug(pr) != _slug(nome):
+            desc0 = (cards_en.get(sid) or {}).get('desc') or views_en[sid].get('desc') or ''
+            f0 = foto(s)
+            return pagina(T, sid, pr, breve(f'{pr}, {corto_en(s, s_en, cards_en.get(sid) or {}, views_en[sid]).replace(": ", " system: ", 1)} ' + desc0),
+                          T['url'].format(s=SITO, i=sid), (f'{SITO}/holomap/{f0}' if f0 else f'{SITO}/holomap/anteprima.jpg'),
+                          dove_en(s, s_en, cards_en.get(sid) or {}, views_en[sid]),
+                          ''.join(f'<p>{e(x.strip())}</p>' for x in desc0.split('\n') if x.strip()), 'en')
         desc = card.get('desc') or views_en[sid].get('desc') or ''
         d = dove_en(s, s_en, card, views_en[sid])
-        meta = breve(desc) or d
+        meta = breve(corto_en(s, s_en, card, views_en[sid]) + ' ' + desc)
         url = T['url'].format(s=SITO, i=sid)
         f = foto(s); og = f'{SITO}/holomap/{f}' if f else f'{SITO}/holomap/anteprima.jpg'
         testo = ''.join(f'<p>{e(x.strip())}</p>' for x in desc.split('\n') if x.strip())
         return pagina(T, sid, nome, meta, url, og, d, testo, 'en')
     return porta_it(s)
+
+def ld(T, sid, nome, meta, url, og, lingua):
+    """dati strutturati: la pagina, il percorso (HOLOMAP > sistema) e il luogo descritto"""
+    home = T['home'].format(s=SITO)
+    dati = [{"@context": "https://schema.org", "@type": "WebPage", "name": T['titolo'].format(n=nome), "url": url, "inLanguage": lingua,
+             "description": meta, "image": og, "isPartOf": {"@type": "WebSite", "name": "Cambusa del Falcon", "url": f"{SITO}/"},
+             "about": {"@type": "Place", "name": nome, "description": meta}},
+            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "HOLOMAP · " + T['mappa'], "item": home},
+                {"@type": "ListItem", "position": 2, "name": nome, "item": url}]}]
+    return json.dumps(dati, ensure_ascii=False).replace('</', '<\\/')
 
 def pagina(T, sid, nome, meta, url, og, d, testo, lingua):
     return f'''<!doctype html>
@@ -130,11 +177,13 @@ def pagina(T, sid, nome, meta, url, og, d, testo, lingua):
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cambusa del Falcon">
 <meta property="og:locale" content="{T['og_locale']}">
-<meta property="og:title" content="{e(nome)} · HOLOMAP">
+<meta property="og:title" content="{e(T['titolo'].format(n=nome))}">
 <meta property="og:description" content="{e(meta)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{e(og)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<script type="application/ld+json">{ld(T, sid, nome, meta, url, og, lingua)}</script>
 <style>html,body{{margin:0;background:#03070d}}.carica{{position:fixed;inset:0;display:grid;place-items:center;font:12px 'Oxanium','Rajdhani','Segoe UI',system-ui,sans-serif;letter-spacing:.4em;color:#7fa9bd;text-transform:uppercase}}
 /* il testo della scheda resta nella pagina per i motori di ricerca; chi visita vede solo il caricamento della mappa, poi la stessa scheda */
 .porta{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}}</style>
@@ -150,9 +199,15 @@ def pagina(T, sid, nome, meta, url, og, d, testo, lingua):
 def porta_it(s):
     sid, nome = s['id'], s['name']
     card = CARDS.get(sid) or {}
+    pr = principale(sid, VIEWS[sid])
+    if pr and _slug(pr) != _slug(nome):   # la pagina porta il nome del pianeta famoso; il sistema va nella descrizione
+        desc0 = card.get('desc') or VIEWS[sid].get('desc') or ''
+        return pagina(TESTI['it'], sid, pr, breve(f'{pr}, sistema {corto(s, card)} ' + desc0), f'{SITO}/holomap/{sid}/',
+                      (f'{SITO}/holomap/{foto(s)}' if foto(s) else f'{SITO}/holomap/anteprima.jpg'), dove(s, card),
+                      ''.join(f'<p>{e(x.strip())}</p>' for x in desc0.split('\n') if x.strip()), 'it')
     desc = card.get('desc') or VIEWS[sid].get('desc') or ''
     d = dove(s, card)
-    meta = breve(desc) or d
+    meta = breve(corto(s, card) + ' ' + desc)
     url = f'{SITO}/holomap/{sid}/'
     f = foto(s); og = f'{SITO}/holomap/{f}' if f else f'{SITO}/holomap/anteprima.jpg'
     testo = ''.join(f'<p>{e(x.strip())}</p>' for x in desc.split('\n') if x.strip())
@@ -178,10 +233,11 @@ def aggiorna_sitemap():
     """rigenera nella sitemap il blocco dei sistemi (tra i due commenti), lasciando il resto com'e'"""
     p = os.path.join(RADICE, 'sitemap.xml'); x = open(p).read()
     A, B = '  <!-- sistemi di HOLOMAP: inizio (scripts/porte_sistemi.py) -->', '  <!-- sistemi di HOLOMAP: fine -->'
-    righe = [f'  <url><loc>{SITO}/holomap/{s["id"]}/</loc></url>\n' for s in sorted(SISTEMI, key=lambda s: s['id'])]
+    oggi = __import__('datetime').date.today().isoformat()
+    righe = [f'  <url><loc>{SITO}/holomap/{s["id"]}/</loc><lastmod>{oggi}</lastmod></url>\n' for s in sorted(SISTEMI, key=lambda s: s['id'])]
     if EN:
-        righe.insert(0, f'  <url><loc>{SITO}/en/holomap/</loc></url>\n')
-        righe += [f'  <url><loc>{SITO}/en/holomap/{s["id"]}/</loc></url>\n' for s in sorted(SISTEMI, key=lambda s: s['id'])]
+        righe.insert(0, f'  <url><loc>{SITO}/en/holomap/</loc><lastmod>{oggi}</lastmod></url>\n')
+        righe += [f'  <url><loc>{SITO}/en/holomap/{s["id"]}/</loc><lastmod>{oggi}</lastmod></url>\n' for s in sorted(SISTEMI, key=lambda s: s['id'])]
     blocco = A + '\n' + ''.join(righe) + B
     if A in x: x = x[:x.index(A)] + blocco + x[x.index(B) + len(B):]
     else: x = x.replace('</urlset>', blocco + '\n</urlset>')

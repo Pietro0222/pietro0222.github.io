@@ -2,7 +2,7 @@
 """Genera la versione inglese di HOLOMAP (en/holomap/index.html) dalla mappa italiana (holomap/index.html).
 Non modifica la versione italiana. Traduzioni dell'interfaccia: scripts/i18n/ui_en.json (it -> en).
 Uso: python3 scripts/i18n/genera_en.py   (richiede node con acorn e acorn-walk: npm i acorn acorn-walk in scripts/i18n)"""
-import json, os, re, subprocess, sys, html as H
+import sys, json, os, re, subprocess, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dati_en as DE
 
@@ -170,21 +170,19 @@ def main():
 
 def testata(s):
     """lingua, base per i file della mappa, titolo/descrizione/anteprima in inglese, collegamenti fra le lingue"""
-    T = 'HOLOMAP · Interactive Star Wars Galaxy Map · Cambusa del Falcon'
-    DESC = ('Interactive map of the Star Wars galaxy: over 6,500 star systems, explorable planets and moons, '
-            'regions, sectors, hyperspace routes and the eras of the saga.')
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import seo_holomap
+    T = 'Interactive Star Wars Galaxy Map · HOLOMAP'
+    DESC = ('Explore 6,500+ canon Star Wars star systems, planets and moons on an interactive galaxy map '
+            'with grid squares, regions, sectors, hyperspace routes and eras.')
     s = s.replace('<html lang="it">', '<html lang="en">', 1)
-    s = re.sub(r'<title>.*?</title>', f'<title>{H.escape(T)}</title>', s, count=1, flags=re.S)
-    s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{H.escape(DESC)}">', s, count=1)
     s = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{SITO}/en/holomap/">', s, count=1)
-    s = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="HOLOMAP · Interactive Star Wars Galaxy Map">', s, count=1)
-    s = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{H.escape(DESC)}">', s, count=1)
     s = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{SITO}/en/holomap/">', s, count=1)
     s = s.replace('<meta property="og:locale" content="it_IT">', '<meta property="og:locale" content="en_US">')
-    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "HOLOMAP · Interactive Star Wars Galaxy Map",
-          "alternateName": ["Star Wars galaxy map", "Star Wars interactive map"], "url": f"{SITO}/en/holomap/", "inLanguage": "en",
-          "description": DESC, "isPartOf": {"@type": "WebSite", "name": "Cambusa del Falcon", "url": f"{SITO}/"}}
-    s = re.sub(r'<script type="application/ld\+json">.*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', s, count=1, flags=re.S)
+    s = seo_holomap.applica(s, T, DESC, f'{SITO}/en/holomap/', 'en',
+        ['Star Wars galaxy map', 'Star Wars interactive map', 'Star Wars star map', 'Star Wars planets map', 'Map of the Star Wars galaxy'],
+        ['6,500+ canon star systems', 'Explorable planets, moons and space stations', 'Galactic grid squares', 'Regions and sectors',
+         'Hyperspace routes', 'Territories across the eras of the saga', 'Search by name'])
     # selettore della lingua: qui la lingua attiva e' l'inglese
     it_on = '<a href="./" hreflang="it" lang="it" aria-current="true">IT</a><a href="../en/holomap/" hreflang="en" lang="en">EN</a>'
     assert s.count(it_on) == 1, 'selettore della lingua non trovato'
