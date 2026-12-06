@@ -207,8 +207,11 @@ def _sost(v):
     w = termini_it.applica(v)
     if w != v: fatte.append('nome: ' + w[:60]); v = w
     return v
+_FISSI = {'src', 'fonti', 'u', 'url'}   # titoli e indirizzi di Wookieepedia: non si traducono (L.src fa il collegamento)
 def testi(o):
+    nome0 = o.get('name') if isinstance(o.get('name'), str) else None
     for k, v in list(o.items()):
+        if k in _FISSI: continue
         if isinstance(v, str): o[k] = _sost(v)
         elif isinstance(v, list):   # righe delle schede [etichetta, valore]
             for i, riga in enumerate(v):
@@ -216,6 +219,8 @@ def testi(o):
                     riga[1] = _sost(riga[1])
                     if isinstance(riga[0], str): riga[0] = termini_it.applica(riga[0])   # coppie di nomi (incroci delle rotte)
                 elif isinstance(riga, str): v[i] = _sost(riga)   # paragrafi delle rotte (lore)
+    # nome tradotto uguale all'alias italiano (es. «Anello di Kafrene»): l'alias diventa il nome originale, utile alla ricerca
+    if nome0 and o.get('alias') and o['alias'] == o.get('name') and nome0 != o['name']: o['alias'] = nome0
 core = carica('core')
 for d in (cards, views, core, eras):
     cammina(d, testi)

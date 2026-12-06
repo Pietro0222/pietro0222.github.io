@@ -135,13 +135,103 @@ TERMINI += [
     (r'\bNew Republic Security Bureau\b', 'Ufficio di Sicurezza della Nuova Repubblica'),
     (r'\b(dei|ai|nei|i) Sith Worlds\b', lambda m: m.group(1) + ' Mondi Sith'),
     (r"\bNebulosa dell'Uncino\b", 'Nebulosa Hook'),
-    (r'\b(nel|il|del|al) Grande Javin\b', lambda m: m.group(1) + ' Greater Javin'),
     (r'\bGuglie Specchio di Ivexia\b', 'Mirror-Spires di Ivexia'),
     (r'\bClan (?:Indomito|Inviolato)\b', 'Unbroken Clan'),
     (r'\bdegli Adelphi Rangers\b', 'dei Ranger di Adelphi'),
     (r"\bdall'Hutt Cartel\b", 'dal Clan Hutt'),
     (r'\b(dal|il|del|al) Cartello Hutt\b', lambda m: m.group(1) + ' Clan Hutt'),
     (r'\bCartello Hutt\b', 'Clan Hutt'),
+]
+
+# ── decisioni di Pietro sul foglio «Nomi da decidere» (6/12/2026): colonna C, o la mia proposta dove l'ha lasciata vuota ──
+# articoli: qualunque articolo trovato (anche plurale o eliso) → quello giusto per il nome nuovo
+AX = r"((?:\b(?:lo|Lo|il|Il|la|La|i|I|gli|Gli|le|Le|dello|del|della|dei|degli|delle|allo|al|alla|ai|agli|alle|nello|nel|nella|nei|negli|nelle|dallo|dal|dalla|dai|dagli|dalle|sullo|sul|sulla|sui|sugli|sulle)\s)|(?:\b(?:[lL]|dell|all|nell|dall|sull)['’]))?"
+_PREP = {'': ['lo', 'il', 'la', 'i', 'gli', 'le', 'l'], 'de': ['dello', 'del', 'della', 'dei', 'degli', 'delle', 'dell'],
+         'a': ['allo', 'al', 'alla', 'ai', 'agli', 'alle', 'all'], 'ne': ['nello', 'nel', 'nella', 'nei', 'negli', 'nelle', 'nell'],
+         'da': ['dallo', 'dal', 'dalla', 'dai', 'dagli', 'dalle', 'dall'], 'su': ['sullo', 'sul', 'sulla', 'sui', 'sugli', 'sulle', 'sull']}
+_PREP = {a: p for p, aa in _PREP.items() for a in aa}
+_FORME = {'m': ['il', 'del', 'al', 'nel', 'dal', 'sul'], 'mz': ['lo', 'dello', 'allo', 'nello', 'dallo', 'sullo'],
+          'f': ['la', 'della', 'alla', 'nella', 'dalla', 'sulla'], 'v': ["l'", "dell'", "all'", "nell'", "dall'", "sull'"],
+          'mp': ['i', 'dei', 'ai', 'nei', 'dai', 'sui'], 'fp': ['le', 'delle', 'alle', 'nelle', 'dalle', 'sulle']}
+_ORD = ['', 'de', 'a', 'ne', 'da', 'su']
+
+def _g(nuovo, gen, senza=None):
+    """gen: m, f (singolare) o mp, fp (plurale); l'elisione e «lo» si decidono dalla prima lettera del nome nuovo"""
+    if gen in ('m', 'f'):
+        if re.match(r"[AEIOUaeiouÈÉ]", nuovo): gen = 'v'
+        elif gen == 'm' and re.match(r"(?:[Ss][^aeiouAEIOU]|[Zz]|[Gg]n|[Pp]s|[Xx])", nuovo): gen = 'mz'
+    def f(m):
+        a = m.group(1)
+        if not a: return senza or nuovo
+        k = a.strip().rstrip("'’")
+        out = _FORME[gen][_ORD.index(_PREP[k.lower()])]
+        if k[0].isupper(): out = out[0].upper() + out[1:]
+        return out + ('' if out.endswith("'") else ' ') + nuovo
+    return f
+
+_N = [   # (nome inglese o forma da sostituire, nome nuovo, genere)
+    ('Corporate Sector Authority', 'Autorità del Settore Corporativo', 'f'),
+    ('Corporate Sector', 'Settore Corporativo', 'm'),
+    ('Hapes Cluster', 'Ammasso Hapes', 'm'), ('Ammasso di Hapes', 'Ammasso Hapes', 'm'),
+    ('Tion Hegemony', 'Egemonia di Tion', 'f'),
+    ('Greater Javin', 'Grande Javin', 'm'), ('Greater Plooriod', 'Grande Plooriod', 'm'),
+    ('Tion Cluster', 'Ammasso di Tion', 'm'), ('Koornacht Cluster', 'Ammasso di Koornacht', 'm'), ('Zeemacht Cluster', 'Ammasso di Zeemacht', 'm'),
+    ('Ghost Nebula', 'Nebulosa Fantasma', 'f'),
+    ('Lannik Space', 'Spazio Lannik', 'm'), ('Hijoian Space', 'Spazio Hijoian', 'm'), ('Tagge Space', 'Spazio Tagge', 'm'), ('Cosian Space', 'Spazio Cosian', 'm'),
+    ('Regioni Occidentali', 'Western Reaches', 'mp'), ('Nuovi Territori', 'New Territories', 'mp'),
+    ('Imperial Remnant', 'Resti Imperiali', 'mp'), ('Residuo Imperiale', 'Resti Imperiali', 'mp'),
+    ('Blood Oath Syndicate', 'Sindacato Blood Oath', 'm'), ('Gray Syndicate', 'Sindacato Grigio', 'm'),
+    ('Galactic Society', 'Società Galattica', 'f'), ('Metal Clan', 'Clan di Metallo', 'm'),
+    ('Talus Group', 'Gruppo Talus', 'm'), ('Project Swarm', 'Progetto Swarm', 'm'),
+    ('Epsi Collective', 'Collettivo Epsi', 'm'),
+    ('Free Ryloth Movement', 'Movimento per Ryloth Libero', 'm'), ('Sector Rangers', 'Ranger di Settore', 'mp'),
+    ('Strike Team Misericorde', "Squadra d'Assalto Misericorde", 'f'),
+    ('Outland Regions Security Force', 'Forza di Sicurezza delle Regioni Periferiche', 'f'),
+    ('Federal District', 'Distretto Federale', 'm'), ('Galactic Museum', 'Museo Galattico', 'm'),
+    ("Dex's Diner", 'Diner di Dex', 'm'),
+    ("Galactic Explorer's Guide", 'Guida esplorativa galattica', 'f'),
+    ('Den of Antiquities', 'Antiquariato', 'm'),
+    ('Ring of Kafrene', 'Anello di Kafrene', 'm'),
+    # rotte (foglio, gruppo «Rotte»)
+    ("Ac'fren Spur", "Diramazione di Ac'fren", 'f'), ('Agarix Trade Route', 'Rotta Commerciale di Agarix', 'f'),
+    ('Ardan Cross', 'Incrocio di Ardan', 'm'), ('Arleen Loop', 'Anello di Arleen', 'm'), ('Authority Arc', 'Arco di Authority', 'm'),
+    ('Authority Guardian Corridor', 'Corridoio di Authority Guardian', 'm'), ('Carbonite Run', 'Rotta di Carbonite', 'f'),
+    ('Celanon Spur', 'Diramazione di Celanon', 'f'), ('Cerean Reach', 'Distesa di Cerean', 'f'), ('Chasdemonus Route', 'Rotta di Chasdemonus', 'f'),
+    ('Cor Lane', 'Corsia di Cor', 'f'), ('Cressus Route', 'Rotta di Cressus', 'f'),
+    ('Darkknell–New Cov hyperlane', 'Iperrotta Darkknell–New Cov', 'f'), ('Dauntless Run', 'Rotta di Dauntless', 'f'),
+    ('Dead Road', 'Strada Dead', 'f'), ('Desevran Trace', 'Traccia di Desevran', 'f'), ('Durkteel Loop', 'Anello di Durkteel', 'm'),
+    ("Elgit–M'Hanna Corridor", "Corridoio di Elgit–M'Hanna", 'm'), ('Enarc Run', 'Rotta di Enarc', 'f'), ('Entralla Route', 'Rotta di Entralla', 'f'),
+    ('Etti Route Major', 'Rotta Maggiore di Etti', 'f'), ('Falko Run', 'Rotta di Falko', 'f'), ('Feena Run', 'Rotta di Feena', 'f'),
+    ('Gallinore Reach', 'Distesa di Gallinore', 'f'), ('Galtea Run', 'Rotta di Galtea', 'f'), ('Gamor Run', 'Rotta di Gamor', 'f'),
+    ('Giblim Route', 'Rotta di Giblim', 'f'), ('Great Rim Route', 'Rotta di Great Rim', 'f'), ('Greater Cronese Arc', 'Arco di Greater Cronese', 'm'),
+    ('Hapan Spine', 'Spina di Hapan', 'f'), ('Harrin–Milagro hyperlane', 'Iperrotta Harrin–Milagro', 'f'), ('Indrexu Route', 'Rotta di Indrexu', 'f'),
+    ('Intra-Sector Spur', 'Diramazione di Intra-Sector', 'f'), ('Junction-Tierell Loop', 'Anello di Junction-Tierell', 'm'),
+    ('Karfeddion–Kriselist hyperlane', 'Iperrotta Karfeddion–Kriselist', 'f'), ('Kassido Bypass', 'Deviazione di Kassido', 'f'),
+    ('Kismaano Bypass', 'Deviazione di Kismaano', 'f'), ('Koros Trunk Line', 'Linea Principale di Koros', 'f'), ('Korphir Trace', 'Traccia di Korphir', 'f'),
+    ('Lesser Cronese Arc', 'Arco di Lesser Cronese', 'm'), ('Lesser Lantillian Route', 'Rotta di Lesser Lantillian', 'f'), ('Lorell Route', 'Rotta di Lorell', 'f'),
+    ('Lucaya Cross', 'Incrocio di Lucaya', 'm'), ('Mandalorian Road', 'Strada Mandalorian', 'f'), ('Minntooine Spur', 'Diramazione di Minntooine', 'f'),
+    ('Najiba Loop', 'Anello di Najiba', 'm'), ('Nothoiin Route', 'Rotta di Nothoiin', 'f'), ('Oktos Route', 'Rotta di Oktos', 'f'),
+    ('Old Corellian Run', 'Rotta di Old Corellian', 'f'), ('Pando Spur', 'Diramazione di Pando', 'f'), ('Phalanx Route', 'Rotta di Phalanx', 'f'),
+    ('Pinooran Spur', 'Diramazione di Pinooran', 'f'), ("Prously's Rim Run", "Rotta di Prously's Rim", 'f'), ('Relgim Run', 'Rotta di Relgim', 'f'),
+    ('Rudrig-Gbu Way', 'Via di Rudrig-Gbu', 'f'), ('Sebiris Run', 'Rotta di Sebiris', 'f'), ('Senex-Juvex Loop', 'Anello di Senex-Juvex', 'm'),
+    ('Shapani Bypass', 'Deviazione di Shapani', 'f'), ("Shipwrights' Trace", "Traccia di Shipwrights'", 'f'),
+    ('Solenbaran Merchant Route', 'Rotta Mercantile di Solenbaran', 'f'), ('Tertiary Etti Route', 'Rotta di Tertiary Etti', 'f'),
+    ("Terr'skiar Pass", "Passo di Terr'skiar", 'm'), ('Tidal Circuit', 'Circuito Tidal', 'm'), ('Tingel Route', 'Rotta di Tingel', 'f'),
+    ('Tion Trade Route', 'Rotta Commerciale di Tion', 'f'), ('Trans Gulf Route', 'Rotta di Trans Gulf', 'f'),
+    ('Trindello-Endor Route', 'Rotta di Trindello-Endor', 'f'), ('Trition Trade Route', 'Rotta Commerciale di Trition', 'f'),
+    ('Vaathkree Trade Corridor', 'Corridoio Commerciale di Vaathkree', 'm'), ('Vagaari Corridor', 'Corridoio di Vagaari', 'm'),
+    ('Vaschean Way', 'Via di Vaschean', 'f'), ('Velga Route', 'Rotta di Velga', 'f'), ('Veron Route', 'Rotta di Veron', 'f'),
+    ("Wetyin's Way", "Via di Wetyin's", 'f'), ('Xala–Cermau hyperlane', 'Iperrotta Xala–Cermau', 'f'), ('Yavin Bypass', 'Deviazione di Yavin', 'f'),
+]
+TERMINI += [
+    (r'\bparte del più ampio Residuo Imperiale\b', 'parte dei più ampi Resti Imperiali'),
+    (r'\bGran Esercito(?: [gG]ungan)?\b', 'Grande Esercito Gungan'),
+    (r'\bun motore Path dei Nihil\b', 'un motore dei Sentieri dei Nihil'),
+    # Storm (grado dei Nihil) → Tempesta; il gruppo Tempest resta in inglese come Tempest Runner, per non confonderli
+    (r'\b(la|della|nella|alla|dalla) Tempesta di (Kassav Milliko|Lourna Dee)\b', r'\1 Tempest di \2'),
+    (r'\bla Storm dei Nihil\b', 'la Tempesta dei Nihil'), (r'\bLo Storm Slombo\b', 'La Tempesta Slombo'),
+] + [(AX + re.escape(a) + r"(?![\w'’])", _g(b, g)) for a, b, g in _N] + [
+    (AX + r"The Loop\b", _g('Anello', 'm', senza="L'Anello")),
 ]
 
 # il 204° Stormo è maschile: accordi rimasti dal femminile «Ala»; squadriglie numerate in inglese
