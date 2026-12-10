@@ -44,10 +44,19 @@ FUNZIONI_IT = ['Oltre 6.500 sistemi stellari canon', 'Pianeti, lune e stazioni e
 ALTRI_IT = ['Mappa della galassia di Star Wars', 'Mappa galattica di Star Wars', 'Mappa dei pianeti di Star Wars',
             'Atlante olografico della galassia di Star Wars']
 
+FONT_LOCALI = '<link rel="stylesheet" href="/fonts/fonts.css">'
+def font_locali(s):
+    """Privacy: i font si servono dal sito (/fonts/), niente richieste a Google prima del consenso."""
+    s = re.sub(r'<link rel="preconnect" href="https://fonts\.(gstatic|googleapis)\.com"[^>]*>\n?', '', s)
+    s = re.sub(r'<link[^>]*href="https://fonts\.googleapis\.com/css2[^"]*"[^>]*>', FONT_LOCALI, s)
+    assert 'fonts.googleapis' not in s and 'fonts.gstatic' not in s
+    return s
+
 if __name__ == '__main__':
     p = os.path.join(RADICE, 'holomap', 'index.html')
     s = open(p).read()
     n = applica(s, TITOLO, DESC, f'{SITO}/holomap/', 'it', ALTRI_IT, FUNZIONI_IT)
+    n = font_locali(n)
     assert n.count('<meta name="robots"') == 1 and TITOLO in n
     open(p, 'w').write(n)
     print('testata italiana aggiornata' if n != s else 'testata italiana già aggiornata')

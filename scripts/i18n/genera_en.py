@@ -63,7 +63,8 @@ def valori_dati():
     return V
 
 # confronti scritti come espressioni regolari nel codice, legati a frasi dell'interfaccia tradotte
-REGEX = [  # Pietro: niente timeline nella versione inglese -> via la voce lilla della legenda
+REGEX = [('<a href="/privacy/">Informativa privacy</a>', '<a href="/en/privacy/">Privacy policy</a>'),  # informativa privacy inglese
+         # Pietro: niente timeline nella versione inglese -> via la voce lilla della legenda
          ('<span><b class="dot" style="background:#cf9dff;box-shadow:0 0 6px #cf9dff"></b>appears in the timeline</span>', ''),
          # dati inglesi: holomap/data/en/ (versioni da data/en/versioni.json, sostituite in main)
          ("fetch('data/'+n+'.json?v='+v)", "fetch('data/en/'+n+'.json?v='+v)"),

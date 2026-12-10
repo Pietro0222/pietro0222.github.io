@@ -100,7 +100,9 @@ def leggi_pagina(prima_di=None):
                     "titolo": g(".link_preview_title"), "descrizione": g(".link_preview_description")[:300],
                     "youtube": id_youtube(lp.get("href", "")), "immagine": None}
             if link["youtube"]:
-                link["immagine"] = f"https://i.ytimg.com/vi/{link['youtube']}/hqdefault.jpg"
+                # copertina salvata sul sito: nessuna richiesta ai server di Google da parte dei visitatori (privacy)
+                try: link["immagine"] = salva_foto(f"https://i.ytimg.com/vi/{link['youtube']}/hqdefault.jpg", f"{mid}-yt.jpg")["src"]
+                except Exception as e: print("copertina YouTube non scaricata", mid, e, file=sys.stderr)
             else:
                 u = url_sfondo(lp.select_one(".link_preview_image, .link_preview_right_image"))
                 if u:
