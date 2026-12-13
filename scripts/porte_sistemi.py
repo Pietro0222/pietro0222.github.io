@@ -164,6 +164,42 @@ def ld(T, sid, nome, meta, url, og, lingua):
                 {"@type": "ListItem", "position": 2, "name": nome, "item": url}]}]
     return json.dumps(dati, ensure_ascii=False).replace('</', '<\\/')
 
+def nome_pagina(s, lingua='it'):
+    """il nome con cui la pagina del sistema si presenta (Tatooine per il sistema Tatoo), come in porta()"""
+    if lingua == 'en':
+        core_en, _, views_en = EN
+        nome = next(x for x in core_en['systems'] if x['id'] == s['id'])['name']
+        pr = principale(s['id'], views_en[s['id']])
+    else:
+        nome, pr = s['name'], principale(s['id'], VIEWS[s['id']])
+    return pr if pr and _slug(pr) != _slug(nome) else nome
+
+# Pietro (13/12/2026): link fra le pagine dei sistemi, solo nel blocco nascosto (per Google), il sito resta com'e'
+ROTTE = {'it': CORE['routes'], 'en': EN[0]['routes'] if EN else CORE['routes']}
+LINK_T = {'it': dict(vicini='Sistemi vicini', rotte='Iperrotte', mappa='Mappa completa della galassia di Star Wars'),
+          'en': dict(vicini='Nearby systems', rotte='Hyperlanes', mappa='Full Star Wars galaxy map')}
+_NOMI = {}
+def _nome(sid, lingua):
+    k = (sid, lingua)
+    if k not in _NOMI: _NOMI[k] = nome_pagina(PER_ID[sid], lingua)
+    return _NOMI[k]
+
+def collegamenti(sid, lingua='it', n_vicini=6, n_rotta=8):
+    s = PER_ID[sid]; L = LINK_T[lingua]
+    lista = lambda ids: '<ul>' + ''.join(f'<li><a href="../{i}/">{e(_nome(i, lingua))}</a></li>' for i in ids) + '</ul>'
+    vicini = sorted((x for x in SISTEMI if x['id'] != sid), key=lambda x: (x['x'] - s['x']) ** 2 + (x['y'] - s['y']) ** 2)[:n_vicini]
+    h = f'<h2>{e(L["vicini"])}</h2>' + lista([x['id'] for x in vicini])
+    viste, r_h = set(), ''
+    for r in ROTTE[lingua]:
+        sids = r.get('sids') or []
+        if sid not in sids or r['name'] in viste: continue
+        viste.add(r['name'])
+        k = sids.index(sid)
+        altri = [i for i in sorted(sids, key=lambda i: abs(sids.index(i) - k)) if i != sid and i in PER_ID][:n_rotta]
+        if altri: r_h += f'<h3>{e(r["name"])}</h3>' + lista(altri)
+    if r_h: h += f'<h2>{e(L["rotte"])}</h2>' + r_h
+    return h + f'<p><a href="../">{e(L["mappa"])}</a></p>'
+
 def pagina(T, sid, nome, meta, url, og, d, testo, lingua):
     return f'''<!doctype html>
 <html lang="{T['lang']}" data-sistema="{sid}">
@@ -190,7 +226,7 @@ def pagina(T, sid, nome, meta, url, og, d, testo, lingua):
 </head>
 <body>
 <div class="carica">{e(T['carica'])}</div>
-<article class="porta"><h1>{e(nome)}</h1><p>{e(d)}</p>{testo}<p><a href="../#{sid}">{e(T['apri'].format(n=nome))}</a></p></article>
+<article class="porta"><h1>{e(nome)}</h1><p>{e(d)}</p>{testo}<p><a href="../#{sid}">{e(T['apri'].format(n=nome))}</a></p>{collegamenti(sid, lingua)}</article>
 {CARICA[lingua]}
 </body>
 </html>
