@@ -177,7 +177,8 @@ def main():
     cr = link_cronache(O); hm = link_holomap()
     PAG = indirizzi(O)
     orig = set(carica('copertine-originali.json'))
-    coll = dict(CR=cr, HM=hm, PAGINE={k: f'/timeline/{v}/' for k, v in PAG.items()})
+    au = carica('autori.json')  # 22/12/2026: autore, regia, ideatori o sviluppo di ogni opera (da Wookieepedia)
+    coll = dict(CR=cr, HM=hm, PAGINE={k: f'/timeline/{v}/' for k, v in PAG.items()}, AU={k: v for k, v in au.items() if k in set(ids)})
     t = 'Timeline Star Wars in ordine cronologico: film, serie, libri e fumetti · Cambusa del Falcon'
     d = 'La cronologia canonica di Star Wars in italiano: film, serie TV, romanzi, fumetti e videogiochi in ordine cronologico, era per era, con le prossime uscite italiane.'
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": t, "url": URL, "inLanguage": "it", "description": d,

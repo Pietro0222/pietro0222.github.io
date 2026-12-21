@@ -13,7 +13,8 @@ D = ("La storia della galassia di Star Wars raccontata come un libro di storia: 
 
 AVV = ('<div class="avv"><p>Cambusa del Falcon è un progetto amatoriale e senza scopo di lucro, non affiliato né approvato da Lucasfilm Ltd. '
        'o The Walt Disney Company. Star Wars e i relativi personaggi, luoghi, marchi e immagini ufficiali appartengono ai rispettivi titolari dei diritti.</p>'
-       '<p>Testi originali basati su <a href="https://starwars.fandom.com/" target="_blank" rel="noopener">Wookieepedia</a>, con licenza '
+       '<p>I testi sono scritti con l&#39;aiuto dell&#39;intelligenza artificiale a partire da <a href="https://starwars.fandom.com/" target="_blank" rel="noopener">Wookieepedia</a> '
+       'e sono rilasciati, come gli originali, con licenza '
        '<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.it" target="_blank" rel="noopener">CC BY-SA 3.0</a>; le fonti sono indicate in fondo a ogni capitolo. '
        'Le carte sono ricostruzioni amatoriali.</p>'
        '<p>Segnalazioni o rimozioni: <a href="mailto:starwarsita.redazione@gmail.com">starwarsita.redazione@gmail.com</a></p>'
@@ -42,7 +43,7 @@ def main():
              f'<script type="application/ld+json">{ld}</script>\n')
     s, k = re.subn(r'<title>[^<]*</title>\n', lambda _: testa, s, count=1)
     if k != 1: sys.exit('titolo della pagina non trovato')
-    # Pietro (21/12/2026): avvertenze e informativa privacy in fondo al menu laterale (sommario)
+    # Pietro (21/12/2026): avvertenze (22/12/2026: testi scritti con l'IA, licenza CC BY-SA anche per i testi adattati) e informativa privacy in fondo al menu laterale (sommario)
     fine_toc = '<a href="#luoghi">Indice dei luoghi</a></div>\''
     if s.count(fine_toc) != 1: sys.exit('fine del sommario non trovata: controllare il menu laterale')
     s = s.replace(fine_toc, fine_toc[:-1] + AVV.replace("'", '&#39;') + "'")

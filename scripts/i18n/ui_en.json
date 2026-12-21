@@ -134,10 +134,10 @@
  },
  {
   "id": 20,
-  "it": ", tradotti e adattati, con licenza",
-  "en": ", licensed under",
+  "it": ", tradotti e adattati; i testi adattati sono rilasciati anch'essi con licenza",
+  "en": "; the adapted texts are also released under",
   "skip": false,
-  "nota": "disclaimer: '…Texts adapted from <a>Wookieepedia</a>, licensed under <a>CC BY-SA 3.0</a>.' (the Italian 'tradotti e adattati' is folded into 'adapted from' in seg 159). License link points to deed.it: consider deed.en"
+  "nota": "disclaimer: '…Texts adapted from <a>Wookieepedia</a>, licensed under <a>CC BY-SA 3.0</a>.' (the Italian 'tradotti e adattati' is folded into 'adapted from' in seg 159). License link points to deed.it: consider deed.en — 22/12/2026: ShareAlike made explicit"
  },
  {
   "id": 21,
