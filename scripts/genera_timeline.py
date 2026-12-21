@@ -10,7 +10,7 @@ Dati:
   link-holomap.json     opera -> sistemi di HOLOMAP (rigenerato qui da holomap/data/core.json, tlw/ap)
 Campi facoltativi delle opere: uscita "AAAA-MM" (sezione «In arrivo in Italia»), prossimo {d, t} (prossimo volume).
 Uso: python3 scripts/genera_timeline.py"""
-import html, json, os, re, subprocess, sys, unicodedata
+import shutil, html, json, os, re, subprocess, sys, unicodedata
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TL = os.path.join(RADICE, 'timeline')
@@ -79,14 +79,15 @@ def link_holomap():
 def indirizzi(O):
     """indirizzo leggibile per ogni opera: /timeline/<titolo>/ (con stagione o dettaglio se il titolo si ripete)"""
     visti = {}; out = {}
-    riservati = set(os.listdir(TL))
+    # nomi già usati da cartelle e file della timeline che non sono pagine delle opere
+    riservati = {x for x in os.listdir(TL) if not os.path.exists(os.path.join(TL, x, '.opera'))}
     for o in O:
         base = slug(o['ti'])
         if base in visti or base in riservati:
             extra = slug(o.get('stagioni') or o.get('dettaglio') or '') or slug(etich(o) or '') or o['id'].rsplit('-', 1)[-1]
             base = f'{base}-{extra}'
         n = 2; b0 = base
-        while base in visti or (base in riservati and not os.path.exists(os.path.join(TL, base, '.opera'))):
+        while base in visti or base in riservati:
             base = f'{b0}-{n}'; n += 1
         visti[base] = o['id']; out[o['id']] = base
     return out
@@ -162,8 +163,9 @@ def pagina_opera(o, ere, cr, hm, img):
 
 def immagine(o, orig):
     if not o.get('img'): return ''
-    if o['img'] in orig: return 'immagini/' + o['img']
-    return 'copertine/f-' + re.sub(r'\.[^.]+$', '', o['img']) + '.webp'
+    if o['img'] in orig or os.path.exists(os.path.join(TL, 'immagini', o['img'])): return 'immagini/' + o['img']
+    b = re.sub(r'\.[^.]+$', '', o['img'])
+    return f'copertine/f-{b}.webp' if os.path.exists(os.path.join(TL, 'copertine', f'f-{b}.webp')) else f'copertine/r-{b}.webp'
 
 PAG = {}
 
@@ -197,6 +199,8 @@ def main():
     out = (tpl.replace('<!--TESTATA-->', testa).replace('<!--BLOCCO_NASCOSTO-->', nasc).replace('<!--AGGIUNTE-->', agg)
               .replace('/*OPERE*/', j(O)).replace('/*COLLEGAMENTI*/', j(coll)))
     open(os.path.join(TL, 'cronologia-star-wars.html'), 'w', encoding='utf-8').write(out)
+    for x in os.listdir(TL):
+        if os.path.exists(os.path.join(TL, x, '.opera')): shutil.rmtree(os.path.join(TL, x))
     ere = {x['id']: x for x in E}
     for o in O:
         d_ = os.path.join(TL, PAG[o['id']]); os.makedirs(d_, exist_ok=True)

@@ -1,162 +1,214 @@
-<style>
-@font-face{font-family:"Oxanium";font-style:normal;font-display:swap;font-weight:600;src:url(/fonts/oxanium-latin-600-normal.woff2) format("woff2")}
+<style id="stile-misto">
+/* ===== ristrutturazione 21/12/2026: base attuale + caratteri, angoli tagliati ed etichette
+   tecniche della versione nuova; percorsi e «In arrivo» in testata; scheda che si apre ===== */
+@font-face { font-family: 'Oxanium'; font-style: normal; font-display: swap; font-weight: 500; src:url(/fonts/oxanium-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Oxanium'; font-style: normal; font-display: swap; font-weight: 500; src:url(/fonts/oxanium-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Oxanium'; font-style: normal; font-display: swap; font-weight: 600; src:url(/fonts/oxanium-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Oxanium'; font-style: normal; font-display: swap; font-weight: 600; src:url(/fonts/oxanium-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Oxanium'; font-style: normal; font-display: swap; font-weight: 700; src:url(/fonts/oxanium-latin-ext-700-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Oxanium'; font-style: normal; font-display: swap; font-weight: 700; src:url(/fonts/oxanium-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-display: swap; font-weight: 400; src:url(/fonts/ibm-plex-mono-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-display: swap; font-weight: 400; src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-display: swap; font-weight: 500; src:url(/fonts/ibm-plex-mono-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-display: swap; font-weight: 500; src:url(/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Chakra Petch'; font-style: normal; font-display: swap; font-weight: 400; src:url(/fonts/chakra-petch-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Chakra Petch'; font-style: normal; font-display: swap; font-weight: 400; src:url(/fonts/chakra-petch-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Chakra Petch'; font-style: normal; font-display: swap; font-weight: 500; src:url(/fonts/chakra-petch-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Chakra Petch'; font-style: normal; font-display: swap; font-weight: 500; src:url(/fonts/chakra-petch-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Chakra Petch'; font-style: normal; font-display: swap; font-weight: 600; src:url(/fonts/chakra-petch-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Chakra Petch'; font-style: normal; font-display: swap; font-weight: 600; src:url(/fonts/chakra-petch-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
-/* ===== aggiunte del 21/12/2026: testata come il resto del sito, «In arrivo», percorsi,
-   opere già viste o lette, scheda con i collegamenti a Cronache e HOLOMAP ===== */
-.masthead h1{font-family:"Oxanium","Saira Condensed",sans-serif;font-weight:600;letter-spacing:.14em;
-  text-shadow:0 0 26px rgba(111,217,255,.32)}
-.to-menu,.in-arrivo{border-radius:0;border-color:rgba(111,217,255,.28);background:rgba(3,7,13,.6);
-  font:600 12px/1 "Saira Condensed","Arial Narrow",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9fc3d6}
-.to-menu:hover,.in-arrivo:hover{color:#6fd9ff;border-color:#6fd9ff}
-.testa-riga{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 14px}
+:root{--body:"Chakra Petch","Barlow","Helvetica Neue",Arial,sans-serif;--tit:"Oxanium","Saira Condensed",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--holo:#6fd9ff;--tg:10px}
+/* angoli tagliati: forma e filo diagonale sugli spigoli */
+.taglio,.head,.seg,.search,.filter-btn,.to-menu,.testa-btn,.mobile-control-toggle,.mobile-panel-close,
+.episode-guide-card,.comic-guide-card,.tl-det-box,.tl-dlg,.tl-arr a,.tl-perc button{
+  border-radius:0!important;
+  clip-path:polygon(var(--tg) 0,100% 0,100% calc(100% - var(--tg)),calc(100% - var(--tg)) 100%,0 100%,0 var(--tg))}
+.head,.episode-guide-card,.comic-guide-card,.tl-det-box,.seg{
+  background-image:linear-gradient(135deg,transparent 6.4px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.4px 7.6px,transparent 7.6px),
+    linear-gradient(315deg,transparent 6.4px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.4px 7.6px,transparent 7.6px)}
+.seg{background-image:linear-gradient(135deg,transparent 6.4px,color-mix(in srgb,var(--c) 70%,transparent) 6.4px 7.6px,transparent 7.6px),
+    linear-gradient(315deg,transparent 6.4px,color-mix(in srgb,var(--c) 70%,transparent) 6.4px 7.6px,transparent 7.6px),
+    linear-gradient(to bottom,color-mix(in srgb,var(--c) 15%,transparent),color-mix(in srgb,var(--c) 4%,transparent))}
+.filter-btn,.to-menu,.testa-btn,.mobile-control-toggle,.mobile-panel-close{--tg:6px}
+/* caratteri */
+body{font-family:var(--body)}
+.masthead h1{font-family:var(--tit);font-weight:600;letter-spacing:.16em;text-shadow:0 0 26px rgba(111,217,255,.32)}
+.group-head h2{font-family:var(--tit);font-weight:600;letter-spacing:.04em}
+.title{font-family:var(--tit);font-weight:600;font-size:18.5px;letter-spacing:.01em;line-height:1.2}
+.search{font-family:var(--body)}
+/* etichette tecniche */
+.yr{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.meta{font:600 11px/1.3 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
+.meta span+span{border-left-color:var(--line)}
+.group-head .g-date{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.group-head .g-date::before{content:"Epoca · ";color:color-mix(in srgb,var(--c) 80%,transparent)}
+.filter-btn{font:600 11px/1.15 var(--display);letter-spacing:.14em;text-transform:uppercase}
+.tally{font-family:var(--mono);letter-spacing:.06em}
+/* testata: Cambusa a sinistra, Percorsi e In arrivo a destra */
+.testa-riga{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 14px}
 .testa-riga .to-menu{margin:0}
-.in-arrivo{display:inline-flex;align-items:center;gap:8px;
-  padding:8px 14px;border:1px solid rgba(111,217,255,.28);cursor:pointer}
-.in-arrivo .n{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 4px;background:#6fd9ff;color:#03070d;
-  font:700 11px/1 "IBM Plex Mono",monospace;letter-spacing:0}
-.filters-extra{margin-top:6px}
-.filters-extra .sep{flex:0 0 auto;align-self:center;font:600 10px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;
-  color:var(--ink-faint);padding:0 2px 0 4px}
-.filters-extra .sep:first-child{padding-left:0}
-/* azioni nella scheda */
-.item > .head{position:relative}
-.tl-az{position:absolute;top:7px;right:7px;display:flex;gap:5px;z-index:3}
-.item.sx > .head .tl-az{right:auto;left:7px}
-.tl-az [role=button]{width:24px;height:24px;display:grid;place-items:center;border:1px solid rgba(226,234,244,.2);
-  background:rgba(9,14,24,.72);color:var(--ink-faint);cursor:pointer;border-radius:5px;transition:color .15s,border-color .15s,background .15s}
-.tl-az [role=button]:hover{color:var(--ink);border-color:var(--c,#6fd9ff)}
-.tl-az svg{width:13px;height:13px}
-.tl-az .tl-visto[aria-pressed=true]{background:var(--c,#6fd9ff);border-color:var(--c,#6fd9ff);color:#05080f}
-.item.tl-fatto > .head .shot{opacity:.55}
-.item.tl-fatto > .head .title{opacity:.75}
+.testa-dx{display:flex;gap:8px}
+.to-menu,.testa-btn{border:1px solid rgba(111,217,255,.28)!important;background:rgba(3,7,13,.6)!important;color:#9fc3d6!important;
+  font:600 12px/1 var(--display)!important;letter-spacing:.16em!important;text-transform:uppercase;padding:9px 13px!important}
+.testa-btn{display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap}
+.to-menu:hover,.testa-btn:hover{color:var(--holo)!important;border-color:var(--holo)!important}
+.testa-btn .n{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 4px;background:var(--holo);color:#03070d;
+  font:500 11px/1 var(--mono);letter-spacing:0}
+.testa-btn.attivo{color:#03070d!important;background:var(--holo)!important;border-color:var(--holo)!important}
+/* scheda: piccolo segno «visto» */
+.meta .tl-v{color:var(--c);border-left-color:var(--line)}
+.item.tl-fatto > .head .shot{opacity:.6}
+/* pannello che si apre sotto la scheda */
+.tl-det{list-style:none;display:grid;grid-template-rows:0fr;opacity:0;margin-top:-6px;
+  transition:grid-template-rows .36s cubic-bezier(.22,.8,.25,1),opacity .22s ease}
+.tl-det.aperto{grid-template-rows:1fr;opacity:1}
+.tl-det>.clip{min-height:0;overflow:hidden}
+.tl-det-box{padding:13px 15px 15px;border:1px solid color-mix(in srgb,var(--c) 34%,transparent);
+  background-color:rgba(7,12,21,.96);box-shadow:0 12px 28px rgba(0,0,0,.26)}
+.tl-det p{margin:0 0 4px;font:400 14px/1.55 var(--body);color:#c9d6e3}
+.tl-det .k{display:block;margin:11px 0 6px;font:600 10px/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--c)}
+.tl-det .tags{display:flex;flex-wrap:wrap;gap:5px}
+.tl-det .tags a,.tl-det .tags button{font:500 12.5px/1.2 var(--body);padding:4px 8px;border:1px solid var(--line);background:rgba(3,7,13,.45);
+  color:#b9c8d7;text-decoration:none;cursor:pointer}
+.tl-det .tags a:hover{color:#fff;border-color:var(--c)}
+.tl-det .tags button{font:500 11px var(--mono);color:var(--ink-faint)}
+.tl-det .az{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tl-det .az a,.tl-det .az button{--tg:6px;display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid var(--line-strong);
+  background:rgba(9,14,24,.7);color:var(--ink);font:600 11px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;
+  clip-path:polygon(var(--tg) 0,100% 0,100% calc(100% - var(--tg)),calc(100% - var(--tg)) 100%,0 100%,0 var(--tg))}
+.tl-det .az button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#05080f}
 .item.tl-lampo > .head{animation:tlLampo 1.6s ease-out}
-@keyframes tlLampo{0%,40%{box-shadow:0 0 0 2px var(--c,#6fd9ff),0 0 24px var(--c,#6fd9ff)}100%{box-shadow:none}}
-/* finestre */
-.tl-dlg{border:1px solid rgba(111,217,255,.3);border-left:2px solid var(--c,#6fd9ff);background:#060c15;color:var(--ink);padding:0;
-  width:min(560px,calc(100vw - 24px));max-height:min(86vh,760px);border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-html.tl-blocco,html.tl-blocco body{overflow:hidden!important}
-.tl-dlg .in{overscroll-behavior:contain}
+@keyframes tlLampo{0%,40%{border-color:var(--c);background-color:color-mix(in srgb,var(--c) 18%,rgba(9,14,24,.72))}100%{}}
+/* finestre (In arrivo, Percorsi) */
+.tl-dlg{--c:#6fd9ff;border:1px solid rgba(111,217,255,.3);background:#060c15;color:var(--ink);padding:0;
+  width:min(560px,calc(100vw - 24px));max-height:min(86vh,760px);box-shadow:0 30px 80px rgba(0,0,0,.6);--tg:14px}
 .tl-dlg::backdrop{background:rgba(1,3,7,.72);backdrop-filter:blur(3px)}
-.tl-dlg .in{padding:18px 18px 20px;overflow:auto;max-height:inherit}
-.tl-dlg .chiudi{position:absolute;top:10px;right:10px;width:30px;height:30px;border:1px solid rgba(226,234,244,.2);border-radius:6px;
+.tl-dlg .in{padding:18px 18px 20px;overflow:auto;max-height:inherit;overscroll-behavior:contain}
+.tl-dlg .chiudi{position:absolute;top:12px;right:12px;width:30px;height:30px;border:1px solid rgba(226,234,244,.2);
   background:rgba(9,14,24,.8);color:var(--ink-dim);cursor:pointer;font:400 18px/1 sans-serif}
-.tl-dlg .top{display:flex;gap:14px;align-items:flex-start;padding-right:30px}
-.tl-dlg .cop{flex:0 0 auto;width:92px;aspect-ratio:2/3;border-radius:7px;overflow:hidden;background:#0b1320;border:1px solid rgba(226,234,244,.14)}
-.tl-dlg .cop img{width:100%;height:100%;object-fit:cover;display:block}
-.tl-dlg .yr{font:700 13px/1.2 var(--display);letter-spacing:.06em;color:var(--c,#6fd9ff)}
-.tl-dlg h2{margin:4px 0 6px;font:700 21px/1.15 var(--display);letter-spacing:.01em}
-.tl-dlg .meta{font:600 11px/1.3 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
-.tl-dlg p.n{margin:14px 0 0;font:400 15px/1.55 var(--body);color:#c9d6e3}
-.tl-dlg h3{margin:16px 0 7px;font:700 11px/1 var(--display);letter-spacing:.2em;text-transform:uppercase;color:var(--c,#6fd9ff)}
-.tl-dlg .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tl-dlg .tags a,.tl-dlg .tags button{font:500 13px/1.2 var(--body);padding:5px 9px;border:1px solid rgba(226,234,244,.16);border-radius:6px;
-  background:rgba(9,14,24,.6);color:#b9c8d7;text-decoration:none;cursor:pointer}
-.tl-dlg .tags a:hover{color:#fff;border-color:var(--c,#6fd9ff)}
-.tl-dlg .tags button{color:var(--ink-faint)}
-.tl-dlg .piede{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.tl-dlg .piede a,.tl-dlg .piede button{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(226,234,244,.2);
-  border-radius:6px;background:rgba(9,14,24,.7);color:var(--ink);font:600 12px/1 var(--display);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer}
-.tl-dlg .piede button[aria-pressed=true]{background:var(--c,#6fd9ff);border-color:var(--c,#6fd9ff);color:#05080f}
-.tl-arr{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
-.tl-arr a{display:flex;gap:12px;align-items:center;padding:9px;border:1px solid rgba(226,234,244,.12);border-left:2px solid var(--c);border-radius:8px;
-  background:rgba(9,14,24,.55);color:var(--ink);text-decoration:none}
-.tl-arr a:hover{border-color:var(--c)}
-.tl-arr .mini{flex:0 0 auto;width:40px;aspect-ratio:2/3;border-radius:5px;background:#0b1320 center/cover;border:1px solid rgba(226,234,244,.12)}
-.tl-arr .q{display:block;font:700 12px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
-.tl-arr .t{display:block;font:600 15px/1.25 var(--display);margin-top:2px}
-.tl-arr .s{display:block;font:500 11px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin-top:3px}
-.tl-dlg .tit{font:700 22px/1 "Oxanium","Saira Condensed",sans-serif;letter-spacing:.08em;margin:0}
-.tl-dlg .k{font:600 10px/1 var(--display);letter-spacing:.24em;text-transform:uppercase;color:#6fd9ff;margin-bottom:6px}
-@media (max-width:760px){
-  .filters-wrap{flex-wrap:wrap;row-gap:8px}
-  .filters-wrap .filters-extra{flex:0 0 100%;margin-top:0}
-}
+.tl-dlg .kk{font:600 10px/1 var(--display);letter-spacing:.24em;text-transform:uppercase;color:var(--holo);margin-bottom:6px}
+.tl-dlg .tit{font:600 22px/1.1 var(--tit);letter-spacing:.08em;margin:0}
+.tl-arr,.tl-perc{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.tl-arr a,.tl-perc button{--tg:8px;display:flex;gap:12px;align-items:center;width:100%;padding:10px 12px;border:1px solid rgba(226,234,244,.12);
+  border-left:2px solid var(--c);background:rgba(9,14,24,.55);color:var(--ink);text-decoration:none;text-align:left;cursor:pointer;font:inherit}
+.tl-arr a:hover,.tl-perc button:hover{border-color:var(--c)}
+.tl-perc button[aria-pressed=true]{background:color-mix(in srgb,var(--c) 16%,rgba(9,14,24,.8));border-color:var(--c)}
+.tl-arr .mini{flex:0 0 auto;width:40px;aspect-ratio:2/3;background:#0b1320 center/cover;border:1px solid rgba(226,234,244,.12)}
+.tl-arr .q,.tl-perc .q{display:block;font:500 11.5px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.tl-arr .t,.tl-perc .t{display:block;font:600 15.5px/1.25 var(--tit);margin-top:2px}
+.tl-arr .s,.tl-perc .s{display:block;font:400 13px/1.4 var(--body);color:var(--ink-dim);margin-top:3px}
+.tl-arr .s{font:600 10.5px/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint)}
+.tl-perc .riga{flex:1;min-width:0}
+.tl-perc .num{flex:0 0 auto;font:500 12px var(--mono);color:var(--ink-faint)}
+.tl-sep{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}
 @media (max-width:700px){
-  .in-arrivo{padding:7px 10px;font-size:11px}
-  .tl-az{top:6px;right:6px}.item.sx > .head .tl-az{left:auto;right:6px}
-  .tl-az [role=button]{width:30px;height:30px}
-  .tl-az svg{width:16px;height:16px}
+  .testa-riga{gap:6px}.testa-dx{gap:6px}
+  .to-menu,.testa-btn{font-size:10.5px!important;letter-spacing:.12em!important;padding:8px 9px!important}
+  .title{font-size:17.5px}
 }
 </style>
-<dialog class="tl-dlg" id="operaDlg" aria-labelledby="operaDlgT"><div class="in" id="operaDlgIn"></div></dialog>
-<dialog class="tl-dlg" id="arrivoDlg" aria-labelledby="arrivoDlgT" style="--c:#6fd9ff"><div class="in">
+<dialog class="tl-dlg" id="arrivoDlg" aria-labelledby="arrivoDlgT"><div class="in">
   <button class="chiudi" type="button" aria-label="Chiudi" data-chiudi>×</button>
-  <div class="k">Prossime uscite italiane</div><h2 class="tit" id="arrivoDlgT">In arrivo in Italia</h2>
+  <div class="kk">Prossime uscite italiane</div><h2 class="tit" id="arrivoDlgT">In arrivo in Italia</h2>
   <ul class="tl-arr" id="arrivoL"></ul></div></dialog>
+<dialog class="tl-dlg" id="percDlg" aria-labelledby="percDlgT"><div class="in">
+  <button class="chiudi" type="button" aria-label="Chiudi" data-chiudi>×</button>
+  <div class="kk">Da dove cominciare</div><h2 class="tit" id="percDlgT">Percorsi</h2>
+  <ul class="tl-perc" id="percL"></ul>
+  <div class="tl-sep"><div class="kk">Opere già viste o lette</div><ul class="tl-perc" id="vistiL" style="margin-top:8px"></ul></div></div></dialog>
 <script>
 (()=>{
 const {CR,HM,PAGINE}=COLLEGAMENTI;
-/* con una finestra aperta la pagina sotto resta ferma (anche su iPhone) */
+const ERA=Object.fromEntries(ERE.map(e=>[e.id,e]));
+const OP=new Map(OPERE.map(o=>[o.id,o]));
+const $=s=>document.querySelector(s);
+const lista=$("#list");
+/* ---- finestre: con una finestra aperta la pagina sotto resta ferma ---- */
 function modale(d){const r=document.documentElement,b=innerWidth-r.clientWidth;r.classList.add("tl-blocco");if(b>0)document.body.style.paddingRight=b+"px";if(!d.open)d.showModal()}
 function blocca(e){const d=e.currentTarget,box=d.querySelector(".in"),t=e.target;
   if(!box||!box.contains(t)||box.scrollHeight<=box.clientHeight+1){e.preventDefault();return}
   if(e.type==="wheel"){const su=e.deltaY<0;if((su&&box.scrollTop<=0)||(!su&&box.scrollTop+box.clientHeight>=box.scrollHeight-1))e.preventDefault()}}
+const st=document.createElement("style");st.textContent="html.tl-blocco,html.tl-blocco body{overflow:hidden!important}";document.head.appendChild(st);
 document.querySelectorAll(".tl-dlg").forEach(d=>{
   d.addEventListener("close",()=>{if(!document.querySelector(".tl-dlg[open]")){document.documentElement.classList.remove("tl-blocco");document.body.style.paddingRight=""}});
   d.addEventListener("wheel",blocca,{passive:false});d.addEventListener("touchmove",blocca,{passive:false});
+  d.addEventListener("click",e=>{if(e.target===d||e.target.closest("[data-chiudi]"))d.close()});
 });
-const ERA=Object.fromEntries(ERE.map(e=>[e.id,e]));
-const OP=new Map(OPERE.map(o=>[o.id,o]));
-const $=s=>document.querySelector(s);
-/* percorsi di lettura già pronti */
-const PERC=[
-  ["tutto","Tutto",()=>true],
-  ["film","Solo i film",o=>tipoGerarchico(o)==="film"],
-  ["schermo","Film e serie",o=>["film","serie","corto"].includes(tipoGerarchico(o))],
-  ["cloni","Le Guerre dei Cloni",o=>o.e==="caduta"&&o.y!=null&&o.y>=-22.5&&o.y<-18.9],
-  ["alta","Iniziare con l'Alta Repubblica",o=>o.e==="alta"&&["romanzo","serie","film"].includes(tipoGerarchico(o))],
-  ["carta","Solo libri e fumetti",o=>["romanzo","fumetto","manga","audiolibro"].includes(tipoGerarchico(o))]
-];
-/* opere già viste o lette: restano solo nella memoria di questo browser */
+/* ---- opere già viste o lette: restano solo nella memoria di questo browser ---- */
 const KV="timeline-visti";let VISTI=new Set();try{VISTI=new Set(JSON.parse(localStorage.getItem(KV)||"[]"))}catch(e){}
 const salva=()=>{try{localStorage.setItem(KV,JSON.stringify([...VISTI]))}catch(e){}};
-window.PERCORSO_OK=o=>(PERC.find(p=>p[0]===state.perc)||PERC[0])[2](o)&&!(state.nascondi&&VISTI.has(o.id));
-const extra=$("#filtriExtra");
-extra.innerHTML='<span class="sep">Percorsi</span>'+PERC.map(([k,n])=>`<button class="filter-btn" type="button" data-perc="${k}" aria-pressed="${k==="tutto"}">${esc(n)}</button>`).join("")
-  +'<span class="sep">Visti</span><button class="filter-btn" type="button" id="nascondiVisti" aria-pressed="false">Nascondi i già visti</button>';
+/* ---- percorsi ---- */
+const tipo=o=>tipoGerarchico(o);
+const PERC=[
+  ["tutto","Tutta la timeline","Ogni opera canonica, in ordine cronologico.",()=>true],
+  ["film","Solo i film","La saga al cinema e i film spin-off, nell'ordine della storia.",o=>tipo(o)==="film"],
+  ["schermo","Film e serie","Tutto quello che si guarda: film, serie live action e animate, corti.",o=>["film","serie","corto"].includes(tipo(o))],
+  ["cloni","Le Guerre dei Cloni","Dall'inizio della guerra alla nascita dell'Impero: film, serie, libri e fumetti.",o=>o.e==="caduta"&&o.y!=null&&o.y>=-22.5&&o.y<-18.9],
+  ["alta","Iniziare con l'Alta Repubblica","I romanzi principali, la serie e i film dell'epoca dei Jedi al loro apice.",o=>o.e==="alta"&&["romanzo","serie","film"].includes(tipo(o))],
+  ["carta","Solo libri e fumetti","Romanzi, fumetti, manga e audiolibri.",o=>["romanzo","fumetto","manga","audiolibro"].includes(tipo(o))]
+];
+state.perc="tutto";state.nascondi=false;
+window.PERCORSO_OK=o=>(PERC.find(p=>p[0]===state.perc)||PERC[0])[3](o)&&!(state.nascondi&&VISTI.has(o.id));
 function riRender(){const pos=typeof catturaPosizioneTimeline==="function"?catturaPosizioneTimeline(""):null;render();if(pos&&typeof ripristinaPosizioneTimeline==="function")ripristinaPosizioneTimeline(pos)}
-extra.addEventListener("click",e=>{
-  const p=e.target.closest("[data-perc]");
-  if(p){state.perc=p.dataset.perc;extra.querySelectorAll("[data-perc]").forEach(b=>b.setAttribute("aria-pressed",String(b===p)));riRender();return}
-  if(e.target.closest("#nascondiVisti")){state.nascondi=!state.nascondi;$("#nascondiVisti").setAttribute("aria-pressed",String(state.nascondi));riRender()}
+const bp=$("#percorsi"),pd=$("#percDlg");
+function disegnaPercorsi(){
+  $("#percL").innerHTML=PERC.map(([k,n,d,f])=>`<li><button type="button" data-perc="${k}" aria-pressed="${state.perc===k}"><span class="riga"><span class="t">${esc(n)}</span><span class="s">${esc(d)}</span></span><span class="num">${OPERE.filter(f).length}</span></button></li>`).join("");
+  $("#vistiL").innerHTML=`<li><button type="button" data-nascondi aria-pressed="${state.nascondi}"><span class="riga"><span class="t">${state.nascondi?"Mostra di nuovo i già visti":"Nascondi i già visti"}</span><span class="s">${VISTI.size?`Ne hai segnati ${VISTI.size}. Si segnano aprendo una scheda.`:"Non ne hai ancora segnato nessuno: si segnano aprendo una scheda."}</span></span></button></li>`;
+  const p=PERC.find(x=>x[0]===state.perc);const att=state.perc!=="tutto"||state.nascondi;
+  bp.classList.toggle("attivo",att);bp.querySelector(".lab").textContent=state.perc!=="tutto"?p[1]:"Percorsi";
+}
+bp.addEventListener("click",()=>{disegnaPercorsi();modale(pd)});
+pd.addEventListener("click",e=>{const b=e.target.closest("[data-perc]");
+  if(b){state.perc=b.dataset.perc;pd.close();disegnaPercorsi();riRender();return}
+  if(e.target.closest("[data-nascondi]")){state.nascondi=!state.nascondi;pd.close();disegnaPercorsi();riRender()}});
+disegnaPercorsi();
+/* ---- scheda che si apre: collegamenti e «visto» ---- */
+const APERTE=new Set();
+function contenuto(o){const id=o.id,cr=CR[id]||[],hm=HM[id]||[];let h="";
+  if(o.n)h+=`<p>${esc(o.n)}</p>`;
+  if(cr.length)h+=`<span class="k">Nelle Cronache della Galassia</span><div class="tags">${cr.map(([k,n])=>`<a href="/cronache/#${encodeURIComponent(k)}">${esc(n)}</a>`).join("")}</div>`;
+  if(hm.length)h+=`<span class="k">Luoghi su HOLOMAP</span><div class="tags" data-hm="${esc(id)}">${hm.slice(0,10).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("")}${hm.length>10?`<button type="button" data-altri>+ altri ${hm.length-10}</button>`:""}</div>`;
+  const v=VISTI.has(id);
+  h+=`<div class="az"><button type="button" data-visto aria-pressed="${v}">${v?"✓ Già visto o letto":"Segna come visto o letto"}</button>${PAGINE[id]?`<a href="${esc(PAGINE[id])}">Pagina dell'opera →</a>`:""}</div>`;
+  return h}
+function posiziona(li,det){
+  if(!vistaMobile.matches){const h=li.querySelector(":scope > .head")||li;det.style.marginLeft=(li.offsetLeft+(h===li?0:h.offsetLeft))+"px";det.style.width=h.offsetWidth+"px";return}
+  /* su telefono le schede dei libri sono rimpicciolite: conta la misura che si vede */
+  const h=li.querySelector(":scope > .head")||li,r=h.getBoundingClientRect(),p=li.parentElement.getBoundingClientRect();
+  det.style.marginLeft=Math.round(r.left-p.left)+"px";det.style.width=Math.round(Math.max(r.width,240))+"px"}
+function apriDet(li,anima){const id=li.id.slice(6),o=OP.get(id);if(!o)return;let det=li.nextElementSibling;
+  if(!(det&&det.classList.contains("tl-det"))){det=document.createElement("li");det.className="tl-det";det.dataset.id=id;
+    det.innerHTML=`<div class="clip"><div class="tl-det-box" role="region" aria-label="${esc(o.ti)}: dettagli e collegamenti">${contenuto(o)}</div></div>`;li.after(det)}
+  posiziona(li,det);APERTE.add(id);
+  if(anima){det.getBoundingClientRect();requestAnimationFrame(()=>det.classList.add("aperto"))}else det.classList.add("aperto");
+  setTimeout(()=>{posiziona(li,det);if(typeof programmaProgressoEre==="function")programmaProgressoEre()},380)}
+function chiudiDet(li){const det=li.nextElementSibling;APERTE.delete(li.id.slice(6));if(!(det&&det.classList.contains("tl-det")))return;
+  det.classList.remove("aperto");setTimeout(()=>{if(!det.classList.contains("aperto"))det.remove();if(typeof programmaProgressoEre==="function")programmaProgressoEre()},380)}
+/* stato della scheda prima del clic (le guide su PC chiudono la classe solo a fine animazione) */
+let prima=null;
+const statoScheda=li=>li.matches(".has-episode-guide,.has-comic-guide")?li.matches(".episode-guide-open,.comic-guide-open")
+  :(vistaMobile.matches&&li.matches(SELETTORE_SCHEDE_MOBILI))?li.classList.contains("mobile-ingrandita"):APERTE.has(li.id.slice(6));
+document.addEventListener("click",e=>{const head=e.target.closest("#list .item > .head");prima=head?{li:head.closest(".item"),aperta:statoScheda(head.closest(".item"))}:null},true);
+document.addEventListener("click",e=>{const head=e.target.closest("#list .item > .head");if(!head||!prima)return;
+  const li=prima.li;if(!prima.aperta)apriDet(li,true);else chiudiDet(li);prima=null;
+  [260,520,800].forEach(t=>setTimeout(()=>{const d=li.nextElementSibling;if(d&&d.classList.contains("tl-det"))posiziona(li,d)},t));
 });
-/* le due azioni su ogni scheda */
-const ICO_V='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-const ICO_I='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>';
-function decora(){document.querySelectorAll("#list .item:not(.tl-dec)").forEach(li=>{
-  li.classList.add("tl-dec");const id=li.id.replace(/^opera-/,""),v=VISTI.has(id);li.classList.toggle("tl-fatto",v);
-  const az=document.createElement("span");az.className="tl-az";
-  az.innerHTML=`<span role="button" tabindex="0" class="tl-info" aria-label="Dettagli e collegamenti" title="Dettagli e collegamenti">${ICO_I}</span>`
-    +`<span role="button" tabindex="0" class="tl-visto" aria-pressed="${v}" aria-label="${v?"Già visto o letto":"Segna come visto o letto"}" title="${v?"Già visto o letto":"Segna come visto o letto"}">${ICO_V}</span>`;
-  li.querySelector(":scope > .head")?.appendChild(az);
-})}
-new MutationObserver(decora).observe($("#list"),{childList:true});decora();
+lista.addEventListener("click",e=>{const det=e.target.closest(".tl-det");if(!det)return;const id=det.dataset.id;
+  if(e.target.closest("[data-altri]")){const box=e.target.closest("[data-hm]");box.innerHTML=(HM[id]||[]).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("");return}
+  if(e.target.closest("[data-visto]"))segna(id,!VISTI.has(id))});
+function badge(li){const v=VISTI.has(li.id.slice(6));li.classList.toggle("tl-fatto",v);const m=li.querySelector(":scope > .head .meta");if(!m)return;
+  let b=m.querySelector(".tl-v");if(v&&!b){b=document.createElement("span");b.className="tl-v";b.textContent="✓ Visto";m.appendChild(b)}else if(!v&&b)b.remove()}
 function segna(id,on){if(on)VISTI.add(id);else VISTI.delete(id);salva();
-  document.querySelectorAll(`#opera-${CSS.escape(id)}`).forEach(li=>{li.classList.toggle("tl-fatto",on);const b=li.querySelector(".tl-visto");if(b){b.setAttribute("aria-pressed",String(on));b.title=b.ariaLabel=on?"Già visto o letto":"Segna come visto o letto"}});
-  const pb=$("#operaDlg [data-visto]");if(pb)pb.setAttribute("aria-pressed",String(on))}
-function azione(e){const b=e.target.closest(".tl-az [role=button]");if(!b)return;e.preventDefault();e.stopPropagation();
-  const id=b.closest(".item").id.replace(/^opera-/,"");
-  if(b.classList.contains("tl-visto"))segna(id,!VISTI.has(id));else apri(id)}
-document.addEventListener("click",azione,true);
-document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.closest&&e.target.closest(".tl-az [role=button]"))azione(e)},true);
-/* scheda con i dettagli */
-const dlg=$("#operaDlg");
-function apri(id){const o=OP.get(id);if(!o)return;const e=ERA[o.e]||{},c=e.c||"#6fd9ff";dlg.style.setProperty("--c",c);
-  const t=tipoGerarchico(o),img=o.img?`<img alt="" src="${esc(percorsoCopertina(o.img,true))}?v=${CACHE_BUST}">`:"";
-  const cr=CR[id]||[],hm=HM[id]||[];
-  let h=`<button class="chiudi" type="button" aria-label="Chiudi" data-chiudi>×</button><div class="top"><div class="cop">${img}</div><div>
-    <div class="yr">${esc(o.yl)}</div><h2 id="operaDlgT">${esc(o.ti)}</h2><div class="meta">${esc(etichettaTipo(o))} · ${esc(o.rl)}${e.nome?" · "+esc(e.nome):""}</div></div></div>`;
-  if(o.n)h+=`<p class="n">${esc(o.n)}</p>`;
-  if(cr.length)h+=`<h3>Nelle Cronache della Galassia</h3><div class="tags">${cr.map(([k,n])=>`<a href="/cronache/#${encodeURIComponent(k)}">${esc(n)}</a>`).join("")}</div>`;
-  if(hm.length)h+=`<h3>Luoghi su HOLOMAP</h3><div class="tags" data-hm="${esc(id)}">${hm.slice(0,14).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("")}${hm.length>14?`<button type="button" data-altri>+ altri ${hm.length-14}</button>`:""}</div>`;
-  h+=`<div class="piede"><button type="button" data-visto aria-pressed="${VISTI.has(id)}">${VISTI.has(id)?"Già visto o letto":"Segna come visto o letto"}</button>${PAGINE[id]?`<a href="${esc(PAGINE[id])}">Pagina dell'opera</a>`:""}</div>`;
-  $("#operaDlgIn").innerHTML=h;dlg.dataset.id=id;modale(dlg)}
-dlg.addEventListener("click",e=>{
-  if(e.target===dlg||e.target.closest("[data-chiudi]")){dlg.close();return}
-  if(e.target.closest("[data-altri]")){const box=e.target.closest("[data-hm]");box.innerHTML=(HM[box.dataset.hm]||[]).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("");return}
-  const v=e.target.closest("[data-visto]");if(v){const id=dlg.dataset.id,on=!VISTI.has(id);segna(id,on);v.textContent=on?"Già visto o letto":"Segna come visto o letto"}
-});
-/* «In arrivo in Italia»: pulsante in testata e finestra con l'elenco */
+  const li=document.getElementById("opera-"+id);if(li){badge(li);const b=li.nextElementSibling?.querySelector?.("[data-visto]");if(b){b.setAttribute("aria-pressed",String(on));b.textContent=on?"✓ Già visto o letto":"Segna come visto o letto"}}
+  if(typeof aggiornaIngombriSchede==="function"&&vistaMobile.matches&&li)aggiornaIngombroScheda(li)}
+function dopoRender(){lista.querySelectorAll(".item").forEach(badge);
+  APERTE.forEach(id=>{const li=document.getElementById("opera-"+id);if(li)apriDet(li,false)})}
+let rid=0;new MutationObserver(()=>{if(!lista.querySelector(".item:not([data-tl])"))return;lista.querySelectorAll(".item").forEach(li=>li.dataset.tl="1");cancelAnimationFrame(rid);rid=requestAnimationFrame(dopoRender)}).observe(lista,{childList:true});
+lista.querySelectorAll(".item").forEach(li=>li.dataset.tl="1");dopoRender();
+addEventListener("resize",()=>lista.querySelectorAll(".tl-det").forEach(d=>{const li=d.previousElementSibling;if(li)posiziona(li,d)}));
+/* ---- «In arrivo in Italia» ---- */
 const oggi=new Date(),ym=oggi.getFullYear()*100+oggi.getMonth()+1;
 const MESI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
 const kd=d=>{const [a,m]=String(d).split("-");return +a*100+(+m||13)};
@@ -167,24 +219,21 @@ OPERE.forEach(o=>{if(o.uscita&&kd(o.uscita)>=ym)arr.push([o,o.uscita,etichettaTi
 arr.sort((a,b)=>kd(a[1])-kd(b[1]));
 const ia=$("#inArrivo"),ad=$("#arrivoDlg");
 if(arr.length){ia.hidden=false;$("#inArrivoN").textContent=arr.length;
-  $("#arrivoL").innerHTML=arr.map(([o,d,s])=>{const c=(ERA[o.e]||{}).c||"#6fd9ff",g=["film","gioco"].includes(tipoGerarchico(o));
+  $("#arrivoL").innerHTML=arr.map(([o,d,s])=>{const c=(ERA[o.e]||{}).c||"#6fd9ff",g=["film","gioco"].includes(tipo(o));
     return `<li><a href="#opera-${esc(o.id)}" data-vai="${esc(o.id)}" style="--c:${c}"><span class="mini" ${o.img?`style="background-image:url('${esc(percorsoCopertina(o.img,g))}?v=${CACHE_BUST}')"`:""}></span><span><span class="q">${esc(quando(d))}</span><span class="t">${esc(o.ti)}</span><span class="s">${esc(s)}</span></span></a></li>`}).join("")}
 ia.addEventListener("click",()=>modale(ad));
-ad.addEventListener("click",e=>{if(e.target===ad||e.target.closest("[data-chiudi]")){ad.close();return}
-  const a=e.target.closest("[data-vai]");if(a){e.preventDefault();ad.close();vai(a.dataset.vai)}});
-/* porta a una scheda: se i filtri la nascondono, li riapre tutti */
-function vai(id){let el=document.getElementById("opera-"+id);
-  if(!el){state.q="";const q=$("#q");if(q)q.value="";state.tipi=new Set(TIPI_FILTRO);state.perc="tutto";state.nascondi=false;
-    extra.querySelectorAll("[data-perc]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.perc==="tutto")));$("#nascondiVisti").setAttribute("aria-pressed","false");
+ad.addEventListener("click",e=>{const a=e.target.closest("[data-vai]");if(a){e.preventDefault();ad.close();vai(a.dataset.vai)}});
+/* ---- porta a una scheda: se i filtri la nascondono, li riapre tutti ---- */
+function vai(id,apri){let el=document.getElementById("opera-"+id);
+  if(!el){state.q="";const q=$("#q");if(q)q.value="";state.tipi=new Set(TIPI_FILTRO);state.perc="tutto";state.nascondi=false;disegnaPercorsi();
     if(typeof sincronizzaControlliMobili==="function")sincronizzaControlliMobili();render();el=document.getElementById("opera-"+id)}
-  if(!el)return;let n=0;const centra=()=>{const r=el.getBoundingClientRect(),d=(r.top+r.height/2)-innerHeight/2;if(Math.abs(d)>2)scrollBy({top:d,behavior:"instant"});if(++n<12)setTimeout(centra,80);else{el.classList.remove("tl-lampo");void el.offsetWidth;el.classList.add("tl-lampo")}};
+  if(!el)return;if(apri)apriDet(el,false);let n=0;const centra=()=>{const r=el.getBoundingClientRect(),d=(r.top+r.height/2)-innerHeight/(apri?3:2);if(Math.abs(d)>2)scrollBy({top:d,behavior:"instant"});if(++n<12)setTimeout(centra,80);else{el.classList.remove("tl-lampo");void el.offsetWidth;el.classList.add("tl-lampo")}};
   centra();try{history.replaceState(null,"",location.pathname+location.search+"#opera-"+id)}catch(e){}}
 /* i vecchi indirizzi senza numero finale (es. #opera-the-mandalorian) portano alla scheda giusta */
 function daHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h.startsWith("opera-"))return;const id=h.slice(6);
   if(OP.has(id))return id;const o=OPERE.find(x=>x.id.startsWith(id+"-"))||OPERE.find(x=>x.id.replace(/-\d+$/,"")===id.replace(/-\d+$/,""));return o&&o.id}
-const h0=daHash();if(h0&&("#opera-"+h0)!==location.hash){try{history.replaceState(null,"",location.pathname+location.search+"#opera-"+h0)}catch(e){};setTimeout(()=>vai(h0),120)}
+const h0=daHash(),paginaOpera=!!document.querySelector("base");
+if(h0&&(("#opera-"+h0)!==location.hash||paginaOpera))setTimeout(()=>vai(h0,paginaOpera),paginaOpera?700:120);
 addEventListener("hashchange",()=>{const id=daHash();if(id)vai(id)});
-/* pagina di un'opera (/timeline/<titolo>/): la scheda si apre già */
-if(document.querySelector("base")&&h0)setTimeout(()=>apri(h0),900);
 })();
 </script>
