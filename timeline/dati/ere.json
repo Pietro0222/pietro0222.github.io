@@ -1,0 +1,73 @@
+[
+ {
+  "id": "vecchia",
+  "nome": "Vecchia Repubblica",
+  "span": "25000 – 1000 BBY",
+  "breve": "Vecchia\nRepubblica",
+  "c": "#8D79C6",
+  "simbolo": "vecchia.png"
+ },
+ {
+  "id": "alta",
+  "nome": "Alta Repubblica",
+  "span": "500 – 100 BBY",
+  "breve": "Alta\nRepubblica",
+  "c": "#F0C05A"
+ },
+ {
+  "id": "caduta",
+  "nome": "Caduta della Repubblica",
+  "span": "100 – 19 BBY",
+  "breve": "Caduta della\nRepubblica",
+  "c": "#3B6FE0",
+  "simbolo": "caduta.png"
+ },
+ {
+  "id": "impero",
+  "nome": "Regno dell'Impero",
+  "span": "19 – 5 BBY",
+  "breve": "Regno\ndell'Impero",
+  "c": "#E23A4E",
+  "simbolo": "impero.png"
+ },
+ {
+  "id": "ribellione",
+  "nome": "Era della Ribellione",
+  "span": "5 BBY – 4 ABY",
+  "breve": "Era della\nRibellione",
+  "c": "#E86F4B",
+  "simbolo": "ribellione.png"
+ },
+ {
+  "id": "nuova",
+  "nome": "Nuova Repubblica",
+  "span": "4 – 34 ABY",
+  "breve": "Nuova\nRepubblica",
+  "c": "#58C08A",
+  "simbolo": "nuova.png"
+ },
+ {
+  "id": "ordine",
+  "nome": "Ascesa del Primo Ordine",
+  "span": "34 – 35 ABY",
+  "breve": "Ascesa del\nPrimo Ordine",
+  "c": "#E33161",
+  "simbolo": "ordine.png"
+ },
+ {
+  "id": "jedi",
+  "nome": "Nuovo Ordine Jedi",
+  "span": "35 ABY – futuro",
+  "breve": "Nuovo Ordine\nJedi",
+  "c": "#E7D9A6",
+  "simbolo": "logo new jedi order.webp"
+ },
+ {
+  "id": "fuori",
+  "nome": "Raccolte Antologiche",
+  "span": "",
+  "breve": "Raccolte\nAntologiche",
+  "c": "#4FB3D9",
+  "simbolo": "fuori.png"
+ }
+]
