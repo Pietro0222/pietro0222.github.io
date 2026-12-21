@@ -4006,8 +4006,8 @@ if(location.hash.startsWith("#opera-")){
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--holo:#6fd9ff;--tg:10px}
 /* angoli tagliati disegnati solo con sfumature di sfondo: niente ritagli, niente immagini,
    niente riquadri sotto. Cornice (4 lati + 2 diagonali) e riempimento con gli angoli vuoti. */
-.cornice,.seg,.search,.filter-btn,.mobile-control-toggle,.mobile-panel-close,.to-menu,.testa-btn,.head,.tl-det-box,.episode-guide-card,.comic-guide-card{
-  --tg:10px;--bc:rgba(148,178,206,.18);--bd:var(--bc);--fa:rgba(9,14,24,.82);--fb:var(--fa);
+.cornice,.episode-expand,.item .mobile-expand,.seg,.search,.filter-btn,.mobile-control-toggle,.mobile-panel-close,.to-menu,.testa-btn,.head,.tl-det-box,.episode-guide-card,.comic-guide-card{
+  --tg:10px;--bc:rgba(148,178,206,.18);--bd:var(--bc);--fa:rgba(9,14,24,.93);--fb:var(--fa);
   border:0!important;border-image:none!important;border-radius:0!important;box-shadow:none!important;
   transition-property:transform,opacity,color,filter!important;
   background:
@@ -4020,10 +4020,10 @@ if(location.hash.startsWith("#opera-")){
     linear-gradient(135deg,transparent calc(var(--tg)*.7071),var(--fa) calc(var(--tg)*.7071),var(--fb) calc(100% - var(--tg)*.7071),transparent calc(100% - var(--tg)*.7071))!important}
 /* schede */
 .head{--bd:color-mix(in srgb,var(--c) 70%,transparent)}
-.item.film .head{--bc:color-mix(in srgb,var(--c) 58%,transparent);--bd:var(--c);--fa:rgba(9,14,24,.6);--fb:color-mix(in srgb,var(--c) 15%,rgba(9,14,24,.88))}
-.item.serie .head{--bc:color-mix(in srgb,var(--c) 32%,transparent);--fa:rgba(9,14,24,.6);--fb:color-mix(in srgb,var(--c) 9%,rgba(9,14,24,.88))}
-.item.corto .head{--bc:color-mix(in srgb,var(--c) 26%,transparent);--fa:rgba(9,14,24,.6);--fb:color-mix(in srgb,var(--c) 7%,rgba(9,14,24,.88))}
-.item.gioco .head{--bc:color-mix(in srgb,var(--c) 28%,transparent);--fa:rgba(9,14,24,.6);--fb:color-mix(in srgb,var(--c) 7%,rgba(9,14,24,.88))}
+.item.film .head{--bc:color-mix(in srgb,var(--c) 58%,transparent);--bd:var(--c);--fa:rgba(9,14,24,.92);--fb:color-mix(in srgb,var(--c) 15%,rgba(9,14,24,.95))}
+.item.serie .head{--bc:color-mix(in srgb,var(--c) 32%,transparent);--fa:rgba(9,14,24,.92);--fb:color-mix(in srgb,var(--c) 9%,rgba(9,14,24,.95))}
+.item.corto .head{--bc:color-mix(in srgb,var(--c) 26%,transparent);--fa:rgba(9,14,24,.92);--fb:color-mix(in srgb,var(--c) 7%,rgba(9,14,24,.95))}
+.item.gioco .head{--bc:color-mix(in srgb,var(--c) 28%,transparent);--fa:rgba(9,14,24,.92);--fb:color-mix(in srgb,var(--c) 7%,rgba(9,14,24,.95))}
 .item.film .head:hover{--bc:color-mix(in srgb,var(--c) 86%,transparent)}
 .item:is(.serie,.corto,.gioco) .head:hover{--bc:color-mix(in srgb,var(--c) 58%,transparent)}
 .item:not(.film):not(.serie):not(.corto):not(.gioco) .head:hover{--bc:color-mix(in srgb,var(--c) 40%,transparent)}
@@ -4036,8 +4036,13 @@ if(location.hash.startsWith("#opera-")){
   --fa:color-mix(in srgb,var(--c) 15%,rgba(7,11,20,.55));--fb:color-mix(in srgb,var(--c) 5%,rgba(7,11,20,.55))}
 .seg.epoca-completa{--bc:color-mix(in srgb,var(--c) 62%,transparent)}
 .seg[aria-current="true"]{--bc:color-mix(in srgb,var(--c) 92%,#fff 8%);--bd:var(--bc);filter:drop-shadow(0 0 6px color-mix(in srgb,var(--c) 55%,transparent))}
-.seg::before{border-radius:0!important;inset:1px;
-  background:linear-gradient(135deg,transparent 6.4px,color-mix(in srgb,var(--c) 24%,transparent) 6.4px,color-mix(in srgb,var(--c) 24%,transparent) calc(100% - 6.4px),transparent calc(100% - 6.4px))!important}
+/* fascia di avanzamento: la parte che si allunga parte dopo l'angolo; l'angolo tagliato è un pezzo fisso
+   che compare appena l'epoca è cominciata (così l'allungamento non deforma il taglio) */
+.seg::before{border-radius:0!important;inset:1px 1px 1px 10px;
+  background:linear-gradient(315deg,transparent 5.7px,color-mix(in srgb,var(--c) 24%,transparent) 5.7px)!important}
+.seg::after{content:"";position:absolute;z-index:0;top:1px;bottom:1px;left:1px;width:9px;pointer-events:none;
+  background:linear-gradient(135deg,transparent 5.7px,color-mix(in srgb,var(--c) 24%,transparent) 5.7px);
+  opacity:clamp(0,calc(var(--epoca-progress,0)*1000),1)}
 /* pulsanti piccoli */
 .search,.filter-btn,.mobile-control-toggle,.mobile-panel-close{--tg:6px;--bc:rgba(148,178,206,.3);--fa:rgba(9,14,24,.72)}
 .search{--tg:9px}
@@ -4046,10 +4051,10 @@ if(location.hash.startsWith("#opera-")){
 .to-menu,.testa-btn{--tg:6px;--bc:rgba(111,217,255,.32);--fa:rgba(3,7,13,.6)}
 .to-menu:hover,.testa-btn:hover{--bc:var(--holo)}
 .testa-btn.attivo{--bc:var(--holo);--fa:var(--holo);color:#03070d!important}
-.tl-dlg,.tl-arr a,.tl-perc button,.tl-det .az a,.tl-det .az button{border-radius:0;
+.tl-dlg,.tl-arr a,.tl-perc button,:is(.tl-det,.tl-in-guida) .az a,:is(.tl-det,.tl-in-guida) .az button{border-radius:0;
   clip-path:polygon(var(--tg) 0,100% 0,100% calc(100% - var(--tg)),calc(100% - var(--tg)) 100%,0 100%,0 var(--tg))}
 /* scritte centrate: la spaziatura aggiunge spazio anche dopo l'ultima lettera, qui lo si compensa */
-.filter-btn,.to-menu,.testa-btn,.tl-det .az a,.tl-det .az button{text-indent:.14em;justify-content:center;text-align:center}
+.filter-btn,.to-menu,.testa-btn,:is(.tl-det,.tl-in-guida) .az a,:is(.tl-det,.tl-in-guida) .az button{text-indent:.14em;justify-content:center;text-align:center}
 .testa-btn .n{text-indent:0}
 /* caratteri */
 body{font-family:var(--body)}
@@ -4081,15 +4086,14 @@ body{font-family:var(--body)}
 /* pannello che si apre sotto la scheda */
 /* il pannello compare senza animare l'altezza (che ricalcolerebbe tutta la timeline a ogni fotogramma):
    solo dissolvenza e piccolo scorrimento, fatti dalla scheda grafica */
-.tl-det{list-style:none;margin-top:-6px;opacity:0;transform:translateY(-8px);transition:opacity .2s ease,transform .26s cubic-bezier(.22,.8,.25,1)}
-.tl-det.aperto{opacity:1;transform:none}
+.tl-det{list-style:none;margin-top:-6px}
 .tl-det-box{padding:13px 15px 15px;border:1px solid color-mix(in srgb,var(--c) 34%,transparent);
   background-color:rgba(7,12,21,.96);box-shadow:0 12px 28px rgba(0,0,0,.26)}
 .tl-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-2px 0 11px;padding-bottom:11px;border-bottom:1px solid var(--line)}
 .tl-spunta{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:4px 12px 4px 4px;margin:0;border:0;background:none;color:var(--ink);cursor:pointer;
   font:600 12px/1 var(--display);letter-spacing:.14em;text-transform:uppercase}
 .tl-spunta .box{flex:0 0 auto;width:26px;height:26px;display:grid;place-items:center;border:1.5px solid color-mix(in srgb,var(--c) 70%,transparent);
-  background:rgba(3,7,13,.5);transition:background .15s,border-color .15s}
+  background:rgba(3,7,13,.5)}
 .tl-spunta .box::after{content:"";width:12px;height:7px;border:solid #05080f;border-width:0 0 2.5px 2.5px;transform:translateY(-2px) rotate(-45deg);opacity:0}
 .tl-spunta[aria-pressed=true] .box{background:var(--c);border-color:var(--c)}
 .tl-spunta[aria-pressed=true] .box::after{opacity:1}
@@ -4097,18 +4101,18 @@ body{font-family:var(--body)}
 .tl-spunta:hover .box{border-color:var(--c)}
 .tl-pag{flex:0 0 auto;font:600 11px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim);text-decoration:none;padding:10px 0 10px 6px}
 .tl-pag:hover{color:var(--c)}
-.tl-det p{margin:0 0 4px;font:400 14px/1.55 var(--body);color:#c9d6e3}
-.tl-det .k{display:block;margin:11px 0 6px;font:600 10px/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--c)}
-.tl-det .tags{display:flex;flex-wrap:wrap;gap:5px}
-.tl-det .tags a,.tl-det .tags button{font:500 12.5px/1.2 var(--body);padding:4px 8px;border:1px solid var(--line);background:rgba(3,7,13,.45);
+:is(.tl-det,.tl-in-guida) p{margin:0 0 4px;font:400 14px/1.55 var(--body);color:#c9d6e3}
+:is(.tl-det,.tl-in-guida) .k{display:block;margin:11px 0 6px;font:600 10px/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--c)}
+:is(.tl-det,.tl-in-guida) .tags{display:flex;flex-wrap:wrap;gap:5px}
+:is(.tl-det,.tl-in-guida) .tags a,:is(.tl-det,.tl-in-guida) .tags button{font:500 12.5px/1.2 var(--body);padding:4px 8px;border:1px solid var(--line);background:rgba(3,7,13,.45);
   color:#b9c8d7;text-decoration:none;cursor:pointer}
-.tl-det .tags a:hover{color:#fff;border-color:var(--c)}
-.tl-det .tags button{font:500 11px var(--mono);color:var(--ink-faint)}
-.tl-det .az{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.tl-det .az a,.tl-det .az button{--tg:6px;display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid var(--line-strong);
+:is(.tl-det,.tl-in-guida) .tags a:hover{color:#fff;border-color:var(--c)}
+:is(.tl-det,.tl-in-guida) .tags button{font:500 11px var(--mono);color:var(--ink-faint)}
+:is(.tl-det,.tl-in-guida) .az{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+:is(.tl-det,.tl-in-guida) .az a,:is(.tl-det,.tl-in-guida) .az button{--tg:6px;display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid var(--line-strong);
   background:rgba(9,14,24,.7);color:var(--ink);font:600 11px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;
   clip-path:polygon(var(--tg) 0,100% 0,100% calc(100% - var(--tg)),calc(100% - var(--tg)) 100%,0 100%,0 var(--tg))}
-.tl-det .az button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#05080f}
+:is(.tl-det,.tl-in-guida) .az button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#05080f}
 .item.tl-lampo > .head{animation:tlLampo 1.6s ease-out}
 @keyframes tlLampo{0%,40%{border-color:var(--c);background-color:color-mix(in srgb,var(--c) 18%,rgba(9,14,24,.72))}100%{}}
 /* finestre (In arrivo, Percorsi) */
@@ -4138,6 +4142,19 @@ body{font-family:var(--body)}
   .to-menu,.testa-btn{font-size:10.5px!important;letter-spacing:.12em!important;padding:8px 9px!important}
   .title{font-size:17.5px}
 }
+
+/* pulsanti + / −: angoli tagliati e tratti sottili */
+.episode-expand,.item .mobile-expand{--tg:5px;--bc:color-mix(in srgb,var(--c) 70%,transparent);--bd:var(--bc);--fa:rgba(3,5,11,.92)}
+.item.has-comic-guide .episode-expand{border-radius:0}
+.episode-expand::before,.episode-expand::after{width:10px!important;height:1.5px!important;border-radius:0!important}
+.item .mobile-expand::before{content:""!important;width:8px;height:1.5px;background:currentColor;transform:none!important}
+.item .mobile-expand::after{content:"";position:absolute;left:50%;top:50%;width:1.5px;height:8px;background:currentColor;transform:translate(-50%,-50%)}
+.item.mobile-ingrandita .mobile-expand::after{display:none}
+.item .mobile-expand{place-items:center}
+/* collegamenti e «visto» dentro le guide (episodi, numeri dei fumetti) */
+.tl-in-guida{padding:0 0 12px;margin:0 0 12px;border-bottom:1px solid var(--line)}
+.episode-guide-card .tl-in-guida{padding:14px 18px 14px;margin:0}
+.tl-in-guida .tl-top{border-bottom:0;padding-bottom:0;margin-bottom:6px}
 </style>
 <dialog class="tl-dlg" id="arrivoDlg" aria-labelledby="arrivoDlgT"><div class="in">
   <button class="chiudi" type="button" aria-label="Chiudi" data-chiudi>×</button>
@@ -4203,35 +4220,56 @@ function contenuto(o){const id=o.id,cr=CR[id]||[],hm=HM[id]||[];let h="";
   const v=VISTI.has(id);
   const testa=`<div class="tl-top"><button type="button" class="tl-spunta" data-visto aria-pressed="${v}"><span class="box" aria-hidden="true"></span><span class="lab">${v?"Visto o letto":"Segna come visto o letto"}</span></button>${PAGINE[id]?`<a class="tl-pag" href="${esc(PAGINE[id])}">Pagina dell'opera →</a>`:""}</div>`;
   return testa+h}
-function posiziona(li,det){
-  if(!vistaMobile.matches){const h=li.querySelector(":scope > .head")||li;det.style.marginLeft=(li.offsetLeft+(h===li?0:h.offsetLeft))+"px";det.style.width=h.offsetWidth+"px";return}
-  /* su telefono le schede dei libri sono rimpicciolite: conta la misura che si vede */
-  const h=li.querySelector(":scope > .head")||li,r=h.getBoundingClientRect(),p=li.parentElement.getBoundingClientRect();
-  det.style.marginLeft=Math.round(r.left-p.left)+"px";det.style.width=Math.round(Math.max(r.width,240))+"px"}
-function apriDet(li,anima){const id=li.id.slice(6),o=OP.get(id);if(!o)return;let det=li.nextElementSibling;
-  if(!(det&&det.classList.contains("tl-det"))){det=document.createElement("li");det.className="tl-det";det.dataset.id=id;
-    det.innerHTML=`<div class="clip"><div class="tl-det-box" role="region" aria-label="${esc(o.ti)}: dettagli e collegamenti">${contenuto(o)}</div></div>`;li.after(det)}
-  posiziona(li,det);APERTE.add(id);
-  if(anima){det.getBoundingClientRect();requestAnimationFrame(()=>det.classList.add("aperto"))}else det.classList.add("aperto");
-  setTimeout(()=>{posiziona(li,det);if(typeof programmaProgressoEre==="function")programmaProgressoEre()},300)}
-function chiudiDet(li){const det=li.nextElementSibling;APERTE.delete(li.id.slice(6));if(!(det&&det.classList.contains("tl-det")))return;
-  det.classList.remove("aperto");setTimeout(()=>{if(!det.classList.contains("aperto"))det.remove();if(typeof programmaProgressoEre==="function")programmaProgressoEre()},180)}
+/* posizione e larghezza del pannello: misure di layout (mai durante le animazioni) */
+function posiziona(li,det){const h=li.querySelector(":scope > .head")||li;
+  if(vistaMobile.matches){det.style.marginLeft=li.offsetLeft+"px";det.style.width=li.offsetWidth+"px";return}
+  det.style.marginLeft=(li.offsetLeft+(h===li?0:h.offsetLeft))+"px";det.style.width=h.offsetWidth+"px"}
+/* le schede sotto scivolano con spostamenti (composizione), senza ricalcolare la pagina a ogni fotogramma */
+const CURVA="cubic-bezier(.22,.8,.25,1)",RIDOTTO=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function sotto(el){const out=[],lim=innerHeight*1.6;let x=el.nextElementSibling;
+  for(;x;x=x.nextElementSibling){if(x.getBoundingClientRect().top>lim)return out;out.push(x)}
+  for(let g=el.closest(".group")?.nextElementSibling;g;g=g.nextElementSibling){if(g.getBoundingClientRect().top>lim)break;out.push(g)}
+  return out}
+function scivola(el,cambia){if(RIDOTTO){cambia();return}
+  const els=sotto(el),prima=els.map(x=>x.getBoundingClientRect().top);cambia();
+  els.forEach((x,k)=>{const d=prima[k]-x.getBoundingClientRect().top;if(Math.abs(d)>.5)x.animate([{transform:`translateY(${d}px)`},{transform:"none"}],{duration:300,easing:CURVA})})}
+function nuovoDet(li){const id=li.id.slice(6),o=OP.get(id);const det=document.createElement("li");det.className="tl-det aperto";det.dataset.id=id;
+  det.innerHTML=`<div class="clip"><div class="tl-det-box" role="region" aria-label="${esc(o.ti)}: dettagli e collegamenti">${contenuto(o)}</div></div>`;return det}
+function apriDet(li,anima){const id=li.id.slice(6);if(!OP.has(id))return;APERTE.add(id);
+  let det=li.nextElementSibling;if(det&&det.classList.contains("tl-det"))return;
+  det=nuovoDet(li);
+  if(!anima){li.after(det);posiziona(li,det);return}
+  scivola(li,()=>{li.after(det);posiziona(li,det)});
+  if(!RIDOTTO)det.animate([{opacity:0,transform:"translateY(-8px)"},{opacity:1,transform:"none"}],{duration:260,easing:CURVA});
+  setTimeout(()=>{if(typeof programmaProgressoEre==="function")programmaProgressoEre()},320)}
+function chiudiDet(li,anima){APERTE.delete(li.id.slice(6));const det=li.nextElementSibling;if(!(det&&det.classList.contains("tl-det")))return;
+  if(!anima||RIDOTTO){det.remove();return}
+  det.animate([{opacity:1},{opacity:0}],{duration:120,easing:"ease-out",fill:"forwards"}).onfinish=()=>{
+    scivola(li,()=>det.remove());if(typeof programmaProgressoEre==="function")setTimeout(programmaProgressoEre,320)}}
+/* schede con guida: collegamenti e «visto» stanno dentro la guida, così si aprono con la sua animazione */
+const sezioneGuida=o=>`<div class="tl-in-guida" data-id="${esc(o.id)}">${contenuto(o)}</div>`;
+if(typeof contenutoPannelloFumetto==="function"){const orig=contenutoPannelloFumetto;
+  window.contenutoPannelloFumetto=o=>orig(o).replace(/(<section class="comic-guide-card"[^>]*>)/,m=>m+sezioneGuida(o))}
+if(typeof contenutoPannelloCloneWars==="function"){const orig=contenutoPannelloCloneWars,cw=OPERE.find(x=>x.guidaEpisodi==="clone-wars");
+  window.contenutoPannelloCloneWars=()=>cw?orig().replace("</header>","</header>"+sezioneGuida(cw)):orig()}
 /* stato della scheda prima del clic (le guide su PC chiudono la classe solo a fine animazione) */
 let prima=null;
 const statoScheda=li=>li.matches(".has-episode-guide,.has-comic-guide")?li.matches(".episode-guide-open,.comic-guide-open")
   :(vistaMobile.matches&&li.matches(SELETTORE_SCHEDE_MOBILI))?li.classList.contains("mobile-ingrandita"):APERTE.has(li.id.slice(6));
-document.addEventListener("click",e=>{const head=e.target.closest("#list .item > .head");prima=head?{li:head.closest(".item"),aperta:statoScheda(head.closest(".item"))}:null},true);
+document.addEventListener("click",e=>{const head=e.target.closest("#list .item > .head");const li=head&&head.closest(".item");
+  prima=li&&!li.matches(".has-episode-guide,.has-comic-guide")?{li,aperta:statoScheda(li)}:null},true);
 document.addEventListener("click",e=>{const head=e.target.closest("#list .item > .head");if(!head||!prima)return;
-  const li=prima.li;if(!prima.aperta)apriDet(li,true);else chiudiDet(li);prima=null;
-  [260,520,800].forEach(t=>setTimeout(()=>{const d=li.nextElementSibling;if(d&&d.classList.contains("tl-det"))posiziona(li,d)},t));
+  const li=prima.li,apri=!prima.aperta;prima=null;
+  if(apri)apriDet(li,true);else chiudiDet(li,true);
 });
-lista.addEventListener("click",e=>{const det=e.target.closest(".tl-det");if(!det)return;const id=det.dataset.id;
+lista.addEventListener("click",e=>{const det=e.target.closest(".tl-det,.tl-in-guida");if(!det)return;const id=det.dataset.id;
   if(e.target.closest("[data-altri]")){const box=e.target.closest("[data-hm]");box.innerHTML=(HM[id]||[]).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("");return}
   if(e.target.closest("[data-visto]"))segna(id,!VISTI.has(id))});
 function badge(li){const v=VISTI.has(li.id.slice(6));li.classList.toggle("tl-fatto",v);const m=li.querySelector(":scope > .head .meta");if(!m)return;
   let b=m.querySelector(".tl-v");if(v&&!b){b=document.createElement("span");b.className="tl-v";b.textContent="✓ Visto";m.appendChild(b)}else if(!v&&b)b.remove()}
 function segna(id,on){if(on)VISTI.add(id);else VISTI.delete(id);salva();
-  const li=document.getElementById("opera-"+id);if(li){badge(li);const b=li.nextElementSibling?.querySelector?.("[data-visto]");if(b){b.setAttribute("aria-pressed",String(on));b.querySelector(".lab").textContent=on?"Visto o letto":"Segna come visto o letto"}}
+  const li=document.getElementById("opera-"+id);if(li)badge(li);
+  document.querySelectorAll(`[data-id="${CSS.escape(id)}"] [data-visto]`).forEach(b=>{b.setAttribute("aria-pressed",String(on));b.querySelector(".lab").textContent=on?"Visto o letto":"Segna come visto o letto"});
   if(typeof aggiornaIngombriSchede==="function"&&vistaMobile.matches&&li)aggiornaIngombroScheda(li)}
 function dopoRender(){lista.querySelectorAll(".item").forEach(badge);
   APERTE.forEach(id=>{const li=document.getElementById("opera-"+id);if(li)apriDet(li,false)})}
@@ -4257,7 +4295,7 @@ ad.addEventListener("click",e=>{const a=e.target.closest("[data-vai]");if(a){e.p
 function vai(id,apri){let el=document.getElementById("opera-"+id);
   if(!el){state.q="";const q=$("#q");if(q)q.value="";state.tipi=new Set(TIPI_FILTRO);state.perc="tutto";state.nascondi=false;disegnaPercorsi();
     if(typeof sincronizzaControlliMobili==="function")sincronizzaControlliMobili();render();el=document.getElementById("opera-"+id)}
-  if(!el)return;if(apri)apriDet(el,false);let n=0;const centra=()=>{const r=el.getBoundingClientRect(),d=(r.top+r.height/2)-innerHeight/(apri?3:2);if(Math.abs(d)>2)scrollBy({top:d,behavior:"instant"});if(++n<12)setTimeout(centra,80);else{el.classList.remove("tl-lampo");void el.offsetWidth;el.classList.add("tl-lampo")}};
+  if(!el)return;if(apri){if(el.matches(".has-comic-guide")&&typeof impostaGuidaFumetto==="function")impostaGuidaFumetto(el,true);else if(el.matches(".has-episode-guide")&&typeof impostaGuidaEpisodi==="function")impostaGuidaEpisodi(el,true);else apriDet(el,false)}let n=0;const centra=()=>{const r=el.getBoundingClientRect(),d=(r.top+r.height/2)-innerHeight/(apri?3:2);if(Math.abs(d)>2)scrollBy({top:d,behavior:"instant"});if(++n<12)setTimeout(centra,80);else{el.classList.remove("tl-lampo");void el.offsetWidth;el.classList.add("tl-lampo")}};
   centra();try{history.replaceState(null,"",location.pathname+location.search+"#opera-"+id)}catch(e){}}
 /* i vecchi indirizzi senza numero finale (es. #opera-the-mandalorian) portano alla scheda giusta */
 function daHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h.startsWith("opera-"))return;const id=h.slice(6);
