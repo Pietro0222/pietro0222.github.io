@@ -801,6 +801,8 @@ aside.note .nft a,#notepop .nft a{color:#a9c4da;text-decoration:none;border-bott
 @keyframes cascin{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#acc{display:none}#sxr .casc{animation:none}}
 svg[data-map] g.xf{pointer-events:none}
+.tochome{display:none}
+@media (orientation:portrait){.toc .tochome{display:block;margin:4px 0 14px;padding:11px 12px;border:1px solid var(--line);font:500 12px/1 var(--f-d);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-dim);text-decoration:none}}
 .tl2-e2.tw{white-space:normal;transform:translateY(-6px)!important;line-height:1.2;background:var(--void);padding:0 3px;z-index:1}</style></head>
 <body>
 <header class="top">
@@ -15655,6 +15657,7 @@ const show=()=>{const h=location.hash.slice(1);let id='v-frontespizio';
  crumb(h);numFill();document.body.classList.remove('open');$('#menu').setAttribute('aria-expanded','false');scrollTo(0,0)};
 addEventListener('hashchange',show);show();
 $('#menu').addEventListener('click',()=>{const o=document.body.classList.toggle('open');$('#menu').setAttribute('aria-expanded',o)});
+
 /*ARCH>*//* ARCHIVIO GALATTICO: accesso, schede di catalogo, schede delle note, ricerca da terminale, carte animate */
 (()=>{
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -15738,6 +15741,10 @@ addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(!CH[h]){pre
  const from=prev;prev=h;setTimeout(()=>{anim(h,from);open(h)},30)});
 if(prev)setTimeout(()=>anim(prev,null),400);
 })();
+/* telefono: ritorno alla Cambusa dentro il menu laterale */
+(()=>{const toc=document.getElementById('toc');if(!toc)return;
+ const add=()=>{if(toc.querySelector('.tochome'))return;const a=document.createElement('a');a.className='tochome';a.href='https://cambusadelfalcon.it/';a.target='_blank';a.rel='noopener';a.textContent='← La Cambusa del Falcon';toc.insertBefore(a,toc.firstChild)};
+ add();new MutationObserver(add).observe(toc,{childList:true})})();
 /*<ARCH*/
 }
 
