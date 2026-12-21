@@ -3709,10 +3709,10 @@ function splitGeo(...__a){const __t=performance.now();try{return splitGeo__.appl
     ng.setIndex(new T.BufferAttribute(n<65536?Uint16Array.from(ni):ni,1));out.set(k,ng)}
   return out}
 function tileRoutes(...__a){const __t=performance.now();try{return tileRoutes__.apply(this,__a)}finally{__T('tileRoutes',__t)}}function tileRoutes__(done){const TS=ROUT/TILE_D,todo=LODM.slice(),ne=[];let nt=0,ms=0;const step=()=>{const t0=performance.now();
-  while(todo.length&&performance.now()-t0<8){const e=todo.shift(),m=e.m;const H=(e.hi.index&&e.hi.index.count/3>TILE_MIN)?splitGeo(e.hi,TS):null;if(!H||H.size<2||!m.parent){ne.push(e);continue}const Lo=e.lo?splitGeo(e.lo,TS):null;
+  while(todo.length&&performance.now()-t0<8){const __i=performance.now();(window.__IT=window.__IT||[]).push(()=>0);const e=todo.shift(),m=e.m;const __n=e.hi.index?e.hi.index.count/3:0;setTimeout(()=>{},0);window.__IT[window.__IT.length-1]=[__n,e.lo?1:0];window.__IT0=__i;const H=(e.hi.index&&e.hi.index.count/3>TILE_MIN)?splitGeo(e.hi,TS):null;if(!H||H.size<2||!m.parent){ne.push(e);continue}const Lo=e.lo?splitGeo(e.lo,TS):null;
     const g=new T.Group();g.visible=m.visible;m.parent.add(g);m.parent.remove(m);for(const f of flows)if(f.m===m)f.m=g;const pi=routePick.indexOf(m);if(pi>=0)routePick.splice(pi,1);
     for(const k of new Set([...H.keys(),...(Lo?Lo.keys():[])])){const hi=H.get(k)||Lo.get(k),lo=Lo?(Lo.get(k)||hi):null;const t=new T.Mesh(hi,m.material);t.renderOrder=m.renderOrder;t.userData=m.userData;g.add(t);ne.push({m:t,hi,lo});if(pi>=0)routePick.push(t);nt++}
-    e.hi.dispose();if(e.lo)e.lo.dispose()}
+    e.hi.dispose();if(e.lo)e.lo.dispose();window.__IT[window.__IT.length-1].push(Math.round(performance.now()-window.__IT0))}
   ms+=performance.now()-t0;if(todo.length){setTimeout(step,0);return}LODM.length=0;LODM.push(...ne);routeLOD._f=1;lodLo=null;window.__TILES=[nt,Math.round(ms)];done&&done()};step()}
 const TILE_D=3,TILE_MIN=30000;
 SECW.traverse(o=>{if(o.material)secWrap(o.material)});
