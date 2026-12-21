@@ -23,23 +23,34 @@
 /* angoli tagliati, senza ritagli (che su Safari rallentano lo scorrimento):
    - schede, pannelli ed epoche: due triangoli del colore del cielo sopra gli spigoli, con il filo diagonale;
    - pulsanti piccoli: cornice disegnata (border-image), dipinta una volta sola */
-.head,.seg,.tl-det-box,.episode-guide-card,.comic-guide-card{border-radius:0!important}
+.head,.tl-det-box,.episode-guide-card,.comic-guide-card{border-radius:0!important}
 .head,.tl-det-box,.episode-guide-card,.comic-guide-card{position:relative}
-.head::after,.seg::after,.tl-det-box::after,.episode-guide-card::after,.comic-guide-card::after{
+.head::after,.tl-det-box::after,.episode-guide-card::after,.comic-guide-card::after{
   content:"";position:absolute;inset:-1px;z-index:3;pointer-events:none;
   background:linear-gradient(135deg,#05070e 0 6.6px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.6px 7.8px,transparent 7.8px) top left/12px 12px no-repeat,
     linear-gradient(315deg,#05070e 0 6.6px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.6px 7.8px,transparent 7.8px) bottom right/12px 12px no-repeat}
-.seg::before{border-radius:0!important}
+/* epoche in alto: cornice disegnata con gli angoli davvero vuoti (colori per epoca dallo script),
+   bagliore che segue la forma, riempimento di avanzamento con gli stessi angoli tagliati */
+.seg{border-radius:0!important;background:transparent!important;border:1px solid transparent!important;box-shadow:none!important;
+  border-image:var(--bi) 11 fill/11px/0 stretch!important}
+.seg[aria-current="true"]{border-image-source:var(--bi-on)!important;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--c) 55%,transparent))}
+.seg.epoca-completa:not([aria-current="true"]){border-image-source:var(--bi-ok)!important}
+.seg::before{border-radius:0!important;inset:1px;
+  background:linear-gradient(135deg,transparent 6.4px,color-mix(in srgb,var(--c) 24%,transparent) 6.4px) top left/100% 50% no-repeat,
+    linear-gradient(315deg,transparent 6.4px,color-mix(in srgb,var(--c) 24%,transparent) 6.4px) bottom right/100% 50% no-repeat!important}
 /* il triangolo deve coprire anche il bordo: niente ritaglio sul contenitore */
 .seg,.item.film .head,.item.gioco .head,.episode-guide-card{overflow:visible!important}
 .search,.filter-btn,.mobile-control-toggle,.mobile-panel-close{border-radius:0!important;background:transparent!important;border:1px solid transparent!important;
-  border-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%289%2C14%2C24%2C.72%29%22%20stroke%3D%22rgba%28148%2C178%2C206%2C.3%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E") 7 fill/7px/0 stretch!important}
-.filter-btn[aria-pressed="true"],.mobile-control-toggle[aria-expanded="true"]{border-image-source:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%2820%2C30%2C46%2C.9%29%22%20stroke%3D%22rgba%28148%2C178%2C206%2C.5%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E")!important}
+  border-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%289%2C14%2C24%2C.72%29%22%20stroke%3D%22rgba%28148%2C178%2C206%2C.3%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E") 7 fill/7px/0 stretch!important}
+.filter-btn[aria-pressed="true"],.mobile-control-toggle[aria-expanded="true"]{border-image-source:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%2820%2C30%2C46%2C.9%29%22%20stroke%3D%22rgba%28148%2C178%2C206%2C.5%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E")!important}
 .to-menu,.testa-btn{border-radius:0!important;background:transparent!important;border:1px solid transparent!important;
-  border-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%283%2C7%2C13%2C.6%29%22%20stroke%3D%22rgba%28111%2C217%2C255%2C.32%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E") 7 fill/7px/0 stretch!important}
-.testa-btn.attivo{border-image-source:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22%236fd9ff%22%20stroke%3D%22%236fd9ff%22%20stroke-width%3D%221%22/%3E%3C/svg%3E")!important;color:#03070d!important}
+  border-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%283%2C7%2C13%2C.6%29%22%20stroke%3D%22rgba%28111%2C217%2C255%2C.32%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E") 7 fill/7px/0 stretch!important}
+.testa-btn.attivo{border-image-source:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22%236fd9ff%22%20stroke%3D%22%236fd9ff%22%20stroke-width%3D%221%22/%3E%3C/svg%3E")!important;color:#03070d!important}
 .tl-dlg,.tl-arr a,.tl-perc button,.tl-det .az a,.tl-det .az button{border-radius:0;
   clip-path:polygon(var(--tg) 0,100% 0,100% calc(100% - var(--tg)),calc(100% - var(--tg)) 100%,0 100%,0 var(--tg))}
+/* scritte centrate: la spaziatura aggiunge spazio anche dopo l'ultima lettera, qui lo si compensa */
+.filter-btn,.to-menu,.testa-btn,.tl-det .az a,.tl-det .az button{text-indent:.14em;justify-content:center;text-align:center}
+.testa-btn .n{text-indent:0}
 /* caratteri */
 body{font-family:var(--body)}
 .masthead h1{font-family:var(--tit);font-weight:600;letter-spacing:.16em;text-shadow:0 0 26px rgba(111,217,255,.32)}
@@ -74,6 +85,18 @@ body{font-family:var(--body)}
 .tl-det>.clip{min-height:0;overflow:hidden}
 .tl-det-box{padding:13px 15px 15px;border:1px solid color-mix(in srgb,var(--c) 34%,transparent);
   background-color:rgba(7,12,21,.96);box-shadow:0 12px 28px rgba(0,0,0,.26)}
+.tl-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-2px 0 11px;padding-bottom:11px;border-bottom:1px solid var(--line)}
+.tl-spunta{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:4px 12px 4px 4px;margin:0;border:0;background:none;color:var(--ink);cursor:pointer;
+  font:600 12px/1 var(--display);letter-spacing:.14em;text-transform:uppercase}
+.tl-spunta .box{flex:0 0 auto;width:26px;height:26px;display:grid;place-items:center;border:1.5px solid color-mix(in srgb,var(--c) 70%,transparent);
+  background:rgba(3,7,13,.5);transition:background .15s,border-color .15s}
+.tl-spunta .box::after{content:"";width:12px;height:7px;border:solid #05080f;border-width:0 0 2.5px 2.5px;transform:translateY(-2px) rotate(-45deg);opacity:0}
+.tl-spunta[aria-pressed=true] .box{background:var(--c);border-color:var(--c)}
+.tl-spunta[aria-pressed=true] .box::after{opacity:1}
+.tl-spunta[aria-pressed=true] .lab{color:var(--c)}
+.tl-spunta:hover .box{border-color:var(--c)}
+.tl-pag{flex:0 0 auto;font:600 11px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim);text-decoration:none;padding:10px 0 10px 6px}
+.tl-pag:hover{color:var(--c)}
 .tl-det p{margin:0 0 4px;font:400 14px/1.55 var(--body);color:#c9d6e3}
 .tl-det .k{display:block;margin:11px 0 6px;font:600 10px/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--c)}
 .tl-det .tags{display:flex;flex-wrap:wrap;gap:5px}
@@ -132,6 +155,9 @@ const ERA=Object.fromEntries(ERE.map(e=>[e.id,e]));
 const OP=new Map(OPERE.map(o=>[o.id,o]));
 const $=s=>document.querySelector(s);
 const lista=$("#list");
+/* cornici delle nove epoche in alto (SVG con gli angoli tagliati, una per stato) */
+(()=>{const svg=(c,op)=>{const x=`<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".16"/><stop offset="1" stop-color="${c}" stop-opacity=".05"/></linearGradient></defs><polygon points="10,.5 31.5,.5 31.5,22 22,31.5 .5,31.5 .5,10" fill="#070b14" fill-opacity=".55"/><polygon points="10,.5 31.5,.5 31.5,22 22,31.5 .5,31.5 .5,10" fill="url(#g)" stroke="${c}" stroke-opacity="${op}"/></svg>`;return `url("data:image/svg+xml,${encodeURIComponent(x)}")`};
+  const st=document.createElement("style");st.textContent=ERE.map(e=>`.seg[data-go="epoca-${e.id}"]{--bi:${svg(e.c,.32)};--bi-on:${svg(e.c,.95)};--bi-ok:${svg(e.c,.62)}}`).join("\n");document.head.appendChild(st)})();
 /* ---- finestre: con una finestra aperta la pagina sotto resta ferma ---- */
 function modale(d){const r=document.documentElement,b=innerWidth-r.clientWidth;r.classList.add("tl-blocco");if(b>0)document.body.style.paddingRight=b+"px";if(!d.open)d.showModal()}
 function blocca(e){const d=e.currentTarget,box=d.querySelector(".in"),t=e.target;
@@ -178,8 +204,8 @@ function contenuto(o){const id=o.id,cr=CR[id]||[],hm=HM[id]||[];let h="";
   if(cr.length)h+=`<span class="k">Nelle Cronache della Galassia</span><div class="tags">${cr.map(([k,n])=>`<a href="/cronache/#${encodeURIComponent(k)}">${esc(n)}</a>`).join("")}</div>`;
   if(hm.length)h+=`<span class="k">Luoghi su HOLOMAP</span><div class="tags" data-hm="${esc(id)}">${hm.slice(0,10).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("")}${hm.length>10?`<button type="button" data-altri>+ altri ${hm.length-10}</button>`:""}</div>`;
   const v=VISTI.has(id);
-  h+=`<div class="az"><button type="button" data-visto aria-pressed="${v}">${v?"✓ Già visto o letto":"Segna come visto o letto"}</button>${PAGINE[id]?`<a href="${esc(PAGINE[id])}">Pagina dell'opera →</a>`:""}</div>`;
-  return h}
+  const testa=`<div class="tl-top"><button type="button" class="tl-spunta" data-visto aria-pressed="${v}"><span class="box" aria-hidden="true"></span><span class="lab">${v?"Visto o letto":"Segna come visto o letto"}</span></button>${PAGINE[id]?`<a class="tl-pag" href="${esc(PAGINE[id])}">Pagina dell'opera →</a>`:""}</div>`;
+  return testa+h}
 function posiziona(li,det){
   if(!vistaMobile.matches){const h=li.querySelector(":scope > .head")||li;det.style.marginLeft=(li.offsetLeft+(h===li?0:h.offsetLeft))+"px";det.style.width=h.offsetWidth+"px";return}
   /* su telefono le schede dei libri sono rimpicciolite: conta la misura che si vede */
@@ -208,7 +234,7 @@ lista.addEventListener("click",e=>{const det=e.target.closest(".tl-det");if(!det
 function badge(li){const v=VISTI.has(li.id.slice(6));li.classList.toggle("tl-fatto",v);const m=li.querySelector(":scope > .head .meta");if(!m)return;
   let b=m.querySelector(".tl-v");if(v&&!b){b=document.createElement("span");b.className="tl-v";b.textContent="✓ Visto";m.appendChild(b)}else if(!v&&b)b.remove()}
 function segna(id,on){if(on)VISTI.add(id);else VISTI.delete(id);salva();
-  const li=document.getElementById("opera-"+id);if(li){badge(li);const b=li.nextElementSibling?.querySelector?.("[data-visto]");if(b){b.setAttribute("aria-pressed",String(on));b.textContent=on?"✓ Già visto o letto":"Segna come visto o letto"}}
+  const li=document.getElementById("opera-"+id);if(li){badge(li);const b=li.nextElementSibling?.querySelector?.("[data-visto]");if(b){b.setAttribute("aria-pressed",String(on));b.querySelector(".lab").textContent=on?"Visto o letto":"Segna come visto o letto"}}
   if(typeof aggiornaIngombriSchede==="function"&&vistaMobile.matches&&li)aggiornaIngombroScheda(li)}
 function dopoRender(){lista.querySelectorAll(".item").forEach(badge);
   APERTE.forEach(id=>{const li=document.getElementById("opera-"+id);if(li)apriDet(li,false)})}
