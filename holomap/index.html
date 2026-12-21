@@ -4017,7 +4017,7 @@ function mkKebroHolo(){
 function mkPuffTex(seed){let sd=seed*9301+49297;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;const S=256,c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d');
           for(let k=0;k<70;k++){const a=R()*6.283,r=Math.pow(R(),.8)*S*.32,x=S/2+Math.cos(a)*r*1.25,y=S/2+Math.sin(a)*r*.75,rad=S*(.05+.13*R()),gr=g.createRadialGradient(x,y,0,x,y,rad);const al=.05+.09*R();
             gr.addColorStop(0,`rgba(255,255,255,${al})`);gr.addColorStop(.5,`rgba(255,255,255,${al*.45})`);gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(x-rad,y-rad,rad*2,rad*2)}
-          const id=g.getImageData(0,0,S,S),o=id.data;const nz=(x,y)=>{let v=0,amp=.5,f=1/40;for(let q=0;q<4;q++){v+=amp*(Math.sin(x*f+seed*1.7+q)*Math.sin(y*f*1.3-seed+q*2.1)*.5+.5);amp*=.5;f*=2.1}return v};
+          const id=g.getImageData(0,0,S,S),o=id.data;/* 21/12/2026: stessi valori di prima, ma i seni (che dipendono solo da x o solo da y) si calcolano una volta per riga e colonna */const SX=new Float64Array(4*S),SY=new Float64Array(4*S);{let f=1/40;for(let q=0;q<4;q++){for(let t=0;t<S;t++){SX[q*S+t]=Math.sin(t*f+seed*1.7+q);SY[q*S+t]=Math.sin(t*f*1.3-seed+q*2.1)}f*=2.1}}const nz=(x,y)=>{let v=0,amp=.5;for(let q=0;q<4;q++){v+=amp*(SX[q*S+x]*SY[q*S+y]*.5+.5);amp*=.5}return v};
           for(let y=0;y<S;y++)for(let x=0;x<S;x++){const p=(y*S+x)*4,dx=(x-S/2)/(S/2),dy=(y-S/2)/(S/2),e=Math.max(0,1-Math.hypot(dx,dy*1.15));o[p+3]=Math.round(o[p+3]*Math.min(1,e*1.6)*(.35+.9*nz(x,y)))}
           g.putImageData(id,0,0);return new T.CanvasTexture(c)}  /* giro 1103: sbuffi di nube procedurali (prima solo nei sistemi in nebulosa, ora anche fra gli asteroidi di Nadiri) */
 let FARL=false;function updateLOD(){const dist=camera.position.distanceTo(controls.target),tg=controls.target;lgVis(dist);
@@ -4059,9 +4059,10 @@ _tagR=true;LBT=LR;
 // giro 1170 (Pietro: «il rosa per tutti i sottosettori non mi convince; in settori con più sottosettori ci si confonde»):
 // ogni sottosettore prende i colori del settore che lo contiene (e quindi della sua regione), con un velo leggero in un tono
 // diverso da quello del settore e da quello dei sottosettori vicini, bordo tratteggiato e nome nello stesso colore
-{const inPoly=(x,y,L)=>{let c=false;for(let i=0,j=L.length-1;i<L.length;j=i++){const [xi,yi]=L[i],[xj,yj]=L[j];if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)c=!c}return c};
+{const BBX=new WeakMap(),bbx=L=>{let b=BBX.get(L);if(!b){b=[1e9,1e9,-1e9,-1e9];for(const [px,py] of L){if(px<b[0])b[0]=px;if(py<b[1])b[1]=py;if(px>b[2])b[2]=px;if(py>b[3])b[3]=py}BBX.set(L,b)}return b};  /* 21/12/2026: controllo veloce sul rettangolo che contiene il contorno (stesso risultato) */
+  const inPoly=(x,y,L)=>{const b=bbx(L);if(x<b[0]||x>b[2]||y<b[1]||y>b[3])return false;let c=false;for(let i=0,j=L.length-1;i<L.length;j=i++){const [xi,yi]=L[i],[xj,yj]=L[j];if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)c=!c}return c};
   const SS=(DATA.subsectors||[]).map(ss=>{const [x,y]=ss.label;let par=null;for(const q of secPal){if(q.s.parts.some(pt=>inPoly(x,y,pt[0])&&!pt.slice(1).some(h=>inPoly(x,y,h)))){par=q;break}}return {ss,par,c:-1}});  /* fuori da ogni settore (Cosian Space, nel Nucleo Profondo): colori del Nucleo Profondo */
-  const near=(a,b)=>{let m=1e9;for(let i=0;i<a.length;i+=2)for(let j=0;j<b.length;j+=2){const d=Math.hypot(a[i][0]-b[j][0],a[i][1]-b[j][1]);if(d<m)m=d}return m<2.5};
+  const near=(a,b)=>{const A=bbx(a),B=bbx(b);if(Math.max(A[0]-B[2],B[0]-A[2])>=2.5||Math.max(A[1]-B[3],B[1]-A[3])>=2.5)return false;let m=1e9;for(let i=0;i<a.length;i+=2)for(let j=0;j<b.length;j+=2){const d=Math.hypot(a[i][0]-b[j][0],a[i][1]-b[j][1]);if(d<m)m=d}return m<2.5};
   for(const A of SS){const pal=A.par?A.par.pal:['#c9d6f0','#eef2fb','#ffffff'];const opts=[0,1,2].filter(t=>!A.par||t!==A.par.k).concat(A.par?[A.par.k]:[]);
     const used=new Set(SS.filter(B=>B!==A&&B.c>=0&&B.par===A.par&&near(A.ss.loop,B.ss.loop)).map(B=>B.c));A.c=opts.find(t=>!used.has(t));if(A.c===undefined)A.c=opts[0];
     const col=[new T.Color(pal[A.c]).multiplyScalar(.6),new T.Color(pal[A.c]),new T.Color(pal[A.c]).lerp(new T.Color('#ffffff'),.45)][A.c],lineCol=new T.Color(pal[A.c]).lerp(new T.Color('#ffffff'),.25),L=A.ss.loop;  /* toni più distinti: scuro, pieno, chiaro */
