@@ -251,7 +251,10 @@ function posiziona(li,det){const h=li.querySelector(":scope > .head")||li;
 const CURVA="cubic-bezier(.22,.8,.25,1)",RIDOTTO=matchMedia("(prefers-reduced-motion:reduce)").matches;
 function sotto(el){const out=[],lim=innerHeight*1.6;let x=el.nextElementSibling;
   for(;x;x=x.nextElementSibling){if(x.getBoundingClientRect().top>lim)return out;out.push(x)}
-  for(let g=el.closest(".group")?.nextElementSibling;g;g=g.nextElementSibling){if(g.getBoundingClientRect().top>lim)break;out.push(g)}
+  /* epoche successive: mai l'epoca intera (ha il titolo fisso in alto), solo i pezzi vicini allo schermo */
+  for(let g=el.closest(".group")?.nextElementSibling;g;g=g.nextElementSibling){if(g.getBoundingClientRect().top>lim)break;
+    for(const f of g.children){if(f.getBoundingClientRect().top>lim)break;if(!f.matches(".items")){out.push(f);continue}
+      for(const it of f.children){if(it.getBoundingClientRect().top>lim)break;out.push(it)}}}
   return out}
 function scivola(el,cambia){if(RIDOTTO){cambia();return}
   const els=sotto(el),prima=els.map(x=>x.getBoundingClientRect().top);cambia();
@@ -336,7 +339,10 @@ addEventListener("hashchange",()=>{const id=daHash();if(id)vai(id)});
   b.prepend(cielo);
   /* parallasse delle stelle: se il browser non la fa da sé con lo scorrimento (scroll-driven, a tratto fisso),
      la calcola questo script, solo da scrollY: livello x profondità, modulo della piastrella */
-  const fattaDalBrowser=window.CSS&&CSS.supports("animation-timeline: scroll()")&&CSS.supports("animation-range","0px 1px")&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* Safari: la sua versione «automatica» può dare uno scatto quando la pagina cambia altezza, quindi lì
+     il movimento lo calcola sempre lo script */
+  const webkit=/Apple/.test(navigator.vendor||"")||(window.CSS&&CSS.supports("-webkit-touch-callout","none"));
+  const fattaDalBrowser=!webkit&&window.CSS&&CSS.supports("animation-timeline: scroll()")&&CSS.supports("animation-range","0px 1px")&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
   if(!fattaDalBrowser){
     aggiornaParallasse=()=>{};
     const strati=[...document.querySelectorAll("#stelle .layer")].map(el=>{el.style.animation="none";return {el,d:+el.dataset.depth,u:""}});
