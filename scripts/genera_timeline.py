@@ -175,9 +175,7 @@ def main():
     cr = link_cronache(O); hm = link_holomap()
     PAG = indirizzi(O)
     orig = set(carica('copertine-originali.json'))
-    dati = dict(ERE=E, OPERE=O, EPISODI=carica('clone-wars-episodi.json'), FUMETTI=carica('contenuti-fumetti.json'),
-                RACCOLTE=carica('raccolte-one-shot.json'), ORIGINALI=sorted(orig), CR=cr, HM=hm,
-                PAGINE={k: f'{v}/' for k, v in PAG.items()}, BUST='20260907-1')
+    coll = dict(CR=cr, HM=hm, PAGINE={k: f'/timeline/{v}/' for k, v in PAG.items()})
     t = 'Timeline Star Wars in ordine cronologico: film, serie, libri e fumetti · Cambusa del Falcon'
     d = 'La cronologia canonica di Star Wars in italiano: film, serie TV, romanzi, fumetti e videogiochi in ordine cronologico, era per era, con le prossime uscite italiane.'
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": t, "url": URL, "inLanguage": "it", "description": d,
@@ -192,10 +190,12 @@ def main():
     nasc = '<nav class="sr" aria-label="Tutte le opere">' + ''.join(
         f'<a href="{e(PAG[o["id"]])}/">{e(o["ti"])} ({e(o["yl"])})</a> ' for o in O) + '</nav>'
     tpl = open(os.path.join(TL, 'sorgente', 'pagina.html'), encoding='utf-8').read()
-    js = 'const DATI=' + json.dumps(dati, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';'
-    for seg in ('<!--TESTATA-->', '<!--BLOCCO_NASCOSTO-->', '/*DATI*/'):
+    agg = open(os.path.join(TL, 'sorgente', 'aggiunte.html'), encoding='utf-8').read()
+    j = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    for seg in ('<!--TESTATA-->', '<!--BLOCCO_NASCOSTO-->', '<!--AGGIUNTE-->', '/*OPERE*/', '/*COLLEGAMENTI*/'):
         if tpl.count(seg) != 1: sys.exit('segnaposto mancante nel modello: ' + seg)
-    out = tpl.replace('<!--TESTATA-->', testa).replace('<!--BLOCCO_NASCOSTO-->', nasc).replace('/*DATI*/', js)
+    out = (tpl.replace('<!--TESTATA-->', testa).replace('<!--BLOCCO_NASCOSTO-->', nasc).replace('<!--AGGIUNTE-->', agg)
+              .replace('/*OPERE*/', j(O)).replace('/*COLLEGAMENTI*/', j(coll)))
     open(os.path.join(TL, 'cronologia-star-wars.html'), 'w', encoding='utf-8').write(out)
     ere = {x['id']: x for x in E}
     for o in O:

@@ -1,0 +1,179 @@
+<style>
+@font-face{font-family:"Oxanium";font-style:normal;font-display:swap;font-weight:600;src:url(/fonts/oxanium-latin-600-normal.woff2) format("woff2")}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+/* ===== aggiunte del 21/12/2026: testata come il resto del sito, «In arrivo», percorsi,
+   opere già viste o lette, scheda con i collegamenti a Cronache e HOLOMAP ===== */
+.masthead h1{font-family:"Oxanium","Saira Condensed",sans-serif;font-weight:600;letter-spacing:.14em;
+  text-shadow:0 0 26px rgba(111,217,255,.32)}
+.to-menu,.in-arrivo{border-radius:0;border-color:rgba(111,217,255,.28);background:rgba(3,7,13,.6);
+  font:600 12px/1 "Saira Condensed","Arial Narrow",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9fc3d6}
+.to-menu:hover,.in-arrivo:hover{color:#6fd9ff;border-color:#6fd9ff}
+.testa-riga{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 14px}
+.testa-riga .to-menu{margin:0}
+.in-arrivo{display:inline-flex;align-items:center;gap:8px;
+  padding:8px 14px;border:1px solid rgba(111,217,255,.28);cursor:pointer}
+.in-arrivo .n{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 4px;background:#6fd9ff;color:#03070d;
+  font:700 11px/1 "IBM Plex Mono",monospace;letter-spacing:0}
+.filters-extra{margin-top:6px}
+.filters-extra .sep{flex:0 0 auto;align-self:center;font:600 10px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-faint);padding:0 2px 0 4px}
+.filters-extra .sep:first-child{padding-left:0}
+/* azioni nella scheda */
+.item > .head{position:relative}
+.tl-az{position:absolute;top:7px;right:7px;display:flex;gap:5px;z-index:3}
+.item.sx > .head .tl-az{right:auto;left:7px}
+.tl-az [role=button]{width:24px;height:24px;display:grid;place-items:center;border:1px solid rgba(226,234,244,.2);
+  background:rgba(9,14,24,.72);color:var(--ink-faint);cursor:pointer;border-radius:5px;transition:color .15s,border-color .15s,background .15s}
+.tl-az [role=button]:hover{color:var(--ink);border-color:var(--c,#6fd9ff)}
+.tl-az svg{width:13px;height:13px}
+.tl-az .tl-visto[aria-pressed=true]{background:var(--c,#6fd9ff);border-color:var(--c,#6fd9ff);color:#05080f}
+.item.tl-fatto > .head .shot{opacity:.55}
+.item.tl-fatto > .head .title{opacity:.75}
+.item.tl-lampo > .head{animation:tlLampo 1.6s ease-out}
+@keyframes tlLampo{0%,40%{box-shadow:0 0 0 2px var(--c,#6fd9ff),0 0 24px var(--c,#6fd9ff)}100%{box-shadow:none}}
+/* finestre */
+.tl-dlg{border:1px solid rgba(111,217,255,.3);border-left:2px solid var(--c,#6fd9ff);background:#060c15;color:var(--ink);padding:0;
+  width:min(560px,calc(100vw - 24px));max-height:min(86vh,760px);border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.tl-dlg::backdrop{background:rgba(1,3,7,.72);backdrop-filter:blur(3px)}
+.tl-dlg .in{padding:18px 18px 20px;overflow:auto;max-height:inherit}
+.tl-dlg .chiudi{position:absolute;top:10px;right:10px;width:30px;height:30px;border:1px solid rgba(226,234,244,.2);border-radius:6px;
+  background:rgba(9,14,24,.8);color:var(--ink-dim);cursor:pointer;font:400 18px/1 sans-serif}
+.tl-dlg .top{display:flex;gap:14px;align-items:flex-start;padding-right:30px}
+.tl-dlg .cop{flex:0 0 auto;width:92px;aspect-ratio:2/3;border-radius:7px;overflow:hidden;background:#0b1320;border:1px solid rgba(226,234,244,.14)}
+.tl-dlg .cop img{width:100%;height:100%;object-fit:cover;display:block}
+.tl-dlg .yr{font:700 13px/1.2 var(--display);letter-spacing:.06em;color:var(--c,#6fd9ff)}
+.tl-dlg h2{margin:4px 0 6px;font:700 21px/1.15 var(--display);letter-spacing:.01em}
+.tl-dlg .meta{font:600 11px/1.3 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+.tl-dlg p.n{margin:14px 0 0;font:400 15px/1.55 var(--body);color:#c9d6e3}
+.tl-dlg h3{margin:16px 0 7px;font:700 11px/1 var(--display);letter-spacing:.2em;text-transform:uppercase;color:var(--c,#6fd9ff)}
+.tl-dlg .tags{display:flex;flex-wrap:wrap;gap:6px}
+.tl-dlg .tags a,.tl-dlg .tags button{font:500 13px/1.2 var(--body);padding:5px 9px;border:1px solid rgba(226,234,244,.16);border-radius:6px;
+  background:rgba(9,14,24,.6);color:#b9c8d7;text-decoration:none;cursor:pointer}
+.tl-dlg .tags a:hover{color:#fff;border-color:var(--c,#6fd9ff)}
+.tl-dlg .tags button{color:var(--ink-faint)}
+.tl-dlg .piede{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tl-dlg .piede a,.tl-dlg .piede button{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(226,234,244,.2);
+  border-radius:6px;background:rgba(9,14,24,.7);color:var(--ink);font:600 12px/1 var(--display);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.tl-dlg .piede button[aria-pressed=true]{background:var(--c,#6fd9ff);border-color:var(--c,#6fd9ff);color:#05080f}
+.tl-arr{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.tl-arr a{display:flex;gap:12px;align-items:center;padding:9px;border:1px solid rgba(226,234,244,.12);border-left:2px solid var(--c);border-radius:8px;
+  background:rgba(9,14,24,.55);color:var(--ink);text-decoration:none}
+.tl-arr a:hover{border-color:var(--c)}
+.tl-arr .mini{flex:0 0 auto;width:40px;aspect-ratio:2/3;border-radius:5px;background:#0b1320 center/cover;border:1px solid rgba(226,234,244,.12)}
+.tl-arr .q{display:block;font:700 12px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.tl-arr .t{display:block;font:600 15px/1.25 var(--display);margin-top:2px}
+.tl-arr .s{display:block;font:500 11px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin-top:3px}
+.tl-dlg .tit{font:700 22px/1 "Oxanium","Saira Condensed",sans-serif;letter-spacing:.08em;margin:0}
+.tl-dlg .k{font:600 10px/1 var(--display);letter-spacing:.24em;text-transform:uppercase;color:#6fd9ff;margin-bottom:6px}
+@media (max-width:760px){
+  .filters-wrap{flex-wrap:wrap;row-gap:8px}
+  .filters-wrap .filters-extra{flex:0 0 100%;margin-top:0}
+}
+@media (max-width:700px){
+  .in-arrivo{padding:7px 10px;font-size:11px}
+  .tl-az{top:6px;right:6px}.item.sx > .head .tl-az{left:auto;right:6px}
+  .tl-az [role=button]{width:30px;height:30px}
+  .tl-az svg{width:16px;height:16px}
+}
+</style>
+<dialog class="tl-dlg" id="operaDlg" aria-labelledby="operaDlgT"><div class="in" id="operaDlgIn"></div></dialog>
+<dialog class="tl-dlg" id="arrivoDlg" aria-labelledby="arrivoDlgT" style="--c:#6fd9ff"><div class="in">
+  <button class="chiudi" type="button" aria-label="Chiudi" data-chiudi>×</button>
+  <div class="k">Prossime uscite italiane</div><h2 class="tit" id="arrivoDlgT">In arrivo in Italia</h2>
+  <ul class="tl-arr" id="arrivoL"></ul></div></dialog>
+<script>
+(()=>{
+const {CR,HM,PAGINE}=COLLEGAMENTI;
+const ERA=Object.fromEntries(ERE.map(e=>[e.id,e]));
+const OP=new Map(OPERE.map(o=>[o.id,o]));
+const $=s=>document.querySelector(s);
+/* percorsi di lettura già pronti */
+const PERC=[
+  ["tutto","Tutto",()=>true],
+  ["film","Solo i film",o=>tipoGerarchico(o)==="film"],
+  ["schermo","Film e serie",o=>["film","serie","corto"].includes(tipoGerarchico(o))],
+  ["cloni","Le Guerre dei Cloni",o=>o.e==="caduta"&&o.y!=null&&o.y>=-22.5&&o.y<-18.9],
+  ["alta","Iniziare con l'Alta Repubblica",o=>o.e==="alta"&&["romanzo","serie","film"].includes(tipoGerarchico(o))],
+  ["carta","Solo libri e fumetti",o=>["romanzo","fumetto","manga","audiolibro"].includes(tipoGerarchico(o))]
+];
+/* opere già viste o lette: restano solo nella memoria di questo browser */
+const KV="timeline-visti";let VISTI=new Set();try{VISTI=new Set(JSON.parse(localStorage.getItem(KV)||"[]"))}catch(e){}
+const salva=()=>{try{localStorage.setItem(KV,JSON.stringify([...VISTI]))}catch(e){}};
+window.PERCORSO_OK=o=>(PERC.find(p=>p[0]===state.perc)||PERC[0])[2](o)&&!(state.nascondi&&VISTI.has(o.id));
+const extra=$("#filtriExtra");
+extra.innerHTML='<span class="sep">Percorsi</span>'+PERC.map(([k,n])=>`<button class="filter-btn" type="button" data-perc="${k}" aria-pressed="${k==="tutto"}">${esc(n)}</button>`).join("")
+  +'<span class="sep">Visti</span><button class="filter-btn" type="button" id="nascondiVisti" aria-pressed="false">Nascondi i già visti</button>';
+function riRender(){const pos=typeof catturaPosizioneTimeline==="function"?catturaPosizioneTimeline(""):null;render();if(pos&&typeof ripristinaPosizioneTimeline==="function")ripristinaPosizioneTimeline(pos)}
+extra.addEventListener("click",e=>{
+  const p=e.target.closest("[data-perc]");
+  if(p){state.perc=p.dataset.perc;extra.querySelectorAll("[data-perc]").forEach(b=>b.setAttribute("aria-pressed",String(b===p)));riRender();return}
+  if(e.target.closest("#nascondiVisti")){state.nascondi=!state.nascondi;$("#nascondiVisti").setAttribute("aria-pressed",String(state.nascondi));riRender()}
+});
+/* le due azioni su ogni scheda */
+const ICO_V='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const ICO_I='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>';
+function decora(){document.querySelectorAll("#list .item:not(.tl-dec)").forEach(li=>{
+  li.classList.add("tl-dec");const id=li.id.replace(/^opera-/,""),v=VISTI.has(id);li.classList.toggle("tl-fatto",v);
+  const az=document.createElement("span");az.className="tl-az";
+  az.innerHTML=`<span role="button" tabindex="0" class="tl-info" aria-label="Dettagli e collegamenti" title="Dettagli e collegamenti">${ICO_I}</span>`
+    +`<span role="button" tabindex="0" class="tl-visto" aria-pressed="${v}" aria-label="${v?"Già visto o letto":"Segna come visto o letto"}" title="${v?"Già visto o letto":"Segna come visto o letto"}">${ICO_V}</span>`;
+  li.querySelector(":scope > .head")?.appendChild(az);
+})}
+new MutationObserver(decora).observe($("#list"),{childList:true});decora();
+function segna(id,on){if(on)VISTI.add(id);else VISTI.delete(id);salva();
+  document.querySelectorAll(`#opera-${CSS.escape(id)}`).forEach(li=>{li.classList.toggle("tl-fatto",on);const b=li.querySelector(".tl-visto");if(b){b.setAttribute("aria-pressed",String(on));b.title=b.ariaLabel=on?"Già visto o letto":"Segna come visto o letto"}});
+  const pb=$("#operaDlg [data-visto]");if(pb)pb.setAttribute("aria-pressed",String(on))}
+function azione(e){const b=e.target.closest(".tl-az [role=button]");if(!b)return;e.preventDefault();e.stopPropagation();
+  const id=b.closest(".item").id.replace(/^opera-/,"");
+  if(b.classList.contains("tl-visto"))segna(id,!VISTI.has(id));else apri(id)}
+document.addEventListener("click",azione,true);
+document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.closest&&e.target.closest(".tl-az [role=button]"))azione(e)},true);
+/* scheda con i dettagli */
+const dlg=$("#operaDlg");
+function apri(id){const o=OP.get(id);if(!o)return;const e=ERA[o.e]||{},c=e.c||"#6fd9ff";dlg.style.setProperty("--c",c);
+  const t=tipoGerarchico(o),img=o.img?`<img alt="" src="${esc(percorsoCopertina(o.img,true))}?v=${CACHE_BUST}">`:"";
+  const cr=CR[id]||[],hm=HM[id]||[];
+  let h=`<button class="chiudi" type="button" aria-label="Chiudi" data-chiudi>×</button><div class="top"><div class="cop">${img}</div><div>
+    <div class="yr">${esc(o.yl)}</div><h2 id="operaDlgT">${esc(o.ti)}</h2><div class="meta">${esc(etichettaTipo(o))} · ${esc(o.rl)}${e.nome?" · "+esc(e.nome):""}</div></div></div>`;
+  if(o.n)h+=`<p class="n">${esc(o.n)}</p>`;
+  if(cr.length)h+=`<h3>Nelle Cronache della Galassia</h3><div class="tags">${cr.map(([k,n])=>`<a href="/cronache/#${encodeURIComponent(k)}">${esc(n)}</a>`).join("")}</div>`;
+  if(hm.length)h+=`<h3>Luoghi su HOLOMAP</h3><div class="tags" data-hm="${esc(id)}">${hm.slice(0,14).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("")}${hm.length>14?`<button type="button" data-altri>+ altri ${hm.length-14}</button>`:""}</div>`;
+  h+=`<div class="piede"><button type="button" data-visto aria-pressed="${VISTI.has(id)}">${VISTI.has(id)?"Già visto o letto":"Segna come visto o letto"}</button>${PAGINE[id]?`<a href="${esc(PAGINE[id])}">Pagina dell'opera</a>`:""}</div>`;
+  $("#operaDlgIn").innerHTML=h;dlg.dataset.id=id;if(!dlg.open)dlg.showModal()}
+dlg.addEventListener("click",e=>{
+  if(e.target===dlg||e.target.closest("[data-chiudi]")){dlg.close();return}
+  if(e.target.closest("[data-altri]")){const box=e.target.closest("[data-hm]");box.innerHTML=(HM[box.dataset.hm]||[]).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("");return}
+  const v=e.target.closest("[data-visto]");if(v){const id=dlg.dataset.id,on=!VISTI.has(id);segna(id,on);v.textContent=on?"Già visto o letto":"Segna come visto o letto"}
+});
+/* «In arrivo in Italia»: pulsante in testata e finestra con l'elenco */
+const oggi=new Date(),ym=oggi.getFullYear()*100+oggi.getMonth()+1;
+const MESI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+const kd=d=>{const [a,m]=String(d).split("-");return +a*100+(+m||13)};
+const quando=d=>{const [a,m]=String(d).split("-");return m?MESI[+m-1]+" "+a:a};
+const arr=[];
+OPERE.forEach(o=>{if(o.uscita&&kd(o.uscita)>=ym)arr.push([o,o.uscita,etichettaTipo(o)]);else if(!o.uscita&&o.r&&o.r>oggi.getFullYear())arr.push([o,String(o.r),etichettaTipo(o)]);
+  if(o.prossimo&&kd(o.prossimo.d)>=ym)arr.push([o,o.prossimo.d,o.prossimo.t])});
+arr.sort((a,b)=>kd(a[1])-kd(b[1]));
+const ia=$("#inArrivo"),ad=$("#arrivoDlg");
+if(arr.length){ia.hidden=false;$("#inArrivoN").textContent=arr.length;
+  $("#arrivoL").innerHTML=arr.map(([o,d,s])=>{const c=(ERA[o.e]||{}).c||"#6fd9ff",g=["film","gioco"].includes(tipoGerarchico(o));
+    return `<li><a href="#opera-${esc(o.id)}" data-vai="${esc(o.id)}" style="--c:${c}"><span class="mini" ${o.img?`style="background-image:url('${esc(percorsoCopertina(o.img,g))}?v=${CACHE_BUST}')"`:""}></span><span><span class="q">${esc(quando(d))}</span><span class="t">${esc(o.ti)}</span><span class="s">${esc(s)}</span></span></a></li>`}).join("")}
+ia.addEventListener("click",()=>ad.showModal());
+ad.addEventListener("click",e=>{if(e.target===ad||e.target.closest("[data-chiudi]")){ad.close();return}
+  const a=e.target.closest("[data-vai]");if(a){e.preventDefault();ad.close();vai(a.dataset.vai)}});
+/* porta a una scheda: se i filtri la nascondono, li riapre tutti */
+function vai(id){let el=document.getElementById("opera-"+id);
+  if(!el){state.q="";const q=$("#q");if(q)q.value="";state.tipi=new Set(TIPI_FILTRO);state.perc="tutto";state.nascondi=false;
+    extra.querySelectorAll("[data-perc]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.perc==="tutto")));$("#nascondiVisti").setAttribute("aria-pressed","false");
+    if(typeof sincronizzaControlliMobili==="function")sincronizzaControlliMobili();render();el=document.getElementById("opera-"+id)}
+  if(!el)return;let n=0;const centra=()=>{const r=el.getBoundingClientRect(),d=(r.top+r.height/2)-innerHeight/2;if(Math.abs(d)>2)scrollBy({top:d,behavior:"instant"});if(++n<12)setTimeout(centra,80);else{el.classList.remove("tl-lampo");void el.offsetWidth;el.classList.add("tl-lampo")}};
+  centra();try{history.replaceState(null,"",location.pathname+location.search+"#opera-"+id)}catch(e){}}
+/* i vecchi indirizzi senza numero finale (es. #opera-the-mandalorian) portano alla scheda giusta */
+function daHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h.startsWith("opera-"))return;const id=h.slice(6);
+  if(OP.has(id))return id;const o=OPERE.find(x=>x.id.startsWith(id+"-"))||OPERE.find(x=>x.id.replace(/-\d+$/,"")===id.replace(/-\d+$/,""));return o&&o.id}
+const h0=daHash();if(h0&&("#opera-"+h0)!==location.hash){try{history.replaceState(null,"",location.pathname+location.search+"#opera-"+h0)}catch(e){};setTimeout(()=>vai(h0),120)}
+addEventListener("hashchange",()=>{const id=daHash();if(id)vai(id)});
+/* pagina di un'opera (/timeline/<titolo>/): la scheda si apre già */
+if(document.querySelector("base")&&h0)setTimeout(()=>apri(h0),900);
+})();
+</script>
