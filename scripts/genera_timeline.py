@@ -193,10 +193,13 @@ def main():
         f'<a href="{e(PAG[o["id"]])}/">{e(o["ti"])} ({e(o["yl"])})</a> ' for o in O) + '</nav>'
     tpl = open(os.path.join(TL, 'sorgente', 'pagina.html'), encoding='utf-8').read()
     agg = open(os.path.join(TL, 'sorgente', 'aggiunte.html'), encoding='utf-8').read()
+    # lo stile delle aggiunte va in testa (niente lampo del vecchio aspetto), il resto in fondo
+    k = agg.index('</style>') + len('</style>')
+    agg_css, agg = agg[:k], agg[k:]
     j = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-    for seg in ('<!--TESTATA-->', '<!--BLOCCO_NASCOSTO-->', '<!--AGGIUNTE-->', '/*OPERE*/', '/*COLLEGAMENTI*/'):
+    for seg in ('<!--TESTATA-->', '<!--BLOCCO_NASCOSTO-->', '<!--AGGIUNTE-->', '<!--AGGIUNTE_CSS-->', '/*OPERE*/', '/*COLLEGAMENTI*/'):
         if tpl.count(seg) != 1: sys.exit('segnaposto mancante nel modello: ' + seg)
-    out = (tpl.replace('<!--TESTATA-->', testa).replace('<!--BLOCCO_NASCOSTO-->', nasc).replace('<!--AGGIUNTE-->', agg)
+    out = (tpl.replace('<!--TESTATA-->', testa).replace('<!--BLOCCO_NASCOSTO-->', nasc).replace('<!--AGGIUNTE_CSS-->', agg_css).replace('<!--AGGIUNTE-->', agg)
               .replace('/*OPERE*/', j(O)).replace('/*COLLEGAMENTI*/', j(coll)))
     open(os.path.join(TL, 'cronologia-star-wars.html'), 'w', encoding='utf-8').write(out)
     for x in os.listdir(TL):
