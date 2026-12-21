@@ -171,6 +171,16 @@ body{font-family:var(--body)}
 .tl-in-guida{padding:0 0 12px;margin:0 0 12px;border-bottom:1px solid var(--line)}
 .episode-guide-card .tl-in-guida{padding:14px 18px 14px;margin:0}
 .tl-in-guida .tl-top{border-bottom:0;padding-bottom:0;margin-bottom:6px}
+
+/* ===== cielo rifatto (21/12/2026): un solo quadro fisso dipinto una volta (niente sfocature né
+   fusioni calcolate a ogni fotogramma), stelle lontane ferme e stelle vicine che scorrono con la
+   pagina in modo nativo. Nessun calcolo durante lo scorrimento, nessun salto se la pagina si allunga. */
+#sky,#stelle{display:none!important}
+body{position:relative}
+#cielo{position:fixed;left:0;top:0;width:100vw;height:100lvh;z-index:0;pointer-events:none;display:block}
+#stelle-lontane{position:fixed;left:0;top:0;width:100vw;height:100lvh;z-index:0;pointer-events:none;background-repeat:repeat}
+#stelle-vicine{position:absolute;left:0;top:0;right:0;bottom:0;z-index:0;pointer-events:none;background-repeat:repeat}
+#pianeti .pianeta{transform:none!important;will-change:auto!important}
 </style>
 <dialog class="tl-dlg" id="arrivoDlg" aria-labelledby="arrivoDlgT"><div class="in">
   <button class="chiudi" type="button" aria-label="Chiudi" data-chiudi>×</button>
@@ -319,5 +329,70 @@ function daHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h.start
 const h0=daHash(),paginaOpera=!!document.querySelector("base");
 if(h0&&(("#opera-"+h0)!==location.hash||paginaOpera))setTimeout(()=>vai(h0,paginaOpera),paginaOpera?700:120);
 addEventListener("hashchange",()=>{const id=daHash();if(id)vai(id)});
+})();
+</script>
+<script>
+/* ===== cielo: disegnato una volta su canvas ===== */
+(()=>{
+  aggiornaParallasse=()=>{};
+  const b=document.body;
+  const cielo=document.createElement("canvas");cielo.id="cielo";cielo.setAttribute("aria-hidden","true");
+  const lontane=document.createElement("div");lontane.id="stelle-lontane";lontane.setAttribute("aria-hidden","true");
+  const vicine=document.createElement("div");vicine.id="stelle-vicine";vicine.setAttribute("aria-hidden","true");
+  b.prepend(vicine);b.prepend(lontane);b.prepend(cielo);
+  /* sfondo: sfumature morbide, niente dettagli fini, quindi basta mezza risoluzione */
+  function dipingi(){
+    const W=innerWidth,H=Math.max(innerHeight,screen.height||0),k=.5;
+    cielo.width=Math.ceil(W*k);cielo.height=Math.ceil(H*k);
+    const c=cielo.getContext("2d");c.setTransform(k,0,0,k,0,0);
+    const g=c.createLinearGradient(0,0,0,H);
+    g.addColorStop(0,"#080D19");g.addColorStop(.43,"#03050C");g.addColorStop(.74,"#060814");g.addColorStop(1,"#020308");
+    c.fillStyle=g;c.fillRect(0,0,W,H);
+    const ell=(x,y,rx,ry,stops,rot=0)=>{c.save();c.translate(x,y);c.rotate(rot);c.scale(1,ry/rx);
+      const r=c.createRadialGradient(0,0,0,0,0,rx);stops.forEach(([o,col])=>r.addColorStop(o,col));
+      c.fillStyle=r;c.fillRect(-rx,-rx,rx*2,rx*2);c.restore()};
+    const vw=W/100,vh=H/100;
+    /* velature di base */
+    ell(W*.1,H*.07,W*.85,H*.58,[[0,"rgba(38,67,112,.25)"],[.66,"rgba(38,67,112,0)"]]);
+    ell(W*.9,H*.88,W*.72,H*.52,[[0,"rgba(67,39,91,.18)"],[.68,"rgba(67,39,91,0)"]]);
+    /* nebulose */
+    ell(15*vw,12*vh,46*vw,30*vw,[[0,"rgba(48,88,156,.20)"],[.45,"rgba(48,88,156,.08)"],[1,"rgba(48,88,156,0)"]],.3);
+    ell(92*vw,58*vh,34*vw,26*vw,[[0,"rgba(111,47,95,.16)"],[.5,"rgba(111,47,95,.06)"],[1,"rgba(111,47,95,0)"]],-.4);
+    ell(50*vw,128*vh,50*vw,26*vw,[[0,"rgba(29,91,113,.14)"],[1,"rgba(29,91,113,0)"]]);
+    ell(72*vw,10*vh,24*vw,20*vw,[[0,"rgba(133,65,51,.12)"],[1,"rgba(133,65,51,0)"]]);
+    /* banda della via lattea e polvere scura */
+    c.save();c.translate(W*.5,H*.45);c.rotate(-26*Math.PI/180);
+    const L=Math.hypot(W,H);
+    const band=c.createLinearGradient(0,-H*.5,0,H*.5);
+    band.addColorStop(0,"rgba(112,137,183,0)");band.addColorStop(.37,"rgba(112,137,183,.03)");band.addColorStop(.49,"rgba(168,184,216,.085)");
+    band.addColorStop(.6,"rgba(102,128,173,.04)");band.addColorStop(.72,"rgba(102,128,173,0)");
+    c.fillStyle=band;c.fillRect(-L,-H*.5,L*2,H);
+    const dust=c.createLinearGradient(0,-H*.5,0,H*.5);
+    dust.addColorStop(.43,"rgba(2,4,9,0)");dust.addColorStop(.49,"rgba(2,4,9,.42)");dust.addColorStop(.52,"rgba(2,4,9,.34)");dust.addColorStop(.59,"rgba(2,4,9,0)");
+    c.fillStyle=dust;c.fillRect(-L,-H*.5,L*2,H);c.restore();
+    ell(25*vw,78*vh,35*vw,20*vw,[[0,"rgba(2,4,9,.5)"],[1,"rgba(2,4,9,0)"]]);
+    /* vignettatura */
+    const v=c.createRadialGradient(W/2,H/2,Math.min(W,H)*.3,W/2,H/2,Math.hypot(W,H)*.6);
+    v.addColorStop(0,"rgba(1,3,8,0)");v.addColorStop(1,"rgba(1,3,8,.24)");c.fillStyle=v;c.fillRect(0,0,W,H);
+  }
+  /* stelle: due piastrelle disegnate una volta e ripetute */
+  const COLORI=[["248,250,255",52],["220,232,255",19],["197,216,255",6],["255,244,223",17],["255,217,181",6]];
+  const tot=COLORI.reduce((a,x)=>a+x[1],0);
+  const col=()=>{let r=Math.random()*tot;for(const [c,w] of COLORI)if((r-=w)<=0)return c;return COLORI[0][0]};
+  function piastrella(TW,TH,n,forza){const R=2,cv=document.createElement("canvas");cv.width=TW*R;cv.height=TH*R;
+    const c=cv.getContext("2d");c.scale(R,R);
+    for(let i=0;i<n;i++){const m=Math.pow(Math.random(),3.2),x=6+Math.random()*(TW-12),y=6+Math.random()*(TH-12),k=col();
+      const d=(.42+m*2.1)*forza,op=Math.min(.9,(.14+m*.72));
+      if(m>.35){const a=d*(2.4+m*1.6),r=c.createRadialGradient(x,y,0,x,y,a);
+        r.addColorStop(0,`rgba(${k},${op*.5})`);r.addColorStop(.4,`rgba(${k},${op*.1})`);r.addColorStop(1,`rgba(${k},0)`);c.fillStyle=r;c.fillRect(x-a,y-a,a*2,a*2)}
+      if(m>.8){const r=d*(3+m*2);c.globalAlpha=op*.55;c.strokeStyle=`rgb(${k})`;c.lineWidth=Math.max(.35,d*.1);
+        c.beginPath();c.moveTo(x,y-r);c.lineTo(x,y+r);c.moveTo(x-r*.7,y);c.lineTo(x+r*.7,y);c.stroke();c.globalAlpha=1}
+      c.fillStyle=`rgba(${k},${op})`;c.beginPath();c.arc(x,y,Math.max(.4,d*.5),0,Math.PI*2);c.fill()}
+    return `url(${cv.toDataURL()})`}
+  dipingi();
+  const fai=()=>{lontane.style.backgroundImage=piastrella(480,480,70,.8);lontane.style.backgroundSize="480px 480px";
+    vicine.style.backgroundImage=piastrella(560,760,22,1.25);vicine.style.backgroundSize="560px 760px"};
+  ("requestIdleCallback" in window)?requestIdleCallback(fai,{timeout:600}):setTimeout(fai,60);
+  let t=0,w=innerWidth;addEventListener("resize",()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(t);t=setTimeout(dipingi,200)});
 })();
 </script>
