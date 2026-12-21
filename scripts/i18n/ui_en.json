@@ -680,8 +680,8 @@
  },
  {
   "id": 98,
-  "it": "Basi dell'Alleanza Ribelle (nella fase della guerra civile)",
-  "en": "Rebel Alliance bases (in the selected civil war phase)",
+  "it": "Basi dell'Alleanza Ribelle",
+  "en": "Rebel Alliance bases",
   "skip": false,
   "nota": ""
  },
@@ -1338,8 +1338,8 @@
  },
  {
   "id": 192,
-  "it": "Mondi dell'Alleanza Ribelle: membri e alleati (nella fase della guerra civile). Nessun settore intero passò ai ribelli",
-  "en": "Rebel Alliance worlds: members and allies (in the selected civil war phase). No entire sector went over to the rebels",
+  "it": "Mondi dell'Alleanza Ribelle: membri e alleati. Nessun settore intero passò ai ribelli",
+  "en": "Rebel Alliance worlds: members and allies. No entire sector went over to the rebels",
   "skip": false,
   "nota": ""
  },
