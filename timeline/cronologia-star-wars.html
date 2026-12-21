@@ -4015,13 +4015,11 @@ if(location.hash.startsWith("#opera-")){
     linear-gradient(315deg,#05070e 0 6.6px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.6px 7.8px,transparent 7.8px) bottom right/12px 12px no-repeat}
 /* epoche in alto: cornice disegnata con gli angoli davvero vuoti (colori per epoca dallo script),
    bagliore che segue la forma, riempimento di avanzamento con gli stessi angoli tagliati */
-.seg{border-radius:0!important;background:transparent!important;border:1px solid transparent!important;box-shadow:none!important;
-  border-image:var(--bi) 11 fill/11px/0 stretch!important}
-.seg[aria-current="true"]{border-image-source:var(--bi-on)!important;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--c) 55%,transparent))}
-.seg.epoca-completa:not([aria-current="true"]){border-image-source:var(--bi-ok)!important}
+.seg{border-radius:0!important;background:linear-gradient(135deg,transparent 7px,color-mix(in srgb,var(--c) 13%,rgba(7,11,20,.6)) 7px,color-mix(in srgb,var(--c) 5%,rgba(7,11,20,.6)) calc(100% - 7px),transparent calc(100% - 7px))!important;border:1px solid transparent!important;box-shadow:none!important;
+  border-image-slice:11!important;border-image-width:11px!important;border-image-outset:0!important;border-image-repeat:stretch!important}
+.seg[aria-current="true"]{filter:drop-shadow(0 0 6px color-mix(in srgb,var(--c) 55%,transparent))}
 .seg::before{border-radius:0!important;inset:1px;
-  background:linear-gradient(135deg,transparent 6.4px,color-mix(in srgb,var(--c) 24%,transparent) 6.4px) top left/100% 50% no-repeat,
-    linear-gradient(315deg,transparent 6.4px,color-mix(in srgb,var(--c) 24%,transparent) 6.4px) bottom right/100% 50% no-repeat!important}
+  background:linear-gradient(135deg,transparent 6.4px,color-mix(in srgb,var(--c) 24%,transparent) 6.4px,color-mix(in srgb,var(--c) 24%,transparent) calc(100% - 6.4px),transparent calc(100% - 6.4px))!important}
 /* il triangolo deve coprire anche il bordo: niente ritaglio sul contenitore */
 .seg,.item.film .head,.item.gioco .head,.episode-guide-card{overflow:visible!important}
 .search,.filter-btn,.mobile-control-toggle,.mobile-panel-close{border-radius:0!important;background:transparent!important;border:1px solid transparent!important;
@@ -4140,8 +4138,11 @@ const OP=new Map(OPERE.map(o=>[o.id,o]));
 const $=s=>document.querySelector(s);
 const lista=$("#list");
 /* cornici delle nove epoche in alto (SVG con gli angoli tagliati, una per stato) */
-(()=>{const svg=(c,op)=>{const x=`<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".16"/><stop offset="1" stop-color="${c}" stop-opacity=".05"/></linearGradient></defs><polygon points="10,.5 31.5,.5 31.5,22 22,31.5 .5,31.5 .5,10" fill="#070b14" fill-opacity=".55"/><polygon points="10,.5 31.5,.5 31.5,22 22,31.5 .5,31.5 .5,10" fill="url(#g)" stroke="${c}" stroke-opacity="${op}"/></svg>`;return `url("data:image/svg+xml,${encodeURIComponent(x)}")`};
-  const st=document.createElement("style");st.textContent=ERE.map(e=>`.seg[data-go="epoca-${e.id}"]{--bi:${svg(e.c,.32)};--bi-on:${svg(e.c,.95)};--bi-ok:${svg(e.c,.62)}}`).join("\n");document.head.appendChild(st)})();
+(()=>{const svg=(c,op,f1)=>{const x=`<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><polygon points="10,.5 31.5,.5 31.5,22 22,31.5 .5,31.5 .5,10" fill="none" stroke="${c}" stroke-opacity="${op}" stroke-width="1"/></svg>`;return `url("data:image/svg+xml,${encodeURIComponent(x)}")`};
+  /* regole scritte per esteso (Safari non ridisegna bene le cornici prese da variabili) */
+  const st=document.createElement("style");st.textContent=ERE.map(e=>{const k=`.seg[data-go="epoca-${e.id}"]`;
+    return `${k}{border-image-source:${svg(e.c,.32,.1)}!important}${k}.epoca-completa{border-image-source:${svg(e.c,.62,.12)}!important}${k}[aria-current="true"]{border-image-source:${svg(e.c,.95,.14)}!important}`}).join("\n");
+  document.head.appendChild(st)})();
 /* ---- finestre: con una finestra aperta la pagina sotto resta ferma ---- */
 function modale(d){const r=document.documentElement,b=innerWidth-r.clientWidth;r.classList.add("tl-blocco");if(b>0)document.body.style.paddingRight=b+"px";if(!d.open)d.showModal()}
 function blocca(e){const d=e.currentTarget,box=d.querySelector(".in"),t=e.target;
