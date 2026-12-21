@@ -4004,18 +4004,26 @@ if(location.hash.startsWith("#opera-")){
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 :root{--body:"Chakra Petch","Barlow","Helvetica Neue",Arial,sans-serif;--tit:"Oxanium","Saira Condensed",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--holo:#6fd9ff;--tg:10px}
-/* angoli tagliati: forma e filo diagonale sugli spigoli */
-.taglio,.head,.seg,.search,.filter-btn,.to-menu,.testa-btn,.mobile-control-toggle,.mobile-panel-close,
-.episode-guide-card,.comic-guide-card,.tl-det-box,.tl-dlg,.tl-arr a,.tl-perc button{
-  border-radius:0!important;
+/* angoli tagliati, senza ritagli (che su Safari rallentano lo scorrimento):
+   - schede, pannelli ed epoche: due triangoli del colore del cielo sopra gli spigoli, con il filo diagonale;
+   - pulsanti piccoli: cornice disegnata (border-image), dipinta una volta sola */
+.head,.seg,.tl-det-box,.episode-guide-card,.comic-guide-card{border-radius:0!important}
+.head,.tl-det-box,.episode-guide-card,.comic-guide-card{position:relative}
+.head::after,.seg::after,.tl-det-box::after,.episode-guide-card::after,.comic-guide-card::after{
+  content:"";position:absolute;inset:-1px;z-index:3;pointer-events:none;
+  background:linear-gradient(135deg,#05070e 0 6.6px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.6px 7.8px,transparent 7.8px) top left/12px 12px no-repeat,
+    linear-gradient(315deg,#05070e 0 6.6px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.6px 7.8px,transparent 7.8px) bottom right/12px 12px no-repeat}
+.seg::before{border-radius:0!important}
+/* il triangolo deve coprire anche il bordo: niente ritaglio sul contenitore */
+.seg,.item.film .head,.item.gioco .head,.episode-guide-card{overflow:visible!important}
+.search,.filter-btn,.mobile-control-toggle,.mobile-panel-close{border-radius:0!important;background:transparent!important;border:1px solid transparent!important;
+  border-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%289%2C14%2C24%2C.72%29%22%20stroke%3D%22rgba%28148%2C178%2C206%2C.3%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E") 7 fill/7px/0 stretch!important}
+.filter-btn[aria-pressed="true"],.mobile-control-toggle[aria-expanded="true"]{border-image-source:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%2820%2C30%2C46%2C.9%29%22%20stroke%3D%22rgba%28148%2C178%2C206%2C.5%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E")!important}
+.to-menu,.testa-btn{border-radius:0!important;background:transparent!important;border:1px solid transparent!important;
+  border-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22rgba%283%2C7%2C13%2C.6%29%22%20stroke%3D%22rgba%28111%2C217%2C255%2C.32%29%22%20stroke-width%3D%221%22/%3E%3C/svg%3E") 7 fill/7px/0 stretch!important}
+.testa-btn.attivo{border-image-source:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%226%2C.5%2023.5%2C.5%2023.5%2C18%2018%2C23.5%20.5%2C23.5%20.5%2C6%22%20fill%3D%22%236fd9ff%22%20stroke%3D%22%236fd9ff%22%20stroke-width%3D%221%22/%3E%3C/svg%3E")!important;color:#03070d!important}
+.tl-dlg,.tl-arr a,.tl-perc button,.tl-det .az a,.tl-det .az button{border-radius:0;
   clip-path:polygon(var(--tg) 0,100% 0,100% calc(100% - var(--tg)),calc(100% - var(--tg)) 100%,0 100%,0 var(--tg))}
-.head,.episode-guide-card,.comic-guide-card,.tl-det-box,.seg{
-  background-image:linear-gradient(135deg,transparent 6.4px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.4px 7.6px,transparent 7.6px),
-    linear-gradient(315deg,transparent 6.4px,color-mix(in srgb,var(--c,#6fd9ff) 70%,transparent) 6.4px 7.6px,transparent 7.6px)}
-.seg{background-image:linear-gradient(135deg,transparent 6.4px,color-mix(in srgb,var(--c) 70%,transparent) 6.4px 7.6px,transparent 7.6px),
-    linear-gradient(315deg,transparent 6.4px,color-mix(in srgb,var(--c) 70%,transparent) 6.4px 7.6px,transparent 7.6px),
-    linear-gradient(to bottom,color-mix(in srgb,var(--c) 15%,transparent),color-mix(in srgb,var(--c) 4%,transparent))}
-.filter-btn,.to-menu,.testa-btn,.mobile-control-toggle,.mobile-panel-close{--tg:6px}
 /* caratteri */
 body{font-family:var(--body)}
 .masthead h1{font-family:var(--tit);font-weight:600;letter-spacing:.16em;text-shadow:0 0 26px rgba(111,217,255,.32)}
@@ -4034,13 +4042,12 @@ body{font-family:var(--body)}
 .testa-riga{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 14px}
 .testa-riga .to-menu{margin:0}
 .testa-dx{display:flex;gap:8px}
-.to-menu,.testa-btn{border:1px solid rgba(111,217,255,.28)!important;background:rgba(3,7,13,.6)!important;color:#9fc3d6!important;
+.to-menu,.testa-btn{color:#9fc3d6!important;
   font:600 12px/1 var(--display)!important;letter-spacing:.16em!important;text-transform:uppercase;padding:9px 13px!important}
 .testa-btn{display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap}
-.to-menu:hover,.testa-btn:hover{color:var(--holo)!important;border-color:var(--holo)!important}
+.to-menu:hover,.testa-btn:hover{color:var(--holo)!important}
 .testa-btn .n{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 4px;background:var(--holo);color:#03070d;
   font:500 11px/1 var(--mono);letter-spacing:0}
-.testa-btn.attivo{color:#03070d!important;background:var(--holo)!important;border-color:var(--holo)!important}
 /* scheda: piccolo segno «visto» */
 .meta .tl-v{color:var(--c);border-left-color:var(--line)}
 .item.tl-fatto > .head .shot{opacity:.6}
