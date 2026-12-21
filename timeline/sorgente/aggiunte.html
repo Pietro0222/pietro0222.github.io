@@ -172,14 +172,11 @@ body{font-family:var(--body)}
 .episode-guide-card .tl-in-guida{padding:14px 18px 14px;margin:0}
 .tl-in-guida .tl-top{border-bottom:0;padding-bottom:0;margin-bottom:6px}
 
-/* ===== cielo rifatto (21/12/2026): un solo quadro fisso dipinto una volta (niente sfocature né
-   fusioni calcolate a ogni fotogramma), stelle lontane ferme e stelle vicine che scorrono con la
-   pagina in modo nativo. Nessun calcolo durante lo scorrimento, nessun salto se la pagina si allunga. */
-#sky,#stelle{display:none!important}
-body{position:relative}
+/* ===== cielo rifatto (21/12/2026): il fondo (colori, nebulose, via lattea) è un solo quadro fisso dipinto
+   una volta, senza sfocature calcolate di continuo. Le stelle restano quelle di prima, su tre livelli in
+   parallasse, mosse solo in base allo scorrimento (mai all'altezza della pagina: aprire una scheda non le fa saltare). */
+#sky{display:none!important}
 #cielo{position:fixed;left:0;top:0;width:100vw;height:100lvh;z-index:0;pointer-events:none;display:block}
-#stelle-lontane{position:fixed;left:0;top:0;width:100vw;height:100lvh;z-index:0;pointer-events:none;background-repeat:repeat}
-#stelle-vicine{position:absolute;left:0;top:0;right:0;bottom:0;z-index:0;pointer-events:none;background-repeat:repeat}
 #pianeti .pianeta{transform:none!important;will-change:auto!important}
 </style>
 <dialog class="tl-dlg" id="arrivoDlg" aria-labelledby="arrivoDlgT"><div class="in">
@@ -244,7 +241,7 @@ function contenuto(o){const id=o.id,cr=CR[id]||[],hm=HM[id]||[];let h="";
   if(cr.length)h+=`<span class="k">Nelle Cronache della Galassia</span><div class="tags">${cr.map(([k,n])=>`<a href="/cronache/#${encodeURIComponent(k)}">${esc(n)}</a>`).join("")}</div>`;
   if(hm.length)h+=`<span class="k">Luoghi su HOLOMAP</span><div class="tags" data-hm="${esc(id)}">${hm.slice(0,10).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("")}${hm.length>10?`<button type="button" data-altri>+ altri ${hm.length-10}</button>`:""}</div>`;
   const v=VISTI.has(id);
-  const testa=`<div class="tl-top"><button type="button" class="tl-spunta" data-visto aria-pressed="${v}"><span class="box" aria-hidden="true"></span><span class="lab">${v?"Visto o letto":"Segna come visto o letto"}</span></button>${PAGINE[id]?`<a class="tl-pag" href="${esc(PAGINE[id])}">Pagina dell'opera →</a>`:""}</div>`;
+  const testa=`<div class="tl-top"><button type="button" class="tl-spunta" data-visto aria-pressed="${v}"><span class="box" aria-hidden="true"></span><span class="lab">${v?"Visto o letto":"Segna come visto o letto"}</span></button></div>`;
   return testa+h}
 /* posizione e larghezza del pannello: misure di layout (mai durante le animazioni) */
 function posiziona(li,det){const h=li.querySelector(":scope > .head")||li;
@@ -334,12 +331,19 @@ addEventListener("hashchange",()=>{const id=daHash();if(id)vai(id)});
 <script>
 /* ===== cielo: disegnato una volta su canvas ===== */
 (()=>{
-  aggiornaParallasse=()=>{};
   const b=document.body;
   const cielo=document.createElement("canvas");cielo.id="cielo";cielo.setAttribute("aria-hidden","true");
-  const lontane=document.createElement("div");lontane.id="stelle-lontane";lontane.setAttribute("aria-hidden","true");
-  const vicine=document.createElement("div");vicine.id="stelle-vicine";vicine.setAttribute("aria-hidden","true");
-  b.prepend(vicine);b.prepend(lontane);b.prepend(cielo);
+  b.prepend(cielo);
+  /* parallasse delle stelle: se il browser non la fa da sé con lo scorrimento (scroll-driven, a tratto fisso),
+     la calcola questo script, solo da scrollY: livello x profondità, modulo della piastrella */
+  const fattaDalBrowser=window.CSS&&CSS.supports("animation-timeline: scroll()")&&CSS.supports("animation-range","0px 1px")&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(!fattaDalBrowser){
+    aggiornaParallasse=()=>{};
+    const strati=[...document.querySelectorAll("#stelle .layer")].map(el=>{el.style.animation="none";return {el,d:+el.dataset.depth,u:""}});
+    let atteso=false;const muovi=()=>{atteso=false;const y=Math.max(0,scrollY);
+      for(const s of strati){const t=(-(y*s.d)%820).toFixed(1);if(t!==s.u){s.u=t;s.el.style.transform=`translate3d(0,${t}px,0)`}}};
+    addEventListener("scroll",()=>{if(!atteso){atteso=true;requestAnimationFrame(muovi)}},{passive:true});muovi();
+  }
   /* sfondo: sfumature morbide, niente dettagli fini, quindi basta mezza risoluzione */
   function dipingi(){
     const W=innerWidth,H=Math.max(innerHeight,screen.height||0),k=.5;
@@ -375,24 +379,7 @@ addEventListener("hashchange",()=>{const id=daHash();if(id)vai(id)});
     const v=c.createRadialGradient(W/2,H/2,Math.min(W,H)*.3,W/2,H/2,Math.hypot(W,H)*.6);
     v.addColorStop(0,"rgba(1,3,8,0)");v.addColorStop(1,"rgba(1,3,8,.24)");c.fillStyle=v;c.fillRect(0,0,W,H);
   }
-  /* stelle: due piastrelle disegnate una volta e ripetute */
-  const COLORI=[["248,250,255",52],["220,232,255",19],["197,216,255",6],["255,244,223",17],["255,217,181",6]];
-  const tot=COLORI.reduce((a,x)=>a+x[1],0);
-  const col=()=>{let r=Math.random()*tot;for(const [c,w] of COLORI)if((r-=w)<=0)return c;return COLORI[0][0]};
-  function piastrella(TW,TH,n,forza){const R=2,cv=document.createElement("canvas");cv.width=TW*R;cv.height=TH*R;
-    const c=cv.getContext("2d");c.scale(R,R);
-    for(let i=0;i<n;i++){const m=Math.pow(Math.random(),3.2),x=6+Math.random()*(TW-12),y=6+Math.random()*(TH-12),k=col();
-      const d=(.42+m*2.1)*forza,op=Math.min(.9,(.14+m*.72));
-      if(m>.35){const a=d*(2.4+m*1.6),r=c.createRadialGradient(x,y,0,x,y,a);
-        r.addColorStop(0,`rgba(${k},${op*.5})`);r.addColorStop(.4,`rgba(${k},${op*.1})`);r.addColorStop(1,`rgba(${k},0)`);c.fillStyle=r;c.fillRect(x-a,y-a,a*2,a*2)}
-      if(m>.8){const r=d*(3+m*2);c.globalAlpha=op*.55;c.strokeStyle=`rgb(${k})`;c.lineWidth=Math.max(.35,d*.1);
-        c.beginPath();c.moveTo(x,y-r);c.lineTo(x,y+r);c.moveTo(x-r*.7,y);c.lineTo(x+r*.7,y);c.stroke();c.globalAlpha=1}
-      c.fillStyle=`rgba(${k},${op})`;c.beginPath();c.arc(x,y,Math.max(.4,d*.5),0,Math.PI*2);c.fill()}
-    return `url(${cv.toDataURL()})`}
   dipingi();
-  const fai=()=>{lontane.style.backgroundImage=piastrella(480,480,70,.8);lontane.style.backgroundSize="480px 480px";
-    vicine.style.backgroundImage=piastrella(560,760,22,1.25);vicine.style.backgroundSize="560px 760px"};
-  ("requestIdleCallback" in window)?requestIdleCallback(fai,{timeout:600}):setTimeout(fai,60);
   let t=0,w=innerWidth;addEventListener("resize",()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(t);t=setTimeout(dipingi,200)});
 })();
 </script>
