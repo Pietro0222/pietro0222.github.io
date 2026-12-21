@@ -4019,6 +4019,8 @@ if(location.hash.startsWith("#opera-")){
 /* finestre */
 .tl-dlg{border:1px solid rgba(111,217,255,.3);border-left:2px solid var(--c,#6fd9ff);background:#060c15;color:var(--ink);padding:0;
   width:min(560px,calc(100vw - 24px));max-height:min(86vh,760px);border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+html.tl-blocco,html.tl-blocco body{overflow:hidden!important}
+.tl-dlg .in{overscroll-behavior:contain}
 .tl-dlg::backdrop{background:rgba(1,3,7,.72);backdrop-filter:blur(3px)}
 .tl-dlg .in{padding:18px 18px 20px;overflow:auto;max-height:inherit}
 .tl-dlg .chiudi{position:absolute;top:10px;right:10px;width:30px;height:30px;border:1px solid rgba(226,234,244,.2);border-radius:6px;
@@ -4069,6 +4071,15 @@ if(location.hash.startsWith("#opera-")){
 <script>
 (()=>{
 const {CR,HM,PAGINE}=COLLEGAMENTI;
+/* con una finestra aperta la pagina sotto resta ferma (anche su iPhone) */
+function modale(d){const r=document.documentElement,b=innerWidth-r.clientWidth;r.classList.add("tl-blocco");if(b>0)document.body.style.paddingRight=b+"px";if(!d.open)d.showModal()}
+function blocca(e){const d=e.currentTarget,box=d.querySelector(".in"),t=e.target;
+  if(!box||!box.contains(t)||box.scrollHeight<=box.clientHeight+1){e.preventDefault();return}
+  if(e.type==="wheel"){const su=e.deltaY<0;if((su&&box.scrollTop<=0)||(!su&&box.scrollTop+box.clientHeight>=box.scrollHeight-1))e.preventDefault()}}
+document.querySelectorAll(".tl-dlg").forEach(d=>{
+  d.addEventListener("close",()=>{if(!document.querySelector(".tl-dlg[open]")){document.documentElement.classList.remove("tl-blocco");document.body.style.paddingRight=""}});
+  d.addEventListener("wheel",blocca,{passive:false});d.addEventListener("touchmove",blocca,{passive:false});
+});
 const ERA=Object.fromEntries(ERE.map(e=>[e.id,e]));
 const OP=new Map(OPERE.map(o=>[o.id,o]));
 const $=s=>document.querySelector(s);
@@ -4124,7 +4135,7 @@ function apri(id){const o=OP.get(id);if(!o)return;const e=ERA[o.e]||{},c=e.c||"#
   if(cr.length)h+=`<h3>Nelle Cronache della Galassia</h3><div class="tags">${cr.map(([k,n])=>`<a href="/cronache/#${encodeURIComponent(k)}">${esc(n)}</a>`).join("")}</div>`;
   if(hm.length)h+=`<h3>Luoghi su HOLOMAP</h3><div class="tags" data-hm="${esc(id)}">${hm.slice(0,14).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("")}${hm.length>14?`<button type="button" data-altri>+ altri ${hm.length-14}</button>`:""}</div>`;
   h+=`<div class="piede"><button type="button" data-visto aria-pressed="${VISTI.has(id)}">${VISTI.has(id)?"Già visto o letto":"Segna come visto o letto"}</button>${PAGINE[id]?`<a href="${esc(PAGINE[id])}">Pagina dell'opera</a>`:""}</div>`;
-  $("#operaDlgIn").innerHTML=h;dlg.dataset.id=id;if(!dlg.open)dlg.showModal()}
+  $("#operaDlgIn").innerHTML=h;dlg.dataset.id=id;modale(dlg)}
 dlg.addEventListener("click",e=>{
   if(e.target===dlg||e.target.closest("[data-chiudi]")){dlg.close();return}
   if(e.target.closest("[data-altri]")){const box=e.target.closest("[data-hm]");box.innerHTML=(HM[box.dataset.hm]||[]).map(([n,u])=>`<a href="${esc(u)}">${esc(n)}</a>`).join("");return}
@@ -4143,7 +4154,7 @@ const ia=$("#inArrivo"),ad=$("#arrivoDlg");
 if(arr.length){ia.hidden=false;$("#inArrivoN").textContent=arr.length;
   $("#arrivoL").innerHTML=arr.map(([o,d,s])=>{const c=(ERA[o.e]||{}).c||"#6fd9ff",g=["film","gioco"].includes(tipoGerarchico(o));
     return `<li><a href="#opera-${esc(o.id)}" data-vai="${esc(o.id)}" style="--c:${c}"><span class="mini" ${o.img?`style="background-image:url('${esc(percorsoCopertina(o.img,g))}?v=${CACHE_BUST}')"`:""}></span><span><span class="q">${esc(quando(d))}</span><span class="t">${esc(o.ti)}</span><span class="s">${esc(s)}</span></span></a></li>`}).join("")}
-ia.addEventListener("click",()=>ad.showModal());
+ia.addEventListener("click",()=>modale(ad));
 ad.addEventListener("click",e=>{if(e.target===ad||e.target.closest("[data-chiudi]")){ad.close();return}
   const a=e.target.closest("[data-vai]");if(a){e.preventDefault();ad.close();vai(a.dataset.vai)}});
 /* porta a una scheda: se i filtri la nascondono, li riapre tutti */
