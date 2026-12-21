@@ -326,6 +326,7 @@ body.lg .lgbtn:before{background-color:color-mix(in srgb,var(--lg) 35%,transpare
 .pt li.lgonly em{color:var(--lg)}
 .oob .lgsrc h3{color:var(--lg)}
 .watch li.plain{color:var(--ink)}
+.avv{margin-top:22px;padding:16px 8px 0;border-top:1px solid var(--line);font-size:11px;line-height:1.55;color:var(--ink-dim)}.avv p{margin:0 0 10px}.avv a{font:inherit;color:var(--ink);text-decoration:none}.avv a:hover{color:var(--holo)}.avv .avv-pr{letter-spacing:.08em;text-transform:uppercase;font-size:10.5px}
 </style>
 <style>.tl2-end em{bottom:19px!important}
 .tl2-brk{position:absolute;top:50%;transform:translate(-50%,-50%);z-index:7;pointer-events:none}
@@ -15465,7 +15466,7 @@ const total=v=>(v.parts||[]).reduce((a,p)=>a+p.ch.filter(c=>!c[3]).length,0);
 $('#toc').innerHTML='<h3>Sommario</h3>'+VOLS.map(v=>`<details class="vol${v.parts?'':' wip'}${v.lg?' lgonly':''}" style="--c:${v.c}"${v.parts?' open':''}><summary><b>${v.n}</b><span>${esc(v.t)}</span></summary>`+
  (v.parts?`<div class="sec"><a href="#volume-${v.id}">Introduzione</a></div>`+v.parts.map((p,pi)=>`<details class="part"><summary>${p.n?'Parte '+p.n+' · ':''}${esc(p.t)}</summary><ol>`+p.ch.map((c,ci)=>`<li${c[3]?' class="lgonly"':''}>`+(c[2]?`<a href="#${c[2]}"><data class="cn" data-k="${v.id}|${pi}|${ci}">${c[0]}</data>. ${esc(c[1])}</a>`:`<span><data class="cn" data-k="${v.id}|${pi}|${ci}">${c[0]}</data>. ${esc(c[1])}</span>`)+'</li>').join('')+'</ol></details>').join('')+''
   :'')+'</details>').join('')+
- '<div class="apx"><a href="#frontespizio">Frontespizio</a><a href="#nomi">Indice dei nomi</a><a href="#luoghi">Indice dei luoghi</a></div>';
+ '<div class="apx"><a href="#frontespizio">Frontespizio</a><a href="#nomi">Indice dei nomi</a><a href="#luoghi">Indice dei luoghi</a></div><div class="avv"><p>Cambusa del Falcon è un progetto amatoriale e senza scopo di lucro, non affiliato né approvato da Lucasfilm Ltd. o The Walt Disney Company. Star Wars e i relativi personaggi, luoghi, marchi e immagini ufficiali appartengono ai rispettivi titolari dei diritti.</p><p>Testi originali basati su <a href="https://starwars.fandom.com/" target="_blank" rel="noopener">Wookieepedia</a>, con licenza <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.it" target="_blank" rel="noopener">CC BY-SA 3.0</a>; le fonti sono indicate in fondo a ogni capitolo. Le carte sono ricostruzioni amatoriali.</p><p>Segnalazioni o rimozioni: <a href="mailto:starwarsita.redazione@gmail.com">starwarsita.redazione@gmail.com</a></p><p><a class="avv-pr" href="/privacy/">Informativa privacy</a></p></div>';
 document.querySelectorAll('.toc .part').forEach(d=>{if(d.querySelector('a'))d.open=true});
 
 /* frontespizio */

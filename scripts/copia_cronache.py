@@ -11,6 +11,17 @@ T = 'Cronache della Galassia · la storia di Star Wars, era per era'
 D = ("La storia della galassia di Star Wars raccontata come un libro di storia: otto volumi, dalle origini della "
      "Vecchia Repubblica al Nuovo Ordine Jedi, con le carte di ogni capitolo, i collegamenti a HOLOMAP e alla timeline. Canon, con Legends attivabile.")
 
+AVV = ('<div class="avv"><p>Cambusa del Falcon è un progetto amatoriale e senza scopo di lucro, non affiliato né approvato da Lucasfilm Ltd. '
+       'o The Walt Disney Company. Star Wars e i relativi personaggi, luoghi, marchi e immagini ufficiali appartengono ai rispettivi titolari dei diritti.</p>'
+       '<p>Testi originali basati su <a href="https://starwars.fandom.com/" target="_blank" rel="noopener">Wookieepedia</a>, con licenza '
+       '<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.it" target="_blank" rel="noopener">CC BY-SA 3.0</a>; le fonti sono indicate in fondo a ogni capitolo. '
+       'Le carte sono ricostruzioni amatoriali.</p>'
+       '<p>Segnalazioni o rimozioni: <a href="mailto:starwarsita.redazione@gmail.com">starwarsita.redazione@gmail.com</a></p>'
+       '<p><a class="avv-pr" href="/privacy/">Informativa privacy</a></p></div>')
+CSS_AVV = ('.avv{margin-top:22px;padding:16px 8px 0;border-top:1px solid var(--line);font-size:11px;line-height:1.55;color:var(--ink-dim)}'
+           '.avv p{margin:0 0 10px}.avv a{font:inherit;color:var(--ink);text-decoration:none}.avv a:hover{color:var(--holo)}'
+           '.avv .avv-pr{letter-spacing:.08em;text-transform:uppercase;font-size:10.5px}\n')
+
 def main():
     s = open(sys.argv[1], encoding='utf-8').read()
     # font: via i collegamenti a Google Fonts, al loro posto il foglio del sito
@@ -31,6 +42,12 @@ def main():
              f'<script type="application/ld+json">{ld}</script>\n')
     s, k = re.subn(r'<title>[^<]*</title>\n', lambda _: testa, s, count=1)
     if k != 1: sys.exit('titolo della pagina non trovato')
+    # Pietro (21/12/2026): avvertenze e informativa privacy in fondo al menu laterale (sommario)
+    fine_toc = '<a href="#luoghi">Indice dei luoghi</a></div>\''
+    if s.count(fine_toc) != 1: sys.exit('fine del sommario non trovata: controllare il menu laterale')
+    s = s.replace(fine_toc, fine_toc[:-1] + AVV.replace("'", '&#39;') + "'")
+    s, k = re.subn(r'</style>', lambda _: CSS_AVV + '</style>', s, count=1)
+    if k != 1: sys.exit('stile della pagina non trovato')
     os.makedirs(os.path.join(RADICE, 'cronache'), exist_ok=True)
     open(os.path.join(RADICE, 'cronache', 'index.html'), 'w', encoding='utf-8').write(s)
     print('cronache/index.html scritto,', len(s.encode()) // 1024, 'KB')
