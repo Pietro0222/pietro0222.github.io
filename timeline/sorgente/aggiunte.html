@@ -22,7 +22,7 @@
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--holo:#6fd9ff;--tg:10px}
 /* angoli tagliati disegnati solo con sfumature di sfondo: niente ritagli, niente immagini,
    niente riquadri sotto. Cornice (4 lati + 2 diagonali) e riempimento con gli angoli vuoti. */
-.cornice,.episode-expand,.item .mobile-expand,.seg,.search,.filter-btn,.mobile-control-toggle,.mobile-panel-close,.to-menu,.testa-btn,.head,.tl-det-box,.episode-guide-card,.comic-guide-card{
+.cornice,.back-top,.episode-expand,.item .mobile-expand,.seg,.search,.filter-btn,.mobile-control-toggle,.mobile-panel-close,.to-menu,.testa-btn,.head,.tl-det-box,.episode-guide-card,.comic-guide-card{
   --tg:10px;--bc:rgba(148,178,206,.18);--bd:var(--bc);--fa:rgba(9,14,24,.93);--fb:var(--fa);
   border:0!important;border-image:none!important;border-radius:0!important;box-shadow:none!important;
   transition-property:transform,opacity,color,filter!important;
@@ -159,6 +159,12 @@ body{font-family:var(--body)}
   .title{font-size:17.5px}
 }
 
+/* torna all'inizio: stesso stile dei pulsanti nuovi, senza sfocatura dietro */
+.back-top{--tg:10px;--bc:rgba(111,217,255,.42);--bd:var(--holo);--fa:rgba(4,9,16,.94);color:var(--holo)!important;
+  -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  transition-property:opacity,visibility,transform,color!important;transition-duration:.2s!important}
+.back-top:hover,.back-top:focus-visible{--bc:var(--holo);color:#fff!important}
+.back-top span::before,.back-top span::after{border-top-width:1.5px!important;border-left-width:1.5px!important;width:8px!important;height:8px!important;left:5px!important}
 /* pulsanti + / −: angoli tagliati e tratti sottili */
 .episode-expand,.item .mobile-expand{--tg:5px;--bc:color-mix(in srgb,var(--c) 70%,transparent);--bd:var(--bc);--fa:rgba(3,5,11,.92)}
 .item.has-comic-guide .episode-expand{border-radius:0}
