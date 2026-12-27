@@ -1,0 +1,167 @@
+/* Light theme of the Cronache, plus the button that switches theme.
+   Idea: the same archive printed on cold paper; dark ink, no neon glow.
+   Everything except the button applies only under html[data-tema="chiaro"]: the dark theme is untouched.
+   Many !important are needed because the original rules already use them. */
+
+/* ---------- theme button (both themes) ---------- */
+header.top .temabtn{flex:none;display:grid;place-items:center;width:38px;height:34px;padding:0;box-sizing:border-box;border:1px solid var(--line);color:var(--ink-dim)}
+header.top .temabtn:hover{color:var(--holo);border-color:var(--holo)}
+.temabtn svg{width:17px;height:17px}
+.temabtn .luna,html[data-tema="chiaro"] .temabtn .sole{display:none}
+html[data-tema="chiaro"] .temabtn .luna{display:block}
+@media (orientation:portrait){
+  header.top{grid-template-columns:auto minmax(0,1fr) auto auto auto!important}
+  header.top .temabtn{grid-column:5!important}
+}
+/* phones: tighter header, so the title still fits in full next to the fifth button */
+@media (orientation:portrait) and (max-width:430px){
+  header.top{column-gap:6px!important}
+  header.top :is(.menu,.sxb,.temabtn){width:34px!important}
+  header.top .lgbtn{width:44px}
+  header.top .menu:before{left:8px;right:8px}
+  header.top .brand{letter-spacing:0!important}
+}
+
+/* ---------- palette ---------- */
+html[data-tema="chiaro"]{color-scheme:light;
+  --void:#eef3f6;--holo:#0a6388;--holo-dim:#386b83;--ink:#16293a;--ink-dim:#4a6273;--amber:#8a5000;
+  --line:rgba(18,72,100,.26);--panel:rgba(255,255,255,.72);--lg:#855c00;
+  --strong:#0b2032;--paper:#fbfdfe;--hair:rgba(18,72,100,.14)}
+
+/* Era and volume colours come from inline styles and are tuned for a dark page. Each container keeps the
+   original in --era0 / --c0 and hands its children a version dark enough to be read on paper. */
+html[data-tema="chiaro"] :is(section.view,#notepop){--era0:var(--era)}
+html[data-tema="chiaro"] :is(.vol,.vc,.tl2,.tl2-s,a.rxr){--c0:var(--c)}
+html[data-tema="chiaro"] :is(section.view,#notepop)>*,
+html[data-tema="chiaro"] #notepop:before{--era:color-mix(in srgb,var(--era0) 52%,#0b2032)}
+html[data-tema="chiaro"] :is(.vol,.vc,.tl2,.tl2-s,a.rxr)>*,
+html[data-tema="chiaro"] a.rxr:after{--c:color-mix(in srgb,var(--c0) 52%,#0b2032)}
+@supports (color:oklch(from red l c h)){
+  html[data-tema="chiaro"] :is(section.view,#notepop)>*,
+  html[data-tema="chiaro"] #notepop:before{--era:oklch(from var(--era0) min(l,.47) c h)}
+  html[data-tema="chiaro"] :is(.vol,.vc,.tl2,.tl2-s,a.rxr)>*,
+  html[data-tema="chiaro"] a.rxr:after{--c:oklch(from var(--c0) min(l,.47) c h)}
+}
+
+/* ---------- page, header, table of contents ---------- */
+html[data-tema="chiaro"] body:before{background:repeating-linear-gradient(0deg,rgba(18,72,100,.018) 0 1px,transparent 1px 3px),radial-gradient(ellipse 90% 70% at 50% 30%,rgba(255,255,255,.75),transparent 70%)}
+html[data-tema="chiaro"] .top{background:rgba(246,250,252,.93)}
+html[data-tema="chiaro"] nav.toc{scrollbar-color:#a9bcc8 transparent}
+@media (orientation:portrait){
+  html[data-tema="chiaro"] nav.toc{background:#f6fafc}
+  html[data-tema="chiaro"] body.open nav.toc{box-shadow:20px 0 60px rgba(20,50,70,.28)}
+}
+html[data-tema="chiaro"] .toc summary:hover{background:rgba(10,99,136,.07)}
+html[data-tema="chiaro"] .toc .vol[open]>summary{color:var(--strong)}
+html[data-tema="chiaro"] .toc li a[aria-current]{color:var(--strong)!important}
+html[data-tema="chiaro"] body:not(.lg) .lgbtn:before{background-color:rgba(18,72,100,.12);background-image:radial-gradient(ellipse 18% 33% at 27% 50%,#5c7688 96%,transparent 100%)!important}
+
+/* ---------- strong text: white in the dark theme, ink here ---------- */
+html[data-tema="chiaro"] :is(.brand,.front h1,.vc h2,.volhead h1,.pt h2,.body h2,.body h3,.idx h1,.lgb h3,.pq,.body em,.body b,.dz .t,#notepop b,.tl-s.on b,.pl.hot,.vband a:hover span,.vband a.on span,.tl2-ev.on,.vc .resume:hover b,.vc .resume:focus-visible b,.nm){color:var(--strong)}
+html[data-tema="chiaro"] :is(.box h3,.pager a b,.pager>span b,.rx .rxe dt){color:var(--strong)!important}
+html[data-tema="chiaro"] section.view:not(.lgch) .chead h1{color:var(--strong)}
+html[data-tema="chiaro"] :is(.brand,.front h1,.chead h1,.body .dt,.body p.first,.rx .rxl,.rx .rxe dt,.vc .n,.pl.hot,.tl2-ev.on b){text-shadow:none!important}
+html[data-tema="chiaro"] .body p.first:first-letter{text-shadow:none}
+
+/* ---------- running text and secondary text ---------- */
+html[data-tema="chiaro"] :is(.body p,.cl .pres,.nfb p,.dz p,.vc .resume b,.tl2-ev,.tl2-e1,.tl2-e2){color:var(--ink)}
+html[data-tema="chiaro"] :is(.body .dt,.yr,.meta2 dd a.yr){color:#23465e!important}
+html[data-tema="chiaro"] :is(.oob ul.watch a,.rx a.rxr){color:var(--ink)!important}
+html[data-tema="chiaro"] :is(.oob .src,.rx a.rxr i,.pager>span){color:var(--ink-dim)!important}
+html[data-tema="chiaro"] :is(.dz .hd,.dz a .cd,.dz .s,.dz .go i,.oob ul.watch li:not(:has(a)),.rx .rxh p.d,.rx .rxc,.rx .rxm i,.chead .cat,.chead .cat .st,.tl2-end em){color:var(--ink-dim)}
+html[data-tema="chiaro"] .chead .cat :is(.apo,.lgonly){color:var(--lg)}
+html[data-tema="chiaro"] :is(.pl,.yr,.oob a,.idx dd a):hover{filter:none;color:var(--strong)!important}
+
+/* ---------- cards and panels ---------- */
+html[data-tema="chiaro"] .pager>span{opacity:.85}
+html[data-tema="chiaro"] :is(.pt li,.meta div,.meta2){background:var(--paper)}
+html[data-tema="chiaro"] .parts.vt .pt li{background:none}
+html[data-tema="chiaro"] :is(.nf,.lgb:not(span)){background:rgba(255,255,255,.6)}
+html[data-tema="chiaro"] .vc{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 20%,var(--paper)),color-mix(in srgb,var(--c) 4%,var(--paper)) 70%)!important}
+html[data-tema="chiaro"] .vc:hover{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 32%,var(--paper)),color-mix(in srgb,var(--c) 10%,var(--paper)) 70%)!important}
+html[data-tema="chiaro"] :is(.cidx ol li a,.oob ul.watch a,.oob ul.watch li:not(:has(a))){border-bottom-color:var(--hair)!important}
+html[data-tema="chiaro"] :is(.parts.vt .pt li,.rx .rxe){border-bottom-color:var(--hair)}
+html[data-tema="chiaro"] .cr .map{border-bottom-color:var(--line)!important}
+html[data-tema="chiaro"] .parts.vt .pt:before{background:var(--void)}
+/* labels and badges filled with the era colour: that colour is dark now, so the text turns white */
+html[data-tema="chiaro"] :is(.dz .w .tab,.rx .rxh .tab,.rx a.rxr em),
+html[data-tema="chiaro"] .oob .watch li:before,
+html[data-tema="chiaro"] :is(.lgp,.lgi):before{color:#fff}
+html[data-tema="chiaro"] :is(.cidx ol li a i,.oob>.k,.box>.k,.lgi span.lgb){color:#fff!important}
+
+/* ---------- timeline in the chapter header ---------- */
+html[data-tema="chiaro"] :is(.tl-s b,.vband a span){color:var(--ink)}
+html[data-tema="chiaro"] :is(.tl2-ev,.tl2-e1,.tl2-e2){text-shadow:0 0 2px var(--void),0 0 4px var(--void),0 0 6px var(--void)}
+html[data-tema="chiaro"] :is(.tl2-yr,.tl2-y0){color:var(--strong);text-shadow:none}
+html[data-tema="chiaro"] .tl2-yr:after,html[data-tema="chiaro"] .tl2-y0:before{background:rgba(11,32,50,.5)}
+html[data-tema="chiaro"] .tl2-s b{opacity:1}
+html[data-tema="chiaro"] .tl2-m{background:var(--strong)}
+html[data-tema="chiaro"] .tl2-end{background:var(--c)}
+html[data-tema="chiaro"] .tl2-brk b,html[data-tema="chiaro"] .tl2-brk.on b{border-color:var(--strong)}
+
+/* ---------- notes and search ---------- */
+html[data-tema="chiaro"] #notepop{color:var(--ink);background:linear-gradient(90deg,color-mix(in srgb,var(--era) 14%,var(--paper)),var(--paper) 70%)!important;box-shadow:0 18px 50px rgba(20,50,70,.3)}
+html[data-tema="chiaro"] #notepop .nft{color:var(--ink-dim);border-top-color:var(--line)}
+html[data-tema="chiaro"] #notepop .nft a{color:var(--holo);border-bottom-color:currentColor}
+html[data-tema="chiaro"] .sx{background:var(--paper);border-color:var(--line);color:var(--ink-dim)}
+html[data-tema="chiaro"] .sx kbd{color:var(--ink-dim);border-color:var(--line)}
+html[data-tema="chiaro"] .sxb{border-color:var(--line)}
+html[data-tema="chiaro"] :is(.sx,.sxb) svg{stroke:var(--holo)}
+html[data-tema="chiaro"] #sxr{background:var(--paper);border-color:var(--line);border-left-color:var(--holo);box-shadow:0 18px 40px rgba(20,50,70,.28)}
+html[data-tema="chiaro"] #sxr input{color:var(--strong);border-color:var(--line);background-color:#fff!important}
+html[data-tema="chiaro"] #sxr :is(h4,.thd){color:var(--holo)}
+html[data-tema="chiaro"] #sxr :is(.thd,.ft){border-color:var(--line)}
+html[data-tema="chiaro"] #sxr a b{color:var(--ink)}
+html[data-tema="chiaro"] #sxr :is(a em,a small,.no,.ft,.thd span+span){color:var(--ink-dim)}
+html[data-tema="chiaro"] #sxr mark{background:#ffe08a;color:var(--strong)}
+
+/* ---------- registers of names and places ---------- */
+html[data-tema="chiaro"] .rx .rxh{border-color:var(--line);background:rgba(255,255,255,.6)}
+html[data-tema="chiaro"] .rx .rxh .tab{background:var(--holo)}
+html[data-tema="chiaro"] .rx .rxs{background:var(--paper);border-color:var(--line);color:var(--holo)}
+html[data-tema="chiaro"] .rx .rxs:focus-within{border-color:var(--holo);box-shadow:0 0 0 1px var(--line)}
+html[data-tema="chiaro"] .rx .rxs input{color:var(--strong)}
+html[data-tema="chiaro"] .rx .rxa{border-top-color:var(--hair)}
+html[data-tema="chiaro"] .rx .rxa a{color:var(--ink)}
+html[data-tema="chiaro"] .rx .rxa a:hover{color:var(--strong);border-color:var(--holo);background:rgba(10,99,136,.08)}
+html[data-tema="chiaro"] .rx :is(.rxl,.rxe dt .hmx,.rxn:hover){color:var(--holo)}
+html[data-tema="chiaro"] .rx .rxe dt .hmx{border-color:var(--line)}
+html[data-tema="chiaro"] .rx .rxe dt .hmx:hover{color:#fff;background:var(--holo)}
+html[data-tema="chiaro"] .rx .rxl:after{background:linear-gradient(90deg,var(--line),transparent)}
+html[data-tema="chiaro"] .rx .rxn:after{border-color:var(--holo)}
+html[data-tema="chiaro"] .rx a.rxr span,html[data-tema="chiaro"] .rx a.rxr:hover span{color:var(--ink)}
+/* here --c or --era sits on the element itself or its parent, so it is darkened on the spot */
+html[data-tema="chiaro"] .rx :is(a.rxr b,.rxm b){color:color-mix(in srgb,var(--c,#0a6388) 38%,#0b2032)}
+html[data-tema="chiaro"] .volhead .k{color:color-mix(in srgb,var(--era) 42%,#0b2032)}
+@supports (color:oklch(from red l c h)){
+  html[data-tema="chiaro"] .rx :is(a.rxr b,.rxm b){color:oklch(from var(--c,#0a6388) min(l,.47) c h)}
+  html[data-tema="chiaro"] .volhead .k{color:oklch(from var(--era) min(l,.47) c h)}
+}
+
+/* ---------- chapter maps: CSS wins over the SVG attributes written by the scripts ---------- */
+html[data-tema="chiaro"] .map{background:var(--paper)}
+html[data-tema="chiaro"] .map svg path[stroke="#6fd9ff"]{stroke:#2a7596}
+html[data-tema="chiaro"] .map svg path[stroke="#9fb0c8"]{stroke:#4a6a80;stroke-opacity:.38}
+html[data-tema="chiaro"] .map svg path[stroke="#020a12"]{stroke:#22394a;stroke-opacity:.75;stroke-width:.8}
+html[data-tema="chiaro"] .map svg .pin[fill="#d9f3ff"]{fill:#17384d}
+html[data-tema="chiaro"] .map svg .pin[fill="#ffb85c"]{fill:#b45f00}
+html[data-tema="chiaro"] .map svg text{stroke:var(--paper)!important}
+html[data-tema="chiaro"] .map svg text[style*="fill"]{fill:#a8261a!important}
+html[data-tema="chiaro"] .map .leg i{box-shadow:0 0 0 1px rgba(18,72,100,.35)}
+html[data-tema="chiaro"] .map .leg li[style*="#"]{color:var(--ink)!important}
+@media (orientation:landscape){
+  html[data-tema="chiaro"] .cr .rp circle{stroke:var(--paper)}
+  html[data-tema="chiaro"] .cr .rp text{fill:var(--strong)}
+  html[data-tema="chiaro"] .cr .rp text.old{fill:#48606f}
+  html[data-tema="chiaro"] .cr .rd circle{fill:#17384d}
+}
+
+/* ---------- access screen ---------- */
+html[data-tema="chiaro"] #acc{background:radial-gradient(ellipse at 50% 45%,#fff 0,#dfe9ef 70%)}
+html[data-tema="chiaro"] #acc .bx{background:rgba(255,255,255,.8);border-color:var(--line);border-left-color:var(--holo)}
+html[data-tema="chiaro"] #acc .tt{color:var(--strong)}
+html[data-tema="chiaro"] #acc .tt .ta{color:var(--holo)}
+html[data-tema="chiaro"] #acc :is(.hd,.au,.ln,.sk,.wt){color:var(--ink-dim)}
+html[data-tema="chiaro"] #acc .ln li::before{color:var(--holo)}
+html[data-tema="chiaro"] #acc .ln li::after{color:var(--ink-dim)}
+html[data-tema="chiaro"] #acc .ok{color:#0f7040}
