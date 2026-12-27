@@ -138,23 +138,15 @@ html[data-tema="chiaro"] .volhead .k{color:color-mix(in srgb,var(--era) 42%,#0b2
   html[data-tema="chiaro"] .volhead .k{color:oklch(from var(--era) min(l,.47) c h)}
 }
 
-/* ---------- chapter maps: CSS wins over the SVG attributes written by the scripts ---------- */
+/* ---------- chapter maps: the drawing stays dark, as in space; caption and legend follow the light theme ---------- */
 html[data-tema="chiaro"] .map{background:var(--paper)}
-html[data-tema="chiaro"] .map svg path[stroke="#6fd9ff"]{stroke:#2a7596}
-html[data-tema="chiaro"] .map svg path[stroke="#9fb0c8"]{stroke:#4a6a80;stroke-opacity:.38}
-html[data-tema="chiaro"] .map svg path[stroke="#020a12"]{stroke:#22394a;stroke-opacity:.75;stroke-width:.8}
-html[data-tema="chiaro"] .map svg .pin[fill="#d9f3ff"]{fill:#17384d}
-html[data-tema="chiaro"] .map svg .pin[fill="#ffb85c"]{fill:#b45f00}
-html[data-tema="chiaro"] .map svg text{stroke:var(--paper)!important}
-html[data-tema="chiaro"] .map svg text[style*="fill"]{fill:#a8261a!important}
+/* the original palette is given back to the drawing only: keep it equal to :root in css/01-base.css */
+html[data-tema="chiaro"] .map svg[data-map]{color-scheme:dark;color:#d9f3ff;background:#051019;
+  --void:#03070d;--holo:#6fd9ff;--holo-dim:#2b6f8c;--ink:#d9f3ff;--ink-dim:#7fa9bd;--amber:#ffb85c;--era:var(--era0)}
 html[data-tema="chiaro"] .map .leg i{box-shadow:0 0 0 1px rgba(18,72,100,.35)}
+/* area swatches are 60% transparent: mix them with the map's dark, not with the paper, so they match the drawing */
+html[data-tema="chiaro"] .map .leg i[style*="opacity:.6"]{opacity:1!important;box-shadow:inset 0 0 0 9px rgba(5,16,25,.4)}
 html[data-tema="chiaro"] .map .leg li[style*="#"]{color:var(--ink)!important}
-@media (orientation:landscape){
-  html[data-tema="chiaro"] .cr .rp circle{stroke:var(--paper)}
-  html[data-tema="chiaro"] .cr .rp text{fill:var(--strong)}
-  html[data-tema="chiaro"] .cr .rp text.old{fill:#48606f}
-  html[data-tema="chiaro"] .cr .rd circle{fill:#17384d}
-}
 
 /* ---------- access screen ---------- */
 html[data-tema="chiaro"] #acc{background:radial-gradient(ellipse at 50% 45%,#fff 0,#dfe9ef 70%)}

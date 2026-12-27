@@ -80,9 +80,10 @@
  const esc2=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
  const NAMES=Object.entries(PLC).filter(([id,v])=>v[0].length>3).map(([id,v])=>[id,new RegExp('(?<!Lord|esercito di|Jedi di)(^|[^\\p{L}])'+esc2(v[0])+'($|[^\\p{L}])','u')]);
  const build=sec=>{const b=sec.querySelector('.body'),sv=sec.querySelector('.cr .map svg');if(!b||!sv||!sv.querySelector('path'))return null;
-  if(sv._show)return sv;const T=fit(sv)||{k:.3638,ox:-280.1,oy:-331.4};
-  const gd=document.createElementNS(NS,'g'),gp=document.createElementNS(NS,'g');gd.setAttribute('class','rd');gp.setAttribute('class','rp');sv.appendChild(gd);sv.appendChild(gp);
-  const cap=document.createElement('div');cap.className='cap2';sv.closest('.map').insertBefore(cap,sv.nextSibling);
+  /* drawMap (Legends switch, chapter change) empties the svg: the markers must then be built again */
+  if(sv._show&&sv._marks.isConnected)return sv;last=null;const T=fit(sv)||{k:.3638,ox:-280.1,oy:-331.4};
+  const gd=document.createElementNS(NS,'g'),gp=document.createElementNS(NS,'g');gd.setAttribute('class','rd');gp.setAttribute('class','rp');sv.appendChild(gd);sv.appendChild(gp);sv._marks=gp;
+  const fig=sv.closest('.map');let cap=fig.querySelector('.cap2');if(!cap){cap=document.createElement('div');cap.className='cap2';fig.insertBefore(cap,sv.nextSibling)}
   const all=[...new Set([...b.querySelectorAll('.pl')].map(a=>a.dataset.p))].filter(id=>PLC[id]);
   all.forEach(id=>{const c=document.createElementNS(NS,'circle');c.setAttribute('cx',PLC[id][1]*T.k+T.ox);c.setAttribute('cy',PLC[id][2]*T.k+T.oy);c.setAttribute('r',1.5);gd.appendChild(c)});
   sv._show=(ids,prev=[])=>{gp.innerHTML='';const names=[],pn=[],boxes=[];
@@ -110,5 +111,5 @@
   if(best&&!ids.length){let n=best;while(n&&!ids.length){n=n.previousElementSibling;if(!n||n.tagName==='H2')break;ids=pids(n)}}const key=sec.id+'|'+ids.join();
   const prev=[];if(best){for(const p of b.querySelectorAll(':scope > p, .nf p')){if(p===best)break;if(p.offsetParent)pids(p).forEach(id=>{if(!prev.includes(id))prev.push(id)})}prev.reverse()}
   if(key===last)return;last=key;sec.querySelectorAll('.pl.hot').forEach(a=>a.classList.remove('hot'));if(best)best.querySelectorAll('.pl').forEach(a=>a.classList.add('hot'));sv._show(ids,prev)};
- addEventListener('scroll',()=>requestAnimationFrame(spy),{passive:true});addEventListener('resize',()=>{last=null;spy()});addEventListener('hashchange',()=>{last=null;setTimeout(spy,400);setTimeout(spy,1200)});setTimeout(spy,800);setTimeout(spy,2000);
+ addEventListener('scroll',()=>requestAnimationFrame(spy),{passive:true});addEventListener('resize',()=>{last=null;spy()});addEventListener('hashchange',()=>{last=null;setTimeout(spy,400);setTimeout(spy,1200)});document.getElementById('lgbtn')?.addEventListener('click',spy);setTimeout(spy,800);setTimeout(spy,2000);
 })();
