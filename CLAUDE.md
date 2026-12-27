@@ -38,7 +38,9 @@ Non fare mai queste cose:
 | `js/dati/luoghi.js` | Luoghi e coordinate (`PL`) |
 | `js/dati/note.js` | Note sui nomi, per capitolo (`NOTE`) |
 | `js/dati/opere.js` | «Dove vederlo o leggerlo» (`WATCH`); lo legge anche `genera_timeline.py` |
-| `js/dati/carte.js`, `aree.js`, `rotte.js` | Carte dei capitoli, territori, rotte. `aree.js` pesa 5 MB: cercaci dentro, non leggerlo intero |
+| `js/dati/glossario.js` | Termini spiegati in tutti i capitoli (`GLOSS`) |
+| `js/dati/dossier.js` | Presentazione di ogni parte dei volumi, nello stesso ordine di `VOLS` (`DOSS`) |
+| `js/dati/carte.js`, `aree.js`, `rotte.js`, `regioni.js` | Carte dei capitoli, territori, rotte, regioni della galassia (`REG`). `aree.js` pesa 5 MB: cercaci dentro, non leggerlo intero |
 | `js/dati/indici.js`, `ricerca.js` | **Generati**, non modificarli |
 | `js/01…11` | Logica della pagina, nell'ordine di caricamento |
 

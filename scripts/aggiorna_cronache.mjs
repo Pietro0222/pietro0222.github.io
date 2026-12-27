@@ -126,8 +126,7 @@ const CH = load('js/dati/capitoli.js', 'CH');
 const PL = load('js/dati/luoghi.js', 'PL');
 const NOTE = load('js/dati/note.js', 'NOTE');
 const page = read('index.html');
-const glossary = new Set(
-  Object.keys(vm.runInContext('(' + read('js/02-note-indici.js').match(/const GLOSS=(\{.*?\});\n/s)[1] + ')', context)));
+const glossary = new Set(Object.keys(load('js/dati/glossario.js', 'GLOSS')));
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: '\u00a0', apos: "'" };
 const decode = t => t.replace(/&(?:#(\d+)|#x([\da-f]+)|(\w+));/gi, (all, dec, hex, name) =>
