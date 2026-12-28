@@ -1,5 +1,7 @@
 /* Light theme of the Cronache, plus the button that switches theme.
-   Idea: the same archive printed on cold paper; dark ink, no neon glow.
+   Idea: the same archive on a white sheet. What is light in the dark theme becomes colour here:
+   full era colour for bars, badges and tinted panels, a darker tone of it only for text, soft coloured
+   shadows where the dark theme glows.
    Everything except the button applies only under html[data-tema="chiaro"]: the dark theme is untouched.
    Many !important are needed because the original rules already use them. */
 
@@ -24,44 +26,64 @@ html[data-tema="chiaro"] .temabtn .luna{display:block}
 
 /* ---------- palette ---------- */
 html[data-tema="chiaro"]{color-scheme:light;
-  --void:#eef3f6;--holo:#0a6388;--holo-dim:#386b83;--ink:#16293a;--ink-dim:#4a6273;--amber:#8a5000;
-  --line:rgba(18,72,100,.26);--panel:rgba(255,255,255,.72);--lg:#855c00;
-  --strong:#0b2032;--paper:#fbfdfe;--hair:rgba(18,72,100,.14)}
+  --void:#f8fbfd;--holo:#006fa3;--holo-dim:#2c6c8a;--ink:#14283a;--ink-dim:#456073;--amber:#a14f00;
+  --line:rgba(0,86,132,.28);--panel:#fff;--lg:#8f5a00;
+  --strong:#071b2c;--paper:#fff;--hair:rgba(0,86,132,.16);--sky:#27b4ee}
 
 /* Era and volume colours come from inline styles and are tuned for a dark page. Each container keeps the
-   original in --era0 / --c0 and hands its children a version dark enough to be read on paper. */
-html[data-tema="chiaro"] :is(section.view,#notepop){--era0:var(--era)}
-html[data-tema="chiaro"] :is(.vol,.vc,.tl2,.tl2-s,a.rxr){--c0:var(--c)}
-html[data-tema="chiaro"] :is(section.view,#notepop)>*,
+   original in --era0 / --c0 (used for fills, bars and borders) and hands its children a version dark enough
+   to be read on white; very light hues (gold, sand) also turn a little warmer, or they would go olive.
+   --on is the text colour that reads best on top of the full colour. */
+html[data-tema="chiaro"] :is(section.view,#notepop,.volhead[style]){--era0:var(--era);--on:#0b1a28}
+html[data-tema="chiaro"] :is(.vol,.vc,.tl2,.tl2-s,.tl-s,a.rxr,.rxm b){--c0:var(--c);--on:#0b1a28}
+html[data-tema="chiaro"] :is(section.view,#notepop,.volhead[style])>*,
 html[data-tema="chiaro"] #notepop:before{--era:color-mix(in srgb,var(--era0) 52%,#0b2032)}
 html[data-tema="chiaro"] :is(.vol,.vc,.tl2,.tl2-s,a.rxr)>*,
 html[data-tema="chiaro"] a.rxr:after{--c:color-mix(in srgb,var(--c0) 52%,#0b2032)}
-@supports (color:oklch(from red l c h)){
-  html[data-tema="chiaro"] :is(section.view,#notepop)>*,
-  html[data-tema="chiaro"] #notepop:before{--era:oklch(from var(--era0) min(l,.47) c h)}
+@supports (color:oklch(from red calc(l*1) c h)){
+  html[data-tema="chiaro"] :is(section.view,#notepop,.volhead[style]){--on:oklch(from var(--era0) calc(.12 + .88*clamp(0,(.6 - l)*999,1)) .02 h)}
+  html[data-tema="chiaro"] :is(.vol,.vc,.tl2,.tl2-s,.tl-s,a.rxr,.rxm b){--on:oklch(from var(--c0) calc(.12 + .88*clamp(0,(.6 - l)*999,1)) .02 h)}
+  html[data-tema="chiaro"] :is(section.view,#notepop,.volhead[style])>*,
+  html[data-tema="chiaro"] #notepop:before{--era:oklch(from var(--era0) min(l,.475) calc(c*1.1) calc(h - 22*clamp(0,(c - .04)*999,1)*clamp(0,(l - .77)*999,1)))}
   html[data-tema="chiaro"] :is(.vol,.vc,.tl2,.tl2-s,a.rxr)>*,
-  html[data-tema="chiaro"] a.rxr:after{--c:oklch(from var(--c0) min(l,.47) c h)}
+  html[data-tema="chiaro"] a.rxr:after{--c:oklch(from var(--c0) min(l,.475) calc(c*1.1) calc(h - 22*clamp(0,(c - .04)*999,1)*clamp(0,(l - .77)*999,1)))}
 }
 
 /* ---------- page, header, table of contents ---------- */
-html[data-tema="chiaro"] body:before{background:repeating-linear-gradient(0deg,rgba(18,72,100,.018) 0 1px,transparent 1px 3px),radial-gradient(ellipse 90% 70% at 50% 30%,rgba(255,255,255,.75),transparent 70%)}
-html[data-tema="chiaro"] .top{background:rgba(246,250,252,.93)}
+html[data-tema="chiaro"] body:before{background:radial-gradient(ellipse 80% 60% at 62% 0,rgba(39,180,238,.13),transparent 72%)}
+/* each chapter colours the top of its own page */
+html[data-tema="chiaro"] section.view.on[style*="--era"]:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--void) radial-gradient(ellipse 85% 65% at 60% 0,color-mix(in srgb,var(--era) 20%,transparent),transparent 74%)}
+html[data-tema="chiaro"] .top{background:rgba(255,255,255,.94);box-shadow:0 1px 14px rgba(0,60,100,.08)}
 html[data-tema="chiaro"] nav.toc{scrollbar-color:#a9bcc8 transparent}
 @media (orientation:portrait){
-  html[data-tema="chiaro"] nav.toc{background:#f6fafc}
+  html[data-tema="chiaro"] nav.toc{background:#fff}
   html[data-tema="chiaro"] body.open nav.toc{box-shadow:20px 0 60px rgba(20,50,70,.28)}
 }
-html[data-tema="chiaro"] .toc summary:hover{background:rgba(10,99,136,.07)}
+html[data-tema="chiaro"] .toc summary:hover{background:color-mix(in srgb,var(--c0,var(--sky)) 14%,transparent)}
+html[data-tema="chiaro"] .toc .vol>summary{border-left:3px solid var(--c0);padding-left:7px}
+html[data-tema="chiaro"] .toc li a[aria-current]{background:color-mix(in srgb,var(--c0,var(--sky)) 26%,#fff)!important;box-shadow:inset 3px 0 0 var(--c0,var(--sky))!important}
 html[data-tema="chiaro"] .toc .vol[open]>summary{color:var(--strong)}
 html[data-tema="chiaro"] .toc li a[aria-current]{color:var(--strong)!important}
-html[data-tema="chiaro"] body:not(.lg) .lgbtn:before{background-color:rgba(18,72,100,.12);background-image:radial-gradient(ellipse 18% 33% at 27% 50%,#5c7688 96%,transparent 100%)!important}
+html[data-tema="chiaro"] body:not(.lg) .lgbtn:before{background-color:rgba(0,72,112,.12);background-image:radial-gradient(ellipse 18% 33% at 27% 50%,#5c7688 96%,transparent 100%)!important}
 
 /* ---------- strong text: white in the dark theme, ink here ---------- */
 html[data-tema="chiaro"] :is(.brand,.front h1,.vc h2,.volhead h1,.pt h2,.body h2,.body h3,.idx h1,.lgb h3,.pq,.body em,.body b,.dz .t,#notepop b,.tl-s.on b,.pl.hot,.vband a:hover span,.vband a.on span,.tl2-ev.on,.vc .resume:hover b,.vc .resume:focus-visible b,.nm){color:var(--strong)}
 html[data-tema="chiaro"] :is(.box h3,.pager a b,.pager>span b,.rx .rxe dt){color:var(--strong)!important}
 html[data-tema="chiaro"] section.view:not(.lgch) .chead h1{color:var(--strong)}
-html[data-tema="chiaro"] :is(.brand,.front h1,.chead h1,.body .dt,.body p.first,.rx .rxl,.rx .rxe dt,.vc .n,.pl.hot,.tl2-ev.on b){text-shadow:none!important}
-html[data-tema="chiaro"] .body p.first:first-letter{text-shadow:none}
+/* glow becomes a soft coloured shadow under the letters */
+html[data-tema="chiaro"] :is(.brand,.body .dt,.rx .rxe dt,.pl.hot,.tl2-ev.on b,.vc .resume b){text-shadow:none!important}
+html[data-tema="chiaro"] :is(.front h1,.idx h1){text-shadow:0 5px 20px rgba(39,180,238,.5)!important}
+html[data-tema="chiaro"] .chead h1{text-shadow:0 5px 20px color-mix(in srgb,var(--era0) 60%,transparent)!important}
+html[data-tema="chiaro"] .volhead h1{text-shadow:0 5px 20px color-mix(in srgb,var(--era0) 60%,transparent)}
+html[data-tema="chiaro"] .rx .rxl{text-shadow:0 4px 14px rgba(39,180,238,.55)!important}
+html[data-tema="chiaro"] .vc .n{text-shadow:0 4px 12px color-mix(in srgb,var(--c0) 55%,transparent)!important}
+/* drop cap: a tile in the full era colour */
+html[data-tema="chiaro"] .body p.first:first-letter{color:var(--era);text-shadow:0 4px 12px color-mix(in srgb,var(--era0) 75%,transparent)}
+/* names with a note and places: a clean marker stroke instead of the blurred line */
+html[data-tema="chiaro"] :is(.nm,.nm:hover){box-shadow:none;background:linear-gradient(var(--era0),var(--era0)) 0 100%/100% 2px no-repeat}
+html[data-tema="chiaro"] :is(.nm:hover,.nm.act){background-size:100% 100%;background-image:linear-gradient(color-mix(in srgb,var(--era0) 38%,transparent),color-mix(in srgb,var(--era0) 38%,transparent))}
+html[data-tema="chiaro"] .pl{border-bottom-color:rgba(0,111,163,.45)}
+html[data-tema="chiaro"] .pl.hot{background:rgba(39,180,238,.22);box-shadow:0 0 0 2px rgba(39,180,238,.22)}
 
 /* ---------- running text and secondary text ---------- */
 html[data-tema="chiaro"] :is(.body p,.cl .pres,.nfb p,.dz p,.vc .resume b,.tl2-ev,.tl2-e1,.tl2-e2){color:var(--ink)}
@@ -72,52 +94,86 @@ html[data-tema="chiaro"] :is(.dz .hd,.dz a .cd,.dz .s,.dz .go i,.oob ul.watch li
 html[data-tema="chiaro"] .chead .cat :is(.apo,.lgonly){color:var(--lg)}
 html[data-tema="chiaro"] :is(.pl,.yr,.oob a,.idx dd a):hover{filter:none;color:var(--strong)!important}
 
-/* ---------- cards and panels ---------- */
+/* ---------- cards and panels: white paper, washed with the full colour (never with its dark version, which goes grey) ---------- */
 html[data-tema="chiaro"] .pager>span{opacity:.85}
 html[data-tema="chiaro"] :is(.pt li,.meta div,.meta2){background:var(--paper)}
 html[data-tema="chiaro"] .parts.vt .pt li{background:none}
-html[data-tema="chiaro"] :is(.nf,.lgb:not(span)){background:rgba(255,255,255,.6)}
-html[data-tema="chiaro"] .vc{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 20%,var(--paper)),color-mix(in srgb,var(--c) 4%,var(--paper)) 70%)!important}
-html[data-tema="chiaro"] .vc:hover{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 32%,var(--paper)),color-mix(in srgb,var(--c) 10%,var(--paper)) 70%)!important}
+html[data-tema="chiaro"] .lgb:not(span){background:color-mix(in srgb,#e6b84a 12%,#fff)}
+html[data-tema="chiaro"] .nf{background:color-mix(in srgb,var(--era0) 9%,#fff);border-left-color:var(--era0)}
+/* --cut draws the slanted edge that clip-path leaves without a border */
+html[data-tema="chiaro"] .vc{--cut:color-mix(in srgb,var(--c) 75%,transparent);border-color:var(--cut)!important;border-left:4px solid var(--c)!important;
+  background:linear-gradient(135deg,var(--c) 10.4px,transparent 10.9px) border-box,linear-gradient(315deg,var(--cut) 9.5px,transparent 10px) border-box,
+    linear-gradient(160deg,color-mix(in srgb,var(--c) 46%,#fff),color-mix(in srgb,var(--c) 15%,#fff) 72%) border-box!important}
+html[data-tema="chiaro"] .vc:hover{background:linear-gradient(135deg,var(--c) 10.4px,transparent 10.9px) border-box,linear-gradient(315deg,var(--cut) 9.5px,transparent 10px) border-box,
+    linear-gradient(160deg,color-mix(in srgb,var(--c) 66%,#fff),color-mix(in srgb,var(--c) 26%,#fff) 72%) border-box!important}
+html[data-tema="chiaro"] .vols{filter:drop-shadow(0 6px 12px rgba(0,60,100,.14))}
+html[data-tema="chiaro"] .vc .s{color:#2b4254}
+html[data-tema="chiaro"] :is(.cidx,.box,.oob,.pager a){--cut:color-mix(in srgb,var(--era0) 75%,transparent)}
+html[data-tema="chiaro"] :is(.cidx,.box){border-color:var(--cut)!important;border-left:4px solid var(--era0)!important;
+  background:linear-gradient(315deg,var(--cut) 9.5px,transparent 10px) border-box,linear-gradient(100deg,color-mix(in srgb,var(--era0) 24%,#fff),#fff 75%) border-box!important}
+html[data-tema="chiaro"] .oob{border-color:var(--cut)!important;border-left:4px solid var(--era0)!important;
+  background:linear-gradient(315deg,var(--cut) 10.9px,transparent 11.4px) border-box,linear-gradient(180deg,color-mix(in srgb,var(--era0) 20%,#fff),#fff 60%) border-box!important}
+html[data-tema="chiaro"] .pager a{border-color:var(--cut)!important;border-left:4px solid var(--era0)!important;
+  background:linear-gradient(315deg,var(--cut) 9.5px,transparent 10px) border-box,linear-gradient(90deg,color-mix(in srgb,var(--era0) 26%,#fff),#fff 80%) border-box!important}
+html[data-tema="chiaro"] .pager a.nx{border-left:1px solid var(--cut)!important;border-right:4px solid var(--era0)!important;
+  background:linear-gradient(45deg,var(--cut) 9.5px,transparent 10px) border-box,linear-gradient(270deg,color-mix(in srgb,var(--era0) 26%,#fff),#fff 80%) border-box!important}
+html[data-tema="chiaro"] .pager a:hover{background:linear-gradient(315deg,var(--cut) 9.5px,transparent 10px) border-box,linear-gradient(90deg,color-mix(in srgb,var(--era0) 55%,#fff),color-mix(in srgb,var(--era0) 12%,#fff) 80%) border-box!important}
+html[data-tema="chiaro"] .pager a.nx:hover{background:linear-gradient(45deg,var(--cut) 9.5px,transparent 10px) border-box,linear-gradient(270deg,color-mix(in srgb,var(--era0) 55%,#fff),color-mix(in srgb,var(--era0) 12%,#fff) 80%) border-box!important}
+html[data-tema="chiaro"] .dz{--l:color-mix(in srgb,var(--era0) 75%,transparent)}
+html[data-tema="chiaro"] .dz a{background:linear-gradient(315deg,var(--l) 12.3px,transparent 12.8px) border-box,linear-gradient(180deg,color-mix(in srgb,var(--era0) 26%,#fff),color-mix(in srgb,var(--era0) 6%,#fff)) border-box}
+html[data-tema="chiaro"] :is(.dz a:hover,.dz a:focus-visible){border-color:var(--era0);box-shadow:none;filter:drop-shadow(0 6px 10px color-mix(in srgb,var(--era0) 45%,transparent))}
+html[data-tema="chiaro"] .oob ul.watch a:is(:hover,:focus-visible){background:color-mix(in srgb,var(--era0) 30%,transparent);box-shadow:inset 3px 0 0 var(--era0)}
+html[data-tema="chiaro"] .pq{border-left:4px solid var(--era0)}
 html[data-tema="chiaro"] :is(.cidx ol li a,.oob ul.watch a,.oob ul.watch li:not(:has(a))){border-bottom-color:var(--hair)!important}
 html[data-tema="chiaro"] :is(.parts.vt .pt li,.rx .rxe){border-bottom-color:var(--hair)}
 html[data-tema="chiaro"] .cr .map{border-bottom-color:var(--line)!important}
-html[data-tema="chiaro"] .parts.vt .pt:before{background:var(--void)}
-/* labels and badges filled with the era colour: that colour is dark now, so the text turns white */
-html[data-tema="chiaro"] :is(.dz .w .tab,.rx .rxh .tab,.rx a.rxr em),
-html[data-tema="chiaro"] .oob .watch li:before,
-html[data-tema="chiaro"] :is(.lgp,.lgi):before{color:#fff}
-html[data-tema="chiaro"] :is(.cidx ol li a i,.oob>.k,.box>.k,.lgi span.lgb){color:#fff!important}
+html[data-tema="chiaro"] .volhead{border-left:4px solid var(--era0)}
+html[data-tema="chiaro"] .parts.vt:before{background:linear-gradient(var(--era0),color-mix(in srgb,var(--era0) 30%,transparent))}
+html[data-tema="chiaro"] .parts.vt .pt:before{background:#fff;border-color:var(--era0);box-shadow:0 0 0 3px color-mix(in srgb,var(--era0) 28%,transparent)}
+html[data-tema="chiaro"] .vtabs .parts.vt .pt{border-left-color:var(--era0)}
+html[data-tema="chiaro"] .vband a{border-color:color-mix(in srgb,var(--era0) 60%,transparent);background:linear-gradient(to bottom,color-mix(in srgb,var(--era0) 28%,#fff),color-mix(in srgb,var(--era0) 8%,#fff))}
+html[data-tema="chiaro"] .vband a:after{background:var(--era0)}
+html[data-tema="chiaro"] .vband a:is(:hover,.on){border-color:var(--era0);background:color-mix(in srgb,var(--era0) 42%,#fff);box-shadow:0 5px 14px color-mix(in srgb,var(--era0) 40%,transparent)}
+/* labels and badges keep the full era colour */
+html[data-tema="chiaro"] :is(.dz .w .tab,.cidx ol li a i,.oob>.k,.box>.k),html[data-tema="chiaro"] .oob .watch li:before{background:var(--era0);color:var(--on)!important}
+html[data-tema="chiaro"] :is(.lgp,.lgi):before,html[data-tema="chiaro"] .lgi span.lgb{background-color:#e6b84a;color:#1a1203!important}
+html[data-tema="chiaro"] .lgp{background:linear-gradient(90deg,rgba(230,184,74,.26),transparent 70%)}
 
 /* ---------- timeline in the chapter header ---------- */
 html[data-tema="chiaro"] :is(.tl-s b,.vband a span){color:var(--ink)}
-html[data-tema="chiaro"] :is(.tl2-ev,.tl2-e1,.tl2-e2){text-shadow:0 0 2px var(--void),0 0 4px var(--void),0 0 6px var(--void)}
+html[data-tema="chiaro"] :is(.tl2-ev,.tl2-e1,.tl2-e2){text-shadow:0 0 2px #fff,0 0 4px #fff,0 0 6px #fff}
 html[data-tema="chiaro"] :is(.tl2-yr,.tl2-y0){color:var(--strong);text-shadow:none}
 html[data-tema="chiaro"] .tl2-yr:after,html[data-tema="chiaro"] .tl2-y0:before{background:rgba(11,32,50,.5)}
 html[data-tema="chiaro"] .tl2-s b{opacity:1}
-html[data-tema="chiaro"] .tl2-m{background:var(--strong)}
+html[data-tema="chiaro"] .tl2-s i{background:var(--c0)}
+html[data-tema="chiaro"] .tl2-s.on i{box-shadow:0 3px 9px var(--c0)}
+html[data-tema="chiaro"] .tl2-cone{background:linear-gradient(color-mix(in srgb,var(--c0) 42%,transparent),color-mix(in srgb,var(--c0) 12%,transparent))}
+html[data-tema="chiaro"] .tl2-ln{background:color-mix(in srgb,var(--c0) 45%,transparent)}
+html[data-tema="chiaro"] .tl2-ln>i{background:var(--c0)!important;box-shadow:0 2px 8px color-mix(in srgb,var(--c0) 70%,transparent)}
+html[data-tema="chiaro"] .tl2-m{background:var(--strong);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--c0)}
 html[data-tema="chiaro"] .tl2-end{background:var(--c)}
 html[data-tema="chiaro"] .tl2-brk b,html[data-tema="chiaro"] .tl2-brk.on b{border-color:var(--strong)}
 
 /* ---------- notes and search ---------- */
-html[data-tema="chiaro"] #notepop{color:var(--ink);background:linear-gradient(90deg,color-mix(in srgb,var(--era) 14%,var(--paper)),var(--paper) 70%)!important;box-shadow:0 18px 50px rgba(20,50,70,.3)}
+html[data-tema="chiaro"] #notepop{color:var(--ink);border-color:color-mix(in srgb,var(--era) 75%,transparent)!important;border-left:4px solid var(--era)!important;background:linear-gradient(315deg,color-mix(in srgb,var(--era) 75%,transparent) 8px,transparent 8.5px) border-box,linear-gradient(100deg,color-mix(in srgb,var(--era) 26%,#fff),#fff 75%) border-box!important}
 html[data-tema="chiaro"] #notepop .nft{color:var(--ink-dim);border-top-color:var(--line)}
 html[data-tema="chiaro"] #notepop .nft a{color:var(--holo);border-bottom-color:currentColor}
 html[data-tema="chiaro"] .sx{background:var(--paper);border-color:var(--line);color:var(--ink-dim)}
 html[data-tema="chiaro"] .sx kbd{color:var(--ink-dim);border-color:var(--line)}
 html[data-tema="chiaro"] .sxb{border-color:var(--line)}
 html[data-tema="chiaro"] :is(.sx,.sxb) svg{stroke:var(--holo)}
-html[data-tema="chiaro"] #sxr{background:var(--paper);border-color:var(--line);border-left-color:var(--holo);box-shadow:0 18px 40px rgba(20,50,70,.28)}
+html[data-tema="chiaro"] #sxr{background:var(--paper);border-color:var(--line);border-left:4px solid var(--sky);box-shadow:0 18px 40px rgba(0,60,100,.24)}
 html[data-tema="chiaro"] #sxr input{color:var(--strong);border-color:var(--line);background-color:#fff!important}
 html[data-tema="chiaro"] #sxr :is(h4,.thd){color:var(--holo)}
 html[data-tema="chiaro"] #sxr :is(.thd,.ft){border-color:var(--line)}
 html[data-tema="chiaro"] #sxr a b{color:var(--ink)}
 html[data-tema="chiaro"] #sxr :is(a em,a small,.no,.ft,.thd span+span){color:var(--ink-dim)}
+html[data-tema="chiaro"] #sxr :is(a.on,a:hover){background:rgba(39,180,238,.16);box-shadow:inset 3px 0 0 var(--sky)}
 html[data-tema="chiaro"] #sxr mark{background:#ffe08a;color:var(--strong)}
 
 /* ---------- registers of names and places ---------- */
-html[data-tema="chiaro"] .rx .rxh{border-color:var(--line);background:rgba(255,255,255,.6)}
-html[data-tema="chiaro"] .rx .rxh .tab{background:var(--holo)}
+html[data-tema="chiaro"] .rx .rxh{border-color:rgba(39,180,238,.7);background:linear-gradient(225deg,rgba(39,180,238,.7) 11.8px,transparent 12.3px) border-box,linear-gradient(165deg,#d6f1fc,#fff 65%) border-box}
+html[data-tema="chiaro"] .rx .rxh .tab{background:var(--sky);color:#04101a}
 html[data-tema="chiaro"] .rx .rxs{background:var(--paper);border-color:var(--line);color:var(--holo)}
 html[data-tema="chiaro"] .rx .rxs:focus-within{border-color:var(--holo);box-shadow:0 0 0 1px var(--line)}
 html[data-tema="chiaro"] .rx .rxs input{color:var(--strong)}
@@ -127,30 +183,45 @@ html[data-tema="chiaro"] .rx .rxa a:hover{color:var(--strong);border-color:var(-
 html[data-tema="chiaro"] .rx :is(.rxl,.rxe dt .hmx,.rxn:hover){color:var(--holo)}
 html[data-tema="chiaro"] .rx .rxe dt .hmx{border-color:var(--line)}
 html[data-tema="chiaro"] .rx .rxe dt .hmx:hover{color:#fff;background:var(--holo)}
-html[data-tema="chiaro"] .rx .rxl:after{background:linear-gradient(90deg,var(--line),transparent)}
+html[data-tema="chiaro"] .rx .rxl:after{background:linear-gradient(90deg,var(--sky),transparent)}
+html[data-tema="chiaro"] .rx .rxe:hover{background:rgba(39,180,238,.07)}
+html[data-tema="chiaro"] .rx a.rxr{border-color:color-mix(in srgb,var(--c,#27b4ee) 50%,transparent);border-left:4px solid var(--c,#27b4ee);background:linear-gradient(90deg,color-mix(in srgb,var(--c,#27b4ee) 22%,#fff),#fff 80%)!important}
+html[data-tema="chiaro"] .rx a.rxr:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--c,#27b4ee) 45%,#fff),color-mix(in srgb,var(--c,#27b4ee) 10%,#fff))!important}
 html[data-tema="chiaro"] .rx .rxn:after{border-color:var(--holo)}
 html[data-tema="chiaro"] .rx a.rxr span,html[data-tema="chiaro"] .rx a.rxr:hover span{color:var(--ink)}
-/* here --c or --era sits on the element itself or its parent, so it is darkened on the spot */
-html[data-tema="chiaro"] .rx :is(a.rxr b,.rxm b){color:color-mix(in srgb,var(--c,#0a6388) 38%,#0b2032)}
-html[data-tema="chiaro"] .volhead .k{color:color-mix(in srgb,var(--era) 42%,#0b2032)}
-@supports (color:oklch(from red l c h)){
-  html[data-tema="chiaro"] .rx :is(a.rxr b,.rxm b){color:oklch(from var(--c,#0a6388) min(l,.47) c h)}
-  html[data-tema="chiaro"] .volhead .k{color:oklch(from var(--era) min(l,.47) c h)}
-}
+/* small volume badges in the lists: full colour, like the numbers in the chapters */
+html[data-tema="chiaro"] .rx .rxm b{color:var(--on);background:var(--c);border-color:transparent}
+html[data-tema="chiaro"] .rx a.rxr b{color:var(--on);background:var(--c0);border-color:transparent}
 
-/* ---------- chapter maps: the drawing stays dark, as in space; caption and legend follow the light theme ---------- */
-html[data-tema="chiaro"] .map{background:var(--paper)}
-/* the original palette is given back to the drawing only: keep it equal to :root in css/01-base.css */
-html[data-tema="chiaro"] .map svg[data-map]{color-scheme:dark;color:#d9f3ff;background:#051019;
-  --void:#03070d;--holo:#6fd9ff;--holo-dim:#2b6f8c;--ink:#d9f3ff;--ink-dim:#7fa9bd;--amber:#ffb85c;--era:var(--era0)}
-html[data-tema="chiaro"] .map .leg i{box-shadow:0 0 0 1px rgba(18,72,100,.35)}
-/* area swatches are 60% transparent: mix them with the map's dark, not with the paper, so they match the drawing */
-html[data-tema="chiaro"] .map .leg i[style*="opacity:.6"]{opacity:1!important;box-shadow:inset 0 0 0 9px rgba(5,16,25,.4)}
+/* ---------- chapter maps: a printed atlas; pale sheet, coloured territories, dark borders and names ---------- */
+html[data-tema="chiaro"] .map{background:#fff;box-shadow:0 8px 22px rgba(0,60,100,.13)}
+html[data-tema="chiaro"] .map svg[data-map]{background:radial-gradient(circle,#fff 30%,#e9f3f9 72%,#dcebf4)}
+html[data-tema="chiaro"] .map svg [stroke="#6fd9ff"]{stroke:#2c7fa5}
+html[data-tema="chiaro"] .map svg path[fill-opacity="0.13"]{fill-opacity:.42;stroke:#4a6f88}
+html[data-tema="chiaro"] .map svg circle[opacity=".9"]{stroke:#1d3a4e;stroke-width:.8}
+html[data-tema="chiaro"] .map svg path[fill-rule="evenodd"]{fill-opacity:.52;stroke-opacity:.5}
+html[data-tema="chiaro"] .map svg path[stroke="#020a12"]{stroke:#1d3a4e;stroke-width:.9}
+/* routes: neon colours need a thin dark edge on white */
+html[data-tema="chiaro"] .map svg path[fill="none"]:not([stroke="#6fd9ff"],[stroke="#020a12"]){filter:drop-shadow(0 0 .7px #1d3a4e) drop-shadow(0 0 .7px #1d3a4e)}
+html[data-tema="chiaro"] .map svg path:is([fill="#ecf1f7"],[fill="#eef1f5"],[fill="#cfd6dd"]){fill:#9fb1c0;stroke:#8196a6}
+html[data-tema="chiaro"] :is(.map a text,.cr .rp text){fill:var(--strong);stroke:#fff}
+html[data-tema="chiaro"] .map a text[style]{fill:#b3200f!important}
+html[data-tema="chiaro"] .map :is(a:hover,a:focus-visible) text{fill:var(--holo)}
+html[data-tema="chiaro"] .map svg .pin{stroke:#fff;stroke-width:1}
+html[data-tema="chiaro"] .map svg .pin[fill="#d9f3ff"]{fill:#0b2f47}
+html[data-tema="chiaro"] .map svg .pin[fill="#ffb85c"]{fill:#d96a00}
+html[data-tema="chiaro"] .map svg .pin.btp{fill:#e0301c}
+html[data-tema="chiaro"] .cr .rd circle{fill:#0b2f47;opacity:.5}
+html[data-tema="chiaro"] .cr .rp circle{fill:var(--strong);stroke:#fff}
+html[data-tema="chiaro"] .cr .rp circle.old{fill:#5d7485}
+html[data-tema="chiaro"] .cr .rp text.old{fill:#456073}
+html[data-tema="chiaro"] .map .leg i{box-shadow:0 0 0 1px #1d3a4e}
+html[data-tema="chiaro"] .map .leg i[style*="#ecf1f7"]{background:#9fb1c0!important}
 html[data-tema="chiaro"] .map .leg li[style*="#"]{color:var(--ink)!important}
 
 /* ---------- access screen ---------- */
-html[data-tema="chiaro"] #acc{background:radial-gradient(ellipse at 50% 45%,#fff 0,#dfe9ef 70%)}
-html[data-tema="chiaro"] #acc .bx{background:rgba(255,255,255,.8);border-color:var(--line);border-left-color:var(--holo)}
+html[data-tema="chiaro"] #acc{background:radial-gradient(ellipse at 50% 45%,#bfe9fb 0,#e6f5fc 42%,#f8fbfd 78%)}
+html[data-tema="chiaro"] #acc .bx{background:linear-gradient(315deg,rgba(39,180,238,.7) 10.9px,transparent 11.4px) border-box,#fff border-box;border-color:rgba(39,180,238,.7);border-left:4px solid var(--sky)}
 html[data-tema="chiaro"] #acc .tt{color:var(--strong)}
 html[data-tema="chiaro"] #acc .tt .ta{color:var(--holo)}
 html[data-tema="chiaro"] #acc :is(.hd,.au,.ln,.sk,.wt){color:var(--ink-dim)}
