@@ -1,0 +1,90 @@
+/* 1. caratteri armonizzati: Saira Condensed per sommario ed etichette; capitolo attivo nel colore del volume */
+.toc h3,.toc summary,.toc .sec a,.toc li a,.toc a,.view .k,.lab,.crumb,.crumb *,.home,.lgbtn,.tline .lab,.cap2 .lb{font-family:'Saira Condensed',var(--f-d)!important}
+.toc h3{font-weight:800!important;font-size:12px!important;letter-spacing:.2em!important}
+.toc details.vol>summary{font-weight:700!important;font-size:15px!important;letter-spacing:.06em!important;text-transform:uppercase}
+.toc details.part>summary{font-weight:700!important;font-size:13px!important;letter-spacing:.08em!important;text-transform:uppercase;color:var(--ink-dim)}
+.toc .sec a{font-weight:600!important;font-size:14px!important;letter-spacing:.04em!important}
+.toc li a{font-size:15px!important;font-weight:500!important;letter-spacing:.02em!important}
+.toc li a data{font-weight:800;color:var(--c)}.toc li a data:after{content:'.'}
+.toc li a[aria-current]{color:#fff!important;background:color-mix(in srgb,var(--c) 18%,transparent)!important;box-shadow:inset 2px 0 0 var(--c)!important;border-color:transparent!important}
+.view .k{font-weight:700!important;font-size:13px!important;letter-spacing:.18em!important}
+.lab{font-weight:700!important;font-size:12px!important;letter-spacing:.18em!important}
+/* 2. «In questo capitolo» come scheda d'archivio */
+.cidx{position:relative;margin-top:22px;padding:14px 18px 10px;border:1px solid color-mix(in srgb,var(--era) 35%,transparent);border-left:2px solid var(--era);background:linear-gradient(90deg,color-mix(in srgb,var(--era) 10%,transparent),transparent 70%);clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
+.cidx .lab{display:flex;justify-content:space-between;gap:10px;font:800 11px 'Saira Condensed',var(--f-d)!important;letter-spacing:.18em!important;color:var(--era)!important;text-transform:uppercase;padding-bottom:8px;margin-bottom:4px;border-bottom:1px dashed color-mix(in srgb,var(--era) 30%,transparent)}
+
+.cidx ol li{border:0!important}
+.cidx ol li a{font:500 16px var(--f-r)!important;padding:7px 0!important;border-bottom:1px solid rgba(148,178,206,.08)!important}
+.cidx ol li:last-child a{border-bottom:0!important}
+.cidx ol li a i{display:inline-grid!important;place-items:center;flex:none;width:24px;height:20px;margin-right:12px;font:800 12px 'Saira Condensed',var(--f-d)!important;font-style:normal;color:#06101e!important;background:var(--era);border-radius:3px}
+
+/* 4. registro delle fonti */
+.oob{position:relative;padding:44px 22px 18px!important;border:1px solid color-mix(in srgb,var(--era) 35%,transparent)!important;border-left:2px solid var(--era)!important;background:repeating-linear-gradient(0deg,transparent 0 23px,color-mix(in srgb,var(--era) 4%,transparent) 23px 24px),linear-gradient(180deg,color-mix(in srgb,var(--era) 10%,transparent),transparent)!important;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
+.oob>.k{position:absolute!important;left:0;top:0;margin:0!important;padding:6px 26px 5px 14px!important;font:800 11px 'Saira Condensed',var(--f-d)!important;letter-spacing:.18em!important;color:#06101e!important;background:var(--era);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 100%,0 100%);text-transform:uppercase}
+.oob>.k:after{content:" · Registro delle fonti"}
+.oob h3{font:800 12px 'Saira Condensed',var(--f-d)!important;letter-spacing:.18em!important;text-transform:uppercase;color:var(--era)!important;padding-bottom:7px;border-bottom:1px dashed color-mix(in srgb,var(--era) 30%,transparent);margin:16px 0 10px!important}
+.oob .watch li{display:block;position:relative;padding-left:28px;margin:7px 0}
+.oob .watch li:before{box-sizing:border-box;padding-top:.5px;content:"C";position:absolute;left:0;top:2px;display:grid;place-items:center;width:18px;height:18px;font:800 11px 'Saira Condensed',var(--f-d);color:#06101e;background:var(--era);border-radius:4px}
+.oob .watch li.lgonly:before{content:"L";background:var(--lg)}
+.oob .src,.oob .watch li,.oob .watch a,.oob .lgsrc{font-family:var(--f-r)!important}.oob .src{font-size:13.5px!important;color:#9fb0c3!important}.oob .watch a{font-size:15px!important}
+/* 5. note d'archivio */
+#notepop{border:1px solid color-mix(in srgb,var(--era) 45%,transparent)!important;border-left:2px solid var(--era)!important;border-radius:0!important;background:linear-gradient(90deg,color-mix(in srgb,var(--era) 14%,#060b14),#060b14 70%)!important;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%);padding:34px 40px 14px 16px!important}
+#notepop:before{content:"Nota d'archivio";position:absolute;left:16px;top:11px;font:800 10.5px 'Saira Condensed',var(--f-d);letter-spacing:.18em;text-transform:uppercase;color:var(--era)}
+#notepop b{display:block;font:700 18px 'Saira Condensed',var(--f-d)!important;text-transform:uppercase;letter-spacing:.03em;color:#fff;margin-bottom:4px}
+/* 7. ricerca nell'archivio */
+.sx{display:flex;align-items:center;gap:8px;width:280px;height:34px;padding:0 10px;margin-left:auto;margin-right:12px;border:1px solid rgba(111,217,255,.28);background:rgba(10,16,27,.85);color:#7f92a6;cursor:text;clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%);font:500 14px var(--f-r)}
+.sx span{flex:1;text-align:left}.sx kbd{font:700 10.5px 'Saira Condensed',var(--f-d);letter-spacing:.1em;color:#7f92a6;border:1px solid rgba(111,217,255,.25);padding:1px 5px;border-radius:3px}
+.sx svg,.sxb svg{flex:none}
+.sx span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+@media (hover:none),(pointer:coarse){.sx kbd{display:none}}
+@media (orientation:portrait){.sx{width:210px}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.lgbtn:before{background-image:radial-gradient(ellipse 18% 33% at 27% 50%,#9fb3c2 96%,transparent 100%)!important}
+body.lg .lgbtn:before{background-image:radial-gradient(ellipse 18% 33% at 73% 50%,var(--lg) 96%,transparent 100%)!important}
+html,body{-webkit-text-size-adjust:none!important;text-size-adjust:none!important}
+@supports (height:100dvh){nav.toc{height:calc(100dvh / var(--zf,1) - 57px)!important}.chead>.cr{max-height:calc(100dvh / var(--zf,1) - 84px)!important}}
+@media (max-height:500px) and (orientation:landscape){.sx{width:190px;height:32px;font-size:13px}}
+.sxb{display:none;width:36px;height:36px;place-items:center;border:1px solid rgba(111,217,255,.3);background:none;cursor:pointer;padding:0}
+#sxr{display:none;position:fixed;z-index:90;top:54px;right:150px;width:480px;max-height:min(calc(70vh / var(--zf,1)),640px);overflow:auto;border:1px solid rgba(111,217,255,.3);border-left:2px solid #6fd9ff;background:#060b14;box-shadow:0 18px 40px rgba(0,0,0,.55);padding:10px 0 12px}
+#sxr.on{display:block}
+#sxr input{display:block;width:calc(100% - 28px);margin:0 14px 6px;padding:9px 11px;border:1px solid rgba(111,217,255,.4);background:#0a111c;color:#fff;font:500 16px var(--f-r);outline:none;border-radius:0}
+#sxr h4{margin:12px 14px 4px;font:800 10.5px 'Saira Condensed',var(--f-d);letter-spacing:.18em;text-transform:uppercase;color:#6fd9ff}
+#sxr a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:7px 14px;text-decoration:none}
+#sxr a b{font:500 15px var(--f-r);color:#e2eaf4}#sxr mark{background:rgba(111,217,255,.22);color:#fff;border-radius:2px}
+#sxr a em{font:600 12px 'Saira Condensed',var(--f-d);color:#7f92a6;font-style:normal;letter-spacing:.06em;white-space:nowrap}
+#sxr a small{grid-column:1/-1;font:400 13px/1.45 var(--f-r);color:#8B9EB2}
+#sxr a.on,#sxr a:hover{background:color-mix(in srgb,#3B6FE0 18%,transparent);box-shadow:inset 3px 0 0 #3B6FE0}
+#sxr .no{margin:10px 14px;font:400 14px var(--f-r);color:#8B9EB2}
+#sxr .ft{margin:8px 14px 0;padding-top:8px;border-top:1px dashed rgba(111,217,255,.2);font:600 11px 'Saira Condensed',var(--f-d);letter-spacing:.12em;color:#6f8399;text-transform:uppercase}
+@media (orientation:portrait){header.top{grid-template-columns:auto auto minmax(0,1fr) auto auto!important;column-gap:10px!important}header.top>*{grid-row:1!important}header.top .menu{grid-column:1!important}header.top .home{grid-column:2!important}header.top .brand{grid-column:3!important}.sx{display:none!important}.sxb{display:grid;grid-column:4!important}header.top .lgbtn{grid-column:5!important}#sxr{left:0;right:0;width:auto;top:var(--hh,56px);bottom:0;max-height:none;border-left:0;border-right:0}#sxr .ft{display:none}}
+@media (orientation:portrait){header.top .brand{font-size:12px!important;letter-spacing:.06em!important}header.top{column-gap:8px!important;padding-left:14px!important;padding-right:14px!important}}
+@media (orientation:portrait){header.top{grid-template-columns:auto minmax(0,1fr) auto auto!important}header.top .brand{grid-column:2!important}.sxb{grid-column:3!important}header.top .lgbtn{grid-column:4!important}}
+/* 3. capitolo precedente / successivo come schede d'archivio */
+.pager{display:grid!important;grid-template-columns:1fr 1fr;gap:16px;border:0!important}
+.pager a{display:block!important;padding:16px 22px!important;border:1px solid color-mix(in srgb,var(--era) 35%,transparent)!important;border-left:2px solid var(--era)!important;border-radius:0!important;background:linear-gradient(90deg,color-mix(in srgb,var(--era) 12%,transparent),transparent 75%)!important;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);font:700 12px 'Saira Condensed',var(--f-d)!important;letter-spacing:.16em!important;text-transform:uppercase;color:var(--era)!important;text-decoration:none;transition:box-shadow .2s,background .2s}
+.pager a.nx{text-align:right;border-left:1px solid color-mix(in srgb,var(--era) 35%,transparent)!important;border-right:2px solid var(--era)!important;background:linear-gradient(270deg,color-mix(in srgb,var(--era) 12%,transparent),transparent 75%)!important;clip-path:polygon(0 0,100% 0,100% 100%,12px 100%,0 calc(100% - 12px))}
+.pager a b{display:block;margin-top:6px;font:700 20px/1.15 'Saira Condensed',var(--f-d)!important;letter-spacing:.02em!important;color:#fff!important;text-transform:uppercase}
+.pager a:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--era) 22%,transparent),transparent 80%)!important}.pager a.nx:hover{background:linear-gradient(270deg,color-mix(in srgb,var(--era) 22%,transparent),transparent 80%)!important}
+@media (orientation:portrait){.pager{grid-template-columns:1fr;gap:10px}.pager a b{font-size:18px!important}}
+/* 6. copertina: colore dell'era sullo sfondo dei riquadri */
+.vc{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 16%,transparent),color-mix(in srgb,var(--c) 3%,transparent) 70%)!important}
+.vc{border-color:color-mix(in srgb,var(--c) 45%,transparent)!important;border-left-color:var(--c)!important}
+/* date in un colore unico (argento), titoli di «Dove vederlo» e riquadri nel colore dell'era: l'oro resta solo alle Legends */
+.body .dt{color:#e8eef6!important;text-shadow:0 0 10px rgba(200,220,245,.25)}
+.yr,.meta2 dd a.yr{color:#e8eef6!important;border-bottom-color:rgba(232,238,246,.35)!important}
+.oob ul.watch li{padding-left:0!important;margin:0!important}.oob ul.watch li:before{left:12px!important;top:50%!important;transform:translateY(-50%)}.oob ul.watch li:not(:has(a)){padding:9px 12px 9px 40px!important;color:#9fb0c3;border-bottom:1px solid rgba(148,178,206,.1)}.oob ul.watch a{display:flex!important;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px 9px 40px!important;color:#e2eaf4!important;text-decoration:none;border-bottom:1px solid rgba(148,178,206,.1);transition:background .15s}.oob ul.watch a:after{content:"Timeline";flex:none;font:700 11px 'Saira Condensed',var(--f-d);letter-spacing:.16em;text-transform:uppercase;color:var(--era)}.oob ul.watch a:hover,.oob ul.watch a:focus-visible{background:color-mix(in srgb,var(--era) 16%,transparent);box-shadow:inset 3px 0 0 var(--era);outline:none}@media (orientation:portrait){.oob ul.watch a:after{content:"";}}
+.box{position:relative;padding:40px 22px 16px!important;border:1px solid color-mix(in srgb,var(--era) 35%,transparent)!important;border-left:2px solid var(--era)!important;border-radius:0!important;background:linear-gradient(90deg,color-mix(in srgb,var(--era) 10%,transparent),transparent 70%)!important;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
+.box>.k{position:absolute!important;left:0;top:0;margin:0!important;padding:5px 26px 6px 14px!important;font:800 11px 'Saira Condensed',var(--f-d)!important;letter-spacing:.18em!important;color:#06101e!important;background:var(--era);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 100%,0 100%);text-transform:uppercase}
+.box h3{margin-top:0!important;font:700 21px 'Saira Condensed',var(--f-d)!important;text-transform:uppercase;letter-spacing:.02em!important;color:#fff!important}
+/* 9. riprendi la lettura: dentro il riquadro del volume in cui ci si è fermati */
+.vc .resume{display:flex;align-items:baseline;gap:8px;align-self:stretch;margin-top:4px;padding-top:9px;border-top:1px dashed color-mix(in srgb,var(--c) 40%,transparent);cursor:pointer;min-width:0}
+.vc .resume i{flex:none;font:700 11px 'Saira Condensed',var(--f-d);letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-style:normal}
+.vc .resume b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 13px 'Saira Condensed',var(--f-d);text-transform:uppercase;letter-spacing:.04em;color:#c9d6e5}
+.vc .resume:hover b,.vc .resume:focus-visible b{color:#fff;text-shadow:0 0 10px color-mix(in srgb,var(--c) 60%,transparent)}.vc .resume:focus-visible{outline:none}
+
+/* capitoli solo Legends: colore dell'era, con bollo L oro accanto al titolo e etichetta Legends in oro */
+.lgch .chead h1{color:var(--lg)!important;text-shadow:0 0 26px color-mix(in srgb,var(--lg) 45%,transparent)!important}
+.lgch .chead .k .lgw{color:var(--lg)}
+.lgch .chead .k{color:var(--era)!important}
+/* righe Data, Luogo e Lettura tolte (la data è nella linea del tempo, i luoghi sulla mappa); restano nel codice perché DATE le legge */
+.meta2{display:none!important}

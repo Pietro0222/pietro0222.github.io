@@ -6,7 +6,7 @@ Dati:
   opere.json            le opere (id stabili: i link da Cronache e HOLOMAP usano #opera-<id>, non cambiarli)
   ere.json              le ere (colore, simbolo)
   clone-wars-episodi.json, contenuti-fumetti.json, raccolte-one-shot.json, copertine-originali.json
-  link-cronache.json    opera -> capitoli delle Cronache (rigenerato qui dal file cronache/index.html, blocco WATCH)
+  link-cronache.json    opera -> capitoli delle Cronache (rigenerato qui da cronache/js/dati/opere.js, blocco WATCH, e dai titoli in cronache/index.html)
   link-holomap.json     opera -> sistemi di HOLOMAP (rigenerato qui da holomap/data/core.json, tlw/ap)
 Campi facoltativi delle opere: uscita "AAAA-MM" (sezione «In arrivo in Italia»), prossimo {d, t} (prossimo volume).
 Uso: python3 scripts/genera_timeline.py"""
@@ -31,11 +31,13 @@ def link_cronache(O):
     p = os.path.join(RADICE, 'cronache', 'index.html')
     if not os.path.exists(p): return carica('link-cronache.json')
     cr = open(p, encoding='utf-8').read()
-    i = cr.find('const WATCH=')
-    if i < 0: return carica('link-cronache.json')
+    # the WATCH block lives in its own file (see CLAUDE.md)
+    op = open(os.path.join(RADICE, 'cronache', 'js', 'dati', 'opere.js'), encoding='utf-8').read()
+    i = op.find('const WATCH=')
+    if i < 0: sys.exit('WATCH block not found in cronache/js/dati/opere.js')
     j = i + len('const WATCH='); k = j; dep = 0; ins = None
     while True:
-        c = cr[k]
+        c = op[k]
         if ins:
             if c == '\\': k += 2; continue
             if c == ins: ins = None
@@ -45,7 +47,7 @@ def link_cronache(O):
             dep -= 1
             if dep == 0: k += 1; break
         k += 1
-    W = json.loads(subprocess.run(['node', '-e', 'process.stdout.write(JSON.stringify(' + cr[j:k] + '))'], capture_output=True, text=True, check=True).stdout)
+    W = json.loads(subprocess.run(['node', '-e', 'process.stdout.write(JSON.stringify(' + op[j:k] + '))'], capture_output=True, text=True, check=True).stdout)
     secs = [(m.start(), m.group(1)) for m in re.finditer(r'<section class="view[^"]*" id="v-([^"]+)"', cr)]
     tit = {}
     for n, (a, ch) in enumerate(secs):

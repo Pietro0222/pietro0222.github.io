@@ -1,0 +1,9 @@
+.tl2-end em{bottom:19px!important}
+.tl2-brk{position:absolute;top:50%;transform:translate(-50%,-50%);z-index:7;pointer-events:none}
+.tl2-brk b{display:block;width:5px;height:13px;background:var(--void);border:solid color-mix(in srgb,var(--c) 70%,#fff);border-width:0 1.5px;transform:skewX(-24deg)}
+.tl2-brk.on b{border-color:#e8eef6;box-shadow:-3px 0 6px -2px var(--c),3px 0 6px -2px var(--c)}
+.tl2-end.hid{background:transparent!important}
+.tl2-yr,.tl2-yr.al,.tl2-yr.ar{transform:translateX(calc(-50% + var(--dx,0px)))!important}
+.tl2-yr:after,.tl2-yr.al:after,.tl2-yr.ar:after{left:calc(50% - var(--dx,0px))!important;right:auto!important}
+.tl2-brk em{position:absolute;bottom:19px;left:50%;transform:translateX(-50%);font:500 10px/1 var(--f-m);font-style:normal;letter-spacing:.08em;color:var(--ink-dim);white-space:nowrap}
+@media (max-width:640px){.tl2-brk em{font-size:9px}}

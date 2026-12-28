@@ -1,0 +1,113 @@
+
+:root{--f-r:'Chakra Petch','IBM Plex Sans',system-ui,sans-serif}
+.body p,.cl .pres,.lead,.nfb p,.lgb p,.box p,.front p.d,.vc .s{font-family:var(--f-r)}
+.body p{line-height:1.8;font-size:17.5px;max-width:60ch}
+/* barra in alto: pulsanti su una riga */
+.home,.lgbtn{white-space:nowrap;display:inline-flex;align-items:center}
+.lgbtn{flex:none}
+.brand{white-space:nowrap;flex:none}
+.crumb{display:block!important;flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right}
+.crumb span{display:inline}
+@media (orientation:portrait){.crumb{display:none!important}}
+/* carta dell'intestazione: punti dimezzati, nomi più piccoli del 20% */
+.map svg a .pin{r:2.3}
+.map svg a:hover .pin{r:3.5}
+.map svg a text{font-size:10.4px!important;stroke-width:3.5px!important}
+/* frontespizio: volumi in griglia 3x3 da tablet in su */
+@media (orientation:landscape){.vols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* GRAFICA 2 — stesso archivio olografico; ritocchi di navigazione e leggibilità (Pietro, 13 dicembre 2026). */
+#prog{position:fixed;left:0;top:0;height:2px;width:0;z-index:30;background:var(--era,#6fd9ff);box-shadow:0 0 10px var(--era,#6fd9ff);transition:width .1s linear}
+.toc .vol:not([open])>summary{color:var(--ink-dim)}
+.toc .vol[open]{padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.body h3{font:600 18px/1.3 var(--f-d);color:#eafaff;margin:30px 0 10px}
+.pager a{padding:16px 18px;background:rgba(6,18,28,.55)}
+.pager b{font:600 17px/1.3 var(--f-d)}
+@media (orientation:portrait){
+  .top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px}
+  .menu{font:0/0 a;width:40px;height:36px;padding:0;position:relative;border:1px solid var(--line)}
+  .menu:before{content:"";position:absolute;left:11px;right:11px;top:12px;height:2px;background:var(--ink);box-shadow:0 5px var(--ink),0 10px var(--ink)}
+  .brand{font-size:14px;letter-spacing:.08em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lgbtn{margin-left:0;padding:7px 9px}
+}
+@media (max-width:560px){.lgbtn{font-size:0;gap:0;padding:0;width:48px;height:36px;justify-content:center;overflow:visible}.lgbtn:before{flex:none}}
+/* DISPOSIZIONE PER DISPOSITIVO (Pietro, 13 dicembre 2026)
+   pc >=1280: sommario fisso, testo, note a margine · tablet orizzontale 1024-1279: sommario a scomparsa, note a margine
+   tablet verticale 700-1023: sommario a scomparsa, intestazione su due colonne, note a richiesta · telefono <700: una colonna, note a richiesta */
+@media (orientation:portrait){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  nav.toc{position:fixed;top:0;left:0;bottom:0;width:min(360px,88vw);z-index:40;background:#040a12;transform:translateX(-102%);transition:transform .25s;height:auto;padding-top:70px}
+  body.open nav.toc{transform:none;box-shadow:20px 0 60px rgba(0,0,0,.6)}
+  body.open .shell{z-index:41}
+  body.open main{opacity:.45;transition:opacity .2s}
+  .top{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:14px;z-index:45;align-items:center}
+  .brand{white-space:nowrap}
+  .menu{display:inline-block;font:0/0 a;width:40px;height:36px;padding:0;position:relative;border:1px solid var(--line)}
+  .menu:before{content:"";position:absolute;left:11px;right:11px;top:12px;height:2px;background:var(--ink);box-shadow:0 5px var(--ink),0 10px var(--ink)}
+  .crumb{display:flex;min-width:0;overflow:hidden;white-space:nowrap;flex-wrap:nowrap}
+  .lgbtn{margin-left:0}
+  main{padding:34px clamp(20px,4vw,56px) 80px}
+  .chap{max-width:none}
+}
+@media (orientation:portrait){
+  .home{display:none}
+  .top{grid-template-columns:auto minmax(0,1fr) auto}
+  .brand{text-align:center}
+  .chead{grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:28px}
+  .cr .map,.cr .meta2{max-width:none;width:100%}
+}
+@media (orientation:portrait){
+  .chead{grid-template-columns:minmax(0,1fr);gap:22px}
+  .cr{max-width:460px;width:100%;margin:0 auto}
+  .cr .map{max-width:none;margin:0}
+  .chead h1{font-size:clamp(32px,9vw,44px)}
+  .cl .pres{font-size:17px}
+  .body p{font-size:17px;line-height:1.75}
+  .pager{grid-template-columns:1fr}
+  .vols{grid-template-columns:1fr}
+}
+/* nota a richiesta (tablet verticale e telefono) */
+#notepop{position:fixed;left:50%;bottom:16px;transform:translate(-50%,calc(100% + 30px));width:min(560px,calc(100vw - 24px));z-index:50;padding:16px 46px 18px 18px;background:#06121c;border:1px solid var(--line);border-left:3px solid var(--era,#6fd9ff);box-shadow:0 18px 50px rgba(0,0,0,.6);font:15px/1.55 var(--f-t);color:var(--ink);transition:transform .22s ease}
+#notepop.on{transform:translate(-50%,0)}
+#notepop b{display:block;font:600 16px/1.3 var(--f-d);color:#eafaff;margin-bottom:4px}
+#notepop button{position:absolute;right:8px;top:8px;width:32px;height:32px;font:400 22px/1 var(--f-d);color:var(--ink-dim)}
+/* note: sempre a richiesta, nessuna colonna a lato; i termini spiegati si riconoscono dal colore, senza sottolineatura */
+.body{padding-right:0}
+.body .note{display:none!important}
+.nm,.nm:hover{border-bottom:0!important;text-decoration:none!important;cursor:pointer;color:#f2fbff;font-weight:500;padding-bottom:1px;background:linear-gradient(color-mix(in srgb,var(--era) 55%,transparent),color-mix(in srgb,var(--era) 55%,transparent)) bottom/100% 1px no-repeat;box-shadow:0 6px 6px -7px color-mix(in srgb,var(--era) 60%,transparent);transition:box-shadow .2s,background-color .2s}
+.nm:hover,.nm.act{background-image:linear-gradient(var(--era),var(--era));box-shadow:0 7px 8px -7px var(--era)}
+@media (orientation:landscape){
+  #notepop{position:absolute;left:0;bottom:auto;top:0;transform:none;width:320px;opacity:0;visibility:hidden;transition:opacity .15s;padding:14px 40px 14px 16px;font-size:14px}
+  #notepop.on{transform:none;opacity:1;visibility:visible}
+}
+/* pagina di volume: fascicoli dell'Archivio Storico Galattico, uno per parte */
+#v-volume .vband,#v-volume .parts.vt{display:none!important}
+.dz{--l:color-mix(in srgb,var(--era) 40%,transparent);margin:30px 0 0;max-width:1060px}
+.dz .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 2px 10px;margin-bottom:22px;border-bottom:1px solid var(--l);font:700 11.5px 'Saira Condensed',var(--f-d);letter-spacing:.16em;color:color-mix(in srgb,var(--era) 70%,#cfe);text-transform:uppercase}
+.dz .hd u{text-decoration:none;font:400 12px 'AurebeshCanon',sans-serif;letter-spacing:.08em;opacity:.55;white-space:nowrap}
+.dz .gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 18px}
+.dz .w{position:relative;margin-top:14px;display:flex;flex-direction:column}
+.dz .w .tab{position:absolute;left:0;top:auto;bottom:calc(100% - 1px);z-index:2;padding:4px 22px 5px 12px;font:800 11px 'Saira Condensed',var(--f-d);letter-spacing:.14em;text-transform:uppercase;color:#06101e;background:var(--era);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 100%,0 100%)}
+.dz a{position:relative;display:flex;flex-direction:column;flex:1;padding:18px 20px 16px;text-decoration:none;color:inherit;border:1px solid var(--l);
+ background:repeating-linear-gradient(0deg,transparent 0 23px,color-mix(in srgb,var(--era) 5%,transparent) 23px 24px),linear-gradient(180deg,color-mix(in srgb,var(--era) 13%,transparent),color-mix(in srgb,var(--era) 3%,transparent));
+ clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%);transition:border-color .2s,box-shadow .25s,filter .25s}
+.dz a .cd{display:flex;justify-content:space-between;gap:8px;font:600 10.5px 'Saira Condensed',var(--f-d);letter-spacing:.14em;color:#6f8399;text-transform:uppercase;padding-bottom:9px;margin-bottom:12px;border-bottom:1px dashed color-mix(in srgb,var(--era) 30%,transparent)}
+.dz a .cd b{color:var(--era);font-weight:700}
+.dz .t{font:700 23px/1.1 'Saira Condensed',var(--f-d);color:#fff;text-transform:uppercase;letter-spacing:.02em}
+.dz .au{font:400 11px 'AurebeshCanon',sans-serif;text-transform:uppercase;color:var(--era);opacity:.5;margin:5px 0 8px;letter-spacing:.05em;overflow:hidden;white-space:nowrap;text-overflow:clip}
+.dz .s{font:600 13px 'Saira Condensed',var(--f-d);color:#8B9EB2;letter-spacing:.06em}
+.dz p{margin:10px 0 14px;font:400 14px/1.6 var(--f-r,'Chakra Petch');color:#C9D6E5;max-width:none}
+.dz .go{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--era) 18%,transparent);font:700 11.5px 'Saira Condensed',var(--f-d);letter-spacing:.14em;color:var(--era);text-transform:uppercase}
+.dz .go i{font-style:normal;font-weight:600;color:#6f8399;letter-spacing:.1em}
+.dz a:hover,.dz a:focus-visible{border-color:color-mix(in srgb,var(--era) 88%,#fff 12%);box-shadow:inset 0 0 14px color-mix(in srgb,var(--era) 18%,transparent);filter:drop-shadow(0 0 8px color-mix(in srgb,var(--era) 45%,transparent));outline:none}
+@media (orientation:portrait){.dz .gr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (orientation:portrait){.dz .gr{grid-template-columns:1fr}.dz .hd u{display:none}}
+/* Legends in oro */
+:root{--lg:#e6b84a}
+/* Legends: paragrafi in riquadro con intestazione «L · LEGENDS» e riga laterale; frasi evidenziate con bollo L */
+.lgp{position:relative;margin:26px 0 22px -16px!important;padding:42px 20px 14px 20px!important;border:1px solid color-mix(in srgb,var(--lg) 25%,transparent)!important;border-left:2px solid var(--lg)!important;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%);background:linear-gradient(90deg,color-mix(in srgb,var(--lg) 11%,transparent),transparent 60%);color:var(--ink)!important}
+.lgp:before{content:"L";position:absolute;left:20px;top:11px;width:22px;height:22px;display:grid;place-items:center;font:800 13px 'Saira Condensed',var(--f-d);color:#1a1203;background:var(--lg);border-radius:4px}
+.lgp:after{content:"LEGENDS";position:absolute;left:50px;top:15px;font:800 11px 'Saira Condensed',var(--f-d);letter-spacing:.2em;color:var(--lg)}
+.lgi{color:inherit!important;background:color-mix(in srgb,var(--lg) 14%,transparent);border-radius:5px;padding:2px 5px}
+.lgi.lb{margin-left:.3em}.lgi.la{margin-right:.3em}
+.lgi:before{content:"L";display:inline-block;margin-right:6px;width:14px;height:14px;line-height:14px;text-align:center;font:800 9px 'Saira Condensed',var(--f-d);color:#1a1203;background:var(--lg);border-radius:3px;vertical-align:2px}
+@media (orientation:portrait){.lgp{margin-left:0!important;padding:40px 14px 12px!important}.lgp:before{left:14px}.lgp:after{left:44px}}
